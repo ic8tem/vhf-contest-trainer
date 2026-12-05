@@ -62,7 +62,7 @@ const lex = {
     P_YOUARE: 'ti passo', P_NUMBER: 'numero', P_LOCATOR: 'locatore', P_QSL: 'cu esse elle, ricevuto', P_ROGER: 'roger',
     P_TNX: 'grazie, settantatré', P_TU: 'grazie', P_AGAIN: 'ripeti', P_GOODLUCK: 'buon contest',
     P_CORR: 'correzione', P_MYCALL: 'il mio nominativo', P_QRZ: 'querrezeta?', P_PSE: 'per favore', P_YES: 'sì',
-    P_CQ: 'ciqu contest', P_PROV: 'provincia', P_SEZ: 'sezione',
+    P_CQ: 'ciqu contest', P_PROV: 'provincia', P_SEZ: 'sezione', P_NONSOCIO: 'non socio',
     ...Object.fromEntries(require('../app/web/data/province.js').map(([k, n]) => ['PROV_' + k, n])),
   },
 };
@@ -92,7 +92,7 @@ const ACC = {
     ['Зироу', 'Уан', 'Ту', 'Три', 'Фоур', 'Файв', 'Сикс', 'Севен', 'Эйт', 'Найнер'],
     { P_SLASH: 'Строук', P_PORT: 'Портабл', P_THISIS: 'Зис из', P_59: 'Файв Найн', P_57: 'Файв Севен', P_55: 'Файв Файв', P_YOUARE: 'Ю ар', P_NUMBER: 'Намбер', P_LOCATOR: 'Локатор', P_QSL: 'Кью Эс Эл', P_ROGER: 'Роджер', P_TNX: 'Сенк ю, севенти три', P_TU: 'Сенкс', P_AGAIN: 'Эгейн', P_GOODLUCK: 'Гуд лак', P_CORR: 'Корекшн', P_MYCALL: 'Май кол из', P_QRZ: 'Кью Ар Зед', P_PSE: 'Плиз', P_YES: 'Йес', P_CQ: 'Си Кью контест' }],
 };
-ACC.it = [['Alfa', 'Bravo', 'Ciarli', 'Delta', 'Ecco', 'Foxtrot', 'Golf', 'Otèl', 'India', 'Giuliet', 'Chilo', 'Lima', 'Maik', 'Novèmber', 'Oscar', 'Papa', 'Chebèc', 'Romeo', 'Sierra', 'Tango', 'Iùniform', 'Victor', 'Uìschi', 'Ecs rèi', 'Ienchi', 'Zulu'],
+ACC.it = [['Alfa', 'Bravo', 'Ciarli', 'Delta', 'Ecco', 'Foxtrot', 'Golf', 'Otèl', 'India', 'Giuliet', 'Chilo', 'Lima', 'Maik', 'Novèmber', 'Oscar', 'Papa', 'Chiubèc', 'Romeo', 'Sierra', 'Tango', 'Iùniform', 'Victor', 'Uìschi', 'Ecs rèi', 'Ienchi', 'Zulu'],
   ['Ziro', 'Uan', 'Tu', 'Tri', 'For', 'Faiv', 'Sics', 'Seven', 'Eit', 'Nàiner'],
   { P_SLASH: 'Strouk', P_PORT: 'Pòrtebol', P_THISIS: 'Dis is', P_59: 'Faiv Nain', P_57: 'Faiv Seven', P_55: 'Faiv Faiv', P_YOUARE: 'Iu ar', P_NUMBER: 'Nàmber', P_LOCATOR: 'Lochèitor', P_QSL: 'Chiu Es El', P_ROGER: 'Ròger', P_TNX: 'Tenchiu, sèventi tri', P_TU: 'Tencs', P_AGAIN: 'Eghèin', P_GOODLUCK: 'Gud lac', P_CORR: 'Corrèctions', P_MYCALL: 'Mai col is', P_QRZ: 'Chiu Ar Zed', P_PSE: 'Plis', P_YES: 'Ies', P_CQ: 'Si Chiu contest' }];
 ACC.ru[0][13] = 'Новембер';

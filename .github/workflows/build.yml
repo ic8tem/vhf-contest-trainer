@@ -15,7 +15,7 @@ permissions:
   contents: write
 env:
   # tag vX.Y.Z -> release X.Y.Z; a branch -> pre-release anteprima-<branch>
-  VERSION: ${{ inputs.version || (github.ref_type == 'tag' && github.ref_name) || '1.1.0' }}
+  VERSION: ${{ inputs.version || (github.ref_type == 'tag' && github.ref_name) || '1.2.0' }}
   TAG: ${{ (inputs.version && format('v{0}', inputs.version)) || (github.ref_type == 'tag' && github.ref_name) || format('anteprima-{0}', github.ref_name) }}
   RELEASE: ${{ (inputs.version != '' && inputs.version != null) || github.ref_type == 'tag' }}
 jobs:

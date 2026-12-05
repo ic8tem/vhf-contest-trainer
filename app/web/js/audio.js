@@ -367,6 +367,15 @@ const Audio = (() => {
       const s = ctx.createBufferSource(); s.buffer = buf; s.connect(monitorGain); s.start(t0); ownSrc = s; }
     return { t0, t1: t0 + dur };
   }
+  // my transmission in CW (Marconi contest, or answering a CW station): side tone on the monitor
+  function ownCw(text, wpm, monitor) {
+    const x = cw(text || 'E', wpm, 650);
+    for (let i = 0; i < x.length; i++) x[i] *= 0.35;
+    const t0 = ctx.currentTime + 0.05, dur = Math.max(0.4, x.length / SR);
+    if (monitor) { const buf = ctx.createBuffer(1, x.length, SR); buf.getChannelData(0).set(x);
+      const s = ctx.createBufferSource(); s.buffer = buf; s.connect(monitorGain); s.start(t0); ownSrc = s; }
+    return { t0, t1: t0 + dur };
+  }
   // Esc: my transmission stops here
   let ownSrc = null;
   function cutOwn() { if (ownSrc) { try { ownSrc.stop(); } catch (e) {} ownSrc = null; } }
@@ -386,7 +395,7 @@ const Audio = (() => {
     noiseGain.gain.setTargetAtTime(noiseLevel, now, 0.1);
   }
   return {
-    init, compose, transmit, stop, stopAll, ownTx, cutOwn, voicesFor, hasClip, SR,
+    init, compose, transmit, stop, stopAll, ownTx, ownCw, cutOwn, voicesFor, hasClip, SR,
     get vfo() { return vfo; }, get active() { return active; },
     setVfo(hz) { vfo = Math.round(hz); for (const t of active) if (t.sh) t.sh.parameters.get('shift').setTargetAtTime(t.st.freq - vfo, ctx.currentTime, 0.02); },
     get ctx() { return ctx; }, get worklet() { return hasWorklet; },

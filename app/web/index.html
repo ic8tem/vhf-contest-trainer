@@ -19,7 +19,7 @@
       <div class="grid2">
         <label>MY CALL<input id="myCall" class="mono" value="IC8TEM" spellcheck="false"></label>
         <label>MY GRID<input id="myGrid" class="mono" value="JN70CN" spellcheck="false"></label>
-        <label class="span2">CONTEST<select id="contestType"><option value="iaru">IARU R1 145 MHz (RS + NR + LOC · km+1)</option><option value="lazio">Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)</option><option value="sezioni">Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)</option><option value="iac">IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)</option><option value="ita">Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)</option><option value="multi">Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)</option></select></label>
+        <label class="span2">CONTEST<select id="contestType"><option value="iaru">IARU R1 145 MHz (RS + NR + LOC · km+1)</option><option value="marconi">Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)</option><option value="lazio">Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)</option><option value="sezioni">Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)</option><option value="iac">IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)</option><option value="ita">Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)</option><option value="multi">Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)</option></select></label>
         <label class="span2" id="coefBox">COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)<input id="coefs" value="432=2 1296=3 2320=4 5760=5 10368=6 24048=8" spellcheck="false" title="Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)"></label>
         <label>MY PROV<input id="myProv" class="mono" maxlength="2" spellcheck="false" placeholder="auto"></label>
         <label>MY SEZ ARI<input id="mySez" class="mono" maxlength="3" spellcheck="false" placeholder="vuoto = non socio"></label>
@@ -101,6 +101,8 @@
         <input id="entry" class="mono" placeholder="ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)" spellcheck="false" autocomplete="off">
         <button id="btnEnter" class="sq blue" title="Enter">↵</button>
         <button id="btnAgain" class="sq green" title="F5 repeat">↻</button>
+        <button id="btnNr" class="sq ask" title="F6: chiedi di ripetere solo il progressivo">NR?</button>
+        <button id="btnLoc" class="sq ask" title="F7: chiedi di ripetere solo il locatore">LOC?</button>
       </div>
     </div>
     <aside class="right">

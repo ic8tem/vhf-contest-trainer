@@ -1,7 +1,7 @@
 ; Windows installer (Inno Setup 6). Built by .github/workflows/build.yml:
 ;   iscc /DAppVersion=1.1.0 /DSrcDir=..\dist\win-x64 installer\VHFContestTrainer.iss
 #ifndef AppVersion
-  #define AppVersion "1.1.0"
+  #define AppVersion "1.2.0"
 #endif
 #ifndef SrcDir
   #define SrcDir "..\dist\win-x64"

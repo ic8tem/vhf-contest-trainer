@@ -5,7 +5,7 @@ const Sim = (() => {
   let callers = [], working = null, lastHeard = null, serialOut = null;
   let mySerial = 1, log = [], busy = false, pMistune = 0.3, t0 = 0, ui = {};
   let vfo = 144300000, cqFreq = 144300000, runners = [], qrmers = [], recUsed = new Set();      // S&P: stations calling CQ across the band
-  const BAND_LO = 144150000, BAND_HI = 144400000;
+  let BAND_LO = 144150000, BAND_HI = 144400000;      // SSB; Marconi (CW) uses 144.025-144.150
   // multiband: the radio works internally on 144 MHz; each band only changes what the display shows,
   // how far signals go (k: a 432 km path is like 432*k on 144) and how many stations are active there
   const BANDS = [
@@ -74,7 +74,8 @@ const Sim = (() => {
     return cand[0][0];
   }
   const sezNearest = (loc) => sezByDist(loc)[0]?.[0] || '';
-  const national = () => cfg.contest !== 'iaru' && cfg.contest !== 'multi';
+  const cwContest = () => cfg && cfg.contest === 'marconi';     // Marconi Memorial (IARU R1, November): 144 MHz CW only
+  const national = () => cfg.contest !== 'iaru' && cfg.contest !== 'multi' && cfg.contest !== 'marconi';
   const noSerial = () => cfg.contest === 'iac';
   // IAC square bonus (2026 rules): first QSO with each of these Italian squares
   const IAC_BONUS = {};
@@ -86,6 +87,8 @@ const Sim = (() => {
   function setup(c, hooks) {
     cfg = c; ui = hooks; callers = []; working = null; lastHeard = null; mySerial = 1; log = []; busy = false;
     t0 = Date.now();
+    [BAND_LO, BAND_HI] = cwContest() ? [144025000, 144150000] : [144150000, 144400000];
+    if (cwContest() && !(cfg.runFreq >= BAND_LO && cfg.runFreq <= BAND_HI)) cfg.runFreq = 144100000;   // run in the CW segment
     vfo = cqFreq = cfg.runFreq || 144300000; Audio.setVfo(vfo); runners = []; qrmers = []; recUsed = new Set();
     pMistune = rr(0.2, 0.45);                      // how often stations are far off-frequency this session
     band = BANDS[0]; serials = {};
@@ -173,6 +176,7 @@ const Sim = (() => {
   // Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara); D is Delta only
   const IT_WORDS = 'ABCEFGIJLMNOPQRSTUVWXZ';
   const K = (st, key) => {                         // clip key for this station's speaking mode
+    if (key === 'L_Q' && st.lang === 'it') return 'L_Q';        // Italian voices: 'Queen' (their 'Quebec' sounded like 'chebeci')
     if (st.lang === 'it' && st.mode === 'native' && key.startsWith('L_')) {
       // the Italian words the operator dictated alternate with ICAO; every other letter is ICAO
       if (!IT_WORDS.includes(key[2])) return 'en:' + key;
@@ -234,8 +238,11 @@ const Sim = (() => {
       return [300, ...(has(K(st, 'P_PROV')) && R() < 0.5 ? P(st, 'P_PROV') : []), ...spell(st, st.prov)];
     }
     if (extraKind() === 'sez' && st.sez) return [300, ...(has('P_SEZ') && st.mode !== 'acc' && R() < 0.6 ? P(st, 'P_SEZ') : []), ...spell(st, st.sez)];
+    if (extraKind() === 'sez' && st.prov && st.prov !== 'SM') return [300, ...nonSocio(st)];    // Italian, not an ARI member
     return [];
   }
+  // "non socio": spoken clip when the voice has it, otherwise N S
+  const nonSocio = (st) => Audio.hasClip(st.voice, st.speed, 'P_NONSOCIO') && !st.cw ? P(st, 'P_NONSOCIO') : spell(st, 'NS');
   const nrTokens = (st) => [...P(st, 'P_NUMBER'), ...spell(st, serialStr(st)), 300, ...spell(st, serialStr(st))];
   const locTokens = (st) => [...P(st, 'P_LOCATOR'), ...spell(st, st.loc), 300, ...spell(st, st.loc), ...extraTokens(st)];
   const tnxTokens = (st) => R() < 0.5 ? P(st, 'P_TNX') : [...P(st, 'P_QSL'), ...P(st, pick(['P_TU', 'P_GOODLUCK']))];
@@ -262,7 +269,8 @@ const Sim = (() => {
     const itVoice = Audio.voicesFor('it').includes(cfg.monitorVoice), L = itVoice ? myLang(peer) : 'en';
     const me = { mode: L === 'it' ? 'native' : itVoice ? 'acc' : 'en', lang: L, voice: cfg.monitorVoice, speed: mySpeed() };
     const myExtra = extraKind() === 'prov' ? [250, ...(L === 'it' && Audio.hasClip(me.voice, me.speed, 'PROV_' + cfg.myProv) ? P(me, 'PROV_' + cfg.myProv) : spell(me, cfg.myProv))]
-      : extraKind() === 'sez' && cfg.mySez ? [250, ...spell(me, cfg.mySez)] : [];
+      : extraKind() === 'sez' ? [250, ...(cfg.mySez ? spell(me, cfg.mySez) : nonSocio(me))] : [];   // no ARI section: always "non socio"
+    const myPart = (k) => k === 'nr' ? sp(String(serialOut ?? mySerial).padStart(3, '0')) : k === 'loc' ? sp(cfg.myGrid) : myExtra.slice(1);
     const sp = (s) => spell(me, s);
     if (kind === 'cq') return [...P(me, 'P_CQ'), ...sp(cfg.myCall), 200, ...P(me, 'P_QRZ')];
     if (kind === 'exch') return [...(call ? sp(call.replace('?', '')) : []), 250, ...(peer && peer.cw ? sp('599') : P(me, 'P_59')), ...(noSerial() ? [] : sp(String(serialOut ?? mySerial).padStart(3, '0'))), 250, ...sp(cfg.myGrid), ...myExtra];
@@ -273,6 +281,8 @@ const Sim = (() => {
     if (kind === 'nr') return [...P(me, 'P_NUMBER'), ...P(me, 'P_AGAIN')];
     if (kind === 'loc') return [...P(me, 'P_LOCATOR'), ...P(me, 'P_AGAIN')];
     if (kind === 'part') return [...sp(call.replace(/\?/g, '')), 250, ...P(me, 'P_QRZ')];      // "S 5 1 ... QRZ?"
+    if (kind === 'callonly') return [...sp(call.replace(/\?/g, '')), 300, ...sp(call.replace(/\?/g, ''))];   // only the corrected call
+    if (kind.startsWith('ask_')) { const k = kind.slice(4); return [...myPart(k), 300, ...myPart(k)]; }   // only what he asked
     return [500];
   }
   // Doubling: if I start while a station is still talking, he does not hear me (he is transmitting);
@@ -283,6 +293,27 @@ const Sim = (() => {
     const missed = peer.tx.t1 - t0;
     return { copied: missed < 0.5 && t1 - peer.tx.t1 > 1, hisEnd: peer.tx.t1, missed };
   }
+  // my message as CW text (Marconi contest, or a station that calls me in CW)
+  const MY_WPM = { vslow: 16, slow: 18, normal: 22, fast: 26 };
+  function myCwText(kind, call, peer) {
+    const nr = noSerial() ? '' : ' ' + String(serialOut ?? mySerial).padStart(3, '0'), me = cfg.myCall, c = (call || '').replace(/\?/g, '');
+    const ex = extraKind() === 'prov' ? ' ' + cfg.myProv : extraKind() === 'sez' ? ' ' + (cfg.mySez || 'NS') : '';
+    const part = (k) => k === 'nr' ? nr.trim() : k === 'loc' ? cfg.myGrid : ex.trim();
+    switch (kind) {
+      case 'cq': return `CQ TEST ${me} ${me} K`;
+      case 'exch': return `${c} 599${nr} ${cfg.myGrid}${ex}`;
+      case 'spcall': return me;
+      case 'spexch': return `R 599${nr} ${cfg.myGrid}${ex}`;
+      case 'tu': return `TU ${me}`;
+      case 'agn': return 'AGN?';
+      case 'nr': return 'NR?';
+      case 'loc': return 'LOC?';
+      case 'part': return `${c}?`;
+      case 'callonly': return `${c} ${c}`;
+      default: return kind.startsWith('ask_') ? `${part(kind.slice(4))} ${part(kind.slice(4))}` : '';
+    }
+  }
+  const txCw = (peer) => cwContest() || !!(peer && peer.cw);
   async function myTx(kind, call, peer) {
     if (cfg.external) {                  // the real logger / my microphone transmitted already: assume ~3 s
       const now = Audio.ctx.currentTime;
@@ -291,7 +322,8 @@ const Sim = (() => {
     // stations are cut off while I transmit (I can't hear them)
     busy = true; ui.onTx?.(true, kind);
     Audio.setTxMute(true);
-    const t = await Audio.ownTx(cfg.monitorVoice, mySpeed(), myTokens(kind, call, peer), cfg.monitor);
+    const t = txCw(peer) ? Audio.ownCw(myCwText(kind, call, peer), MY_WPM[mySpeed()] || 22, cfg.monitor)
+      : await Audio.ownTx(cfg.monitorVoice, mySpeed(), myTokens(kind, call, peer), cfg.monitor);
     // wait for the end of my message, or for Esc (abortTx) that cuts it short
     const aborted = await new Promise(r => { const id = setTimeout(() => { cutTx = null; r(false); }, Math.max(0, (t.t1 - Audio.ctx.currentTime) * 1000));
       cutTx = () => { clearTimeout(id); cutTx = null; Audio.cutOwn(); r(true); }; });
@@ -320,8 +352,8 @@ const Sim = (() => {
     const n = cfg.pileup ? pick([1, 2, 2, 3, 3, 3, 4, 4, 5, 6]) : pick([0, 1, 1, 1, 1, 1]);
     for (let i = 0; i < n; i++) {
       let s = null;
-      if (cfg.recs?.length && R() < cfg.recShare) s = recStation();
-      if (!s && !(cfg.recs?.length && cfg.recShare >= 1)) { s = randomStation(); if (s && R() < (cfg.cwShare || 0)) makeCw(s); }
+      if (cfg.recs?.length && !cwContest() && R() < cfg.recShare) s = recStation();
+      if (!s && !(cfg.recs?.length && cfg.recShare >= 1 && !cwContest())) { s = randomStation(); if (s && (cwContest() || R() < (cfg.cwShare || 0))) makeCw(s); }
       if (s) callers.push(s);
     }
   }
@@ -346,7 +378,8 @@ const Sim = (() => {
     return st;
   }
   const CW_WORD = { P_59: '5NN', P_57: '579', P_55: '559', P_QSL: 'R', P_ROGER: 'R', P_YOUARE: 'UR', P_NUMBER: 'NR', P_AGAIN: 'AGN', P_PSE: 'PSE',
-    P_QRZ: 'QRZ?', P_TNX: 'TU 73', P_TU: 'TU', P_GOODLUCK: 'GL', P_MYCALL: 'DE', P_THISIS: 'DE', P_CQ: 'CQ TEST', P_YES: 'YES' };
+    P_QRZ: 'QRZ?', P_TNX: 'TU 73', P_TU: 'TU', P_GOODLUCK: 'GL', P_MYCALL: 'DE', P_THISIS: 'DE', P_CQ: 'CQ TEST', P_YES: 'YES',
+    P_LOCATOR: 'LOC', P_PROV: 'PROV', P_SEZ: 'SEZ', P_NONSOCIO: 'NS' };
   // the tokens a station would say -> the CW text he sends
   function cwText(tokens) {
     const words = []; let w = '';
@@ -398,8 +431,25 @@ const Sim = (() => {
     callersRespond();
   }
   // I send call + my exchange
+  // what a station may ask me again: only the number, the locator, the province or the section
+  function askKinds() { return [...(noSerial() ? [] : ['nr', 'nr']), 'loc', 'loc', ...(extraKind() ? [extraKind()] : [])]; }
+  const ASK_KEY = { nr: 'P_NUMBER', loc: 'P_LOCATOR', prov: 'P_PROV', sez: 'P_SEZ' };
+  const askTokens = (st, k) => [...P(st, ASK_KEY[k]), ...P(st, 'P_AGAIN'), ...(R() < 0.4 ? P(st, 'P_PSE') : [])];
+  const pAsk = (st) => 0.12 + (st.snr < 8 ? 0.12 : 0);
+  // he asked: I send only that part
+  async function answerAsk(st) {
+    const k = st.ask, dd = await myTx('ask_' + k, null, st);
+    if (!dd.copied) { notCopied(st, dd); return true; }
+    st.ask = null; ui.onAsk?.(st, null);
+    return false;
+  }
   async function sendExchange(call) {
     if (busy) return;
+    const asking = callers.find(c => c.ask && (c.call === call || lev(c.call, call) <= 2));
+    if (asking && !asking.runner) {                          // he asked for one part: I repeat only that, then he gives his report
+      if (await answerAsk(asking)) return;
+      working = asking; say(asking, exchTokens(asking, false), rr(0.3, 0.7)); return;
+    }
     const rn = runners.find(r => (r.call === call || r.call.replace(/\/P$/, '') === call || (lev(r.call, call) <= 1 && call.length > 3)) && Math.abs(r.freq - vfo) < 2500);
     if (rn) return spCall(rn, call);
     const part = isPartial(call);
@@ -413,7 +463,13 @@ const Sim = (() => {
       return;
     }
     const exact = callers.find(c => c.call === call || c.call.replace(/\/P$/, '') === call);
-    if (exact) { working = exact; exact.patience = 0; say(exact, exchTokens(exact, false), rr(0.25, 0.7)); }
+    if (exact) {
+      working = exact; exact.patience = 0;
+      if (!exact.asked && R() < pAsk(exact)) {               // "number again?": he needs one part of my report first
+        exact.asked = true; exact.ask = pick(askKinds()); ui.onAsk?.(exact, exact.ask);
+        say(exact, [...(R() < 0.5 ? P(exact, 'P_QSL') : []), ...askTokens(exact, exact.ask)], rr(0.3, 0.7));
+      } else say(exact, exchTokens(exact, false), rr(0.25, 0.7));
+    }
     else {
       const near = callers.map(c => [c, lev(c.call, call)]).filter(([, d]) => d <= 2).sort((a, b) => a[1] - b[1])[0];
       if (near) { working = near[0]; say(near[0], exchTokens(near[0], R() < 0.75), rr(0.3, 0.8)); }
@@ -422,6 +478,24 @@ const Sim = (() => {
     }
     // lids keep calling over the QSO
     for (const c of callers) if (c !== working && c.lid) say(c, callTokens(c, 1), rr(0.1, 0.6));
+  }
+  // I corrected only the call after sending my report: I send just the call, he confirms or corrects it
+  async function sendCallFix(call) {
+    if (busy) return;
+    const st = working;
+    if (!st || st.runner || lev(st.call.replace(/\/P$/, ''), call.replace(/\/P$/, '')) > 3) return sendExchange(call);
+    const dd = await myTx('callonly', call, st);
+    if (!dd.copied) { notCopied(st, dd); return; }
+    if (st.call === call || st.call.replace(/\/P$/, '') === call) say(st, P(st, pick(['P_QSL', 'P_ROGER', 'P_YES'])), rr(0.3, 0.6));
+    else say(st, [...P(st, 'P_CORR'), ...callTokens(st, 2)], rr(0.3, 0.6));
+  }
+  // answer to "number/locator/... again?" without typing anything (F2 or the button)
+  async function answerPending() {
+    const st = [working, ...callers, ...runners].find(x => x && x.ask);
+    if (!st || busy) return false;
+    if (st.runner) { await resendSp(st); return true; }
+    if (await answerAsk(st)) return true;
+    working = st; say(st, exchTokens(st, false), rr(0.3, 0.7)); return true;
   }
   // ---------- S&P: I answer a station calling CQ ----------
   async function spCall(rn, call) {
@@ -452,6 +526,7 @@ const Sim = (() => {
       let f, k = 0;
       do { f = Math.round((BAND_LO + 5000 + R() * (BAND_HI - BAND_LO - 10000)) / 100) * 100; k++; }
       while (k < 50 && (runners.some(r => Math.abs(r.freq - f) < 3500) || Math.abs(f - cqFreq) < 4000));
+      if (cwContest()) makeCw(st);
       st.dial = f; st.freq = f + tuneOffset(R() < pMistune); st.runner = true; st.inQso = false; st.next = Audio.ctx.currentTime + rr(0.5, 12);
       st.tries = 1e9;
       runners.push(st);
@@ -462,7 +537,7 @@ const Sim = (() => {
     const n = cfg.qrm === 1 ? 1 : cfg.qrm >= 2 ? 2 + (R() < 0.5 ? 1 : 0) : 0;
     while (qrmers.length < n) {
       const st = randomStation(); if (!st) break;
-      st.qrm = true; st.tries = 1e9;
+      st.qrm = true; st.tries = 1e9; if (cwContest()) makeCw(st);
       st.qrmOff = R() < 0.5 ? rr(-150, 150) : (R() < 0.5 ? -1 : 1) * rr(1500, 2000);
       st.snr = rr(8, 34) - (Math.abs(st.qrmOff) < 500 ? 10 : 0);   // on my frequency: 10 dB lower (VHF, not HF)
       st.next = Audio.ctx.currentTime + rr(2, 10);
@@ -525,6 +600,12 @@ const Sim = (() => {
       notCopied(rn, dd);
       return;
     }
+    if (sp && !working.asked && R() < pAsk(working)) {    // he asks one part of my report again
+      const rn = working; rn.asked = true; rn.ask = pick(askKinds()); rn.pendingRes = res; res.q = q;
+      rescore(res, rn, false); ui.onAsk?.(rn, rn.ask);
+      say(rn, askTokens(rn, rn.ask), rr(0.3, 0.6));
+      return;
+    }
     if (sp) {
       const rn = working; working = null;
       rn.serial++; rn.inQso = false;
@@ -552,8 +633,9 @@ const Sim = (() => {
   // S&P: he asked again; I send my report again
   async function resendSp(rn) {
     const res = rn.pendingRes; serialOut = +res.nrS;
-    const dd = await myTx('spexch', null, rn); serialOut = null;
+    const dd = rn.ask ? await myTx('ask_' + rn.ask, null, rn) : await myTx('spexch', null, rn); serialOut = null;
     if (!dd.copied) { notCopied(rn, dd); return; }
+    if (rn.ask) { rn.ask = null; ui.onAsk?.(rn, null); }
     rn.pendingRes = null; rescore(res, rn, true);
     working = null; rn.serial++; rn.inQso = false;
     say(rn, [...tnxTokens(rn), 400, ...runnerCqTokens(rn)], rr(0.3, 0.6)).then(tx => { rn.next = tx.t1 + rr(2, 6); });
@@ -570,7 +652,7 @@ const Sim = (() => {
     if (!noSerial() && +q.nr !== st.serial) r.err.push('NR ' + String(st.serial).padStart(3, '0'));
     if ((q.loc || '').toUpperCase() !== st.loc) r.err.push('LOC ' + st.loc);
     if (st.copied === false) r.err.push(st.cutTx ? 'NON COPIATO: hai interrotto la trasmissione' : 'NON COPIATO: hai trasmesso sopra di lui');
-    const ex = extraKind() === 'prov' ? st.prov : extraKind() === 'sez' ? st.sez : '';
+    const ex = extraKind() === 'prov' ? st.prov : extraKind() === 'sez' ? (st.sez || (st.prov && st.prov !== 'SM' ? 'NS' : '')) : '';
     if (extraKind() && (q.extra || '').toUpperCase() !== ex) r.err.push((extraKind() === 'sez' ? 'SEZ ' : 'PROV ') + (ex || '(nessuna)'));
     r.km = Math.round(Geo.qrb(cfg.myGrid, st.loc));
     r.ok = !r.err.length;
@@ -625,6 +707,7 @@ const Sim = (() => {
       callers = []; working = null; lastHeard = null; runners = []; qrmers = []; Audio.stopAll();
       buildPool(); return band;
     },
-    BAND_LO, BAND_HI, provOf, sezByProv, sezByDist, sezNear, sezNearest, national, extraKind, noSerial, get callers() { return callers; }, get qrmers() { return qrmers; }, load, setup, cq, sendExchange, repeat, logQso, stats, get log() { return log; }, get working() { return working; }, get busy() { return busy; },
+    get BAND_LO() { return BAND_LO; }, get BAND_HI() { return BAND_HI; }, cwContest, sendCallFix, answerPending,
+    get pendingAsk() { return [working, ...callers, ...runners].find(x => x && x.ask) || null; }, provOf, sezByProv, sezByDist, sezNear, sezNearest, national, extraKind, noSerial, get callers() { return callers; }, get qrmers() { return qrmers; }, load, setup, cq, sendExchange, repeat, logQso, stats, get log() { return log; }, get working() { return working; }, get busy() { return busy; },
     abortTx, externalTx(on) { busy = on; Audio.setTxMute(on); ui.onTx?.(on, 'ext'); } };
 })();

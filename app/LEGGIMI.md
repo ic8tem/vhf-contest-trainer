@@ -104,10 +104,24 @@ si scrivono nel campo COEFFICIENTI OVERALL, per esempio "432=2 1296=3 2320=4".
 QRM IN RUN: una o più stazioni che non ti ascoltano fanno CQ e QSO sulla tua frequenza, oppure 1,5–2 kHz sopra o sotto
 (le senti a metà, spostate nel filtro). Chi opera proprio sulla tua frequenza arriva 10 dB più basso: in VHF il QRM in isofrequenza è più debole che in HF. Leggero = 1 stazione, Forte = 2–3.
 
+## Marconi Memorial (CW)
+Nel setup, CONTEST = **Marconi Memorial CW**: il contest IARU R1 di novembre, solo CW su 144 MHz (segmento 144.025–144.150, run di default a 144.100).
+Tutte le stazioni sono in CW, anche tu trasmetti in CW (F1, F2, Invio funzionano come sempre), scambio RST + progressivo + locatore, 1 punto per km.
+
+## Trasmettere in CW
+Se ti chiama una stazione in CW (anche negli altri contest), le tue risposte partono in CW: rapporto 599, progressivo e locatore.
+Nella riga di log puoi scrivere 599 (o 5NN): è il rapporto, non il progressivo.
+
+## Richieste di ripetizione
+- **F6** o il pulsante **NR?**: chiedi di ripetere solo il progressivo. **F7** o **LOC?**: solo il locatore.
+- Anche le stazioni a volte chiedono a te solo il progressivo, il locatore, la provincia o la sezione: premi **F2** (o Invio con la riga vuota) e mandi solo quello.
+- Se correggi solo il nominativo dopo aver già mandato il rapporto, Invio trasmette solo il nominativo corretto: lui conferma (QSL) o ti corregge.
+- Contest Sezioni: se MY SEZ ARI è vuoto, nel rapporto dici sempre "non socio"; le stazioni italiane senza sezione dicono "non socio" e nel log si scrive **NS**.
+
 ## CW Skimmer
 Nel setup, l'interruttore **CW Skimmer** (spento di default) decodifica le stazioni che ti chiamano in CW.
 Il decoder ascolta l'audio che senti tu, con rumore, QSB e QRM, e usa il modello neurale DeepCW (licenza MIT).
-Il testo compare nella riga azzurra sotto la waterfall e il nominativo accanto alla traccia, come in un vero skimmer:
+Il testo compare **in diretta**, lettera per lettera mentre la stazione trasmette, nella riga azzurra sotto la waterfall, e il nominativo accanto alla traccia, come in un vero skimmer:
 solo a schermo, nella riga del log lo scrivi tu. Con segnali molto deboli (sotto circa −10 dB in 2,5 kHz) sbaglia lettere, come in aria.
 
 ## Rumori intermittenti

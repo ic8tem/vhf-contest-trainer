@@ -24,5 +24,10 @@ A ogni push su `main` (o sul ramo di lavoro) GitHub Actions (`.github/workflows/
 e pubblica i file nella pre-release **anteprima-<ramo>**: installer Windows (Inno Setup, `installer/`), exe unico,
 tar.gz per Linux, zip con l'app per macOS (non firmata).
 
+## Rigenerare le clip vocali
+`build/lexicon.js` contiene le parole da sintetizzare. Dopo una modifica (es. Quebec italiano "Chiubèc", "non socio")
+rigenera le clip con `node build/build_clips.js` sul PC dove sono installati Piper ed Edge TTS.
+Finché le clip non sono rigenerate, le voci italiane dicono "Queen" per la Q e "N S" al posto di "non socio".
+
 ## Componenti di terze parti
 - CW Skimmer: modello DeepCW (https://github.com/e04/deepcw-engine), licenza MIT, vedi `app/web/models/DEEPCW_LICENSE.txt`.

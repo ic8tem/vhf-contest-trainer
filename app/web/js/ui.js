@@ -86,7 +86,7 @@
     $('bandSel').classList.toggle('hidden', !mb); $('thBand').classList.toggle('hidden', !mb); $('bandBox').classList.toggle('hidden', !mb); $('bandPtsBox').classList.toggle('hidden', !mb);
     Skimmer.setEnabled($('skimmer').checked); Skimmer.setMyCall(myCall); $('skim').classList.toggle('hidden', !$('skimmer').checked); $('skim').textContent = 'CW SKIMMER · in ascolto';
     Audio.setNoise(+$('noise').value); Audio.setBursts(+$('bursts').value); Audio.setVolume(0.9 * +$('vol').value);
-    Sim.setup(cfg, { onLog, onLogFix, onDouble, onAbort, onTx, onHeard, onVfo, running: () => running });
+    Sim.setup(cfg, { onLog, onLogFix, onDouble, onAbort, onAsk, onTx, onHeard, onVfo, running: () => running });
     showBand(); onVfo(Sim.vfo); showSpeed(); zoom = false; $('btnZoom').classList.remove('on'); wf.width = 0;
     $('hOp').textContent = myCall; $('hLoc').textContent = myGrid; $('hPile').classList.toggle('hidden', !cfg.pileup);
     $('hLogger').textContent = logger === 'internal' ? 'LOG INTERNO' : logger.toUpperCase() + ' UDP';
@@ -127,15 +127,23 @@
     if (/^(\?|AGN\??|AGAIN)$/.test(t)) { r.cmd = 'agn'; return r; }
     if (/^(NR\?|NR)$/.test(t)) { r.cmd = 'nr'; return r; }
     if (/^(LOC\?|LOC)$/.test(t)) { r.cmd = 'loc'; return r; }
+    const nums = [];
     for (const w of t.split(/\s+/).filter(Boolean)) {
-      if (Geo.validLoc(w)) r.loc = w;
+      if (w === 'NS' || w === 'NONSOCIO') r.extra = 'NS';                  // not an ARI member
+      else if (w === '5NN') r.rs = '599';
+      else if (Geo.validLoc(w)) r.loc = w;
       else if (/^[A-Z]{2}$/.test(w) && PROVINCE.some(p => p[0] === w)) r.extra = w;
       else if (/^[A-Z]\d\d$/.test(w) && SEZIONI.some(s => s[0] === w)) r.extra = w;
-      else if (/^\d+$/.test(w)) {
-        if (w.length >= 4 && /^5[1-9]/.test(w)) { r.rs = w.substr(0, 2); r.nr = w.substr(2); }
-        else if (w.length === 2 && /^5[1-9]$/.test(w) && !r.rs && !r.nr) r.rs = w;
-        else r.nr = w;
-      } else if (/[A-Z?]/.test(w) && (/\d/.test(w) || w.includes('?'))) r.call = w;
+      else if (/^\d+$/.test(w)) nums.push(w);
+      else if (/[A-Z?]/.test(w) && (/\d/.test(w) || w.includes('?'))) r.call = w;
+    }
+    // numbers: a report (59 / 599 in CW) and the serial, typed apart or together (59012, 599012)
+    const RS = /^(5[1-9]|[1-5][1-9]9)$/;
+    for (const w of nums) {
+      if (w.length >= 6 && /^[1-5][1-9]9/.test(w)) { r.rs = w.substr(0, 3); r.nr = w.substr(3); }
+      else if (w.length >= 4 && /^5[1-9]/.test(w)) { r.rs = w.substr(0, 2); r.nr = w.substr(2); }
+      else if (!r.rs && RS.test(w) && (nums.length > 1 || w === '59' || w === '599')) r.rs = w;
+      else r.nr = w;
     }
     return r;
   }
@@ -147,11 +155,15 @@
     if (!running || Sim.busy) return;
     const p = parse($('entry').value);
     if (p.cmd) { Sim.repeat(p.cmd); clearEntry(); return; }
+    if (!p.call && Sim.pendingAsk) { Sim.answerPending(); return; }          // he asked number/locator again: Enter repeats only that
     if (!p.call) { Sim.cq(); clearEntry(); sentTo = null; return; }
     if (p.call && (p.nr || Sim.noSerial()) && p.loc && sentTo === p.call) {
       Sim.logQso({ call: p.call, rs: p.rs || '59', nr: p.nr, loc: p.loc, extra: p.extra }); clearEntry(); sentTo = null; return;
     }
     const part = Sim.isPartial(p.call);
+    if (!part && sentTo && p.call !== sentTo && Sim.working && !Sim.working.runner) {   // I fixed only the call: send just the call
+      Sim.sendCallFix(p.call); sentTo = p.call; return;
+    }
     Sim.sendExchange(p.call);
     if (!part) sentTo = p.call;
     else { $('entry').value = p.call.replace(/\?/g, ''); $('entry').dispatchEvent(new Event('input')); }   // keep the piece, complete it when they repeat
@@ -159,12 +171,14 @@
   function clearEntry() { $('entry').value = ''; $('entry').dispatchEvent(new Event('input')); }
   $('btnEnter').onclick = () => { enter(); $('entry').focus(); };
   $('btnAgain').onclick = () => { Sim.repeat('agn'); $('entry').focus(); };
+  $('btnNr').onclick = () => { if (running) Sim.repeat('nr'); $('entry').focus(); };
+  $('btnLoc').onclick = () => { if (running) Sim.repeat('loc'); $('entry').focus(); };
   document.addEventListener('keydown', (e) => {
     if (!running) return;
     const k = e.key;
     if (k === 'Enter') { e.preventDefault(); enter(); }
     else if (k === 'F1') { e.preventDefault(); Sim.cq(); sentTo = null; }
-    else if (k === 'F2') { e.preventDefault(); const p = parse($('entry').value); if (p.call) { Sim.sendExchange(p.call); sentTo = p.call; } }
+    else if (k === 'F2') { e.preventDefault(); const p = parse($('entry').value); if (Sim.pendingAsk && (!p.call || p.call === sentTo)) Sim.answerPending(); else if (p.call) { Sim.sendExchange(p.call); sentTo = p.call; } }
     else if (k === 'F5') { e.preventDefault(); Sim.repeat('agn'); }
     else if (k === 'F6') { e.preventDefault(); Sim.repeat('nr'); }
     else if (k === 'F7') { e.preventDefault(); Sim.repeat('loc'); }
@@ -185,12 +199,14 @@
   }
   // the station copied my report later (or not): update the row
   function onLogFix(q) { if (q.tr) logRow(q); updStats(); setStatus(q.ok ? `QSO ${q.call} OK: ora ti ha copiato  +${q.pts} pt` : `${q.call} NON TI HA COPIATO: ${(q.err.find(x => /^NON COPIATO/.test(x)) || '').replace(/^NON COPIATO: /, '') || 'ripeti'}. Ripeti (F2)`); }
+  const ASK_NAME = { nr: 'il PROGRESSIVO', loc: 'il LOCATORE', prov: 'la PROVINCIA', sez: 'la SEZIONE ARI' };
+  function onAsk(st, k) { if (k) setStatus(`${st.call} chiede di ripetere ${ASK_NAME[k]}: premi F2 o Invio (riga vuota) per mandare solo quello`); }
   function onAbort(st) { setStatus(st ? `TX INTERROTTA: ${st.call} ha sentito solo una parte. Ripeti (F2)` : 'TX INTERROTTA'); }
   function onDouble(st) { setStatus(`DOPPIO con ${st.call}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)`); }
   // multiband: "432=2 1296=3 ..." -> { '432': 2, ... } (144 always counts 1)
   function parseCoef(s) { const o = {}; for (const m of (s || '').matchAll(/(\d{3,5})\s*[=:x×]\s*(\d+(?:[.,]\d+)?)/g)) o[m[1]] = parseFloat(m[2].replace(',', '.')); return o; }
   function showBand() {
-    const b = Sim.band; $('bandName').textContent = '∿ ' + (b.mhz >= 1000 ? (b.mhz / 1000).toLocaleString('it-IT') + ' GHz' : b.mhz + ' MHz') + ' SSB';
+    const b = Sim.band; $('bandName').textContent = '∿ ' + (b.mhz >= 1000 ? (b.mhz / 1000).toLocaleString('it-IT') + ' GHz' : b.mhz + ' MHz') + (Sim.cwContest() ? ' CW' : ' SSB');
     $('bandSel').value = b.b; $('hBand').textContent = b.b;
   }
   function stepBand(d) { const L = Sim.BANDS, i = L.indexOf(Sim.band); setBand(L[Math.max(0, Math.min(L.length - 1, i + d))].b); }
@@ -217,9 +233,9 @@
   function onHeard() {}
   // CW Skimmer: decoded text only on screen (line under the waterfall, call next to the trace)
   const skimmed = new Set();
-  Skimmer.onText = (st, txt, wpm) => {
+  Skimmer.onText = (st, txt, wpm, live) => {          // live: updated while he is still sending
     const f = fmtF(st.freq + (st.tone || 600));
-    $('skim').textContent = `CW ${f} ${wpm ? Math.round(wpm) + ' WPM' : ''}  ›  ${txt}`;
+    $('skim').textContent = `CW ${f} ${wpm ? Math.round(wpm) + ' WPM' : ''}  ›  ${txt}${live ? ' ▌' : ''}`;
     skimmed.add(st);
   };
 
