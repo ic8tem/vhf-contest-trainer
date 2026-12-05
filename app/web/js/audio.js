@@ -116,6 +116,7 @@ const Audio = (() => {
     }
     agc = ctx.createGain(); master = ctx.createGain(); master.gain.value = 0.9;
     node.connect(agc); agc.connect(master); master.connect(ctx.destination);
+    if (hasWorklet && typeof Skimmer !== 'undefined') Skimmer.attach(ctx, agc);   // CW Skimmer listens to what I hear
     meter = ctx.createAnalyser(); meter.fftSize = 1024; master.connect(meter);   // output level (S-meter / diagnostics)
     monitorGain = ctx.createGain(); monitorGain.gain.value = 0.35; monitorGain.connect(master);
 
@@ -350,6 +351,7 @@ const Audio = (() => {
     }
     node.connect(g); g.connect(rxIn); src.start(t0);
     const tx = { t0, t1: t0 + dur, amp, src, sh, st };
+    if (typeof tokens === 'string' && typeof Skimmer !== 'undefined') Skimmer.watch(tx, tokens);
     src.onended = () => { active.delete(tx); try { sh && sh.disconnect(); g.disconnect(); } catch (e) {} };
     active.add(tx);
     return tx;

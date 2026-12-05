@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=VHF Contest Trainer
+Comment=Simulatore di contest VHF in SSB
+Exec=VHFContestTrainer
+Terminal=true
+Categories=HamRadio;Education;

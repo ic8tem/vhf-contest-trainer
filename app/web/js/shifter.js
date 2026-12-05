@@ -36,3 +36,17 @@ class Shifter extends AudioWorkletProcessor {
   }
 }
 registerProcessor('shifter', Shifter);
+
+// Tap for the CW Skimmer: sends the receiver audio to the page in blocks, with the absolute frame
+class Tap extends AudioWorkletProcessor {
+  constructor() { super(); this.buf = new Float32Array(4096); this.n = 0; this.f0 = 0; }
+  process(inputs) {
+    const inp = inputs[0] && inputs[0][0];
+    if (!inp) return true;
+    if (this.n === 0) this.f0 = currentFrame;
+    this.buf.set(inp, this.n); this.n += inp.length;
+    if (this.n + 128 > this.buf.length) { this.port.postMessage({ f: this.f0, d: this.buf.slice(0, this.n) }); this.n = 0; }
+    return true;
+  }
+}
+registerProcessor('tap', Tap);

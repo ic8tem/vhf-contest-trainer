@@ -15,5 +15,14 @@ Istruzioni d'uso: [app/LEGGIMI.md](app/LEGGIMI.md) e la guida `app/web/help.html
 ```powershell
 Compress-Archive -Path app/web/* -DestinationPath app/host/web.zip -Force
 cd app/host
-dotnet publish -c Release -o ../build_out_single
+dotnet publish -c Release -r win-x64 -o ../build_out_single
 ```
+Per Linux e macOS: `-r linux-x64`, `-r osx-arm64` (Apple Silicon) o `-r osx-x64` (Intel).
+
+## Build automatiche
+A ogni push su `main` (o sul ramo di lavoro) GitHub Actions (`.github/workflows/build.yml`) compila per Windows, Linux e macOS
+e pubblica i file nella pre-release **anteprima-<ramo>**: installer Windows (Inno Setup, `installer/`), exe unico,
+tar.gz per Linux, zip con l'app per macOS (non firmata).
+
+## Componenti di terze parti
+- CW Skimmer: modello DeepCW (https://github.com/e04/deepcw-engine), licenza MIT, vedi `app/web/models/DEEPCW_LICENSE.txt`.

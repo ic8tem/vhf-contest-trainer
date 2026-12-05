@@ -5,7 +5,7 @@
 
   // ---------- setup ----------
   for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).value = v; }
-  for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).checked = v === '1'; }
+  for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn', 'skimmer']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).checked = v === '1'; }
   document.querySelectorAll('.tabs a[data-tab]').forEach(a => a.onclick = () => {
     document.querySelectorAll('.tabs a[data-tab]').forEach(b => b.classList.toggle('on', b === a));
     for (const t of ['cfg', 'rec', 'lb']) $('tab-' + t).classList.toggle('hidden', a.dataset.tab !== t);
@@ -62,7 +62,7 @@
     if (!(rf >= 144.0 && rf <= 146.0)) { $('loadMsg').textContent = 'RUN FREQ deve essere tra 144.000 e 146.000 MHz.'; return; }
     if (!/^[A-Z0-9\/]{3,}$/.test(myCall) || !Geo.validLoc(myGrid)) { $('loadMsg').textContent = 'Controlla nominativo e locator (6 caratteri).'; return; }
     for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) localStorage.setItem('vcs_' + k, $(k).value.toUpperCase ? $(k).value : '');
-    for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn']) localStorage.setItem('vcs_' + k, $(k).checked ? '1' : '0');
+    for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn', 'skimmer']) localStorage.setItem('vcs_' + k, $(k).checked ? '1' : '0');
     $('start').disabled = true; $('loadMsg').textContent = 'Caricamento voci e database…';
     try {
       if (!Audio.ctx) { await Audio.init(); await Sim.load(); }
@@ -84,6 +84,7 @@
     $('multBox').classList.toggle('hidden', cfg.contest !== 'sezioni');
     const mb = cfg.contest === 'multi';
     $('bandSel').classList.toggle('hidden', !mb); $('thBand').classList.toggle('hidden', !mb); $('bandBox').classList.toggle('hidden', !mb); $('bandPtsBox').classList.toggle('hidden', !mb);
+    Skimmer.setEnabled($('skimmer').checked); $('skim').classList.toggle('hidden', !$('skimmer').checked); $('skim').textContent = 'CW SKIMMER · in ascolto';
     Audio.setNoise(+$('noise').value); Audio.setBursts(+$('bursts').value); Audio.setVolume(0.9 * +$('vol').value);
     Sim.setup(cfg, { onLog, onLogFix, onDouble, onAbort, onTx, onHeard, onVfo, running: () => running });
     showBand(); onVfo(Sim.vfo); showSpeed(); zoom = false; $('btnZoom').classList.remove('on'); wf.width = 0;
@@ -214,6 +215,13 @@
   const setStatus = (t) => $('status').textContent = t;
 
   function onHeard() {}
+  // CW Skimmer: decoded text only on screen (line under the waterfall, call next to the trace)
+  const skimmed = new Set();
+  Skimmer.onText = (st, txt, wpm) => {
+    const f = fmtF(st.freq + (st.tone || 600));
+    $('skim').textContent = `CW ${f} ${wpm ? Math.round(wpm) + ' WPM' : ''}  ›  ${txt}`;
+    skimmed.add(st);
+  };
 
   // ---------- S&P: waterfall, VFO, speed ----------
   let zoom = false;
@@ -262,6 +270,14 @@
     // tuning aid: strongest signal in the passband
     const now = Audio.ctx.currentTime; let best = null;
     for (const t of Audio.active) if (now >= t.t0 && now <= t.t1 && Math.abs(t.st.freq - Sim.vfo) < 2500 && (!best || t.st.snr > best.st.snr)) best = t;
+    // CW Skimmer labels (kept 40 s after the last decode)
+    oc.font = '10px Consolas, monospace'; oc.textAlign = 'left';
+    for (const st of skimmed) {
+      if (!st.skim || performance.now() - st.skim.at > 40000) { skimmed.delete(st); continue; }
+      if (!st.skim.call) continue;
+      const x = X(st.freq + (st.tone || 600)); if (x < 0 || x > W) continue;
+      oc.fillStyle = '#22d3ee'; oc.fillRect(x, 14, 1, 8); oc.fillText(st.skim.call, Math.min(x + 3, W - 60), 22);
+    }
     $('dOff').textContent = best ? 'Δ ' + (best.st.freq - Sim.vfo > 0 ? '+' : '') + Math.round(best.st.freq - Sim.vfo) + ' Hz' : '';
   }
   setInterval(drawWf, 80);

@@ -104,6 +104,12 @@ si scrivono nel campo COEFFICIENTI OVERALL, per esempio "432=2 1296=3 2320=4".
 QRM IN RUN: una o più stazioni che non ti ascoltano fanno CQ e QSO sulla tua frequenza, oppure 1,5–2 kHz sopra o sotto
 (le senti a metà, spostate nel filtro). Chi opera proprio sulla tua frequenza arriva 10 dB più basso: in VHF il QRM in isofrequenza è più debole che in HF. Leggero = 1 stazione, Forte = 2–3.
 
+## CW Skimmer
+Nel setup, l'interruttore **CW Skimmer** (spento di default) decodifica le stazioni che ti chiamano in CW.
+Il decoder ascolta l'audio che senti tu, con rumore, QSB e QRM, e usa il modello neurale DeepCW (licenza MIT).
+Il testo compare nella riga azzurra sotto la waterfall e il nominativo accanto alla traccia, come in un vero skimmer:
+solo a schermo, nella riga del log lo scrivi tu. Con segnali molto deboli (sotto circa −10 dB in 2,5 kHz) sbaglia lettere, come in aria.
+
 ## Rumori intermittenti
 RUMORI INTERMITTENTI aggiunge disturbi locali che vanno e vengono, uno alla volta: il tic del recinto elettrico (ogni secondo circa, per uno o due minuti),
 un'auto che passa (impulsi d'accensione che salgono e spariscono), una scarica su una linea elettrica (ronzio crepitante a 100 Hz),

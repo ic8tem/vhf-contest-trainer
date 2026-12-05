@@ -1,0 +1,73 @@
+# Builds the trainer for Windows (exe + installer), Linux and macOS, and publishes the files
+# in a pre-release "anteprima-<branch>" (release assets do not use the Actions storage quota).
+name: build
+on:
+  push:
+    branches: [main, timbro-e-rumori]
+  workflow_dispatch:
+permissions:
+  contents: write
+env:
+  VERSION: 1.1.0
+  TAG: anteprima-${{ github.ref_name }}
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - name: New pre-release for this commit
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --cleanup-tag -y || true
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --prerelease --target "$GITHUB_SHA" \
+            --title "Anteprima ${GITHUB_REF_NAME} (${GITHUB_SHA::7})" \
+            --notes "Build automatica del ramo ${GITHUB_REF_NAME}. Windows: installer o exe. Linux: tar.gz. macOS: zip con l'app (non firmata: la prima volta clic destro > Apri)."
+  build:
+    needs: prepare
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, rid: win-x64 }
+          - { os: ubuntu-latest, rid: linux-x64 }
+          - { os: macos-latest, rid: osx-arm64 }
+          - { os: macos-latest, rid: osx-x64 }
+    runs-on: ${{ matrix.os }}
+    defaults: { run: { shell: bash } }
+    env: { GH_TOKEN: "${{ github.token }}", RID: "${{ matrix.rid }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: 8.0.x }
+      - name: Pack the web app into the exe
+        run: |
+          cd app/web
+          if [ "$RUNNER_OS" = "Windows" ]; then 7z a -tzip -bd ../host/web.zip . > /dev/null; else zip -r -q ../host/web.zip .; fi
+      - name: Publish
+        run: dotnet publish app/host -c Release -r "$RID" -o "dist/$RID" -p:Version="$VERSION"
+      - name: Windows installer
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) { choco install innosetup -y --no-progress }
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" /DAppVersion=$env:VERSION /DSrcDir=..\dist\win-x64 installer\VHFContestTrainer.iss
+          Copy-Item dist\win-x64\VHFContestTrainer.exe dist\VHFContestTrainer-$env:VERSION-win-x64.exe
+      - name: Linux package
+        if: runner.os == 'Linux'
+        run: |
+          P=VHFContestTrainer-$VERSION-linux-x64; mkdir -p "dist/$P"
+          cp dist/$RID/VHFContestTrainer installer/vhf-contest-trainer.desktop app/LEGGIMI.md app/web/models/DEEPCW_LICENSE.txt "dist/$P/"
+          chmod +x "dist/$P/VHFContestTrainer"; tar -C dist -czf "dist/$P.tar.gz" "$P"
+      - name: macOS app
+        if: runner.os == 'macOS'
+        run: |
+          A="dist/VHF Contest Trainer.app"; mkdir -p "$A/Contents/MacOS"
+          cp dist/$RID/VHFContestTrainer "$A/Contents/MacOS/"; chmod +x "$A/Contents/MacOS/VHFContestTrainer"
+          sed "s/__VERSION__/$VERSION/g" installer/Info.plist > "$A/Contents/Info.plist"
+          codesign --force --deep -s - "$A"
+          (cd dist && ditto -c -k --keepParent "VHF Contest Trainer.app" "VHFContestTrainer-$VERSION-$RID.zip")
+      - name: Upload to the pre-release
+        run: |
+          shopt -s nullglob
+          files=(dist/*.exe dist/*.tar.gz dist/*.zip)
+          ls -la "${files[@]}"
+          gh release upload "$TAG" "${files[@]}" --repo "$GITHUB_REPOSITORY" --clobber

@@ -39,6 +39,7 @@
       <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic green"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>English Only</span><input type="checkbox" id="englishOnly"><i></i></div>
       <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic amber"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Pileup Mode</span><input type="checkbox" id="pileup" checked><i></i></div>
       <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic cyan"><path d="M12 3v12m-4-4a4 4 0 0 0 8 0M8 21h8M12 15v6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>TX Monitor (ascolta la mia trasmissione)</span><input type="checkbox" id="monitor" checked><i></i></div>
+      <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic cyan"><path d="M3 12h3l2-5 3 10 3-8 2 3h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>CW Skimmer (decodifica chi ti chiama in CW)</span><input type="checkbox" id="skimmer"><i></i></div>
       <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic amber"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")</span><input type="checkbox" id="voiceIn"><i></i></div>
       <div class="grid2" style="margin-bottom:8px">
         <label>USCITA AUDIO<select id="sink"><option value="">Predefinita di Windows</option></select></label>
@@ -88,6 +89,7 @@
         <div class="ph"><span id="bandName">∿ 144 MHz SSB</span><select id="bandSel" class="mini hidden" title="Cambio banda (Ctrl+↑ / Ctrl+↓)"><option value="144">144</option><option value="432">432</option><option value="1296">1296</option><option value="2320">2320</option><option value="5760">5760</option><option value="10368">10368</option><option value="24048">24048</option></select><span id="vfo" class="vfo" title="Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz">144.300.00</span><span id="dOff" class="dim"></span><span class="spacer"></span>
           <button id="btnSpd" class="mini" title="Velocità spelling (tasti + / −)">VEL</button><button id="btnZoom" class="mini" title="Zoom ±25 kHz">ZOOM</button><button id="btnRun" class="mini amber" title="Torna alla frequenza di RUN">RUN</button></div>
         <div class="wfbox"><canvas id="wf"></canvas><canvas id="ov" title="Clic: sintonizza · rotella: VFO"></canvas></div>
+        <div id="skim" class="skim mono hidden" title="CW Skimmer: testo decodificato dall'audio che senti">CW SKIMMER · in ascolto</div>
       </div>
       <div class="fields">
         <div class="field"><small>▣ CALLSIGN</small><div id="fCall" class="mono">------</div></div>
@@ -122,6 +124,7 @@
 <script src="data/sezioni_geo.js"></script>
 <script src="js/geo.js"></script>
 <script src="js/audio.js"></script>
+<script src="js/skimmer.js"></script>
 <script src="js/sim.js"></script>
 <script src="js/voicein.js"></script>
 <script src="js/recs.js"></script>
