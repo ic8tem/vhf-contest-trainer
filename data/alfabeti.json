@@ -1,0 +1,23 @@
+{
+  "en": {
+    "fonte": "ICAO/NATO/ITU, adottato da IARU e ARRL",
+    "letters": {"A":"Alfa","B":"Bravo","C":"Charlie","D":"Delta","E":"Echo","F":"Foxtrot","G":"Golf","H":"Hotel","I":"India","J":"Juliett","K":"Kilo","L":"Lima","M":"Mike","N":"November","O":"Oscar","P":"Papa","Q":"Quebec","R":"Romeo","S":"Sierra","T":"Tango","U":"Uniform","V":"Victor","W":"Whiskey","X":"X-ray","Y":"Yankee","Z":"Zulu"},
+    "digits": {"0":"Zero","1":"One","2":"Two","3":"Three","4":"Four","5":"Five","6":"Six","7":"Seven","8":"Eight","9":"Niner"},
+    "slash": "Stroke",
+    "note": "NATO pronuncia: tree, fow-er, fife, niner. Variante ITU cifre: nadazero, unaone, bissotwo, terrathree, kartefour, pantafive, soxisix, setteseven, oktoeight, novenine"
+  },
+  "de": {
+    "fonte": "DIN 5009 tavola classica 1950 (Anton, Berta...), ancora la piu' usata a voce; DIN 5009:2022 usa citta' (Aachen, Berlin, Chemnitz...). In radio internazionale anche ICAO.",
+    "letters": {"A":"Anton","B":"Berta","C":"Cäsar","D":"Dora","E":"Emil","F":"Friedrich","G":"Gustav","H":"Heinrich","I":"Ida","J":"Julius","K":"Kaufmann","L":"Ludwig","M":"Martha","N":"Nordpol","O":"Otto","P":"Paula","Q":"Quelle","R":"Richard","S":"Samuel","T":"Theodor","U":"Ulrich","V":"Viktor","W":"Wilhelm","X":"Xanthippe","Y":"Ypsilon","Z":"Zacharias"},
+    "letters_2022": {"A":"Aachen","B":"Berlin","C":"Chemnitz","D":"Düsseldorf","E":"Essen","F":"Frankfurt","G":"Goslar","H":"Hamburg","I":"Ingelheim","J":"Jena","K":"Köln","L":"Leipzig","M":"München","N":"Nürnberg","O":"Offenbach","P":"Potsdam","Q":"Quickborn","R":"Rostock","S":"Salzwedel","T":"Tübingen","U":"Unna","V":"Völklingen","W":"Wuppertal","X":"Xanten","Y":"Ypsilon","Z":"Zwickau"},
+    "digits": {"0":"Null","1":"Eins","2":"Zwo","3":"Drei","4":"Vier","5":"Fünf","6":"Sechs","7":"Sieben","8":"Acht","9":"Neun"},
+    "slash": "Strich"
+  },
+  "ru": {
+    "fonte": "Русский код буква-слово (Wikipedia: Russian spelling alphabet); mappatura latino->cirillico usata dai radioamatori UA/RA",
+    "letters": {"A":"Анна","B":"Борис","C":"Цапля","D":"Дмитрий","E":"Елена","F":"Фёдор","G":"Григорий","H":"Харитон","I":"Иван","J":"Иван краткий","K":"Константин","L":"Леонид","M":"Михаил","N":"Николай","O":"Ольга","P":"Павел","Q":"Щука","R":"Роман","S":"Сергей","T":"Татьяна","U":"Ульяна","V":"Женя","W":"Василий","X":"Мягкий знак","Y":"Игрек","Z":"Зинаида"},
+    "variants": {"A":"Антон","G":"Галина","C":"Центр","K":"Киловатт","M":"Мария","R":"Радио","S":"Семён","T":"Тамара","V":"Жук","X":"Знак","Y":"Еры","Z":"Зоя"},
+    "digits": {"0":"Ноль","1":"Один","2":"Два","3":"Три","4":"Четыре","5":"Пять","6":"Шесть","7":"Семь","8":"Восемь","9":"Девять"},
+    "slash": "Дробь"
+  }
+}

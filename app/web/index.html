@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>VHF Contest Trainer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ SETUP ============ -->
+<section id="setup" class="center">
+  <div class="card">
+    <div class="card-head">
+      <div class="title"><svg viewBox="0 0 24 24" class="ic cyan"><path d="M12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7zm7.4-2.5.1-1-.1-1 2.1-1.6-2-3.5-2.5 1a7 7 0 0 0-1.7-1l-.4-2.6h-4l-.4 2.6a7 7 0 0 0-1.7 1l-2.5-1-2 3.5L4.6 11l-.1 1 .1 1-2.1 1.6 2 3.5 2.5-1a7 7 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7 7 0 0 0 1.7-1l2.5 1 2-3.5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>CONTEST SETUP</div>
+      <nav class="tabs"><a data-tab="cfg" class="on">CONFIGURE</a><a data-tab="rec">REGISTRAZIONI</a><a data-tab="lb">LEADERBOARD</a><a href="help.html" target="_blank" title="Guida in italiano e inglese">HELP</a></nav>
+    </div>
+    <div class="card-body" id="tab-cfg">
+      <div class="grid2">
+        <label>MY CALL<input id="myCall" class="mono" value="IC8TEM" spellcheck="false"></label>
+        <label>MY GRID<input id="myGrid" class="mono" value="JN70CN" spellcheck="false"></label>
+        <label class="span2">CONTEST<select id="contestType"><option value="iaru">IARU R1 145 MHz (RS + NR + LOC · km+1)</option><option value="lazio">Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)</option><option value="sezioni">Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)</option><option value="iac">IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)</option><option value="ita">Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)</option><option value="multi">Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)</option></select></label>
+        <label class="span2" id="coefBox">COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)<input id="coefs" value="432=2 1296=3 2320=4 5760=5 10368=6 24048=8" spellcheck="false" title="Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)"></label>
+        <label>MY PROV<input id="myProv" class="mono" maxlength="2" spellcheck="false" placeholder="auto"></label>
+        <label>MY SEZ ARI<input id="mySez" class="mono" maxlength="3" spellcheck="false" placeholder="vuoto = non socio"></label>
+        <label>SPELLING SPEED<select id="speed"><option value="vslow">Molto lento</option><option value="slow">Lento</option><option value="normal">Normale</option><option value="fast" selected>Veloce</option><option value="vfast">Molto veloce</option><option value="mixed">Misto (ogni stazione diversa)</option></select></label>
+        <label>VOICE STYLE<select id="voiceStyle"><option value="lilt">Cantilena (operatori anziani)</option><option value="mixed">Misto</option><option value="flat">Speller neutro</option></select></label>
+        <label>DURATION<select id="duration"><option>5</option><option>10</option><option selected>15</option><option>30</option><option>60</option></select></label>
+        <label>LOGGER<select id="logger"><option value="internal">Interno</option><option value="n1mm">N1MM Logger+ (UDP)</option><option value="qartest">QARTest (UDP)</option></select></label>
+        <label>MIC LANG<select id="micLang"><option value="en-US">English</option><option value="it-IT">Italiano</option></select></label>
+        <label>MIC ENGINE<select id="micEngine"><option value="vosk">Offline (Vosk, senza internet)</option><option value="web">Online (Edge/Chrome)</option></select></label>
+        <label>NOISE<select id="noise"><option value="0.6">Basso</option><option value="1" selected>Normale</option><option value="1.6">Alto</option></select></label>
+        <label>BAND ACTIVITY (S&amp;P)<select id="activity"><option value="0">Nessuna (solo RUN)</option><option value="5">5 stazioni in CQ</option><option value="10" selected>10 stazioni in CQ</option><option value="20">20 stazioni in CQ</option></select></label>
+        <label>RUN FREQ (MHz)<input id="runFreq" class="mono" value="144.300" spellcheck="false"></label>
+        <label>RISPOSTE IN CW (QSO MISTI)<select id="cwShare"><option value="0">Nessuna</option><option value="0.08" selected>Qualcuna</option><option value="0.2">Spesso</option></select></label>
+        <label>QRM IN RUN<select id="qrm"><option value="0">Nessuno</option><option value="1">Leggero (1 stazione)</option><option value="2">Forte (2–3 stazioni)</option></select></label>
+      </div>
+      <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic green"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>English Only</span><input type="checkbox" id="englishOnly"><i></i></div>
+      <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic amber"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Pileup Mode</span><input type="checkbox" id="pileup" checked><i></i></div>
+      <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic cyan"><path d="M12 3v12m-4-4a4 4 0 0 0 8 0M8 21h8M12 15v6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>TX Monitor (ascolta la mia trasmissione)</span><input type="checkbox" id="monitor" checked><i></i></div>
+      <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic amber"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")</span><input type="checkbox" id="voiceIn"><i></i></div>
+      <div class="grid2" style="margin-bottom:8px">
+        <label>USCITA AUDIO<select id="sink"><option value="">Predefinita di Windows</option></select></label>
+        <label>MODALITÀ AUDIO<select id="native"><option value="0">Standard (16 kHz)</option><option value="1">Compatibile (frequenza della scheda)</option></select></label>
+      </div>
+      <button id="listSinks" class="mini" style="width:100%;height:32px">🎧 MOSTRA I NOMI DEI DISPOSITIVI (il browser chiede il permesso del microfono)</button>
+      <button id="testAudio" class="mini" style="width:100%;height:36px;margin-top:4px">🔊 PROVA AUDIO: rumore + voce, poi un BEEP</button>
+      <button id="start" class="big"><svg viewBox="0 0 24 24" class="ic"><path d="M7 4v16l13-8z" fill="currentColor"/></svg>START SIMULATION</button>
+      <div id="loadMsg" class="hint"></div>
+    </div>
+    <div class="card-body hidden" id="tab-rec">
+      <div class="hint" style="margin-bottom:8px">Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.</div>
+      <div class="grid2">
+        <label>LINGUA DELLE REGISTRAZIONI<select id="recLang"><option value="it-IT">Italiano</option><option value="en-US">English</option></select></label>
+        <label>USO NEL CONTEST<select id="recShare"><option value="0">Non usare</option><option value="0.2">1 chiamata su 5</option><option value="0.5" selected>Metà delle chiamate</option><option value="1">Solo le mie registrazioni</option></select></label>
+      </div>
+      <input type="file" id="recFiles" accept=".wav,.mp3,audio/*" multiple hidden>
+      <button id="recAdd" class="mini" style="width:100%;height:36px;margin-top:6px">📂 CARICA FILE WAV</button>
+      <div id="recMsg" class="hint"></div>
+      <table class="lb"><thead><tr><th></th><th>FILE</th><th>SENTITO</th><th>CALL</th><th>SEC</th><th></th></tr></thead><tbody id="recBody"></tbody></table>
+      <button id="recClear" class="mini" style="width:100%;height:30px;margin-top:6px">🗑 CANCELLA TUTTE LE REGISTRAZIONI</button>
+    </div>
+    <div class="card-body hidden" id="tab-lb"><table class="lb"><thead><tr><th>#</th><th>DATA</th><th>CALL</th><th>MIN</th><th>QSO</th><th>PUNTI</th><th>ERR</th></tr></thead><tbody id="lbBody"></tbody></table></div>
+  </div>
+</section>
+
+<!-- ============ CONTEST ============ -->
+<section id="contest" class="hidden">
+  <header class="top">
+    <div class="brand"><svg viewBox="0 0 24 24" class="ic cyan"><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M8 8a6 6 0 0 0 0 8M16 8a6 6 0 0 1 0 8M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>VHF CONTEST SIM</div>
+    <span class="chip">OP <b id="hOp"></b></span><span class="chip">LOC <b id="hLoc"></b></span>
+    <span class="chip pile" id="hPile">⚡ PILEUP</span><span class="chip" id="hLogger"></span><span class="chip hidden" id="bandBox">BAND <b id="hBand">144</b></span>
+    <span id="txLamp" class="lamp">RX</span>
+    <span class="chip smeter" id="hAudio" title="Livello audio in uscita — clic per riattivare l'audio">🔊 <i id="sMeter"></i><b id="sAudio"></b></span>
+    <label class="vol">VOL<input type="range" id="vol" min="0" max="2" step="0.05" value="1"></label>
+    <div class="spacer"></div>
+    <div class="clock"><svg viewBox="0 0 24 24" class="ic amber"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span id="clock">00:00</span></div>
+    <button id="stop" class="stop" title="Stop"><i></i></button>
+  </header>
+  <main class="layout">
+    <div class="left">
+      <div class="panel logp">
+        <table class="log"><thead><tr><th>UTC</th><th id="thBand" class="hidden">BAND</th><th>CALL</th><th>RS S</th><th>NR S</th><th>RS R</th><th>NR R</th><th>LOC</th><th id="thExtra">PROV</th><th>QRB</th><th>PTS</th></tr></thead><tbody id="logBody"></tbody></table>
+        <div id="logEmpty" class="empty">(( · )) &nbsp; NESSUN QSO</div>
+      </div>
+      <div class="panel monitor">
+        <div class="ph"><span id="bandName">∿ 144 MHz SSB</span><select id="bandSel" class="mini hidden" title="Cambio banda (Ctrl+↑ / Ctrl+↓)"><option value="144">144</option><option value="432">432</option><option value="1296">1296</option><option value="2320">2320</option><option value="5760">5760</option><option value="10368">10368</option><option value="24048">24048</option></select><span id="vfo" class="vfo" title="Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz">144.300.00</span><span id="dOff" class="dim"></span><span class="spacer"></span>
+          <button id="btnSpd" class="mini" title="Velocità spelling (tasti + / −)">VEL</button><button id="btnZoom" class="mini" title="Zoom ±25 kHz">ZOOM</button><button id="btnRun" class="mini amber" title="Torna alla frequenza di RUN">RUN</button></div>
+        <div class="wfbox"><canvas id="wf"></canvas><canvas id="ov" title="Clic: sintonizza · rotella: VFO"></canvas></div>
+      </div>
+      <div class="fields">
+        <div class="field"><small>▣ CALLSIGN</small><div id="fCall" class="mono">------</div></div>
+        <div class="field"><small>▢ RCVD SERIAL</small><div id="fNr" class="mono">59---</div></div>
+        <div class="field"><small>◎ LOCATOR</small><div id="fLoc" class="mono">------</div></div>
+        <div class="field" id="fExtraBox"><small id="fExtraLbl">⌂ PROV</small><div id="fExtra" class="mono">--</div></div>
+      </div>
+      <div class="entry">
+        <input id="entry" class="mono" placeholder="ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)" spellcheck="false" autocomplete="off">
+        <button id="btnEnter" class="sq blue" title="Enter">↵</button>
+        <button id="btnAgain" class="sq green" title="F5 repeat">↻</button>
+      </div>
+    </div>
+    <aside class="right">
+      <div class="panel next"><small>(·) NEXT NR</small><div id="nextNr">001</div></div>
+      <div class="panel stats">
+        <div class="ph">🏆 LIVE STATS</div>
+        <small>TOTAL POINTS</small><div id="sPts" class="huge">0</div>
+        <div class="g2"><div><small>VALID QSOS</small><b id="sValid">0</b></div><div><small>ERRORS</small><b id="sErr" class="red">0%</b></div></div>
+        <div class="g2 box"><div><small>RATE/H</small><b id="sRate" class="amber">0</b></div><div><small>AVG QRB</small><b id="sAvg" class="amber">0k</b></div></div>
+        <div id="multBox" class="hidden"><small>SEZIONI (MOLT.)</small><b id="sMult" class="amber">0</b> <span class="dim" id="sQsoPts"></span></div>
+        <div id="bandPtsBox"><small>PUNTI PER BANDA</small><div id="bandPts" class="dim">—</div></div>
+        <small>BEST DX</small><div><b id="sBest">0 km</b></div><div id="sBestCall" class="dim">---</div>
+      </div>
+    </aside>
+  </main>
+  <footer class="status"><span class="dot"></span><span id="status">READY</span><span>F1: CQ</span><span>F5: REPEAT</span><span>F6: NR?</span><span>F7: LOC?</span><span>ESC: STOP TX</span><span>↑↓ / ROTELLA: VFO</span><span>PGUP/PGDN: ±1 kHz</span><span>+ / −: VEL</span><span>CTRL+↑↓: BANDA</span><a href="help.html" target="_blank" style="color:inherit">? HELP</a><span id="utc"></span></footer>
+</section>
+
+<script src="data/province.js"></script>
+<script src="data/sezioni.js"></script>
+<script src="data/sezioni_geo.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/voicein.js"></script>
+<script src="js/recs.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

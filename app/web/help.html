@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>VHF Contest Trainer — Help</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#060607;--panel:#151517;--panel2:#1c1c1f;--line:#2c2c30;--txt:#e6e6e8;--dim:#8a8a92;--cyan:#22d3ee;--amber:#f5b301}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.6 "Segoe UI",system-ui,sans-serif}
+header{position:sticky;top:0;background:#0b0b0d;border-bottom:1px solid var(--line);padding:14px 28px;display:flex;align-items:center;gap:18px;z-index:2}
+header h1{font-size:15px;margin:0;letter-spacing:.3px}
+header .sp{flex:1}
+.lang button{background:var(--panel2);color:var(--dim);border:1px solid #38383d;border-radius:8px;padding:6px 14px;font:700 11px "Segoe UI";letter-spacing:1px;cursor:pointer}
+.lang button.on{color:var(--cyan);border-color:var(--cyan)}
+main{max-width:860px;margin:0 auto;padding:10px 28px 80px}
+nav.toc{columns:2;font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 22px;margin:18px 0}
+nav.toc a{color:var(--cyan);text-decoration:none;display:block}
+h2{font-size:17px;color:var(--cyan);margin:34px 0 8px;padding-top:8px;border-top:1px solid var(--line)}
+h3{font-size:14px;color:var(--amber);margin:18px 0 4px}
+kbd,code{font-family:"Cascadia Mono",Consolas,monospace;background:var(--panel2);border:1px solid #38383d;border-radius:5px;padding:0 6px;font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13.5px;margin:8px 0}
+td,th{border-top:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{color:var(--dim);font-size:11px;letter-spacing:.8px}
+ul{padding-left:22px}li{margin:3px 0}
+.note{background:var(--panel);border-left:3px solid var(--amber);padding:8px 14px;border-radius:6px;font-size:14px}
+[data-l]{display:none}
+body.it [data-l=it],body.en [data-l=en]{display:block}
+</style>
+</head>
+<body class="it">
+<header>
+  <h1>VHF Contest Trainer — SSB</h1><span class="sp"></span>
+  <div class="lang"><button id="bit" class="on">ITALIANO</button> <button id="ben">ENGLISH</button></div>
+</header>
+<main>
+
+<!-- ======================= ITALIANO ======================= -->
+<section data-l="it">
+<p>Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ
+anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB:
+banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.</p>
+<nav class="toc">
+  <a href="#it-avvio">Avvio</a><a href="#it-setup">Il setup</a><a href="#it-contest">Contest disponibili</a><a href="#it-tasti">Tastiera e log</a>
+  <a href="#it-sp">Pileup, waterfall e S&amp;P</a><a href="#it-doppio">Doppio</a><a href="#it-cw">QSO misti SSB/CW</a><a href="#it-qrm">QRM in RUN</a><a href="#it-multi">Multibanda</a>
+  <a href="#it-prop">Propagazione</a><a href="#it-voci">Voci e lingue</a><a href="#it-sez">Sezioni ARI</a><a href="#it-rec">Le mie registrazioni</a>
+  <a href="#it-mic">Voice Input (microfono)</a><a href="#it-logger">N1MM / QARTest</a><a href="#it-audio">Problemi audio</a>
+</nav>
+
+<h2 id="it-avvio">Avvio</h2>
+<p>Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet.
+Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto,
+oppure chiudi subito la finestra nera.</p>
+
+<h2 id="it-setup">Il setup</h2>
+<table>
+<tr><th>CAMPO</th><th>A COSA SERVE</th></tr>
+<tr><td>MY CALL / MY GRID</td><td>Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.</td></tr>
+<tr><td>CONTEST</td><td>Il regolamento: scambio e punteggio (vedi sotto).</td></tr>
+<tr><td>MY PROV / MY SEZ ARI</td><td>La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).</td></tr>
+<tr><td>SPELLING SPEED</td><td>Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.</td></tr>
+<tr><td>VOICE STYLE</td><td>Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.</td></tr>
+<tr><td>DURATION</td><td>Durata della sessione in minuti.</td></tr>
+<tr><td>LOGGER</td><td>Log interno, oppure N1MM Logger+ / QARTest via UDP.</td></tr>
+<tr><td>MIC LANG / MIC ENGINE</td><td>Lingua e motore del riconoscimento vocale (offline Vosk oppure online).</td></tr>
+<tr><td>NOISE</td><td>Livello del rumore di banda.</td></tr>
+<tr><td>BAND ACTIVITY</td><td>Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).</td></tr>
+<tr><td>RUN FREQ</td><td>La tua frequenza di CQ iniziale.</td></tr>
+<tr><td>RISPOSTE IN CW</td><td>Quante stazioni ti rispondono in telegrafia (QSO misti).</td></tr>
+<tr><td>QRM IN RUN</td><td>Stazioni che disturbano sulla tua frequenza o a 1,5–2 kHz.</td></tr>
+<tr><td>English Only</td><td>Tutti parlano inglese, anche gli italiani.</td></tr>
+<tr><td>Pileup Mode</td><td>Rispondono più stazioni insieme (fino a 6).</td></tr>
+<tr><td>TX Monitor</td><td>Senti la tua trasmissione, con una voce sintetica.</td></tr>
+<tr><td>Voice Input</td><td>Parli al microfono invece di usare la tastiera.</td></tr>
+<tr><td>USCITA AUDIO / MODALITÀ AUDIO</td><td>Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.</td></tr>
+</table>
+
+<h2 id="it-contest">Contest disponibili</h2>
+<table>
+<tr><th>PROFILO</th><th>SCAMBIO</th><th>PUNTI</th></tr>
+<tr><td>IARU R1 145 MHz</td><td>RS + progressivo + locatore</td><td>km troncati + 1</td></tr>
+<tr><td>Contest Lazio</td><td>RS + progressivo + locatore + provincia</td><td>km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)</td></tr>
+<tr><td>Sezioni ARI</td><td>RS + progressivo + locatore + codice sezione (es. C17)</td><td>km × numero di sezioni (estero = 0)</td></tr>
+<tr><td>IAC 144</td><td>RS + locatore (senza progressivo)</td><td>1 pt/km + bonus per ogni nuovo quadrato italiano</td></tr>
+<tr><td>Nazionale IT generico</td><td>RS + progressivo + locatore + provincia</td><td>1 pt/km</td></tr>
+<tr><td>Multibanda 144 MHz – 24 GHz</td><td>RS + progressivo (uno per banda) + locatore</td><td>1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su</td></tr>
+</table>
+
+<h2 id="it-tasti">Tastiera e log</h2>
+<p>Tutto si scrive in una sola riga, come in Tucnak.</p>
+<ul>
+<li><kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").</li>
+<li>Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.</li>
+<li>Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.</li>
+<li>Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.</li>
+<li><kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.</li>
+<li><kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.</li>
+</ul>
+<p>Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.</p>
+
+<h2 id="it-sp">Pileup, waterfall e S&amp;P</h2>
+<ul>
+<li>La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.</li>
+<li><b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz.
+ Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.</li>
+<li><b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.</li>
+<li><b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.</li>
+</ul>
+
+<h2 id="it-doppio">Doppio: non trasmettere sopra la stazione</h2>
+<p>Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva
+dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".</p>
+<p>Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO".
+In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.</p>
+
+<h2 id="it-cw">QSO misti SSB/CW</h2>
+<p>Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM.
+Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.</p>
+
+<h2 id="it-qrm">QRM in RUN</h2>
+<p>Stazioni che non ti ascoltano fanno CQ e QSO sulla tua frequenza, oppure 1,5–2 kHz sopra o sotto: le senti a metà, spostate nel filtro.
+"Leggero" è una stazione, "Forte" sono 2–3.</p>
+
+<h2 id="it-multi">Contest multibanda</h2>
+<p>Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda
+(a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda.
+Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo
+stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL,
+per esempio <code>432=2 1296=3</code>), il 144 conta 1.</p>
+
+<h2 id="it-prop">Propagazione</h2>
+<ul>
+<li>Entro circa 350 km i segnali sono forti e quasi coprono il rumore.</li>
+<li>Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.</li>
+<li><b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler.
+ Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.</li>
+<li><b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.</li>
+</ul>
+
+<h2 id="it-voci">Voci e lingue</h2>
+<ul>
+<li>Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse.
+ Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.</li>
+<li>Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso
+ (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).</li>
+<li>Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".</li>
+<li>Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.</li>
+<li>La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.</li>
+</ul>
+
+<h2 id="it-sez">Sezioni ARI</h2>
+<p>Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km
+(Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.</p>
+
+<h2 id="it-rec">Le mie registrazioni (WAV di N1MM)</h2>
+<ol>
+<li>Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).</li>
+<li>Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.</li>
+<li>Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.</li>
+<li>USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".</li>
+</ol>
+<p>Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.</p>
+
+<h2 id="it-mic">Voice Input (parli al microfono)</h2>
+<ul>
+<li>"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.</li>
+<li>Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.</li>
+<li>Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.</li>
+<li>Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.</li>
+</ul>
+
+<h2 id="it-logger">N1MM Logger+ / QARTest</h2>
+<ol>
+<li>N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br>
+QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.</li>
+<li>Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.</li>
+</ol>
+
+<h2 id="it-audio">Problemi audio</h2>
+<div class="note">Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO.
+Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.</div>
+</section>
+
+<!-- ======================= ENGLISH ======================= -->
+<section data-l="en">
+<p>A training simulator for VHF phone contests, like Morse Runner but with voices. Stations answer your CQ, also in a pileup,
+call CQ across the band for S&amp;P, and send the exchange of the contest you choose. The audio sounds like an SSB receiver:
+300–2800 Hz passband, speech compression, band noise, static crashes, QSB and AGC.</p>
+<nav class="toc">
+  <a href="#en-start">Getting started</a><a href="#en-setup">Setup</a><a href="#en-contest">Contests</a><a href="#en-keys">Keyboard and log</a>
+  <a href="#en-sp">Pileup, waterfall and S&amp;P</a><a href="#en-double">Doubling</a><a href="#en-cw">Mixed SSB/CW QSOs</a><a href="#en-qrm">QRM on your run</a><a href="#en-multi">Multiband</a>
+  <a href="#en-prop">Propagation</a><a href="#en-voices">Voices and languages</a><a href="#en-sez">ARI sections</a><a href="#en-rec">My recordings</a>
+  <a href="#en-mic">Voice input (microphone)</a><a href="#en-logger">N1MM / QARTest</a><a href="#en-audio">Audio problems</a>
+</nav>
+
+<h2 id="en-start">Getting started</h2>
+<p>Double-click <code>VHFContestTrainer.exe</code>. It is a single file with the pages, voices and speech recognition inside, and it works offline.
+An Edge or Chrome window opens. To quit, close the window: the program exits by itself after a few minutes, or close the black console window right away.</p>
+
+<h2 id="en-setup">Setup</h2>
+<table>
+<tr><th>FIELD</th><th>WHAT IT DOES</th></tr>
+<tr><td>MY CALL / MY GRID</td><td>Your callsign and locator. Distances and points start from here.</td></tr>
+<tr><td>CONTEST</td><td>The rules: exchange and scoring (see below).</td></tr>
+<tr><td>MY PROV / MY SEZ ARI</td><td>Your province (empty: derived from your locator) and your ARI section (empty: you are not a member and send no section).</td></tr>
+<tr><td>SPELLING SPEED</td><td>How fast stations spell, from very slow to very fast. "Mixed" gives each station its own pace.</td></tr>
+<tr><td>VOICE STYLE</td><td>Sing-song older operators (85% of stations), mixed, or a flat speller.</td></tr>
+<tr><td>DURATION</td><td>Session length in minutes.</td></tr>
+<tr><td>LOGGER</td><td>Internal log, or N1MM Logger+ / QARTest over UDP.</td></tr>
+<tr><td>MIC LANG / MIC ENGINE</td><td>Language and engine for speech recognition (offline Vosk or online).</td></tr>
+<tr><td>NOISE</td><td>Band noise level.</td></tr>
+<tr><td>BAND ACTIVITY</td><td>How many stations call CQ across the band for S&amp;P (0 = run only).</td></tr>
+<tr><td>RUN FREQ</td><td>Your starting CQ frequency.</td></tr>
+<tr><td>RISPOSTE IN CW (CW replies)</td><td>How many stations answer you in CW (mixed-mode QSOs).</td></tr>
+<tr><td>QRM IN RUN</td><td>Stations interfering on your frequency or 1.5–2 kHz away.</td></tr>
+<tr><td>English Only</td><td>Everybody speaks English, Italians included.</td></tr>
+<tr><td>Pileup Mode</td><td>Several stations (up to 6) answer at once.</td></tr>
+<tr><td>TX Monitor</td><td>Hear your own transmission with a synthetic voice.</td></tr>
+<tr><td>Voice Input</td><td>Speak into the microphone instead of typing.</td></tr>
+<tr><td>USCITA AUDIO / MODALITÀ AUDIO (output / mode)</td><td>Output device; "Compatible" if some drivers stay silent.</td></tr>
+</table>
+
+<h2 id="en-contest">Contests</h2>
+<table>
+<tr><th>PROFILE</th><th>EXCHANGE</th><th>POINTS</th></tr>
+<tr><td>IARU R1 145 MHz</td><td>RS + serial + locator</td><td>truncated km + 1</td></tr>
+<tr><td>Lazio contest</td><td>RS + serial + locator + province</td><td>km × highest zone factor (North ×1, Centre ×2, South/Lazio ×4, foreign ×2)</td></tr>
+<tr><td>ARI Sections</td><td>RS + serial + locator + section code (e.g. C17)</td><td>km × number of sections (foreign = 0)</td></tr>
+<tr><td>IAC 144</td><td>RS + locator (no serial)</td><td>1 pt/km + bonus for each new Italian square</td></tr>
+<tr><td>Generic Italian national</td><td>RS + serial + locator + province</td><td>1 pt/km</td></tr>
+<tr><td>Multibanda 144 MHz – 24 GHz</td><td>RS + serial (one per band) + locator</td><td>1 pt/km on each band; overall = 144 + sum(band × coefficient), coefficients only from 432 up</td></tr>
+</table>
+
+<h2 id="en-keys">Keyboard and log</h2>
+<p>Everything goes in one entry line, as in Tucnak.</p>
+<ul>
+<li><kbd>Enter</kbd> on an empty line or <kbd>F1</kbd>: CQ.</li>
+<li>Type the callsign and press <kbd>Enter</kbd>: you send your report. <kbd>F2</kbd> sends it again.</li>
+<li>Add what you received, e.g. <code>S51VC 59012 JN76XP</code> (plus <code>NA</code> or <code>C17</code> if needed), and press <kbd>Enter</kbd>: the QSO is logged.</li>
+<li>Part of a callsign (<code>IK4</code>, <code>S5?</code>) and <kbd>Enter</kbd>: you spell the part and say "QRZ?". Only matching stations come back.</li>
+<li><kbd>F5</kbd> asks for a repeat, <kbd>F6</kbd> for the serial, <kbd>F7</kbd> for the locator (or province/section). <kbd>Esc</kbd> stops your transmission (the station hears only part of it and you must repeat); when you are not transmitting it clears the line.</li>
+<li><kbd>+</kbd> and <kbd>−</kbd> change the spelling speed during the contest.</li>
+</ul>
+<p>Red log rows are wrong QSOs: hover over them to see the error and the correct data.</p>
+
+<h2 id="en-sp">Pileup, waterfall and S&amp;P</h2>
+<ul>
+<li>The waterfall shows 144.150–144.400 MHz (ZOOM: ±25 kHz). The VFO is the green number; the yellow line is your run frequency.</li>
+<li>Mouse <b>wheel</b>: 20 Hz per step, 500 Hz with Shift, 5 kHz with Ctrl. Arrows <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz.
+ On your run the wheel works as RIT: most stations are a little off frequency (40–100 Hz, sometimes up to 200 Hz). "Δ" shows the offset.</li>
+<li><b>Click</b> a trace to tune to a station calling CQ. Type its call and press <kbd>Enter</kbd> to call it.</li>
+<li><b>RUN</b> takes you back to your CQ frequency. If you call CQ somewhere else, that becomes your new run frequency.</li>
+</ul>
+
+<h2 id="en-double">Doubling: don't transmit over the station</h2>
+<p>If you start while the station is still spelling, it cannot hear you: it is transmitting. It only copies the part of your message that comes after it stops.
+If it missed the start, it did not copy you: it stays silent or, more often, asks "again?".</p>
+<p>Wait until it finishes and send your message again (<kbd>F2</kbd>). If you log without being copied, the QSO is wrong: "NON COPIATO" (not copied).
+The same applies in S&amp;P: calling over its CQ goes unheard, and sending your report over its exchange makes it ask again; the QSO stays wrong until you repeat.</p>
+
+<h2 id="en-cw">Mixed SSB/CW QSOs</h2>
+<p>With RISPOSTE IN CW some stations answer you in CW, with a tone between 300 and 800 Hz at 16–28 WPM. They send an RST ("5NN", "579").
+You answer on phone and give <b>599</b> instead of 59, as the rules allow for mixed-mode QSOs. The log keeps a 3-digit report.</p>
+
+<h2 id="en-qrm">QRM on your run</h2>
+<p>Stations that are not listening to you call CQ and work others on your frequency, or 1.5–2 kHz above or below (heard half-way into the filter).
+"Light" is one station, "Heavy" two or three.</p>
+
+<h2 id="en-multi">Multiband contest</h2>
+<p>Bands 144, 432, 1296, 2320, 5760, 10368 and 24048 MHz. Change band with <b>Ctrl+↑ / Ctrl+↓</b> or with the menu next to the band name
+(between QSOs). Each band has its own serial number and you can work the same station again on another band.
+The higher the band, the fewer the stations and the shorter the range: 432 reaches a bit less than 144, on 24 GHz you only work nearby stations.
+Points: km on each band; in the overall, bands from 432 up are multiplied by their coefficient (field COEFFICIENTI OVERALL,
+e.g. <code>432=2 1296=3</code>), 144 counts 1.</p>
+
+<h2 id="en-prop">Propagation</h2>
+<ul>
+<li>Within about 350 km signals are strong and nearly cover the noise.</li>
+<li>Between 500 and 1000 km they are weak, close to the noise. Normal range is about 1000 km.</li>
+<li><b>Aircraft scatter</b>: when a plane passes, the signal comes up for 10–25 seconds, with fast flutter and a small Doppler shift.
+ It happens from 450–500 km on, and allows QSOs up to about 1100 km.</li>
+<li><b>Tropo</b>: beyond 1000 km a station now and then comes through on a few minutes of good tropo, steady at first, then fading into the noise.</li>
+</ul>
+
+<h2 id="en-voices">Voices and languages</h2>
+<ul>
+<li>Male voices in Italian, English, German, French, Spanish, Russian and Ukrainian: Piper, Windows (Cosimo) and Edge neural voices, all built in.
+ Each station also has its own timbre, so the same voice sounds like different people.</li>
+<li>With an Italian callsign or a national contest, 95% of Italians answer in Italian. Their spelling mixes ICAO with Italian words
+ (Ancona, Bologna, Como… Juventus, Napoli, Palermo, Queen, Roma, Washington, Zara).</li>
+<li>Many Italians say the prefix as one word: "ikappa" (IK), "izeta" (IZ), "itinove" (IT9), "iessezero" (IS0).</li>
+<li>Foreign stations speak their own language, English, or English with their accent.</li>
+<li>Your own voice follows the station: Italian with Italians, English with foreigners. On CQ the contest decides.</li>
+</ul>
+
+<h2 id="en-sez">ARI sections</h2>
+<p>Each ARI section sits in its own town. A station gives the section nearest to its locator, sometimes another one within about ten km
+(Torre del Greco: Portici, Castellammare, Pompei or Napoli). Section stations (IQ…) transmit from their town. 10% are not ARI members and give no section.</p>
+
+<h2 id="en-rec">My recordings (N1MM WAV files)</h2>
+<ol>
+<li>Open the <b>REGISTRAZIONI</b> tab and click <b>CARICA FILE WAV</b>. Pick the QSO recordings from N1MM (other programs are fine too).</li>
+<li>Offline recognition finds the callsign and where it is spoken, and keeps only that piece. If the callsign is in the file name, as N1MM does, it is used.</li>
+<li>▶ plays the chosen piece. If the CALL is wrong or missing (red), fix it.</li>
+<li>USO NEL CONTEST sets how many calls come from your recordings, up to "only my recordings".</li>
+</ol>
+<p>In the contest these real voices call you; the exchange that follows uses a synthetic voice. Files never leave this computer.</p>
+
+<h2 id="en-mic">Voice input (microphone)</h2>
+<ul>
+<li>"CQ contest India Charlie Eight Tango Echo Mike QRZ?" starts a CQ.</li>
+<li>A callsign followed by "five nine…" sends your report. "again", "number?", "locator?" ask for a repeat. With the data in the line, "QSL thanks" logs the QSO.</li>
+<li>Part of a callsign followed by "QRZ?" is a partial call.</li>
+<li>Use headphones. The offline engine (Vosk) needs no internet; the first time it takes a few seconds to load.</li>
+</ul>
+
+<h2 id="en-logger">N1MM Logger+ / QARTest</h2>
+<ol>
+<li>N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Tick Radio, Contacts and External Call Lookup, destination <code>127.0.0.1:12060</code>.<br>
+QARTest: Options &gt; External Broadcast Data. Enable QSO, Call Lookup and Radio info, IP 127.0.0.1, port 12060.</li>
+<li>In the setup choose LOGGER = N1MM or QARTest. The logger's function keys drive the trainer, which scores the QSOs you log.</li>
+</ol>
+
+<h2 id="en-audio">Audio problems</h2>
+<div class="note">Nothing to hear? Use <b>PROVA AUDIO</b> (audio test) in the setup. Check the Windows volume, the VOL slider and USCITA AUDIO (output device).
+If the 🔊 meter moves but you hear nothing, try MODALITÀ AUDIO = Compatibile.</div>
+</section>
+</main>
+<script>
+const setLang = (l) => { document.body.className = l; document.documentElement.lang = l; bit.classList.toggle('on', l === 'it'); ben.classList.toggle('on', l === 'en'); localStorage.setItem('vcs_helpLang', l); };
+bit.onclick = () => setLang('it'); ben.onclick = () => setLang('en');
+setLang(localStorage.getItem('vcs_helpLang') || (navigator.language.startsWith('it') ? 'it' : 'en'));
+</script>
+</body>
+</html>

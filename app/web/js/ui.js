@@ -1,0 +1,434 @@
+// UI: setup card, contest screen, keyboard entry parsing, external logger bridge
+(() => {
+  const $ = (id) => document.getElementById(id);
+  let running = false, endAt = 0, sentTo = null, cfg = null, es = null, extCall = '', extTx = false, extCaption = '';
+
+  // ---------- setup ----------
+  for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'cwShare', 'qrm', 'recLang', 'recShare', 'coefs']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).value = v; }
+  for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).checked = v === '1'; }
+  document.querySelectorAll('.tabs a[data-tab]').forEach(a => a.onclick = () => {
+    document.querySelectorAll('.tabs a[data-tab]').forEach(b => b.classList.toggle('on', b === a));
+    for (const t of ['cfg', 'rec', 'lb']) $('tab-' + t).classList.toggle('hidden', a.dataset.tab !== t);
+    drawLb(); if (a.dataset.tab === 'rec') drawRecs();
+  });
+  // ---------- my recordings (WAV from N1MM) ----------
+  function wavUrl(x, sr) {
+    const n = x.length, b = new ArrayBuffer(44 + n * 2), v = new DataView(b), w = (o, s) => [...s].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+    let pk = 1e-6; for (const s of x) pk = Math.max(pk, Math.abs(s));
+    w(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, sr, true); v.setUint32(28, sr * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, 'data'); v.setUint32(40, n * 2, true);
+    for (let i = 0; i < n; i++) v.setInt16(44 + i * 2, x[i] / pk * 29000, true);
+    return URL.createObjectURL(new Blob([b], { type: 'audio/wav' }));
+  }
+  let recPlayer = null;
+  async function drawRecs() {
+    let list = []; try { list = await Recs.all(); } catch (e) { $('recMsg').textContent = 'Archivio non disponibile: ' + e.message; return; }
+    const esc = (t) => String(t || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    $('recBody').innerHTML = list.map(r => `<tr data-id="${r.id}"><td><button class="mini rp" title="Ascolta il pezzo usato">▶</button></td><td title="${esc(r.name)}">${esc(r.name.length > 28 ? r.name.slice(0, 26) + '…' : r.name)}</td>` +
+      `<td title="${esc(r.text)}">${esc(r.heard || (r.text ? '?' : '—'))}</td><td><input class="mono rc" value="${esc(r.call)}" spellcheck="false" style="width:100px${Recs.FULL.test(r.call || '') ? '' : ';border-color:#f55'}"></td>` +
+      `<td>${(r.dur || 0).toFixed(1)}</td><td><button class="mini rd" title="Elimina">✕</button></td></tr>`).join('');
+    const ok = list.filter(r => Recs.FULL.test(r.call || '')).length;
+    if (!$('recMsg').dataset.busy) $('recMsg').textContent = list.length ? `${list.length} registrazioni, ${ok} pronte per il contest${ok < list.length ? ' (scrivi il CALL dove è rosso)' : ''}.` : 'Nessuna registrazione.';
+    $('recBody').querySelectorAll('tr').forEach(tr => {
+      const id = +tr.dataset.id, r = list.find(x => x.id === id);
+      tr.querySelector('.rp').onclick = () => { try { recPlayer?.pause(); } catch (e) {} recPlayer = new window.Audio(wavUrl(r.pcm, 8000)); recPlayer.play(); };
+      tr.querySelector('.rd').onclick = async () => { await Recs.del(id); drawRecs(); };
+      tr.querySelector('.rc').onchange = async (e) => { r.call = e.target.value.trim().toUpperCase(); await Recs.put(r); drawRecs(); };
+    });
+  }
+  $('recAdd').onclick = () => $('recFiles').click();
+  $('recFiles').onchange = async () => {
+    const files = [...$('recFiles').files]; $('recFiles').value = '';
+    if (!files.length) return;
+    localStorage.setItem('vcs_recLang', $('recLang').value);
+    $('recAdd').disabled = true; $('recMsg').dataset.busy = '1';
+    try {
+      await Recs.addFiles(files, $('recLang').value, $('myCall').value.trim().toUpperCase(),
+        (i, n, name) => { $('recMsg').textContent = `File ${i}/${n}: ${name}  (la prima volta carico il riconoscimento, qualche secondo)`; });
+    } catch (e) { $('recMsg').textContent = 'Errore: ' + e.message; }
+    delete $('recMsg').dataset.busy; $('recAdd').disabled = false; drawRecs();
+  };
+  $('recClear').onclick = async () => { if (confirm('Cancellare tutte le registrazioni caricate?')) { await Recs.clear(); drawRecs(); } };
+  function drawLb() {
+    const lb = JSON.parse(localStorage.getItem('vcs_lb') || '[]').sort((a, b) => b.pts - a.pts).slice(0, 20);
+    $('lbBody').innerHTML = lb.map((r, i) => `<tr><td>${i + 1}</td><td>${r.date}</td><td>${r.call}</td><td>${r.min}</td><td>${r.qso}</td><td>${r.pts}</td><td>${r.err}%</td></tr>`).join('') || '<tr><td colspan=7 class=dim>Nessun risultato</td></tr>';
+  }
+
+  const coefVis = () => $('coefBox').classList.toggle('hidden', $('contestType').value !== 'multi');
+  $('contestType').addEventListener('change', coefVis); coefVis();
+  $('start').onclick = async () => {
+    const myCall = $('myCall').value.trim().toUpperCase(), myGrid = $('myGrid').value.trim().toUpperCase();
+    const rf = parseFloat($('runFreq').value.replace(',', '.'));
+    if (!(rf >= 144.0 && rf <= 146.0)) { $('loadMsg').textContent = 'RUN FREQ deve essere tra 144.000 e 146.000 MHz.'; return; }
+    if (!/^[A-Z0-9\/]{3,}$/.test(myCall) || !Geo.validLoc(myGrid)) { $('loadMsg').textContent = 'Controlla nominativo e locator (6 caratteri).'; return; }
+    for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'cwShare', 'qrm', 'recLang', 'recShare', 'coefs']) localStorage.setItem('vcs_' + k, $(k).value.toUpperCase ? $(k).value : '');
+    for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn']) localStorage.setItem('vcs_' + k, $(k).checked ? '1' : '0');
+    $('start').disabled = true; $('loadMsg').textContent = 'Caricamento voci e database…';
+    try {
+      if (!Audio.ctx) { await Audio.init(); await Sim.load(); }
+      await Audio.ctx.resume(); Audio.stopAll();
+    } catch (e) { $('loadMsg').textContent = 'Errore: ' + e.message + ' (avvia tramite VHFContestTrainer.exe)'; $('start').disabled = false; return; }
+    const logger = $('logger').value;
+    cfg = { myCall, myGrid, speed: $('speed').value, englishOnly: $('englishOnly').checked, pileup: $('pileup').checked,
+      monitor: $('monitor').checked && logger === 'internal', monitorVoice: Audio.voicesFor('en').includes('en_alan') ? 'en_alan' : Audio.voicesFor('en')[0],
+      contest: $('contestType').value, myProv: ($('myProv').value.trim().toUpperCase() || Sim.provOf(myGrid)), mySez: $('mySez').value.trim().toUpperCase(),          // empty = not an ARI member: no section in my exchange
+      micLang: $('micLang').value, micEngine: $('micEngine').value, voiceStyle: $('voiceStyle').value, activity: +$('activity').value,
+      runFreq: Math.round((parseFloat($('runFreq').value.replace(',', '.')) || 144.3) * 1e6 / 100) * 100,
+      external: logger !== 'internal' || $('voiceIn').checked, voice: $('voiceIn').checked, logger,
+      coef: parseCoef($('coefs').value), cwShare: +$('cwShare').value, qrm: +$('qrm').value, recShare: +$('recShare').value, recs: +$('recShare').value > 0 ? await Recs.forContest() : [] };
+    cfg.monitor = cfg.monitor && !cfg.voice;
+    if ((cfg.contest !== 'iaru' || /^I/.test(myCall)) && !cfg.englishOnly) { const iv = Audio.voicesFor('it'); if (iv.length) cfg.monitorVoice = iv.includes('it_cosimo') ? 'it_cosimo' : iv[0]; }
+    const xk = cfg.contest === 'sezioni' ? 'SEZ' : cfg.contest === 'iaru' ? '' : 'PROV';
+    $('thExtra').textContent = xk; $('thExtra').classList.toggle('hidden', !xk); $('fExtraBox').classList.toggle('hidden', !xk);
+    document.querySelector('.fields').classList.toggle('four', !!xk); $('fExtraLbl').textContent = '⌂ ' + (xk === 'SEZ' ? 'SEZIONE ARI' : 'PROVINCIA');
+    $('multBox').classList.toggle('hidden', cfg.contest !== 'sezioni');
+    const mb = cfg.contest === 'multi';
+    $('bandSel').classList.toggle('hidden', !mb); $('thBand').classList.toggle('hidden', !mb); $('bandBox').classList.toggle('hidden', !mb); $('bandPtsBox').classList.toggle('hidden', !mb);
+    Audio.setNoise(+$('noise').value); Audio.setVolume(0.9 * +$('vol').value);
+    Sim.setup(cfg, { onLog, onLogFix, onDouble, onAbort, onTx, onHeard, onVfo, running: () => running });
+    showBand(); onVfo(Sim.vfo); showSpeed(); zoom = false; $('btnZoom').classList.remove('on'); wf.width = 0;
+    $('hOp').textContent = myCall; $('hLoc').textContent = myGrid; $('hPile').classList.toggle('hidden', !cfg.pileup);
+    $('hLogger').textContent = logger === 'internal' ? 'LOG INTERNO' : logger.toUpperCase() + ' UDP';
+    $('logBody').innerHTML = ''; $('logEmpty').classList.remove('hidden'); updStats();
+    $('setup').classList.add('hidden'); $('contest').classList.remove('hidden'); $('start').disabled = false; $('loadMsg').textContent = '';
+    endAt = Date.now() + (+$('duration').value) * 60000; running = true; sentTo = null;
+    if (logger !== 'internal') connectBridge(); else $('entry').focus();
+    if (cfg.voice) startVoice();
+    setStatus(cfg.external ? 'In attesa di ' + logger.toUpperCase() + ' (UDP 12060)… premi F1/CQ nel logger' : 'READY — premi Invio o F1 per chiamare CQ');
+  };
+  $('stop').onclick = () => finish();
+  function finish() {
+    if (!running) return; running = false;
+    const s = Sim.stats();
+    const lb = JSON.parse(localStorage.getItem('vcs_lb') || '[]');
+    lb.push({ date: new Date().toISOString().substr(0, 16).replace('T', ' '), call: cfg.myCall, min: $('duration').value, qso: s.total, pts: s.points, err: s.errPct });
+    localStorage.setItem('vcs_lb', JSON.stringify(lb));
+    if (es) { es.close(); es = null; }
+    VoiceIn.stop();
+    Audio.stopAll(); Audio.ctx.suspend();                       // silence: nothing keeps playing after the contest
+    $('contest').classList.add('hidden'); $('setup').classList.remove('hidden');
+    $('loadMsg').textContent = `FINE CONTEST — QSO: ${s.total} · validi: ${s.valid} · punti: ${s.points}${s.perBand ? ' (' + s.perBand.map(x => x.b + ': ' + x.pts + (x.coef !== 1 ? '×' + x.coef : '')).join(' + ') + ')' : ''} · errori: ${s.errPct}% · rate: ${s.rate}/h`;
+  }
+
+  // ---------- clock ----------
+  setInterval(() => {
+    const d = new Date(); $('utc').textContent = 'UTC ' + d.toISOString().substr(11, 8);
+    if (!running) return;
+    const left = Math.max(0, endAt - Date.now()), m = Math.floor(left / 60000), s = Math.floor(left / 1000) % 60;
+    $('clock').textContent = String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+    if (!left) finish();
+  }, 250);
+
+  // ---------- entry parsing ----------
+  function parse(txt) {
+    const r = { call: '', rs: '', nr: '', loc: '', extra: '', cmd: '' };
+    const t = txt.toUpperCase().trim();
+    if (/^(\?|AGN\??|AGAIN)$/.test(t)) { r.cmd = 'agn'; return r; }
+    if (/^(NR\?|NR)$/.test(t)) { r.cmd = 'nr'; return r; }
+    if (/^(LOC\?|LOC)$/.test(t)) { r.cmd = 'loc'; return r; }
+    for (const w of t.split(/\s+/).filter(Boolean)) {
+      if (Geo.validLoc(w)) r.loc = w;
+      else if (/^[A-Z]{2}$/.test(w) && PROVINCE.some(p => p[0] === w)) r.extra = w;
+      else if (/^[A-Z]\d\d$/.test(w) && SEZIONI.some(s => s[0] === w)) r.extra = w;
+      else if (/^\d+$/.test(w)) {
+        if (w.length >= 4 && /^5[1-9]/.test(w)) { r.rs = w.substr(0, 2); r.nr = w.substr(2); }
+        else if (w.length === 2 && /^5[1-9]$/.test(w) && !r.rs && !r.nr) r.rs = w;
+        else r.nr = w;
+      } else if (/[A-Z?]/.test(w) && (/\d/.test(w) || w.includes('?'))) r.call = w;
+    }
+    return r;
+  }
+  $('entry').addEventListener('input', () => {
+    const p = parse($('entry').value);
+    $('fCall').textContent = p.call || '------'; $('fNr').textContent = (p.rs || '59') + (p.nr ? p.nr.padStart(3, '0') : '---'); $('fLoc').textContent = p.loc || '------'; $('fExtra').textContent = p.extra || '--';
+  });
+  function enter() {
+    if (!running || Sim.busy) return;
+    const p = parse($('entry').value);
+    if (p.cmd) { Sim.repeat(p.cmd); clearEntry(); return; }
+    if (!p.call) { Sim.cq(); clearEntry(); sentTo = null; return; }
+    if (p.call && (p.nr || Sim.noSerial()) && p.loc && sentTo === p.call) {
+      Sim.logQso({ call: p.call, rs: p.rs || '59', nr: p.nr, loc: p.loc, extra: p.extra }); clearEntry(); sentTo = null; return;
+    }
+    const part = Sim.isPartial(p.call);
+    Sim.sendExchange(p.call);
+    if (!part) sentTo = p.call;
+    else { $('entry').value = p.call.replace(/\?/g, ''); $('entry').dispatchEvent(new Event('input')); }   // keep the piece, complete it when they repeat
+  }
+  function clearEntry() { $('entry').value = ''; $('entry').dispatchEvent(new Event('input')); }
+  $('btnEnter').onclick = () => { enter(); $('entry').focus(); };
+  $('btnAgain').onclick = () => { Sim.repeat('agn'); $('entry').focus(); };
+  document.addEventListener('keydown', (e) => {
+    if (!running) return;
+    const k = e.key;
+    if (k === 'Enter') { e.preventDefault(); enter(); }
+    else if (k === 'F1') { e.preventDefault(); Sim.cq(); sentTo = null; }
+    else if (k === 'F2') { e.preventDefault(); const p = parse($('entry').value); if (p.call) { Sim.sendExchange(p.call); sentTo = p.call; } }
+    else if (k === 'F5') { e.preventDefault(); Sim.repeat('agn'); }
+    else if (k === 'F6') { e.preventDefault(); Sim.repeat('nr'); }
+    else if (k === 'F7') { e.preventDefault(); Sim.repeat('loc'); }
+    else if (k === 'Escape') { e.preventDefault(); if (!Sim.abortTx()) clearEntry(); }        // first Esc stops my TX, the next one clears
+    else if (e.ctrlKey && (k === 'ArrowUp' || k === 'ArrowDown') && cfg.contest === 'multi') { e.preventDefault(); stepBand(k === 'ArrowUp' ? 1 : -1); }
+    else if (k === 'ArrowUp' || k === 'ArrowDown') { e.preventDefault(); tune((k === 'ArrowUp' ? 1 : -1) * (e.shiftKey ? 500 : 20)); }
+    else if (k === 'PageUp' || k === 'PageDown') { e.preventDefault(); tune((k === 'PageUp' ? 1 : -1) * 1000); }
+    else if (k === '+' || k === '-') { e.preventDefault(); stepSpeed(k === '+' ? 1 : -1); }
+  });
+
+  // ---------- callbacks from Sim ----------
+  function onTx(on) { $('txLamp').textContent = on ? 'TX' : 'RX'; $('txLamp').classList.toggle('tx', on); }
+  function onLog(q) {
+    $('logEmpty').classList.add('hidden');
+    const tr = document.createElement('tr'); q.tr = tr; logRow(q);
+    $('logBody').prepend(tr); updStats();
+    setStatus(q.ok ? `QSO ${q.call} OK  +${q.pts} pt` : `QSO ${q.call} ERRATO: ${q.err.join(', ')}`);
+  }
+  // the station copied my report later (or not): update the row
+  function onLogFix(q) { if (q.tr) logRow(q); updStats(); setStatus(q.ok ? `QSO ${q.call} OK: ora ti ha copiato  +${q.pts} pt` : `${q.call} NON TI HA COPIATO: ${(q.err.find(x => /^NON COPIATO/.test(x)) || '').replace(/^NON COPIATO: /, '') || 'ripeti'}. Ripeti (F2)`); }
+  function onAbort(st) { setStatus(st ? `TX INTERROTTA: ${st.call} ha sentito solo una parte. Ripeti (F2)` : 'TX INTERROTTA'); }
+  function onDouble(st) { setStatus(`DOPPIO con ${st.call}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)`); }
+  // multiband: "432=2 1296=3 ..." -> { '432': 2, ... } (144 always counts 1)
+  function parseCoef(s) { const o = {}; for (const m of (s || '').matchAll(/(\d{3,5})\s*[=:x×]\s*(\d+(?:[.,]\d+)?)/g)) o[m[1]] = parseFloat(m[2].replace(',', '.')); return o; }
+  function showBand() {
+    const b = Sim.band; $('bandName').textContent = '∿ ' + (b.mhz >= 1000 ? (b.mhz / 1000).toLocaleString('it-IT') + ' GHz' : b.mhz + ' MHz') + ' SSB';
+    $('bandSel').value = b.b; $('hBand').textContent = b.b;
+  }
+  function stepBand(d) { const L = Sim.BANDS, i = L.indexOf(Sim.band); setBand(L[Math.max(0, Math.min(L.length - 1, i + d))].b); }
+  function setBand(b) {
+    if (Sim.busy || Sim.working) { setStatus('Finisci il QSO prima di cambiare banda'); showBand(); return; }
+    Sim.setBand(b); showBand(); onVfo(Sim.vfo); wf.width = 0; updStats(); clearEntry();
+    setStatus('QSY ' + Sim.band.b + ' — progressivo ' + String(Sim.stats().nextNr).padStart(3, '0') + '. Chiama CQ (F1) o cerca in banda');
+  }
+  $('bandSel').onchange = () => { setBand($('bandSel').value); $('entry').focus(); };
+  function logRow(q) {
+    const tr = q.tr; tr.className = q.ok ? '' : 'bad'; tr.title = q.ok ? '' : 'Errore: ' + q.err.join(', ') + (q.truth ? '  — corretto: ' + q.truth : '');
+    tr.innerHTML = `<td>${q.utc}</td>${$('thBand').classList.contains('hidden') ? '' : '<td>' + (q.band || '144') + '</td>'}<td class=call>${q.call}</td><td>${q.rsS}</td><td>${q.nrS}</td><td>${q.rsR}</td><td>${String(q.nrR).padStart(3, '0')}</td><td>${q.loc}</td>${$('thExtra').classList.contains('hidden') ? '' : '<td>' + (q.extra || '') + '</td>'}<td>${q.km}</td><td class=pts>${q.pts}${q.bonus ? ' <small class=amber>+' + q.bonus + '</small>' : ''}</td>`;
+  }
+  function updStats() {
+    const s = Sim.stats();
+    $('nextNr').textContent = String(s.nextNr).padStart(3, '0'); $('sPts').textContent = s.points; $('sValid').textContent = s.valid;
+    $('sErr').textContent = s.errPct + '%'; $('sRate').textContent = s.rate; $('sAvg').textContent = s.avg + 'k';
+    $('sMult').textContent = s.mults; $('sQsoPts').textContent = s.qsoPts + ' pt QSO';
+    if (s.perBand) $('bandPts').textContent = s.perBand.map(x => x.b + ': ' + x.pts + (x.coef !== 1 ? '×' + x.coef : '')).join(' · ') || '—';
+    $('sBest').textContent = (s.best ? s.best.km : 0) + ' km'; $('sBestCall').textContent = s.best ? s.best.call + ' ' + s.best.loc : '---';
+  }
+  const setStatus = (t) => $('status').textContent = t;
+
+  function onHeard() {}
+
+  // ---------- S&P: waterfall, VFO, speed ----------
+  let zoom = false;
+  const wf = $('wf'), wc = wf.getContext('2d'), ov = $('ov'), oc = ov.getContext('2d');
+  const span = () => zoom ? [Sim.vfo - 25000, Sim.vfo + 25000] : [Sim.BAND_LO, Sim.BAND_HI];
+  const onBand = (f) => f + (Sim.band.mhz - 144) * 1e6;           // the radio works on 144: show the real band
+  const fmtF = (f) => { f = Math.round(onBand(f) / 10); const mhz = Math.floor(f / 100000), khz = Math.floor(f / 100) % 1000, hz = f % 100;
+    return mhz + '.' + String(khz).padStart(3, '0') + '.' + String(hz).padStart(2, '0'); };
+  const cmap = (v) => [Math.min(255, Math.max(0, 255 * (v * 2.2 - 1))), Math.min(255, Math.max(0, 255 * (v * 1.7 - 0.2))), Math.min(255, 40 + 420 * v)];
+  function sizeCanvas(c) { const W = c.clientWidth | 0, H = c.clientHeight | 0; if (c.width !== W || c.height !== H) { c.width = W; c.height = H; return true; } return false; }
+  function drawWf() {
+    if (!running || !Audio.ctx) return;
+    if (sizeCanvas(wf)) { wc.fillStyle = '#000'; wc.fillRect(0, 0, wf.width, wf.height); }
+    const W = wf.width, H = wf.height, dy = 2, [a, b] = span(), hzpx = (b - a) / W;
+    if (W < 4 || H < 4) return;                                  // panel not visible
+    wc.drawImage(wf, 0, 0, W, H - dy, 0, dy, W, H - dy);         // scroll down
+    const p = new Float32Array(W); for (let i = 0; i < W; i++) p[i] = Math.random() * Math.random() * 0.22 * (+$('noise').value);
+    const now = Audio.ctx.currentTime;
+    for (const t of Audio.active) if (now >= t.t0 && now <= t.t1) {
+      const lv = Math.max(0.16, Math.min(1, (t.st.snr + 10) / 46)) * (0.55 + 0.45 * Math.random());
+      const x0 = Math.floor((t.st.freq + 300 - a) / hzpx), x1 = Math.ceil((t.st.freq + 2700 - a) / hzpx);
+      for (let x = Math.max(0, x0); x <= Math.min(W - 1, x1); x++) p[x] = Math.max(p[x], lv * (0.5 + 0.5 * Math.random()));
+    }
+    const img = wc.createImageData(W, dy), d = img.data;
+    for (let y = 0; y < dy; y++) for (let x = 0; x < W; x++) { const [r, g, bl] = cmap(p[x]), k = (y * W + x) * 4; d[k] = r; d[k + 1] = g; d[k + 2] = bl; d[k + 3] = 255; }
+    wc.putImageData(img, 0, 0);
+    drawOverlay();
+  }
+  function drawOverlay() {
+    sizeCanvas(ov);
+    const W = ov.width, H = ov.height, [a, b] = span(), X = (f) => (f - a) / (b - a) * W;
+    oc.clearRect(0, 0, W, H);
+    // frequency scale
+    const step = zoom ? 5000 : 25000;
+    oc.font = '9px Consolas, monospace'; oc.textAlign = 'center';
+    for (let f = Math.ceil(a / step) * step; f <= b; f += step) {
+      const x = X(f); oc.fillStyle = '#ffffff30'; oc.fillRect(x, H - 14, 1, 5);
+      oc.fillStyle = '#9aa'; oc.fillText((onBand(f) / 1e6).toFixed(3), x, H - 2);
+    }
+    // run frequency and receiver passband (USB: dial + 300..2800 Hz)
+    const cx = X(Sim.cqFreq); oc.fillStyle = '#f5b30199'; oc.fillRect(cx, 0, 1, H - 16);
+    oc.fillStyle = '#f5b301'; oc.textAlign = 'left'; oc.fillText('RUN', cx + 3, 10);
+    const x0 = X(Sim.vfo + 300), x1 = X(Sim.vfo + 2800);
+    oc.fillStyle = '#22d3ee22'; oc.fillRect(x0, 0, Math.max(2, x1 - x0), H - 16);
+    oc.fillStyle = '#22d3ee'; oc.fillRect(X(Sim.vfo), 0, 1.5, H - 16);
+    // tuning aid: strongest signal in the passband
+    const now = Audio.ctx.currentTime; let best = null;
+    for (const t of Audio.active) if (now >= t.t0 && now <= t.t1 && Math.abs(t.st.freq - Sim.vfo) < 2500 && (!best || t.st.snr > best.st.snr)) best = t;
+    $('dOff').textContent = best ? 'Δ ' + (best.st.freq - Sim.vfo > 0 ? '+' : '') + Math.round(best.st.freq - Sim.vfo) + ' Hz' : '';
+  }
+  setInterval(drawWf, 80);
+  function onVfo(v, old) {
+    $('vfo').textContent = fmtF(v);
+    if (zoom && old != null && wf.width > 4 && wf.height > 4) {                 // keep the waterfall aligned while tuning in zoom
+      const dx = -(v - old) / (50000 / wf.width);
+      if (dx) { wc.drawImage(wf, dx, 0); if (dx > 0) { wc.fillStyle = '#000'; wc.fillRect(0, 0, dx, wf.height); } else { wc.fillStyle = '#000'; wc.fillRect(wf.width + dx, 0, -dx, wf.height); } }
+    }
+  }
+  const tune = (d) => { if (running) Sim.setVfo(Sim.vfo + d); };
+  function onWheel(e) {
+    if (!running) return; e.preventDefault();
+    const step = e.ctrlKey ? 5000 : e.shiftKey ? 500 : 20;
+    tune((e.deltaY < 0 || e.deltaX < 0 ? 1 : -1) * step);
+  }
+  ov.addEventListener('wheel', onWheel, { passive: false }); $('vfo').addEventListener('wheel', onWheel, { passive: false });
+  ov.addEventListener('click', (e) => {
+    if (!running) return;
+    const [a, b] = span(), f = a + (e.offsetX / ov.clientWidth) * (b - a);
+    // a click on a trace tunes to that station's dial frequency (its own mistuning stays: fix it with the wheel)
+    const r = Sim.runners.filter(r => Math.abs(r.dial + 1500 - f) < 2200).sort((p, q) => Math.abs(p.dial + 1500 - f) - Math.abs(q.dial + 1500 - f))[0];
+    Sim.setVfo(r ? r.dial : Math.round((f - 1500) / 100) * 100);
+    $('entry').focus();
+  });
+  $('btnZoom').onclick = () => { zoom = !zoom; $('btnZoom').classList.toggle('on', zoom); wc.fillStyle = '#000'; wc.fillRect(0, 0, wf.width, wf.height); $('entry').focus(); };
+  $('btnRun').onclick = () => { Sim.setVfo(Sim.cqFreq); $('entry').focus(); };
+  function showSpeed() { $('btnSpd').textContent = 'VEL: ' + Sim.SPEED_NAME[Sim.speed]; }
+  function stepSpeed(dir) {
+    if (!running) return;
+    const L = Sim.SPEEDS, cur = Sim.speed === 'mixed' ? 'normal' : Sim.speed;
+    const i = Math.max(0, Math.min(L.length - 1, L.indexOf(cur) + dir));
+    Sim.setSpeed(L[i]); showSpeed(); setStatus('Velocità spelling: ' + Sim.SPEED_NAME[L[i]]);
+  }
+  $('btnSpd').onclick = () => { const L = [...Sim.SPEEDS, 'mixed'], i = (L.indexOf(Sim.speed) + 1) % L.length; Sim.setSpeed(L[i]); showSpeed(); setStatus('Velocità spelling: ' + Sim.SPEED_NAME[L[i]]); $('entry').focus(); };
+
+  /* old band monitor (replaced by the waterfall)
+  const heard = new Map();
+  function drawBands() {
+    const box = $('bands'); if (!running || !Audio.ctx) return;
+    const now = Audio.ctx.currentTime, W = box.clientWidth, H = box.clientHeight - 30;
+    if (!box.dataset.init) { box.innerHTML = '<div class="center"></div>' + [-300, -200, -100, 0, 100, 200, 300].map(f => `<div class="axis" style="left:${(0.5 + f / 700) * 100}%">${f > 0 ? '+' : ''}${f}</div>`).join(''); box.dataset.init = 1; }
+    for (const [st, tx] of heard) {
+      let el = st._el;
+      if (!el) { el = st._el = document.createElement('div'); el.className = 'sig'; el.innerHTML = '<span></span>'; box.appendChild(el); }
+      const on = now >= tx.t0 && now <= tx.t1;
+      const s = Math.max(0.08, Math.min(1, (st.snr + 5) / 45));
+      el.style.left = (0.5 + st.offset / 700) * W + 'px';
+      el.style.height = (on ? s * H : 3) + 'px'; el.style.opacity = on ? 1 : 0.25;
+      el.firstChild.textContent = on ? (st.offset > 0 ? '+' : '') + Math.round(st.offset) + 'Hz' : '';
+      if (now > tx.t1 + 25) { el.remove(); heard.delete(st); st._el = null; }
+    }
+  }
+  setInterval(drawBands, 100);  */
+
+  // ---------- external logger bridge (N1MM Logger+ / QARTest UDP via local host) ----------
+  function connectBridge() {
+    es = new EventSource('/events');
+    es.onopen = () => setStatus('Collegato al ponte UDP — in ascolto di ' + cfg.logger.toUpperCase());
+    es.onerror = () => setStatus('Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe');
+    es.onmessage = (ev) => {
+      const m = JSON.parse(ev.data), f = m.f || {};
+      const get = (...names) => { for (const n of names) for (const k in f) if (k.toLowerCase() === n.toLowerCase() && f[k]) return f[k]; return ''; };
+      if (m.type === 'lookupinfo') { extCall = get('call').toUpperCase(); $('entry').value = extCall; $('entry').dispatchEvent(new Event('input')); }
+      if (m.type === 'RadioInfo') {
+        const tx = /true/i.test(get('IsTransmitting'));
+        if (tx && !extTx) { extTx = true; extCaption = get('FunctionKeyCaption'); Sim.externalTx(true); }
+        else if (!tx && extTx) { extTx = false; Sim.externalTx(false); externalAction(extCaption); }
+      }
+      if (m.type === 'contactinfo') {
+        const all = [get('gridsquare'), get('exchange1'), get('exchangel'), get('exch1'), get('exch2'), get('comment')].join(' ');
+        const loc = (all.toUpperCase().match(/[A-R]{2}\d\d[A-X]{2}/) || [''])[0];
+        let nr = get('rcvnr'); if (!nr || nr === '0') nr = (all.match(/\b\d{1,4}\b/) || [''])[0];
+        const ex = (all.toUpperCase().split(/\s+/).find(w => PROVINCE.some(p => p[0] === w) || SEZIONI.some(s => s[0] === w)) || '');
+        Sim.logQso({ call: get('call').toUpperCase(), rs: (get('rcv') || '59').substr(0, 2), nr, loc, extra: ex }, true);
+        extCall = ''; clearEntry();
+      }
+    };
+  }
+  function externalAction(cap) {
+    const c = (cap || '').toUpperCase();
+    if (/CQ|RUN|QRZ/.test(c) && !/TU/.test(c)) Sim.cq();
+    else if (/AGN|AGAIN|RPT|\?/.test(c) && /NR|NUM/.test(c)) Sim.repeat('nr');
+    else if (/LOC|GRID|QTH/.test(c)) Sim.repeat('loc');
+    else if (/AGN|AGAIN|RPT|\?/.test(c)) Sim.repeat('agn');
+    else if (/TU|TNX|THANK/.test(c)) { /* logging arrives with contactinfo */ }
+    else if (extCall) Sim.sendExchange(extCall);
+    else Sim.cq();
+  }
+  // ---------- voice input ----------
+  function startVoice() {
+    let speaking = false;
+    const release = () => { if (speaking) { speaking = false; Sim.externalTx(false); } };
+    VoiceIn.start(cfg.myCall, cfg.micLang, (cmd, txt) => {
+      release();
+      setStatus('🎙 "' + txt + '"  →  ' + cmd.kind.toUpperCase() + (cmd.call ? ' ' + cmd.call : ''));
+      if (cmd.kind === 'cq') { Sim.cq(); sentTo = null; }
+      else if (cmd.kind === 'exch') {
+        const p = parse($('entry').value), part = Sim.isPartial(cmd.call);
+        $('entry').value = cmd.call.replace(/\?/g, '') + (p.nr ? ' ' + (p.rs || '59') + p.nr : '') + (p.loc ? ' ' + p.loc : ''); $('entry').dispatchEvent(new Event('input'));
+        Sim.sendExchange(cmd.call); sentTo = part ? null : cmd.call;
+      }
+      else if (cmd.kind === 'tu') { const p = parse($('entry').value); if (p.call && (p.nr || Sim.noSerial()) && p.loc) { Sim.logQso({ call: p.call, rs: p.rs || '59', nr: p.nr, loc: p.loc, extra: p.extra }, true); clearEntry(); sentTo = null; } }
+      else if (cmd.kind === 'agn' || cmd.kind === 'nr' || cmd.kind === 'loc') Sim.repeat(cmd.kind);
+    }, (state, txt) => {
+      if (state === 'speaking' && !speaking) { speaking = true; Sim.externalTx(true); }
+      if (state === 'speaking' && txt) setStatus('🎙 ' + txt);
+      if (state === 'idle' && !txt) release();
+      if (state === 'loading' || state === 'ready') setStatus('🎙 ' + txt);
+      if (state === 'error') { release(); setStatus('Microfono: ' + txt); }
+    }, cfg.micEngine);
+  }
+  drawLb();
+  // heartbeat: the host program closes itself a few minutes after this window is closed
+  setInterval(() => fetch('/ping', { cache: 'no-store' }).catch(() => {}), 15000); fetch('/ping').catch(() => {});
+  // ---------- audio diagnostics: output meter, auto-resume, test ----------
+  const resumeAudio = () => { if (Audio.ctx && Audio.ctx.state !== 'running') Audio.ctx.resume(); };
+  document.addEventListener('pointerdown', resumeAudio); document.addEventListener('keydown', resumeAudio);
+  $('hAudio').onclick = resumeAudio;
+  $('vol').oninput = () => { if (Audio.ctx) Audio.setVolume(0.9 * +$('vol').value); localStorage.setItem('vcs_vol', $('vol').value); };
+  if (localStorage.getItem('vcs_vol')) $('vol').value = localStorage.getItem('vcs_vol');
+  setInterval(() => {
+    if (!Audio.ctx || !running) return;
+    const st = Audio.ctx.state, lv = Audio.level(), db = 20 * Math.log10(lv + 1e-6);
+    $('sMeter').style.clipPath = 'inset(0 ' + (100 - Math.max(0, Math.min(100, (db + 50) * 2))) + '% 0 0)';
+    $('sAudio').textContent = st === 'running' ? '' : 'AUDIO OFF — clic qui'; $('sAudio').className = st === 'running' ? '' : 'off';
+  }, 120);
+  // output device choice (radio USB codecs / virtual cables are often the Windows default)
+  async function fillSinks() {
+    if (!navigator.mediaDevices?.enumerateDevices) return;
+    const cur = localStorage.getItem('vcs_sink') || '', outs = (await navigator.mediaDevices.enumerateDevices()).filter(d => d.kind === 'audiooutput');
+    $('sink').innerHTML = '<option value="">Predefinita di Windows</option>' + outs.filter(d => d.deviceId !== 'default' && d.deviceId !== 'communications')
+      .map((d, i) => '<option value="' + d.deviceId + '">' + (d.label || 'Uscita ' + (i + 1)) + '</option>').join('');
+    $('sink').value = cur; if ($('sink').value !== cur) $('sink').value = '';
+  }
+  fillSinks();
+  $('listSinks').onclick = async () => {
+    try { const s = await navigator.mediaDevices.getUserMedia({ audio: true }); s.getTracks().forEach(t => t.stop()); } catch (e) { $('loadMsg').textContent = 'Permesso negato: i dispositivi restano senza nome.'; }
+    await fillSinks();
+  };
+  $('sink').onchange = async () => { localStorage.setItem('vcs_sink', $('sink').value); try { await Audio.setSink($('sink').value); } catch (e) { $('loadMsg').textContent = 'Uscita non disponibile: ' + e.message; } };
+  $('native').value = localStorage.getItem('vcs_native') || '0';
+  $('native').onchange = () => { localStorage.setItem('vcs_native', $('native').value); if (Audio.ctx) location.reload(); };
+  // a beep through a plain <audio> element: a different path from the Web Audio engine
+  async function beep() {
+    const sr = 44100, n = sr * 0.7, b = new ArrayBuffer(44 + n * 2), v = new DataView(b), w = (o, s) => [...s].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+    w(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, sr, true); v.setUint32(28, sr * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, 'data'); v.setUint32(40, n * 2, true);
+    for (let i = 0; i < n; i++) v.setInt16(44 + i * 2, Math.sin(2 * Math.PI * 800 * i / sr) * 12000 * Math.min(1, i / 400, (n - i) / 400), true);
+    const el = new window.Audio(URL.createObjectURL(new Blob([b], { type: 'audio/wav' })));
+    const sink = localStorage.getItem('vcs_sink'); if (sink && el.setSinkId) try { await el.setSinkId(sink); } catch (e) {}
+    await el.play();
+  }
+  $('testAudio').onclick = async () => {
+    $('loadMsg').textContent = 'Prova audio…';
+    try {
+      if (!Audio.ctx) { await Audio.init(); await Sim.load(); }
+      await Audio.ctx.resume(); Audio.setVolume(0.9 * +$('vol').value);
+      const v = Audio.voicesFor('en')[0];
+      await Audio.transmit({ voice: v, speed: 'normal', pitch: 1, micLow: 50, micPeak: 0, proc: 1.8, snr: 25, freq: Audio.vfo + 40, qsbDepth: 0, qsbPeriod: 5, qsbPhase: 0 },
+        ['L_I', 120, 'L_C', 120, 'D_8', 120, 'L_T', 120, 'L_E', 120, 'L_M'], 0.2);
+      setTimeout(() => $('loadMsg').textContent = 'Stato audio: ' + Audio.ctx.state + ' · ' + Audio.ctx.sampleRate + ' Hz · livello ' + (20 * Math.log10(Audio.level() + 1e-6)).toFixed(0) + ' dBFS. Fra poco un BEEP.', 1500);
+      setTimeout(async () => {
+        try { await beep(); } catch (e) { $('loadMsg').textContent += ' BEEP bloccato: ' + e.message; return; }
+        $('loadMsg').textContent = 'Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.';
+      }, 3500);
+    } catch (e) { $('loadMsg').textContent = 'Errore audio: ' + e.message; }
+  };
+  if (location.hash === "#autostart") setTimeout(() => $("start").click(), 300);   // test hook
+})();

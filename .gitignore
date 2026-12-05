@@ -1,0 +1,21 @@
+# build outputs (rebuild with dotnet publish, see README)
+app/dist/
+app/dist_single/
+app/build_out/
+app/build_out_single/
+app/host/bin/
+app/host/obj/
+app/host/web.zip
+# intermediate clips and logs of the voice build
+build/tmp/
+build/logs/
+build/*.log
+# TTS engines and models (large, downloaded again by tools/dl.sh)
+tools/voices/
+tools/piper/
+tools/piper_dl/
+tools/edgetts/t/
+node_modules/
+# test audio
+out/
+raw/
