@@ -7,7 +7,10 @@ const ROOT = path.join(__dirname, '..'), DIR = process.argv[2] || path.join(ROOT
 const OUT_SR = 8000, ID = 'my_voice';
 const NAME = { '59': ['P_59'], 'IS-OK': ['P_QSL', 'P_ROGER', 'P_YES'], 'PSE-RPT-NR': ['X_PSE_RPT_NR'], CQ: ['P_CQ'], QRZ: ['P_QRZ'], TU: ['P_TU'], TNX: ['P_TNX'],
   NR: ['P_NUMBER'], LOC: ['P_LOCATOR'], AGN: ['P_AGAIN'], PSE: ['P_PSE'], QSL: ['P_QSL'], ROGER: ['P_ROGER'], SLASH: ['P_SLASH'], PORT: ['P_PORT'],
-  CORR: ['P_CORR'], YOUARE: ['P_YOUARE'], MYCALL: ['P_MYCALL'] };
+  CORR: ['P_CORR'], YOUARE: ['P_YOUARE'], MYCALL: ['P_MYCALL'], THANK: ['P_TNX'], STROKE: ['P_SLASH#2'],
+  // whole CQ with my call (used only when MY CALL is the one recorded): short for the run, long now and then
+  'CQTEST-CORTO': ['X_CQ_SHORT'], 'CQTEST-LUNGO': ['X_CQ_LONG'] };
+// files in a subfolder (e.g. it/) get the folder as prefix: it/7.wav -> it:D_7 (Italian numbers)
 function keysFor(base) {
   const b = base.toUpperCase();
   if (/^[A-Z]$/.test(b)) return ['L_' + b];
@@ -50,11 +53,16 @@ function trim(x) {                        // cut silence at the ends (20 ms fram
   let b = x.length; while (b > a && !loud(b - F)) b -= F;
   const m = OUT_SR * 0.03; return x.subarray(Math.max(0, a - m), Math.min(x.length, b + m));
 }
-const files = fs.readdirSync(DIR).filter(f => /\.wav$/i.test(f)).sort();
+const files = [];
+for (const e of fs.readdirSync(DIR, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+  if (e.isFile() && /\.wav$/i.test(e.name)) files.push(e.name);
+  if (e.isDirectory()) for (const f of fs.readdirSync(path.join(DIR, e.name)).sort()) if (/\.wav$/i.test(f)) files.push(e.name + '/' + f);
+}
 const parts = [], clips = {}; let off = 0;
 for (const f of files) {
-  const keys = keysFor(path.basename(f, path.extname(f)));
-  if (!keys) { console.log('skip (unknown name):', f); continue; }
+  const sub = f.includes('/') ? f.split('/')[0] + ':' : '';
+  const keys = (keysFor(path.basename(f, path.extname(f))) || []).map(k => sub + k);
+  if (!keys.length) { console.log('skip (unknown name):', f); continue; }
   const { x, sr } = readWav(path.join(DIR, f));
   let y = trim(resample(x, sr));
   let rms = 0; for (const v of y) rms += v * v; rms = Math.sqrt(rms / y.length);

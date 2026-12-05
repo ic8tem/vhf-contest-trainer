@@ -265,7 +265,18 @@ const Sim = (() => {
     if (peer) return peer.lang === 'it' && peer.mode !== 'acc' ? 'it' : 'en';
     return national() ? 'it' : 'en';
   }
+  // my recorded voice: whole CQ phrases with my call, "thanks" for TU, Italian numbers when I speak Italian
+  let cqStreak = 0;
   function myTokens(kind, call, peer) {
+    const t = myTokens0(kind, call, peer);
+    if (cfg.monitorVoice !== 'my_voice') return t;
+    const sp = mySpeed(), has = (k) => Audio.hasClip('my_voice', sp, k), itNum = myLang(peer) === 'it';
+    if (kind === 'cq' && cfg.myCall.replace(/\/.*$/, '') === 'IC8TEM' && has('X_CQ_SHORT'))
+      return [cqStreak % 4 === 3 && has('X_CQ_LONG') ? 'X_CQ_LONG' : 'X_CQ_SHORT'];        // the long one every 4th CQ nobody answers
+    return t.map(k => typeof k !== 'string' ? k : k === 'P_TU' && has('P_TNX') ? 'P_TNX'
+      : itNum && /^D_\d$/.test(k) && has('it:' + k) ? 'it:' + k : k);
+  }
+  function myTokens0(kind, call, peer) {
     const itVoice = Audio.voicesFor('it').includes(cfg.monitorVoice), L = itVoice ? myLang(peer) : 'en';
     const me = { mode: L === 'it' ? 'native' : itVoice ? 'acc' : 'en', lang: L, voice: cfg.monitorVoice, speed: mySpeed() };
     const myExtra = extraKind() === 'prov' ? [250, ...(L === 'it' && Audio.hasClip(me.voice, me.speed, 'PROV_' + cfg.myProv) ? P(me, 'PROV_' + cfg.myProv) : spell(me, cfg.myProv))]
@@ -427,6 +438,7 @@ const Sim = (() => {
     working = null;
     if (Math.abs(vfo - cqFreq) > 300) { callers = []; cqFreq = vfo; }   // new run frequency: old callers stay behind
     if ((await myTx('cq')).aborted) { ui.onAbort?.(null); return; }
+    cqStreak++;
     if (!callers.length || R() < 0.5) spawnCallers();
     callersRespond();
   }
@@ -585,6 +597,7 @@ const Sim = (() => {
   }
   // log the QSO (entry contains call, serial, locator)
   async function logQso(q, external = false) {
+    cqStreak = 0;
     const truth = working && (lev(working.call, q.call) <= 3) ? working
       : callers.find(c => lev(c.call, q.call) <= 2) || null;
     const res = score(q, truth);

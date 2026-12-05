@@ -126,8 +126,9 @@ solo a schermo, nella riga del log lo scrivi tu. Con segnali molto deboli (sotto
 
 ## La mia voce
 MY VOICE (TX) = **La mia voce registrata**: le tue trasmissioni (CQ, rapporto, richieste) usano le tue registrazioni
-(alfabeto ICAO inglese, cifre, "five nine", "okay", "please repeat number"). Le parole che non hai registrato
-(CQ contest, QRZ, thank you…) le dice una voce sintetica inglese. Le registrazioni sono in `tools/myvoice/`:
+(alfabeto ICAO inglese, cifre inglesi e italiane, "five nine", "okay", "thanks", QRZ, slash/stroke, "please repeat number").
+Il CQ è la tua frase registrata intera, quella corta; ogni 4 CQ senza risposta parte quella lunga (solo con MY CALL = IC8TEM).
+Con le stazioni italiane e nei contest italiani i numeri sono in italiano. Le parole che non hai registrato le dice una voce sintetica inglese. Le registrazioni sono in `tools/myvoice/`:
 per aggiungerne altre salva un WAV col nome di cosa dice (CQ, QRZ, TU, TNX, NR, LOC, AGN, PSE, QSL, ROGER, SLASH, PORT, CORR…)
 e lancia `node build/build_myvoice.js`. La tua voce non viene mai usata per le altre stazioni.
 

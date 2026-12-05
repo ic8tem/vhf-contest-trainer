@@ -197,6 +197,7 @@ const Audio = (() => {
       if (typeof t === 'number') { items.push({ sil: (SR * t / 1000) | 0 }); continue; }
       if (t && t.pcm) { items.push({ f: t.pcm.slice(), raw: true }); continue; }      // a real recording (8 kHz)
       let c = clips[t], src = pcm;
+      if (c && clips[t + '#2'] && Math.random() < 0.5) c = clips[t + '#2'];          // a second recording of the same word
       if (!c && fbClips) { c = fbClips[t] || fbClips[String(t).replace(/^en:/, '')]; src = fbPcm; }   // my recorded voice: missing words from the fallback voice
       if (!c) { console.warn('missing clip', voice, t); continue; }
       const f = new Float32Array(c[1]); for (let i = 0; i < c[1]; i++) f[i] = src[c[0] + i] / 32768;
