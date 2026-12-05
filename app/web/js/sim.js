@@ -149,7 +149,7 @@ const Sim = (() => {
     const style = sung ? { lilt: rr(0.5, 1), age: rr(0.3, 1) } : { lilt: rr(0, 0.25), age: 0 };
     return {
       call, loc, km: d / band.k, lang, mode, voice: pick(vs), speed: stationSpeed(), gapMul: rr(0.8, 1.25),
-      style, pitch: rr(0.93, 1.07) * (style.age > 0.6 ? 0.95 : 1), micLow: rr(0, 120), micPeak: rr(-300, 400), proc: rr(1.2, 2.6),
+      style, pitch: rr(0.9, 1.1) * (style.age > 0.6 ? 0.95 : 1), formant: rr(0.9, 1.1), micLow: rr(0, 120), micPeak: rr(-300, 400), proc: rr(1.2, 2.6),
       snr, offset: tuneOffset(mist), freq: 0, ac,
       qsbDepth: d < 350 ? rr(0, 0.15) : d < 500 ? rr(0.15, 0.4) : rr(0.35, 0.8),
       qsbPeriod: rr(2, 9), qsbPhase: rr(0, 6.28),

@@ -4,7 +4,7 @@ const Audio = (() => {
   const SR = 8000;
   let ctx, rxIn, agc, master, meter, noiseGain, monitorGain, manifest, banks = {};
   const active = new Set();       // transmissions currently on air {t0,t1,amp}
-  let txMute = false, noiseLevel = 1, baseNoise = 0.07, vfo = 144300000, hasWorklet = false;
+  let txMute = false, burstLevel = 0, burstGain = null, burstCur = null, noiseLevel = 1, baseNoise = 0.07, vfo = 144300000, hasWorklet = false;
 
   // ---------- small DSP helpers (8 kHz) ----------
   function biquad(type, f0, Q = 0.707, gainDb = 0) {
@@ -40,6 +40,63 @@ const Audio = (() => {
     for (let i = 0; i < n; i++) { const t = i * ratio, k = t | 0, f = t - k; y[i] = (x[k] || 0) * (1 - f) + (x[k + 1] || 0) * f; }
     return y;
   }
+  // Formant shift (vocal-tract length) without changing pitch or speed: per 32 ms frame the
+  // LPC envelope is moved by factor k (k>1 = shorter tract, brighter; k<1 = deeper) while the
+  // harmonic fine structure stays. sqrt-Hann analysis/synthesis, 50% overlap.
+  function fft(re, im, inv) {
+    const n = re.length;
+    for (let i = 1, j = 0; i < n; i++) {
+      let b = n >> 1; for (; j & b; b >>= 1) j ^= b; j ^= b;
+      if (i < j) { let t = re[i]; re[i] = re[j]; re[j] = t; t = im[i]; im[i] = im[j]; im[j] = t; }
+    }
+    for (let len = 2; len <= n; len <<= 1) {
+      const a = (inv ? 2 : -2) * Math.PI / len, wr = Math.cos(a), wi = Math.sin(a);
+      for (let i = 0; i < n; i += len) {
+        let cr = 1, ci = 0;
+        for (let k = 0; k < len / 2; k++) {
+          const p = i + k, q = p + len / 2, tr = re[q] * cr - im[q] * ci, ti = re[q] * ci + im[q] * cr;
+          re[q] = re[p] - tr; im[q] = im[p] - ti; re[p] += tr; im[p] += ti;
+          const nr = cr * wr - ci * wi; ci = cr * wi + ci * wr; cr = nr;
+        }
+      }
+    }
+    if (inv) for (let i = 0; i < n; i++) { re[i] /= n; im[i] /= n; }
+  }
+  function lpc(f, p) {
+    const r = new Float64Array(p + 1);
+    for (let l = 0; l <= p; l++) { let s = 0; for (let i = l; i < f.length; i++) s += f[i] * f[i - l]; r[l] = s; }
+    r[0] *= 1.0001; if (r[0] < 1e-9) return null;                     // silence / white-noise correction
+    const a = new Float64Array(p + 1); a[0] = 1; let e = r[0];
+    for (let i = 1; i <= p; i++) {
+      let s = r[i]; for (let j = 1; j < i; j++) s += a[j] * r[i - j];
+      const k = -s / e, t = a.slice();
+      for (let j = 1; j < i; j++) a[j] = t[j] + k * t[i - j];
+      a[i] = k; e *= 1 - k * k; if (e <= 0) return null;
+    }
+    return a;
+  }
+  function absA(a, w) { let re = 0, im = 0; for (let k = 0; k < a.length; k++) { re += a[k] * Math.cos(w * k); im -= a[k] * Math.sin(w * k); } return Math.hypot(re, im); }
+  function formantShift(x, k) {
+    if (!k || Math.abs(k - 1) < 0.01) return x;
+    const N = 256, H = N / 2, P = 10, win = new Float32Array(N), y = new Float32Array(x.length + N);
+    for (let i = 0; i < N; i++) win[i] = Math.sqrt(0.5 - 0.5 * Math.cos(2 * Math.PI * i / N));
+    const re = new Float64Array(N), im = new Float64Array(N), fr = new Float64Array(N), g = new Float64Array(H + 1);
+    for (let s = -H; s < x.length; s += H) {
+      for (let i = 0; i < N; i++) { const v = (x[s + i] || 0) * win[i]; fr[i] = v; re[i] = v; im[i] = 0; }
+      const a = lpc(fr, P);
+      if (a) {
+        fft(re, im, false);
+        for (let b = 0; b <= H; b++) {
+          const w = Math.PI * b / H, ga = absA(a, w) / absA(a, Math.min(Math.PI, w / k));
+          g[b] = Math.min(4, Math.max(0.25, ga));                        // limit to +-12 dB
+        }
+        for (let b = 0; b <= H; b++) { re[b] *= g[b]; im[b] *= g[b]; if (b && b < H) { re[N - b] *= g[b]; im[N - b] *= g[b]; } }
+        fft(re, im, true);
+      }
+      for (let i = 0; i < N; i++) { const j = s + i; if (j >= 0) y[j] += re[i] * win[i]; }
+    }
+    return y.subarray(0, x.length);
+  }
   const gauss = () => Math.sqrt(-2 * Math.log(Math.random() + 1e-12)) * Math.cos(2 * Math.PI * Math.random());
 
   // ---------- init ----------
@@ -69,8 +126,58 @@ const Audio = (() => {
       for (let k = 0; k < L && i + k < n; k++) d[i + k] += a * gauss() * Math.exp(-k / (L / 4)); }
     const src = ctx.createBufferSource(); src.buffer = buf; src.loop = true;
     noiseGain = ctx.createGain(); src.connect(noiseGain); noiseGain.connect(rxIn); src.start();
+    burstGain = ctx.createGain(); burstGain.connect(rxIn); setInterval(burstTick, 1000);
     setInterval(agcTick, 40);
   }
+  // ---------- intermittent noises (RUMORI INTERMITTENTI) ----------
+  // Local interference that comes and goes: electric fence ticks, a car passing (ignition),
+  // power-line arcing (100 Hz buzz), a drifting birdie, splatter of a strong local station,
+  // a switching power supply. Each event is rendered once at 8 kHz and played through the receiver.
+  const rnd = (a, b) => a + (b - a) * Math.random();
+  function burstRender(kind) {
+    const B = baseNoise, fade = (d, n, t) => Math.min(1, t / (0.3 * SR), (n - t) / (0.3 * SR));
+    let dur, d, n;
+    const mk = (sec) => { dur = sec; n = (SR * sec) | 0; d = new Float32Array(n); };
+    const click = (at, amp, len, ring) => {           // impulse with a short damped ringing
+      const L = (SR * len) | 0, w = 2 * Math.PI * ring / SR;
+      for (let k = 0; k < L * 4 && at + k < n; k++) d[at + k] += amp * Math.exp(-k / L) * (0.6 * gauss() + Math.sin(w * k));
+    };
+    if (kind === 'fence') {                            // recinto elettrico: a tick every ~1.2 s
+      mk(rnd(20, 90)); const per = rnd(0.9, 1.6), amp = B * rnd(5, 12), ring = rnd(600, 2000);
+      for (let t = rnd(0, per); t < dur; t += per * rnd(0.97, 1.03)) click((t * SR) | 0, amp * rnd(0.8, 1.1), rnd(0.001, 0.003), ring);
+    } else if (kind === 'ignition') {                  // auto che passa: pulse train following the rpm, loud then gone
+      mk(rnd(6, 15)); const amp = B * rnd(4, 10), ring = rnd(800, 2400), mid = rnd(0.35, 0.65) * dur, wid = dur * rnd(0.18, 0.3);
+      let rpm = rnd(25, 45);
+      for (let t = 0; t < dur;) { rpm = Math.min(70, Math.max(18, rpm + rnd(-1.2, 1.4))); t += 1 / rpm;
+        const e = Math.exp(-(((t - mid) / wid) ** 2)); if (e > 0.02) click((t * SR) | 0, amp * e * rnd(0.6, 1), rnd(0.0005, 0.0015), ring); }
+    } else if (kind === 'powerline') {                 // scarica su una linea elettrica: crackle locked to 100 Hz
+      mk(rnd(3, 20)); let a = 0, tgt = 1, p = rnd(0.4, 0.9);
+      for (let h = 0; h * 0.01 < dur; h++) { if (h % 30 === 0) tgt = rnd(0.2, 1); a += 0.05 * (tgt - a);
+        if (Math.random() < p) click(((h * 0.01 + rnd(0, 0.0005)) * SR) | 0, B * 6 * a, rnd(0.0005, 0.002), rnd(300, 1500)); }
+    } else if (kind === 'birdie') {                    // portante che scivola nel filtro
+      mk(rnd(8, 30)); const f0 = rnd(300, 2700), f1 = Math.min(2700, Math.max(300, f0 + rnd(-900, 900))), amp = B * rnd(1.5, 5), wob = rnd(0, 6);
+      let ph = 0; for (let t = 0; t < n; t++) { const f = f0 + (f1 - f0) * t / n + wob * Math.sin(2 * Math.PI * 0.7 * t / SR); ph += 2 * Math.PI * f / SR; d[t] = amp * Math.sin(ph); }
+    } else if (kind === 'splatter') {                  // splatter di una stazione forte vicina: hiss that follows speech
+      mk(rnd(4, 12)); const amp = B * rnd(1.5, 4); let e = 0, g = 0, nx = 0;
+      for (let t = 0; t < n; t++) { if (t % 400 === 0) g = Math.random() < 0.75 ? rnd(0.3, 1) : 0; e += 0.004 * (g - e); nx = 0.6 * nx + gauss(); d[t] = amp * e * nx * 0.6; }
+    } else {                                           // alimentatore switching: buzz with harmonics, switching on and off
+      mk(rnd(10, 40)); const f = rnd(150, 600), amp = B * rnd(1, 3); let on = 1, ph = 0, k = 0;
+      for (let t = 0; t < n; t++) { if (t % 800 === 0 && Math.random() < 0.15) on = 1 - on; k += 0.002 * (on - k); ph += f / SR; const x = ph % 1; d[t] = amp * k * (x < 0.08 ? 1 : -0.087); }
+    }
+    for (let t = 0; t < n; t++) d[t] *= fade(dur, n, t);
+    return { d, dur };
+  }
+  function burstTick() {
+    if (!ctx || !burstLevel || ctx.state !== 'running') return;
+    if (burstCur && ctx.currentTime < burstCur.end) return;
+    if (Math.random() > (burstLevel >= 2 ? 1 / 25 : 1 / 80)) return;      // on average one every 25 s / 80 s
+    const kinds = ['fence', 'fence', 'ignition', 'ignition', 'powerline', 'birdie', 'splatter', 'switching'];
+    const { d, dur } = burstRender(kinds[(Math.random() * kinds.length) | 0]);
+    const buf = ctx.createBuffer(1, d.length, SR); buf.copyToChannel(d, 0);
+    const s = ctx.createBufferSource(); s.buffer = buf; s.connect(burstGain);
+    const t0 = ctx.currentTime + 0.05; s.start(t0); burstCur = { src: s, end: t0 + dur };
+  }
+  function burstStop() { if (burstCur) { try { burstCur.src.stop(); } catch (e) {} burstCur = null; } }
   async function bank(id) {
     if (!banks[id]) banks[id] = (async () => new Int16Array(await (await fetch('voices/' + id + '.bin')).arrayBuffer()))();
     return banks[id];
@@ -148,7 +255,8 @@ const Audio = (() => {
 
   // Build the on-air signal of one transmission
   function txProcess(x, st) {
-    x = resample(x, st.pitch);                         // voice character variation
+    x = resample(x, st.pitch);                         // voice character variation (pitch and formants)
+    if (st.formant) x = formantShift(x, st.formant / st.pitch);   // vocal tract set apart from pitch: more distinct operators
     filt(x, biquad('hp', 280 + st.micLow), 2);         // bass suppression
     filt(x, biquad('peak', 1700 + st.micPeak, 1.1, 5));
     // timbre of this operator: chest/throat, nasal, presence and a gravelly voice,
@@ -247,7 +355,7 @@ const Audio = (() => {
     return tx;
   }
   function stop(tx) { try { tx.src.stop(); } catch (e) {} active.delete(tx); try { tx.sh && tx.sh.disconnect(); } catch (e) {} }
-  function stopAll() { for (const t of [...active]) stop(t); }
+  function stopAll() { for (const t of [...active]) stop(t); burstStop(); }
 
   // own transmission monitor (clean voice, no RX), RX muted while transmitting
   async function ownTx(voice, speed, tokens, monitor) {
@@ -285,6 +393,7 @@ const Audio = (() => {
     setVolume(v) { master.gain.value = v; },
     async setSink(id) { if (ctx && ctx.setSinkId) await ctx.setSinkId(id || ''); },
     setNoise(v) { noiseLevel = v; },
+    setBursts(v) { burstLevel = v; if (!v) burstStop(); },
     setMonitor(v) { monitorGain.gain.value = v; },
   };
 })();

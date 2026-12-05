@@ -104,6 +104,12 @@ si scrivono nel campo COEFFICIENTI OVERALL, per esempio "432=2 1296=3 2320=4".
 QRM IN RUN: una o più stazioni che non ti ascoltano fanno CQ e QSO sulla tua frequenza, oppure 1,5–2 kHz sopra o sotto
 (le senti a metà, spostate nel filtro). Leggero = 1 stazione, Forte = 2–3.
 
+## Rumori intermittenti
+RUMORI INTERMITTENTI aggiunge disturbi locali che vanno e vengono, uno alla volta: il tic del recinto elettrico (ogni secondo circa, per uno o due minuti),
+un'auto che passa (impulsi d'accensione che salgono e spariscono), una scarica su una linea elettrica (ronzio crepitante a 100 Hz),
+una portante che scivola nel filtro, lo splatter di una stazione forte vicina e un alimentatore switching che si accende e si spegne.
+Ogni tanto = in media uno ogni 80 secondi, Spesso = uno ogni 25 secondi.
+
 ## Le mie registrazioni (WAV di N1MM)
 Nella scheda REGISTRAZIONI carichi i file WAV dei tuoi QSO registrati con N1MM (vanno bene anche altri programmi).
 Il riconoscimento offline trova il nominativo e il punto in cui viene detto, poi tiene solo quel pezzo.

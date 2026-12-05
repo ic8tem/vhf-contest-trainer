@@ -4,7 +4,7 @@
   let running = false, endAt = 0, sentTo = null, cfg = null, es = null, extCall = '', extTx = false, extCaption = '';
 
   // ---------- setup ----------
-  for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'cwShare', 'qrm', 'recLang', 'recShare', 'coefs']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).value = v; }
+  for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).value = v; }
   for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).checked = v === '1'; }
   document.querySelectorAll('.tabs a[data-tab]').forEach(a => a.onclick = () => {
     document.querySelectorAll('.tabs a[data-tab]').forEach(b => b.classList.toggle('on', b === a));
@@ -61,7 +61,7 @@
     const rf = parseFloat($('runFreq').value.replace(',', '.'));
     if (!(rf >= 144.0 && rf <= 146.0)) { $('loadMsg').textContent = 'RUN FREQ deve essere tra 144.000 e 146.000 MHz.'; return; }
     if (!/^[A-Z0-9\/]{3,}$/.test(myCall) || !Geo.validLoc(myGrid)) { $('loadMsg').textContent = 'Controlla nominativo e locator (6 caratteri).'; return; }
-    for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'cwShare', 'qrm', 'recLang', 'recShare', 'coefs']) localStorage.setItem('vcs_' + k, $(k).value.toUpperCase ? $(k).value : '');
+    for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) localStorage.setItem('vcs_' + k, $(k).value.toUpperCase ? $(k).value : '');
     for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn']) localStorage.setItem('vcs_' + k, $(k).checked ? '1' : '0');
     $('start').disabled = true; $('loadMsg').textContent = 'Caricamento voci e database…';
     try {
@@ -84,7 +84,7 @@
     $('multBox').classList.toggle('hidden', cfg.contest !== 'sezioni');
     const mb = cfg.contest === 'multi';
     $('bandSel').classList.toggle('hidden', !mb); $('thBand').classList.toggle('hidden', !mb); $('bandBox').classList.toggle('hidden', !mb); $('bandPtsBox').classList.toggle('hidden', !mb);
-    Audio.setNoise(+$('noise').value); Audio.setVolume(0.9 * +$('vol').value);
+    Audio.setNoise(+$('noise').value); Audio.setBursts(+$('bursts').value); Audio.setVolume(0.9 * +$('vol').value);
     Sim.setup(cfg, { onLog, onLogFix, onDouble, onAbort, onTx, onHeard, onVfo, running: () => running });
     showBand(); onVfo(Sim.vfo); showSpeed(); zoom = false; $('btnZoom').classList.remove('on'); wf.width = 0;
     $('hOp').textContent = myCall; $('hLoc').textContent = myGrid; $('hPile').classList.toggle('hidden', !cfg.pileup);
