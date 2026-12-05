@@ -4,7 +4,7 @@
   let running = false, endAt = 0, sentTo = null, cfg = null, es = null, extCall = '', extTx = false, extCaption = '';
 
   // ---------- setup ----------
-  for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).value = v; }
+  for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'myVoice', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).value = v; }
   for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn', 'skimmer']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).checked = v === '1'; }
   document.querySelectorAll('.tabs a[data-tab]').forEach(a => a.onclick = () => {
     document.querySelectorAll('.tabs a[data-tab]').forEach(b => b.classList.toggle('on', b === a));
@@ -61,7 +61,7 @@
     const rf = parseFloat($('runFreq').value.replace(',', '.'));
     if (!(rf >= 144.0 && rf <= 146.0)) { $('loadMsg').textContent = 'RUN FREQ deve essere tra 144.000 e 146.000 MHz.'; return; }
     if (!/^[A-Z0-9\/]{3,}$/.test(myCall) || !Geo.validLoc(myGrid)) { $('loadMsg').textContent = 'Controlla nominativo e locator (6 caratteri).'; return; }
-    for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) localStorage.setItem('vcs_' + k, $(k).value.toUpperCase ? $(k).value : '');
+    for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'myVoice', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) localStorage.setItem('vcs_' + k, $(k).value.toUpperCase ? $(k).value : '');
     for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn', 'skimmer']) localStorage.setItem('vcs_' + k, $(k).checked ? '1' : '0');
     $('start').disabled = true; $('loadMsg').textContent = 'Caricamento voci e database…';
     try {
@@ -78,6 +78,7 @@
       coef: parseCoef($('coefs').value), cwShare: +$('cwShare').value, qrm: +$('qrm').value, recShare: +$('recShare').value, recs: +$('recShare').value > 0 ? await Recs.forContest() : [] };
     cfg.monitor = cfg.monitor && !cfg.voice;
     if ((cfg.contest !== 'iaru' || /^I/.test(myCall)) && !cfg.englishOnly) { const iv = Audio.voicesFor('it'); if (iv.length) cfg.monitorVoice = iv.includes('it_cosimo') ? 'it_cosimo' : iv[0]; }
+    if ($('myVoice').value === 'mine' && Audio.hasVoice('my_voice')) cfg.monitorVoice = 'my_voice';   // my recorded spelling (English); missing words from a synthetic voice
     const xk = cfg.contest === 'sezioni' ? 'SEZ' : cfg.contest === 'iaru' ? '' : 'PROV';
     $('thExtra').textContent = xk; $('thExtra').classList.toggle('hidden', !xk); $('fExtraBox').classList.toggle('hidden', !xk);
     document.querySelector('.fields').classList.toggle('four', !!xk); $('fExtraLbl').textContent = '⌂ ' + (xk === 'SEZ' ? 'SEZIONE ARI' : 'PROVINCIA');

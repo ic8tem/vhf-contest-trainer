@@ -278,7 +278,7 @@ const Sim = (() => {
     if (kind === 'spexch') return [...P(me, 'P_QSL'), ...(peer && peer.cw ? sp('599') : P(me, 'P_59')), ...(noSerial() ? [] : sp(String(serialOut ?? mySerial).padStart(3, '0'))), 250, ...sp(cfg.myGrid), ...myExtra];
     if (kind === 'tu') return [...P(me, 'P_QSL'), ...P(me, 'P_TU'), ...sp(cfg.myCall)];
     if (kind === 'agn') return [...P(me, 'P_AGAIN'), ...P(me, 'P_PSE')];
-    if (kind === 'nr') return [...P(me, 'P_NUMBER'), ...P(me, 'P_AGAIN')];
+    if (kind === 'nr') return Audio.hasClip(me.voice, me.speed, 'X_PSE_RPT_NR') ? ['X_PSE_RPT_NR'] : [...P(me, 'P_NUMBER'), ...P(me, 'P_AGAIN')];   // my recorded phrase
     if (kind === 'loc') return [...P(me, 'P_LOCATOR'), ...P(me, 'P_AGAIN')];
     if (kind === 'part') return [...sp(call.replace(/\?/g, '')), 250, ...P(me, 'P_QRZ')];      // "S 5 1 ... QRZ?"
     if (kind === 'callonly') return [...sp(call.replace(/\?/g, '')), 300, ...sp(call.replace(/\?/g, ''))];   // only the corrected call

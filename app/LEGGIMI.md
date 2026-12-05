@@ -124,6 +124,13 @@ Il decoder ascolta l'audio che senti tu, con rumore, QSB e QRM, e usa il modello
 Il testo compare **in diretta**, lettera per lettera mentre la stazione trasmette, nella riga azzurra sotto la waterfall, e il nominativo accanto alla traccia, come in un vero skimmer:
 solo a schermo, nella riga del log lo scrivi tu. Con segnali molto deboli (sotto circa −10 dB in 2,5 kHz) sbaglia lettere, come in aria.
 
+## La mia voce
+MY VOICE (TX) = **La mia voce registrata**: le tue trasmissioni (CQ, rapporto, richieste) usano le tue registrazioni
+(alfabeto ICAO inglese, cifre, "five nine", "okay", "please repeat number"). Le parole che non hai registrato
+(CQ contest, QRZ, thank you…) le dice una voce sintetica inglese. Le registrazioni sono in `tools/myvoice/`:
+per aggiungerne altre salva un WAV col nome di cosa dice (CQ, QRZ, TU, TNX, NR, LOC, AGN, PSE, QSL, ROGER, SLASH, PORT, CORR…)
+e lancia `node build/build_myvoice.js`. La tua voce non viene mai usata per le altre stazioni.
+
 ## Rumori intermittenti
 RUMORI INTERMITTENTI aggiunge disturbi locali che vanno e vengono, uno alla volta: il tic del recinto elettrico (ogni secondo circa, per uno o due minuti),
 un'auto che passa (impulsi d'accensione che salgono e spariscono), una scarica su una linea elettrica (ronzio crepitante a 100 Hz),

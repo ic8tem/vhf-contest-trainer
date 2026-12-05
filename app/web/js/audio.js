@@ -186,16 +186,20 @@ const Audio = (() => {
   const voicesFor = (lang) => Object.keys(manifest.voices).filter(v => manifest.voices[v].lang === lang);
   const CLIP = { vslow: 'slow', vfast: 'fast', mixed: 'normal' }, cs = (s) => CLIP[s] || s;
   const hasClip = (voice, speed, key) => !!manifest.voices[voice]?.clips[cs(speed)]?.[key];
+  const hasVoice = (id) => !!manifest.voices[id];
 
   // tokens: array of clip keys, numbers = silence in ms
   // style (optional): { lilt 0..1 sing-song, age 0..1 older voice } — see prosody()
   async function compose(voice, speed, tokens, style) {
     const pcm = await bank(voice), clips = manifest.voices[voice].clips[cs(speed)], items = [];
+    const fb = manifest.voices[voice].fallback, fbPcm = fb ? await bank(fb) : null, fbClips = fb ? manifest.voices[fb].clips[cs(speed)] : null;
     for (const t of tokens) {
       if (typeof t === 'number') { items.push({ sil: (SR * t / 1000) | 0 }); continue; }
       if (t && t.pcm) { items.push({ f: t.pcm.slice(), raw: true }); continue; }      // a real recording (8 kHz)
-      const c = clips[t]; if (!c) { console.warn('missing clip', voice, t); continue; }
-      const f = new Float32Array(c[1]); for (let i = 0; i < c[1]; i++) f[i] = pcm[c[0] + i] / 32768;
+      let c = clips[t], src = pcm;
+      if (!c && fbClips) { c = fbClips[t] || fbClips[String(t).replace(/^en:/, '')]; src = fbPcm; }   // my recorded voice: missing words from the fallback voice
+      if (!c) { console.warn('missing clip', voice, t); continue; }
+      const f = new Float32Array(c[1]); for (let i = 0; i < c[1]; i++) f[i] = src[c[0] + i] / 32768;
       items.push({ f });
     }
     if (style && (style.lilt > 0.05 || style.age > 0.05)) prosody(items, style);
@@ -395,7 +399,7 @@ const Audio = (() => {
     noiseGain.gain.setTargetAtTime(noiseLevel, now, 0.1);
   }
   return {
-    init, compose, transmit, stop, stopAll, ownTx, ownCw, cutOwn, voicesFor, hasClip, SR,
+    init, compose, transmit, stop, stopAll, ownTx, ownCw, cutOwn, voicesFor, hasClip, hasVoice, SR,
     get vfo() { return vfo; }, get active() { return active; },
     setVfo(hz) { vfo = Math.round(hz); for (const t of active) if (t.sh) t.sh.parameters.get('shift').setTargetAtTime(t.st.freq - vfo, ctx.currentTime, 0.02); },
     get ctx() { return ctx; }, get worklet() { return hasWorklet; },
