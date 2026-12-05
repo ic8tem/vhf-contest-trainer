@@ -6,12 +6,18 @@ on:
     branches: [main]
     tags: ['v*']
   workflow_dispatch:
+    inputs:
+      version:
+        description: 'Versione da pubblicare (es. 1.1.0): crea la release vX.Y.Z. Vuoto = anteprima del ramo.'
+        required: false
+        default: ''
 permissions:
   contents: write
 env:
   # tag vX.Y.Z -> release X.Y.Z; a branch -> pre-release anteprima-<branch>
-  VERSION: ${{ github.ref_type == 'tag' && github.ref_name || '1.1.0' }}
-  TAG: ${{ github.ref_type == 'tag' && github.ref_name || format('anteprima-{0}', github.ref_name) }}
+  VERSION: ${{ inputs.version || (github.ref_type == 'tag' && github.ref_name) || '1.1.0' }}
+  TAG: ${{ (inputs.version && format('v{0}', inputs.version)) || (github.ref_type == 'tag' && github.ref_name) || format('anteprima-{0}', github.ref_name) }}
+  RELEASE: ${{ (inputs.version != '' && inputs.version != null) || github.ref_type == 'tag' }}
 jobs:
   prepare:
     runs-on: ubuntu-latest
@@ -19,10 +25,10 @@ jobs:
       - name: New pre-release for this commit
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          if [ "$GITHUB_REF_TYPE" = "tag" ]; then
-            gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" > /dev/null 2>&1 || \
-              gh api "repos/$GITHUB_REPOSITORY/releases" -f tag_name="$TAG" -f name="VHF Contest Trainer ${TAG#v}" \
-                -f body="Windows: installer (Setup) o exe unico. Linux: tar.gz. macOS: zip con l'app (non firmata: la prima volta clic destro > Apri)." > /dev/null
+          if [ "$RELEASE" = "true" ]; then
+            gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1 || \
+              gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_REF_NAME" --title "VHF Contest Trainer ${TAG#v}" \
+                --notes "Windows: installer (Setup) o exe unico. Linux: tar.gz. macOS: zip con l'app (non firmata: la prima volta clic destro > Apri)."
             exit 0
           fi
           gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --cleanup-tag -y || true
