@@ -84,7 +84,7 @@
     $('multBox').classList.toggle('hidden', cfg.contest !== 'sezioni');
     const mb = cfg.contest === 'multi';
     $('bandSel').classList.toggle('hidden', !mb); $('thBand').classList.toggle('hidden', !mb); $('bandBox').classList.toggle('hidden', !mb); $('bandPtsBox').classList.toggle('hidden', !mb);
-    Skimmer.setEnabled($('skimmer').checked); $('skim').classList.toggle('hidden', !$('skimmer').checked); $('skim').textContent = 'CW SKIMMER · in ascolto';
+    Skimmer.setEnabled($('skimmer').checked); Skimmer.setMyCall(myCall); $('skim').classList.toggle('hidden', !$('skimmer').checked); $('skim').textContent = 'CW SKIMMER · in ascolto';
     Audio.setNoise(+$('noise').value); Audio.setBursts(+$('bursts').value); Audio.setVolume(0.9 * +$('vol').value);
     Sim.setup(cfg, { onLog, onLogFix, onDouble, onAbort, onTx, onHeard, onVfo, running: () => running });
     showBand(); onVfo(Sim.vfo); showSpeed(); zoom = false; $('btnZoom').classList.remove('on'); wf.width = 0;

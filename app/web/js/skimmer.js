@@ -144,7 +144,10 @@ const Skimmer = (() => {
     for (let t = 0; t < total; t++) { if (wts[t] > 0) for (let c = 0; c < C; c++) sums[t * C + c] /= wts[t]; else { sums.fill(-30, t * C, t * C + C); sums[t * C + M.blank_index] = 0; } }
     return greedy(sums, total, M);
   }
-  const CALL = /\b(?:[A-Z]{1,2}\d|\d[A-Z]|[A-Z]\d[A-Z]?)\d?[A-Z]{1,4}(?:\/[A-Z0-9]{1,3})?\b/;
+  const CALL = /\b(?:[A-Z]{1,2}\d|\d[A-Z]|[A-Z]\d[A-Z]?)\d?[A-Z]{1,4}(?:\/[A-Z0-9]{1,3})?\b/g, LOC = /^[A-R]{2}\d{2}[A-X]{2}$/;
+  let myCall = '';
+  // callsigns in the decoded text, without locators and without my own call
+  const callsIn = (txt) => (txt.match(CALL) || []).filter(c => !LOC.test(c) && !/^[1-9][1-9N]{2}$/.test(c) && c.replace(/\/.*$/, '') !== myCall.replace(/\/.*$/, ''));
 
   // ---------- one CW over: wait until it is in the ring, then decode ----------
   function watch(tx, text) {
@@ -154,21 +157,25 @@ const Skimmer = (() => {
       busy = busy.then(async () => {
         const tone = (st.tone || 600) + (st.freq - Audio.vfo);
         if (tone < 250 || tone > 2900) return;                         // outside the receiver passband: nothing to copy
+        const need = Math.round((tx.t1 + 0.4) * ringRate);                   // the audio clock can run behind the wall clock
+        for (let i = 0; i < 40 && ringEnd < need; i++) await new Promise(r => setTimeout(r, 150));
         const x = grab(tx.t0 - 0.3, tx.t1 + 0.4); if (!x) return;
         try {
           const txt = await decodeAudio(toModelRate(x, ringRate, tone, meta.sample_rate), meta);
           if (!txt) return;
-          const m = txt.match(CALL);
-          st.skim = { text: txt, call: m ? m[0] : null, at: performance.now() };
+          const calls = callsIn(txt);
+          st.skim = { text: txt, call: calls[0] || null, at: performance.now() };
           api.onText && api.onText(st, txt, st.wpm);
         } catch (e) { console.warn('skimmer', e); }
       });
     }, Math.max(0, (tx.t1 + 0.6 - ctx.currentTime) * 1000));
   }
 
-  return Object.assign(api, {
-    attach, watch, toModelRate, spectrogram, decodeAudio, greedy, CALL,
-    setEnabled(v) { enabled = !!v; }, get enabled() { return enabled; },
+  Object.assign(api, { attach, watch, toModelRate, spectrogram, decodeAudio, greedy, CALL, setEnabled(v) { enabled = !!v; }, setMyCall(c) { myCall = (c || '').toUpperCase(); }, callsIn });
+  Object.defineProperties(api, {
+    enabled: { get: () => enabled },
+    debug: { get: () => ({ ringEnd, ringRate, now: ctx ? Math.round(ctx.currentTime * ringRate) : 0, meta: !!meta, enabled }) },
   });
+  return api;
 })();
 if (typeof module !== 'undefined') module.exports = Skimmer;
