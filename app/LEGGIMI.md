@@ -101,7 +101,7 @@ Ogni banda ha il suo progressivo; la stessa stazione si può rifare su un'altra 
 si scrivono nel campo COEFFICIENTI OVERALL, per esempio "432=2 1296=3 2320=4".
 
 ## QRM in RUN
-QRM IN RUN: una o più stazioni che non ti ascoltano fanno CQ e QSO sulla tua frequenza, oppure 1,5–2 kHz sopra o sotto
+QRM IN RUN: una o più stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza
 (le senti a metà, spostate nel filtro). Chi opera proprio sulla tua frequenza arriva 10 dB più basso: in VHF il QRM in isofrequenza è più debole che in HF. Leggero = 1 stazione, Forte = 2–3.
 
 ## Marconi Memorial (CW)

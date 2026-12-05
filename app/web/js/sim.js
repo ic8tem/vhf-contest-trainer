@@ -532,13 +532,13 @@ const Sim = (() => {
       runners.push(st);
     }
   }
-  // QRM: stations that do not listen to me, right on my frequency or 1.5-2 kHz away (splatter)
+  // QRM: stations that do not listen to me, 1 kHz away (70%) or right on my frequency (30%)
   function spawnQrm() {
     const n = cfg.qrm === 1 ? 1 : cfg.qrm >= 2 ? 2 + (R() < 0.5 ? 1 : 0) : 0;
     while (qrmers.length < n) {
       const st = randomStation(); if (!st) break;
       st.qrm = true; st.tries = 1e9; if (cwContest()) makeCw(st);
-      st.qrmOff = R() < 0.5 ? rr(-150, 150) : (R() < 0.5 ? -1 : 1) * rr(1500, 2000);
+      st.qrmOff = R() < 0.7 ? (R() < 0.5 ? -1 : 1) * rr(950, 1050) : rr(-20, 20);   // 70% adjacent ~1 kHz, 30% right on my frequency
       st.snr = rr(8, 34) - (Math.abs(st.qrmOff) < 500 ? 10 : 0);   // on my frequency: 10 dB lower (VHF, not HF)
       st.next = Audio.ctx.currentTime + rr(2, 10);
       qrmers.push(st);
