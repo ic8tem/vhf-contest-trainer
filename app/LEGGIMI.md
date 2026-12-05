@@ -102,7 +102,7 @@ si scrivono nel campo COEFFICIENTI OVERALL, per esempio "432=2 1296=3 2320=4".
 
 ## QRM in RUN
 QRM IN RUN: una o più stazioni che non ti ascoltano fanno CQ e QSO sulla tua frequenza, oppure 1,5–2 kHz sopra o sotto
-(le senti a metà, spostate nel filtro). Leggero = 1 stazione, Forte = 2–3.
+(le senti a metà, spostate nel filtro). Chi opera proprio sulla tua frequenza arriva 10 dB più basso: in VHF il QRM in isofrequenza è più debole che in HF. Leggero = 1 stazione, Forte = 2–3.
 
 ## Rumori intermittenti
 RUMORI INTERMITTENTI aggiunge disturbi locali che vanno e vengono, uno alla volta: il tic del recinto elettrico (ogni secondo circa, per uno o due minuti),
