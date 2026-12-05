@@ -42,10 +42,11 @@
       <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic cyan"><path d="M3 12h3l2-5 3 10 3-8 2 3h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>CW Skimmer (decodifica chi ti chiama in CW)</span><input type="checkbox" id="skimmer"><i></i></div>
       <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic amber"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")</span><input type="checkbox" id="voiceIn"><i></i></div>
       <div class="grid2" style="margin-bottom:8px">
-        <label>USCITA AUDIO<select id="sink"><option value="">Predefinita di Windows</option></select></label>
+        <label>USCITA AUDIO<select id="sink"><option value="">Predefinita di sistema</option></select></label>
+        <label>MICROFONO (Voice Input)<select id="micDev"><option value="">Predefinito di sistema</option></select></label>
         <label>MODALITÀ AUDIO<select id="native"><option value="0">Standard (16 kHz)</option><option value="1">Compatibile (frequenza della scheda)</option></select></label>
       </div>
-      <button id="listSinks" class="mini" style="width:100%;height:32px">🎧 MOSTRA I NOMI DEI DISPOSITIVI (il browser chiede il permesso del microfono)</button>
+      <button id="listSinks" class="mini" style="width:100%;height:32px">🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)</button>
       <button id="testAudio" class="mini" style="width:100%;height:36px;margin-top:4px">🔊 PROVA AUDIO: rumore + voce, poi un BEEP</button>
       <button id="start" class="big"><svg viewBox="0 0 24 24" class="ic"><path d="M7 4v16l13-8z" fill="currentColor"/></svg>START SIMULATION</button>
       <div id="loadMsg" class="hint"></div>

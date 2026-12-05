@@ -122,7 +122,9 @@ const VoiceIn = (() => {
     const words = await voskWords(L);
     if (noMic) { vosk.rec = new vosk.model.KaldiRecognizer(16000, JSON.stringify(words.concat('[unk]'))); }   // test: audio comes from feed()
     else {
-      vosk.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true, channelCount: 1 } });
+      const base = { echoCancellation: true, noiseSuppression: true, autoGainControl: true, channelCount: 1 }, dev = localStorage.getItem('vcs_mic');
+      try { vosk.stream = await navigator.mediaDevices.getUserMedia({ audio: dev ? { ...base, deviceId: { exact: dev } } : base }); }
+      catch (e) { if (!dev) throw e; console.warn('mic scelto non disponibile, uso il predefinito', e); vosk.stream = await navigator.mediaDevices.getUserMedia({ audio: base }); }
       vosk.ctx = new AudioContext();
       vosk.rec = new vosk.model.KaldiRecognizer(vosk.ctx.sampleRate, JSON.stringify(words.concat('[unk]')));
     }

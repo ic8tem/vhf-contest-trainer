@@ -421,15 +421,25 @@
     $('sMeter').style.clipPath = 'inset(0 ' + (100 - Math.max(0, Math.min(100, (db + 50) * 2))) + '% 0 0)';
     $('sAudio').textContent = st === 'running' ? '' : 'AUDIO OFF — clic qui'; $('sAudio').className = st === 'running' ? '' : 'off';
   }, 120);
-  // output device choice (radio USB codecs / virtual cables are often the Windows default)
+  // sound cards: output (radio USB codecs / virtual cables are often the system default) and microphone for Voice Input
+  const esc = (t) => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  function fillSel(id, list, key, none, word) {
+    const cur = localStorage.getItem(key) || '';
+    $(id).innerHTML = '<option value="">' + none + '</option>' + list.filter(d => d.deviceId && d.deviceId !== 'default' && d.deviceId !== 'communications')
+      .map((d, i) => '<option value="' + esc(d.deviceId) + '">' + esc(d.label || word + ' ' + (i + 1)) + '</option>').join('');
+    $(id).value = cur; if ($(id).value !== cur) $(id).value = '';
+    if (cur && !$(id).value) $(id).insertAdjacentHTML('beforeend', '<option value="' + esc(cur) + '" disabled>(scheda scelta non collegata)</option>');
+  }
   async function fillSinks() {
     if (!navigator.mediaDevices?.enumerateDevices) return;
-    const cur = localStorage.getItem('vcs_sink') || '', outs = (await navigator.mediaDevices.enumerateDevices()).filter(d => d.kind === 'audiooutput');
-    $('sink').innerHTML = '<option value="">Predefinita di Windows</option>' + outs.filter(d => d.deviceId !== 'default' && d.deviceId !== 'communications')
-      .map((d, i) => '<option value="' + d.deviceId + '">' + (d.label || 'Uscita ' + (i + 1)) + '</option>').join('');
-    $('sink').value = cur; if ($('sink').value !== cur) $('sink').value = '';
+    const all = await navigator.mediaDevices.enumerateDevices();
+    fillSel('sink', all.filter(d => d.kind === 'audiooutput'), 'vcs_sink', 'Predefinita di sistema', 'Uscita');
+    fillSel('micDev', all.filter(d => d.kind === 'audioinput'), 'vcs_mic', 'Predefinito di sistema', 'Microfono');
+    if (!HTMLMediaElement.prototype.setSinkId) { $('sink').disabled = true; $('sink').title = 'Questo browser non permette di scegliere l\'uscita: usa Chrome o Edge'; }
   }
   fillSinks();
+  navigator.mediaDevices?.addEventListener?.('devicechange', fillSinks);     // a USB codec plugged in or removed
+  $('micDev').onchange = () => { localStorage.setItem('vcs_mic', $('micDev').value); $('loadMsg').textContent = 'Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).'; };
   $('listSinks').onclick = async () => {
     try { const s = await navigator.mediaDevices.getUserMedia({ audio: true }); s.getTracks().forEach(t => t.stop()); } catch (e) { $('loadMsg').textContent = 'Permesso negato: i dispositivi restano senza nome.'; }
     await fillSinks();
