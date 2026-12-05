@@ -18,7 +18,7 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --cleanup-tag -y || true
-          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --prerelease --target "$GITHUB_SHA" \
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --prerelease --target "$GITHUB_REF_NAME" \
             --title "Anteprima ${GITHUB_REF_NAME} (${GITHUB_SHA::7})" \
             --notes "Build automatica del ramo ${GITHUB_REF_NAME}. Windows: installer o exe. Linux: tar.gz. macOS: zip con l'app (non firmata: la prima volta clic destro > Apri)."
   build:
@@ -35,7 +35,13 @@ jobs:
     defaults: { run: { shell: bash } }
     env: { GH_TOKEN: "${{ github.token }}", RID: "${{ matrix.rid }}" }
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout (SHA-256 repository: actions/checkout does not support it)
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch -q --depth 1 origin "$GITHUB_REF"
+          git checkout -q FETCH_HEAD
+          git log -1 --oneline
       - uses: actions/setup-dotnet@v4
         with: { dotnet-version: 8.0.x }
       - name: Pack the web app into the exe
