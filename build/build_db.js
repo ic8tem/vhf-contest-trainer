@@ -43,7 +43,7 @@ for (const c of map.keys()) if (!c.includes('/')) for (let i = 0; i < c.length; 
 let clones = 0;
 for (const list of del.values()) if (list.length > 1) for (const a of list) for (const b of list) {
   if (a === b || !map.has(a) || real.has(a) || (cnt.get(a) || 0) !== 1 || (cnt.get(b) || 0) < 2) continue;
-  const sa = /\d([A-Z]+)$/.exec(a), sb = /\d([A-Z]+)$/.exec(b); if (sa && sb && sa[0] === sb[0]) continue;   // only the prefix differs
+  const sa = /\d([A-Z]+)$/.exec(a), sb = /\d([A-Z]+)$/.exec(b); if (sa && sb && sa[0] === sb[0] && !(/^I/.test(a) && /^I/.test(b))) continue;   // only the prefix differs
   if (![...(locs.get(b) || [])].includes(map.get(a))) continue;                                        // same locator only
   map.delete(a); clones++;
 }

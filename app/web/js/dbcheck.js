@@ -101,7 +101,7 @@ const DbCheck = (() => {
     for (const list of del.values()) if (list.length > 1) for (const a of list) for (const b of list) {
       if (a === b || cnt.get(a) !== 1 || cnt.get(b) < 2 || flagged.has(a)) continue;
       const sa = /\d([A-Z]+)$/.exec(a), sb = /\d([A-Z]+)$/.exec(b);
-      if (sa && sb && sa[0] === sb[0]) continue;                       // only the prefix differs (DF0EF / DL0EF): often the same operator with a new licence
+      if (sa && sb && sa[0] === sb[0] && !(/^I/.test(a) && /^I/.test(b))) continue;                       // only the prefix differs (DF0EF / DL0EF): often the same operator with a new licence
       const la = [...locOf.get(a)][0]; let best = 1e9, bl = '';
       for (const l of locOf.get(b)) { const d = km(ll2(l), ll2(la)); if (d < best) { best = d; bl = l; } }
       if (best > 0.5) continue;                                          // same locator only: nearby different calls are normal
