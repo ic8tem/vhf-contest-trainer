@@ -33,6 +33,12 @@ let LOG = {}; try { LOG = JSON.parse(fs.readFileSync(path.join(__dirname, '../da
 let fromLog = 0, locFromLog = 0;
 for (const [c, l] of Object.entries(LOG)) { if (c.startsWith('_') || !CALL.test(c) || !LOC.test(l)) continue; real.add(c);
   if (!map.has(c)) fromLog++; else if (map.get(c) !== l) locFromLog++; map.set(c, l); }
+// stations worked on 50 MHz: they exist; their locator only where 144 gave none, new stations only in Europe
+let LOG50 = {}; try { LOG50 = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/log50_calls.json'), 'utf8')); } catch (e) {}
+let from50 = 0;
+for (const [c, l] of Object.entries(LOG50)) { if (c.startsWith('_') || !CALL.test(c)) continue; real.add(c);
+  if (map.has(c) || !LOC.test(l) || !/^[IJKL][MNOP]/.test(l) || c.includes('/') && !/\/P$/.test(c)) continue;
+  if (FIX[c] !== undefined && FIX[c] !== c) continue; map.set(c, l); from50++; }
 // 1) locator far from the country of the prefix
 const FIELDS = [
   [/^I[A-Z]?[0-9]/, ['JN', 'JM', 'IN', 'IM', 'KN', 'KM']], [/^(D[A-R])[0-9]/, ['JO', 'JN']], [/^O[KL][0-9]/, ['JO', 'JN']],
@@ -64,6 +70,7 @@ for (const [c, l] of [...map]) {
   if (/^(2[^EWMIDJU0-9]\d|E0)/.test(c.replace(/^[A-Z0-9]{1,4}\//, '')) && !real.has(c)) { map.delete(c); noPfx++; }
 }
 console.log('from my log: new', fromLog, 'locator corrected', locFromLog);
+console.log('from my 50 MHz log: new', from50);
 console.log('slimmed: far from country', far, 'probable typos', clones, '/P at home', portDup, 'prefix that does not exist', noPfx);
 for (const [c, l] of Object.entries(FIX._loc || {})) map.set(c, l);   // locators confirmed by hand
 const out = [...map.entries()];
