@@ -10,7 +10,7 @@ const map = new Map(); let bad = 0, fixed = 0;
 // confirmed corrections (wrong call -> right call), see data/corrections.json
 const FIX = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/corrections.json'), 'utf8'));
 for (let [c, l] of rows) {
-  if (c && FIX[c] && c !== '_') { c = FIX[c]; fixed++; }
+  if (c && typeof FIX[c] === 'string' && !c.startsWith('_') && FIX[c] !== c) { c = FIX[c]; fixed++; }
   if (!c || !l || !CALL.test(c) || !LOC.test(l) || /^0/.test(c)) { bad++; continue; }
   if (c.includes('/') && !/\/P$/.test(c)) { bad++; continue; } // keep only /P suffix (common in VHF)
   // Italian prefixes that do not exist: IK9 / IZ9, and regional prefixes with another area digit (IT only 9, IS only 0, IN and IV only 3)
@@ -20,6 +20,7 @@ for (let [c, l] of rows) {
   if (/^D0\d/.test(c)) { bad++; continue; }                     // D01ABA = DO1ABA with a zero
   map.set(c, l);
 }
+for (const [c, l] of Object.entries(FIX._loc || {})) map.set(c, l);   // locators confirmed by hand
 const out = [...map.entries()];
 fs.mkdirSync(path.join(__dirname, '../app/web/data'), { recursive: true });
 fs.writeFileSync(path.join(__dirname, '../app/web/data/stations.json'), JSON.stringify(out));

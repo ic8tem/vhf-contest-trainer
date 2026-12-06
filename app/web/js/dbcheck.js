@@ -110,9 +110,10 @@ const DbCheck = (() => {
         fix: { call: b, sure: false, why: 'da confermare' }, conf: cnt.get(b) });
     }
     for (const i of issues) if (i.k === 'call' || i.k === 'ita') i.fix = propose(i);
-    for (const i of issues) if (FIXED[i.call] && i.call !== '_') i.fix = { call: FIXED[i.call], sure: true, why: 'correzione confermata (elenco del trainer)' };
-    for (const r of rows) if (FIXED[r.call] && r.call !== '_' && !issues.some(i => i.n === r.n))
-      issues.push({ ...r, k: 'clone', why: 'nell\'elenco delle correzioni confermate', fix: { call: FIXED[r.call], sure: true, why: 'correzione confermata (elenco del trainer)' }, conf: 99 });
+    const fixOf = (c) => typeof FIXED[c] === 'string' && !c.startsWith('_') ? FIXED[c] : null;
+    for (const i of issues) { const f = fixOf(i.call); if (f === i.call) { i.fix = null; i.rejected = true; } else if (f) i.fix = { call: f, sure: true, why: 'correzione confermata (elenco del trainer)' }; }
+    for (const r of rows) if (fixOf(r.call) && fixOf(r.call) !== r.call && !issues.some(i => i.n === r.n))
+      issues.push({ ...r, k: 'clone', why: 'nell\'elenco delle correzioni confermate', fix: { call: fixOf(r.call), sure: true, why: 'correzione confermata (elenco del trainer)' }, conf: 99 });
     for (const i of issues) if (i.fix) { const v = decided[i.call + ';' + i.loc]; if (v === 'ok') { i.fix.sure = true; i.fix.why = 'confermata da te'; } if (v === 'no') { i.fix = null; i.rejected = true; } }
     issues.sort((a, b) => a.n - b.n);
   }
