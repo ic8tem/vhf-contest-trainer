@@ -50,10 +50,11 @@ function trim(x) {                        // cut the silence at the ends tight (
   const F = OUT_SR * 0.01, n = Math.floor(x.length / F), e = new Float32Array(n);
   for (let k = 0; k < n; k++) { let s = 0; for (let i = k * F; i < (k + 1) * F; i++) s += x[i] * x[i]; e[k] = Math.sqrt(s / F); }
   const sorted = Float32Array.from(e).sort(), noise = sorted[Math.floor(n * 0.1)], pk = sorted[n - 1];
-  const th = Math.max(pk * 0.06, noise * 3);                            // -24 dB from the loudest part, or 10 dB over the room noise
-  let a = 0; while (a < n && e[a] < th) a++;
+  const th = Math.max(pk * 0.06, noise * 3);                            // tail: -24 dB from the loudest part, or 10 dB over the room noise
+  const thHead = Math.max(pk * 0.125, noise * 3);                       // head: -18 dB, so a breath before the word goes too
+  let a = 0; while (a < n - 3 && !(e[a] >= thHead && e[a + 1] >= thHead && e[a + 2] >= thHead)) a++;   // 30 ms of voice: a click or a breath is not the start
   let b = n - 1; while (b > a && e[b] < th) b--;
-  const y = x.slice(Math.max(0, a * F - OUT_SR * 0.01), Math.min(x.length, (b + 1) * F + OUT_SR * 0.015)), fd = OUT_SR * 0.005;
+  const y = x.slice(Math.max(0, a * F - OUT_SR * 0.03), Math.min(x.length, (b + 1) * F + OUT_SR * 0.015)), fd = OUT_SR * 0.005;   // 30 ms kept before: soft s, f, h
   for (let i = 0; i < fd && i < y.length; i++) { y[i] *= i / fd; y[y.length - 1 - i] *= i / fd; }
   return y;
 }
