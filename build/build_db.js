@@ -33,6 +33,12 @@ let LOG = {}; try { LOG = JSON.parse(fs.readFileSync(path.join(__dirname, '../da
 let fromLog = 0, locFromLog = 0;
 for (const [c, l] of Object.entries(LOG)) { if (c.startsWith('_') || !CALL.test(c) || !LOC.test(l)) continue; real.add(c);
   if (!map.has(c)) fromLog++; else if (map.get(c) !== l) locFromLog++; map.set(c, l); }
+// stations worked on 432 MHz: they exist; their locator counts after the one of the 144 log
+let LOG432 = {}; try { LOG432 = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/log432_calls.json'), 'utf8')); } catch (e) {}
+let from432 = 0, loc432 = 0;
+for (const [c, l] of Object.entries(LOG432)) { if (c.startsWith('_') || !CALL.test(c)) continue; real.add(c);
+  if (LOG[c] || !LOC.test(l) || c.includes('/') && !/\/P$/.test(c) || FIX[c] !== undefined && FIX[c] !== c) continue;
+  if (!map.has(c)) from432++; else if (map.get(c) !== l) loc432++; map.set(c, l); }
 // stations worked on 50 MHz: they exist; their locator only where 144 gave none, new stations only in Europe
 let LOG50 = {}; try { LOG50 = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/log50_calls.json'), 'utf8')); } catch (e) {}
 let from50 = 0;
@@ -70,6 +76,7 @@ for (const [c, l] of [...map]) {
   if (/^(2[^EWMIDJU0-9]\d|E0)/.test(c.replace(/^[A-Z0-9]{1,4}\//, '')) && !real.has(c)) { map.delete(c); noPfx++; }
 }
 console.log('from my log: new', fromLog, 'locator corrected', locFromLog);
+console.log('from my 432 MHz log: new', from432, 'locator corrected', loc432);
 console.log('from my 50 MHz log: new', from50);
 console.log('slimmed: far from country', far, 'probable typos', clones, '/P at home', portDup, 'prefix that does not exist', noPfx);
 for (const [c, l] of Object.entries(FIX._loc || {})) map.set(c, l);   // locators confirmed by hand
