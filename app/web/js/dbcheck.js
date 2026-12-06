@@ -110,6 +110,9 @@ const DbCheck = (() => {
         fix: { call: b, sure: false, why: 'da confermare' }, conf: cnt.get(b) });
     }
     for (const i of issues) if (i.k === 'call' || i.k === 'ita') i.fix = propose(i);
+    for (const i of issues) if (FIXED[i.call] && i.call !== '_') i.fix = { call: FIXED[i.call], sure: true, why: 'correzione confermata (elenco del trainer)' };
+    for (const r of rows) if (FIXED[r.call] && r.call !== '_' && !issues.some(i => i.n === r.n))
+      issues.push({ ...r, k: 'clone', why: 'nell\'elenco delle correzioni confermate', fix: { call: FIXED[r.call], sure: true, why: 'correzione confermata (elenco del trainer)' }, conf: 99 });
     for (const i of issues) if (i.fix) { const v = decided[i.call + ';' + i.loc]; if (v === 'ok') { i.fix.sure = true; i.fix.why = 'confermata da te'; } if (v === 'no') { i.fix = null; i.rejected = true; } }
     issues.sort((a, b) => a.n - b.n);
   }
@@ -149,7 +152,8 @@ const DbCheck = (() => {
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/csv' })); a.download = name; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   }
-  let builtinList = [];
+  let builtinList = [], FIXED = {};
+  fetch('data/corrections.json').then(r => r.json()).then(j => { FIXED = j; if (rows.length) { check(); render(); } }).catch(() => {});
   async function builtin() {
     const st = await (await fetch('data/stations.json')).json(); builtinList = st;
     rows = st.map(([call, loc], i) => ({ n: i + 1, call, loc })); srcName = 'database incluso (' + rows.length + ' stazioni)'; check(); render();

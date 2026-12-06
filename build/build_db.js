@@ -6,8 +6,11 @@ const rows = fs.readFileSync(src, 'utf8').split(/\r?\n/).filter(Boolean)
   .map(l => l.split(';').map(s => s.replace(/^"|"$/g, '').trim().toUpperCase()));
 const CALL = /^(?:[A-Z0-9]{1,4}\/)?(?:[A-Z]{1,2}|[A-Z][0-9]|[0-9][A-Z])[0-9]{1,2}[A-Z]{1,4}(?:\/(?:P|M|[0-9]|[A-Z]{1,2}))?$/;
 const LOC = /^[A-R]{2}[0-9]{2}[A-X]{2}$/;
-const map = new Map(); let bad = 0;
-for (const [c, l] of rows) {
+const map = new Map(); let bad = 0, fixed = 0;
+// confirmed corrections (wrong call -> right call), see data/corrections.json
+const FIX = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/corrections.json'), 'utf8'));
+for (let [c, l] of rows) {
+  if (c && FIX[c] && c !== '_') { c = FIX[c]; fixed++; }
   if (!c || !l || !CALL.test(c) || !LOC.test(l) || /^0/.test(c)) { bad++; continue; }
   if (c.includes('/') && !/\/P$/.test(c)) { bad++; continue; } // keep only /P suffix (common in VHF)
   // Italian prefixes that do not exist: IK9 / IZ9, and regional prefixes with another area digit (IT only 9, IS only 0, IN and IV only 3)
@@ -20,4 +23,4 @@ for (const [c, l] of rows) {
 const out = [...map.entries()];
 fs.mkdirSync(path.join(__dirname, '../app/web/data'), { recursive: true });
 fs.writeFileSync(path.join(__dirname, '../app/web/data/stations.json'), JSON.stringify(out));
-console.log('stations', out.length, 'discarded', bad);
+console.log('stations', out.length, 'discarded', bad, 'corrected', fixed);
