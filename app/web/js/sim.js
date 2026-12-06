@@ -282,7 +282,8 @@ const Sim = (() => {
   }
   function myTokens0(kind, call, peer) {
     const itVoice = Audio.voicesFor('it').includes(cfg.monitorVoice), L = itVoice ? myLang(peer) : 'en';
-    const me = { mode: L === 'it' ? 'native' : itVoice ? 'acc' : 'en', lang: L, voice: cfg.monitorVoice, speed: mySpeed() };
+    const me = { mode: L === 'it' ? 'native' : itVoice ? 'acc' : 'en', lang: L, voice: cfg.monitorVoice, speed: mySpeed(),
+      gapMul: cfg.monitorVoice === 'my_voice' ? 0.6 : 1 };      // my recordings: words closer together, as I really spell
     const myExtra = extraKind() === 'prov' ? [250, ...(L === 'it' && Audio.hasClip(me.voice, me.speed, 'PROV_' + cfg.myProv) ? P(me, 'PROV_' + cfg.myProv) : spell(me, cfg.myProv))]
       : extraKind() === 'sez' ? [250, ...(cfg.mySez ? spell(me, cfg.mySez) : nonSocio(me))] : [];   // no ARI section: always "non socio"
     const myPart = (k) => k === 'nr' ? sp(String(serialOut ?? mySerial).padStart(3, '0')) : k === 'loc' ? sp(cfg.myGrid) : myExtra.slice(1);

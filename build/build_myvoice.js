@@ -46,12 +46,16 @@ function resample(x, sr) {
   for (let j = 0; j < n; j++) { const t = j * sr / OUT_SR, a = Math.floor(t), f = t - a; y[j] = x[a] * (1 - f) + (x[Math.min(a + 1, x.length - 1)] || 0) * f; }
   return y;
 }
-function trim(x) {                        // cut silence at the ends (20 ms frames below -40 dB of the peak), keep 30 ms margin
-  let pk = 0; for (const v of x) pk = Math.max(pk, Math.abs(v));
-  const F = OUT_SR * 0.02, th = pk * 0.01, loud = (s) => { let m = 0; for (let i = s; i < Math.min(x.length, s + F); i++) m = Math.max(m, Math.abs(x[i])); return m > th; };
-  let a = 0; while (a < x.length && !loud(a)) a += F;
-  let b = x.length; while (b > a && !loud(b - F)) b -= F;
-  const m = OUT_SR * 0.03; return x.subarray(Math.max(0, a - m), Math.min(x.length, b + m));
+function trim(x) {                        // cut the silence at the ends tight (10 ms RMS frames), keep 10 ms before and 15 ms after, short fades
+  const F = OUT_SR * 0.01, n = Math.floor(x.length / F), e = new Float32Array(n);
+  for (let k = 0; k < n; k++) { let s = 0; for (let i = k * F; i < (k + 1) * F; i++) s += x[i] * x[i]; e[k] = Math.sqrt(s / F); }
+  const sorted = Float32Array.from(e).sort(), noise = sorted[Math.floor(n * 0.1)], pk = sorted[n - 1];
+  const th = Math.max(pk * 0.06, noise * 3);                            // -24 dB from the loudest part, or 10 dB over the room noise
+  let a = 0; while (a < n && e[a] < th) a++;
+  let b = n - 1; while (b > a && e[b] < th) b--;
+  const y = x.slice(Math.max(0, a * F - OUT_SR * 0.01), Math.min(x.length, (b + 1) * F + OUT_SR * 0.015)), fd = OUT_SR * 0.005;
+  for (let i = 0; i < fd && i < y.length; i++) { y[i] *= i / fd; y[y.length - 1 - i] *= i / fd; }
+  return y;
 }
 const files = [];
 for (const e of fs.readdirSync(DIR, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
@@ -64,7 +68,11 @@ for (const f of files) {
   const keys = (keysFor(path.basename(f, path.extname(f))) || []).map(k => sub + k);
   if (!keys.length) { console.log('skip (unknown name):', f); continue; }
   const { x, sr } = readWav(path.join(DIR, f));
-  let y = trim(resample(x, sr));
+  let y = resample(x, sr);
+  { let px = 0, py = 0; const a = Math.exp(-2 * Math.PI * 80 / OUT_SR);     // remove DC offset and rumble (some recordings carry a DC offset)
+    let m = 0; for (const v of y) m += v; m /= y.length; for (let i = 0; i < y.length; i++) y[i] -= m;
+    for (let i = 0; i < y.length; i++) { const v = y[i]; py = a * (py + v - px); px = v; y[i] = py; } }
+  y = trim(y);
   let rms = 0; for (const v of y) rms += v * v; rms = Math.sqrt(rms / y.length);
   const g = 0.12 / Math.max(rms, 1e-4); let pk = 0;
   for (const v of y) pk = Math.max(pk, Math.abs(v * g));
