@@ -475,10 +475,30 @@
   fillSinks();
   navigator.mediaDevices?.addEventListener?.('devicechange', fillSinks);     // a USB codec plugged in or removed
   $('micDev').onchange = () => { localStorage.setItem('vcs_mic', $('micDev').value); $('loadMsg').textContent = 'Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).'; };
-  $('listSinks').onclick = async () => {
-    try { const s = await navigator.mediaDevices.getUserMedia({ audio: true }); s.getTracks().forEach(t => t.stop()); } catch (e) { $('loadMsg').textContent = 'Permesso negato: i dispositivi restano senza nome.'; }
+  // Edge/Chrome show the names (and the real ids) of the sound cards only after the microphone permission:
+  // without it the lists stay at "Predefinita". Ask once by itself, and explain what is wrong when it fails.
+  async function askDevices(quiet) {
+    try { const s = await navigator.mediaDevices.getUserMedia({ audio: true }); s.getTracks().forEach(t => t.stop()); }
+    catch (e) {
+      if (!quiet) $('loadMsg').innerHTML = e.name === 'NotFoundError'
+        ? 'Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.'
+        : e.name === 'NotReadableError' ? 'Il microfono è occupato da un altro programma: chiudilo e riprova.'
+        : 'Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.';
+      await fillSinks(); return false;
+    }
     await fillSinks();
-  };
+    const n = (await navigator.mediaDevices.enumerateDevices()).filter(d => d.label && d.deviceId !== 'default' && d.deviceId !== 'communications').length;
+    if (!quiet) $('loadMsg').textContent = n ? n + ' schede audio trovate.' : 'Nessuna scheda con nome: riprova dopo aver collegato la scheda.';
+    return true;
+  }
+  $('listSinks').onclick = () => askDevices(false);
+  (async () => {                                       // names already allowed? show them; first time: ask right away
+    try {
+      const st = navigator.permissions ? (await navigator.permissions.query({ name: 'microphone' })).state : 'prompt';
+      if (st === 'granted') await fillSinks();
+      else if (st === 'prompt' && !localStorage.getItem('vcs_askedMic')) { localStorage.setItem('vcs_askedMic', '1'); await askDevices(true); }
+    } catch (e) {}
+  })();
   $('sink').onchange = async () => { localStorage.setItem('vcs_sink', $('sink').value); try { await Audio.setSink($('sink').value); } catch (e) { $('loadMsg').textContent = 'Uscita non disponibile: ' + e.message; } };
   $('native').value = localStorage.getItem('vcs_native') || '0';
   $('native').onchange = () => { localStorage.setItem('vcs_native', $('native').value); if (Audio.ctx) location.reload(); };
