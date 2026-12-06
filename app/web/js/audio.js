@@ -356,10 +356,11 @@ const Audio = (() => {
       sh = new AudioWorkletNode(ctx, 'shifter'); sh.parameters.get('shift').value = st.freq - vfo; src.connect(sh); node = sh;
       if (st.ac) { const p = sh.parameters.get('shift'); for (let t = 0; t < dur; t += 0.1) p.setValueAtTime(st.freq - vfo + planeDoppler(st, t0 + t), t0 + t); }
     }
-    node.connect(g); g.connect(rxIn); src.start(t0);
-    const tx = { t0, t1: t0 + dur, amp, src, sh, st };
+    const bg = ctx.createGain(), bf = beamFn ? beamFn(st) : 1; bg.gain.value = bf;      // my antenna: gain towards him
+    node.connect(g); g.connect(bg); bg.connect(rxIn); src.start(t0);
+    const tx = { t0, t1: t0 + dur, amp, src, sh, st, bg, beam: bf };
     if (typeof tokens === 'string' && typeof Skimmer !== 'undefined') Skimmer.watch(tx, tokens);
-    src.onended = () => { active.delete(tx); try { sh && sh.disconnect(); g.disconnect(); } catch (e) {} };
+    src.onended = () => { active.delete(tx); try { sh && sh.disconnect(); g.disconnect(); bg.disconnect(); } catch (e) {} };
     active.add(tx);
     return tx;
   }
@@ -383,6 +384,13 @@ const Audio = (() => {
       const s = ctx.createBufferSource(); s.buffer = buf; s.connect(monitorGain); s.start(t0); ownSrc = s; }
     return { t0, t1: t0 + dur };
   }
+  // antenna: fn(station) -> linear gain; updateBeam() after turning it (the rotator takes a moment)
+  let beamFn = null;
+  function setBeam(fn) { beamFn = fn; updateBeam(); }
+  function updateBeam() {
+    if (!ctx) return;
+    for (const t of active) { const b = beamFn ? beamFn(t.st) : 1; t.beam = b; if (t.bg) t.bg.gain.setTargetAtTime(b, ctx.currentTime, 0.25); }
+  }
   // narrow CW filter (about 500 Hz) centred on the pitch
   let cwBp = [];
   function setCwFilter(on, pitch = 600) {
@@ -399,7 +407,7 @@ const Audio = (() => {
     const now = ctx.currentTime; let a = 0;
     for (const t of active) if (now >= t.t0 && now <= t.t1) {
       const d = Math.abs(t.st.freq - vfo);                 // only signals inside the passband move the AGC
-      if (d < 2500) a = Math.max(a, t.amp * (d < 1500 ? 1 : (2500 - d) / 1000));
+      if (d < 2500) a = Math.max(a, t.amp * (t.beam || 1) * (d < 1500 ? 1 : (2500 - d) / 1000));
     }
     const ref = baseNoise * 5;                    // ~14 dB SNR knee
     const target = txMute ? 0.0 : Math.min(1, ref / Math.max(a, 1e-9)) * 1.0;
@@ -408,7 +416,7 @@ const Audio = (() => {
     noiseGain.gain.setTargetAtTime(noiseLevel, now, 0.1);
   }
   return {
-    init, compose, transmit, stop, stopAll, ownTx, ownCw, setCwFilter, cutOwn, voicesFor, hasClip, hasVoice, SR,
+    init, compose, transmit, stop, stopAll, ownTx, ownCw, setCwFilter, setBeam, updateBeam, cutOwn, voicesFor, hasClip, hasVoice, SR,
     get vfo() { return vfo; }, get active() { return active; },
     setVfo(hz) { vfo = Math.round(hz); for (const t of active) if (t.sh) t.sh.parameters.get('shift').setTargetAtTime(t.st.freq - vfo, ctx.currentTime, 0.02); },
     get ctx() { return ctx; }, get worklet() { return hasWorklet; },

@@ -81,6 +81,52 @@ const DbCheck = (() => {
     const st = await (await fetch('data/stations.json')).json();
     rows = st.map(([call, loc], i) => ({ n: i + 1, call, loc })); srcName = 'database incluso (' + rows.length + ' stazioni)'; check(); render();
   }
+  // ---------- my contest logs (ADIF / EDI): real QSOs correct the database ----------
+  function parseLog(text) {                             // -> [{call, loc}] (6-char locators only)
+    const out = [];
+    if (/<EOH>|<CALL:\d+/i.test(text)) {                 // ADIF
+      const body = text.split(/<EOH>/i).pop();
+      for (const rec of body.split(/<EOR>/i)) {
+        const f = {}; const re = /<([A-Z_0-9]+):(\d+)(?::[A-Z])?>/gi; let m;
+        while ((m = re.exec(rec))) { f[m[1].toUpperCase()] = rec.substr(m.index + m[0].length, +m[2]).trim().toUpperCase(); }
+        if (f.CALL) out.push({ call: f.CALL, loc: (f.GRIDSQUARE || '').slice(0, 6) });
+      }
+    } else if (/\[QSORecords/i.test(text) || /^PCall=/mi.test(text)) {   // EDI (REG1TEST)
+      const me = /^PCall=(.*)$/mi.exec(text), myLoc = /^PWWL=(.*)$/mi.exec(text);
+      if (me && myLoc) out.push({ call: me[1].trim().toUpperCase(), loc: myLoc[1].trim().toUpperCase() });
+      const part = text.split(/\[QSORecords[^\]]*\]/i)[1] || '';
+      for (const l of part.split(/\r?\n/)) { const c = l.split(';'); if (c.length > 9 && c[2]) out.push({ call: c[2].trim().toUpperCase(), loc: (c[9] || '').trim().toUpperCase() }); }
+    }
+    return out.filter(q => CALL.test(q.call) && LOC.test(q.loc) && !/^0/.test(q.call));
+  }
+  async function baseDb() {                            // what the trainer uses now: my stored list, otherwise the built-in one
+    try { const own = JSON.parse(localStorage.getItem(STORE) || 'null'); if (Array.isArray(own) && own.length) return own; } catch (e) {}
+    return await (await fetch('data/stations.json')).json();
+  }
+  $('logs').onchange = async (e) => {
+    const files = [...e.target.files]; if (!files.length) return;
+    const seen = new Map(); let n = 0;                 // call -> {loc: count}
+    for (const f of files) for (const q of parseLog(await f.text())) {
+      n++; const m = seen.get(q.call) || {}; m[q.loc] = (m[q.loc] || 0) + 1; seen.set(q.call, m);
+    }
+    e.target.value = '';
+    if (!n) { $('merge').style.display = 'block'; $('merge').innerHTML = 'Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).'; return; }
+    const base = new Map(await baseDb()); const added = [], fixed = [], same = [];
+    for (const [call, m] of seen) {
+      const loc = Object.entries(m).sort((a, b) => b[1] - a[1])[0][0];      // the locator I logged most often
+      const old = base.get(call);
+      if (!old) added.push([call, loc]); else if (old !== loc) fixed.push([call, old, loc]); else same.push(call);
+      base.set(call, loc);
+    }
+    rows = [...base.entries()].map(([call, loc], i) => ({ n: i + 1, call, loc }));
+    srcName = 'database corretto con ' + files.length + ' log'; filter = null; check(); render();
+    const esc = (t) => String(t).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+    $('merge').style.display = 'block';
+    $('merge').innerHTML = `<b style="color:var(--cyan)">Dai tuoi log</b> (${files.map(f => esc(f.name)).join(', ')}): ${n} QSO, ${seen.size} stazioni —
+      <b style="color:var(--green)">${added.length} nuove</b>, <b style="color:var(--amber)">${fixed.length} locatori corretti</b>, ${same.length} confermate.
+      ${fixed.length ? '<br>Correzioni: ' + fixed.slice(0, 40).map(([c, o, l]) => `${esc(c)} ${o}→<b>${l}</b>`).join(' · ') + (fixed.length > 40 ? ' …' : '') : ''}
+      <br>Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.`;
+  };
   $('useBuiltin').onclick = builtin;
   $('file').onchange = async (e) => {
     const f = e.target.files[0]; if (!f) return;

@@ -117,11 +117,25 @@ Nel Marconi spariscono le impostazioni della voce e il CW Skimmer è sempre acce
 - la riga di log propone 599 come rapporto.
 Le stazioni CW arrivano vicino al tuo pitch (±60 Hz), qualcuna più fuori (±250 Hz) da sintonizzare.
 
+## Antenna direttiva
+Interruttore **Antenna direttiva** (acceso di default): la tua antenna ha un fascio. Le stazioni nella direzione in cui punti
+arrivano più forti (+4 dB), a 60° e oltre più deboli (−8 dB), dietro −5 dB; chi è fuori fascio sente meno anche il tuo CQ
+e ti chiama più raramente. Si punta con **Ctrl+← / Ctrl+→** (±10°), **Ctrl+Shift** (±45°), con un clic sulla bussola
+accanto alla banda o con la rotella sopra di essa. La direzione resta salvata.
+
+## Aiuto database
+Interruttore **Aiuto database** (spento di default): sotto i campi compare una riga che, mentre scrivi,
+- per un pezzo di nominativo mostra i nominativi del database che lo contengono, con il loro locatore;
+- per un locatore (4 o 6 caratteri) mostra direzione e distanza e le stazioni del database in quel locatore;
+- segna in rosso **✓ A LOG** chi hai già lavorato, e chi hai già a log in quel locatore.
+
 ## Verifica del database
 Nella pagina iniziale, scheda **DATABASE**: controlla il database delle stazioni incluso o un CSV scaricato dal robot IARU
 (`"CALL";"LOCATOR"`). Segnala nominativi o locatori non validi, prefissi italiani inesistenti, locatori lontani dal paese
 del prefisso e stesso nominativo con locatori distanti più di 100 km. Puoi scaricare il CSV pulito e quello degli errori,
 oppure **Usa nel trainer**: i prossimi contest useranno la versione pulita (si torna a quello incluso dallo stesso punto).
+Con **Correggi con ADIF / EDI** carichi i tuoi log dei contest (anche più file): i nominativi nuovi vengono aggiunti e,
+dove il database ha un locatore diverso da quello che hai loggato, vale il tuo log (l'elenco delle correzioni compare in alto).
 
 ## Trasmettere in CW
 Se ti chiama una stazione in CW (anche negli altri contest), le tue risposte partono in CW: rapporto 599, progressivo e locatore.

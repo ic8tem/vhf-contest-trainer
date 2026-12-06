@@ -37,5 +37,11 @@ const Geo = (() => {
     return 'en';
   }
   const slavic = (c) => /^(OK|OL|OM|SP|SQ|SO|SN|SR|3Z|HF|S5|9A|YU|YT|E7|Z3|LZ|YO|YP|YR)/.test(c);
-  return { locToLatLon, latLonToLoc, qrb, validLoc, langOf, slavic };
+  // initial bearing (degrees from north) from l1 to l2
+  function bearing(l1, l2) {
+    const [a1, o1] = locToLatLon(l1), [a2, o2] = locToLatLon(l2), r = Math.PI / 180;
+    const y = Math.sin((o2 - o1) * r) * Math.cos(a2 * r), x = Math.cos(a1 * r) * Math.sin(a2 * r) - Math.sin(a1 * r) * Math.cos(a2 * r) * Math.cos((o2 - o1) * r);
+    return (Math.atan2(y, x) / r + 360) % 360;
+  }
+  return { locToLatLon, latLonToLoc, qrb, bearing, validLoc, langOf, slavic };
 })();

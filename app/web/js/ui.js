@@ -5,7 +5,7 @@
 
   // ---------- setup ----------
   for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'myVoice', 'myWpm', 'cwWpm', 'cwPitch', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).value = v; }
-  for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn', 'skimmer']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).checked = v === '1'; }
+  for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn', 'skimmer', 'beam', 'dbHelp']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).checked = v === '1'; }
   // my recorded voice is the default for IC8TEM (whose voice it is), until the setting is changed by hand
   const myVoiceDefault = () => { if (localStorage.getItem('vcs_myVoiceSet') !== '1') $('myVoice').value = /^IC8TEM(\/|$)/.test($('myCall').value.trim().toUpperCase()) ? 'mine' : 'auto'; };
   myVoiceDefault();
@@ -74,7 +74,7 @@
     if (!(rf >= 144.0 && rf <= 146.0)) { $('loadMsg').textContent = 'RUN FREQ deve essere tra 144.000 e 146.000 MHz.'; return; }
     if (!/^[A-Z0-9\/]{3,}$/.test(myCall) || !Geo.validLoc(myGrid)) { $('loadMsg').textContent = 'Controlla nominativo e locator (6 caratteri).'; return; }
     for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'myVoice', 'myWpm', 'cwWpm', 'cwPitch', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) localStorage.setItem('vcs_' + k, $(k).value.toUpperCase ? $(k).value : '');
-    for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn', 'skimmer']) localStorage.setItem('vcs_' + k, $(k).checked ? '1' : '0');
+    for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn', 'skimmer', 'beam', 'dbHelp']) localStorage.setItem('vcs_' + k, $(k).checked ? '1' : '0');
     $('start').disabled = true; $('loadMsg').textContent = 'Caricamento voci e database…';
     try {
       if (!Audio.ctx) { await Audio.init(); await Sim.load(); }
@@ -82,6 +82,7 @@
     } catch (e) { $('loadMsg').textContent = 'Errore: ' + e.message + ' (avvia tramite VHFContestTrainer.exe)'; $('start').disabled = false; return; }
     const logger = $('logger').value;
     cfg = { myCall, myGrid, speed: $('speed').value, englishOnly: $('englishOnly').checked, pileup: $('pileup').checked,
+      beam: $('beam').checked, az: +(localStorage.getItem('vcs_az') || 0), dbHelp: $('dbHelp').checked,
       myWpm: +$('myWpm').value, cwWpm: $('cwWpm').value.split('-').map(Number), cwPitch: +$('cwPitch').value,
       monitor: $('monitor').checked && logger === 'internal', monitorVoice: Audio.voicesFor('en').includes('en_alan') ? 'en_alan' : Audio.voicesFor('en')[0],
       contest: $('contestType').value, myProv: ($('myProv').value.trim().toUpperCase() || Sim.provOf(myGrid)), mySez: $('mySez').value.trim().toUpperCase(),          // empty = not an ARI member: no section in my exchange
@@ -99,6 +100,7 @@
     $('multBox').classList.toggle('hidden', cfg.contest !== 'sezioni');
     const mb = cfg.contest === 'multi';
     $('bandSel').classList.toggle('hidden', !mb); $('thBand').classList.toggle('hidden', !mb); $('bandBox').classList.toggle('hidden', !mb); $('bandPtsBox').classList.toggle('hidden', !mb);
+    $('antBox').classList.toggle('hidden', !cfg.beam); $('dbHint').classList.toggle('hidden', !cfg.dbHelp); $('dbHint').textContent = 'DATABASE · scrivi un pezzo di nominativo o un locatore';
     const allCw = cfg.contest === 'marconi', anyCw = allCw || cfg.cwShare > 0, skimOn = $('skimmer').checked || allCw;   // Marconi: skimmer always on
     Skimmer.setEnabled(skimOn); Skimmer.setMyCall(myCall); $('skim').classList.toggle('hidden', !skimOn);
     $('cwFilt').classList.toggle('hidden', !anyCw); document.querySelectorAll('.cwKeys').forEach(e => e.classList.toggle('hidden', !anyCw));
@@ -106,7 +108,8 @@
     $('entry').placeholder = allCw ? 'ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)'
       : 'ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)'; $('skim').textContent = 'CW SKIMMER · in ascolto';
     Audio.setNoise(+$('noise').value); Audio.setBursts(+$('bursts').value); Audio.setVolume(0.9 * +$('vol').value);
-    Sim.setup(cfg, { onLog, onLogFix, onDouble, onAbort, onAsk, onTx, onHeard, onVfo, running: () => running });
+    Sim.setup(cfg, { onLog, onLogFix, onDouble, onAbort, onAsk, onAz, onTx, onHeard, onVfo, running: () => running });
+    if (cfg.beam) drawAnt(Sim.az);
     showBand(); onVfo(Sim.vfo); showSpeed(); zoom = false; $('btnZoom').classList.remove('on'); wf.width = 0;
     $('hOp').textContent = myCall; $('hLoc').textContent = myGrid; $('hPile').classList.toggle('hidden', !cfg.pileup);
     $('hLogger').textContent = logger === 'internal' ? 'LOG INTERNO' : logger.toUpperCase() + ' UDP';
@@ -170,6 +173,7 @@
   }
   $('entry').addEventListener('input', () => {
     const p = parse($('entry').value);
+    if (cfg?.dbHelp) dbHint($('entry').value);
     $('fCall').textContent = p.call || '------'; $('fNr').textContent = (p.rs || defRs()) + (p.nr ? p.nr.padStart(3, '0') : '---'); $('fLoc').textContent = p.loc || '------'; $('fExtra').textContent = p.extra || '--';
   });
   function enter() {
@@ -212,6 +216,7 @@
     if (k === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); sendCwText(); }
     else if (k === 'Enter') { e.preventDefault(); enter(); }
     else if (k === 'F12') { e.preventDefault(); toggleCwFilter(); }
+    else if ((k === 'ArrowLeft' || k === 'ArrowRight') && e.ctrlKey && cfg.beam) { e.preventDefault(); Sim.setAz(Sim.az + (k === 'ArrowRight' ? 1 : -1) * (e.shiftKey ? 45 : 10)); }
     else if (k === 'F1') { e.preventDefault(); Sim.cq(); sentTo = null; }
     else if (k === 'F2') { e.preventDefault(); const p = parse($('entry').value); if (Sim.pendingAsk && (!p.call || p.call === sentTo)) Sim.answerPending(); else if (p.call) { Sim.sendExchange(p.call); sentTo = p.call; } }
     else if (k === 'F5') { e.preventDefault(); Sim.repeat('agn'); }
@@ -236,6 +241,39 @@
   function onLogFix(q) { if (q.tr) logRow(q); updStats(); setStatus(q.ok ? `QSO ${q.call} OK: ora ti ha copiato  +${q.pts} pt` : `${q.call} NON TI HA COPIATO: ${(q.err.find(x => /^NON COPIATO/.test(x)) || '').replace(/^NON COPIATO: /, '') || 'ripeti'}. Ripeti (F2)`); }
   const ASK_NAME = { nr: 'il PROGRESSIVO', loc: 'il LOCATORE', prov: 'la PROVINCIA', sez: 'la SEZIONE ARI' };
   function onAsk(st, k) { if (k) setStatus(`${st.call} chiede di ripetere ${ASK_NAME[k]}: premi F2 o Invio (riga vuota) per mandare solo quello`); }
+  // ---------- antenna ----------
+  function drawAnt(az) {
+    const c = $('antDial'), g = c.getContext('2d'), r = 13;
+    g.clearRect(0, 0, 30, 30); g.strokeStyle = '#78716c'; g.lineWidth = 1; g.beginPath(); g.arc(15, 15, r, 0, 2 * Math.PI); g.stroke();
+    const a = (az - 90) * Math.PI / 180;
+    g.fillStyle = 'rgba(251,191,36,.35)'; g.beginPath(); g.moveTo(15, 15); g.arc(15, 15, r, a - 0.3, a + 0.3); g.closePath(); g.fill();
+    g.strokeStyle = '#fbbf24'; g.lineWidth = 2; g.beginPath(); g.moveTo(15, 15); g.lineTo(15 + r * Math.cos(a), 15 + r * Math.sin(a)); g.stroke();
+    g.fillStyle = '#a8a29e'; g.font = '7px sans-serif'; g.fillText('N', 13, 7);
+    $('antDeg').textContent = String(az).padStart(3, '0') + '°';
+  }
+  function onAz(az) { drawAnt(az); localStorage.setItem('vcs_az', az); }
+  $('antDial').onclick = (e) => { const b = e.target.getBoundingClientRect(), x = e.clientX - b.left - b.width / 2, y = e.clientY - b.top - b.height / 2;
+    if (running) Sim.setAz(Math.atan2(x, -y) * 180 / Math.PI); $('entry').focus(); };
+  $('antBox').addEventListener('wheel', (e) => { e.preventDefault(); if (running) Sim.setAz(Sim.az + (e.deltaY < 0 ? 5 : -5)); }, { passive: false });
+  // ---------- database helper: piece of a call or a locator -> stations, and what is already in my log ----------
+  const LOC4 = /^[A-R]{2}\d{2}([A-X]{2})?$/;
+  function dbHint(txt) {
+    const st = Sim.stations || [], words = txt.toUpperCase().split(/\s+/).filter(Boolean), out = [];
+    const worked = new Map(); for (const q of Sim.log) if (q.ok) worked.set(q.call, q.loc);
+    const tag = (c, l) => `${c} <span class="k">${l}</span>${worked.has(c) ? ' <span class="w">✓ A LOG</span>' : ''}`;
+    const loc = words.find(w => LOC4.test(w)), frag = words.find(w => w !== loc && /[A-Z]/.test(w) && /\d/.test(w) && w.length >= 2 && !LOC4.test(w));
+    if (frag) {
+      const f = frag.replace(/\?/g, ''), hits = st.filter(([c]) => c.includes(f)).sort((a, b) => (b[0].startsWith(f) - a[0].startsWith(f)) || a[0].length - b[0].length).slice(0, 8);
+      out.push(hits.length ? hits.map(([c, l]) => tag(c, l)).join(' · ') : `<span class="k">nessun nominativo con ${f}</span>`);
+    }
+    if (loc) {
+      const hits = st.filter(([, l]) => loc.length === 6 ? l === loc : l.startsWith(loc)).slice(0, 8);
+      const inLog = Sim.log.filter(q => q.ok && q.loc && (loc.length === 6 ? q.loc === loc : q.loc.startsWith(loc))).map(q => q.call);
+      const brg = Geo.validLoc(cfg.myGrid) ? ` <span class="k">${Math.round(Geo.bearing(cfg.myGrid, loc.length === 6 ? loc : loc + 'LL'))}° ${Math.round(Geo.qrb(cfg.myGrid, loc.length === 6 ? loc : loc + 'LL'))} km</span>` : '';
+      out.push(`◎ ${loc}${brg}: ` + (inLog.length ? `<span class="w">a log: ${[...new Set(inLog)].join(' ')}</span> · ` : '') + (hits.length ? hits.map(([c]) => tag(c, '')).join(' ') : '<span class="k">nessuna stazione nel database</span>'));
+    }
+    $('dbHint').innerHTML = out.length ? out.join('  │  ') : 'DATABASE · scrivi un pezzo di nominativo o un locatore';
+  }
   function onAbort(st) { setStatus(st ? `TX INTERROTTA: ${st.call} ha sentito solo una parte. Ripeti (F2)` : 'TX INTERROTTA'); }
   function onDouble(st) { setStatus(`DOPPIO con ${st.call}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)`); }
   // multiband: "432=2 1296=3 ..." -> { '432': 2, ... } (144 always counts 1)

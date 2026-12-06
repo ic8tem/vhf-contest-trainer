@@ -91,6 +91,7 @@ const Sim = (() => {
     cfg = c; ui = hooks; callers = []; working = null; lastHeard = null; mySerial = 1; log = []; busy = false;
     t0 = Date.now();
     [BAND_LO, BAND_HI] = cwContest() ? [144025000, 144150000] : [144150000, 144400000];
+    az = cfg.az || 0; Audio.setBeam(cfg.beam ? beamLin : null);
     if (cwContest() && !(cfg.runFreq >= BAND_LO && cfg.runFreq <= BAND_HI)) cfg.runFreq = 144100000;   // run in the CW segment
     vfo = cqFreq = cfg.runFreq || 144300000; Audio.setVfo(vfo); runners = []; qrmers = []; recUsed = new Set();
     pMistune = rr(0.2, 0.45);                      // how often stations are far off-frequency this session
@@ -361,13 +362,29 @@ const Sim = (() => {
   // external logger: I transmitted with my own audio; just mute for the given duration
   const waitUntil = (t) => new Promise(r => setTimeout(r, Math.max(0, (t - Audio.ctx.currentTime) * 1000)));
 
+  // ---------- my antenna (optional): a long yagi, a bit better where it points ----------
+  // +4 dB on the beam, about -1 dB at 30 deg, -8 dB from 60 deg on, -5 dB at the back
+  let az = 0;
+  const angDiff = (a, b) => { const d = Math.abs(((a - b) % 360 + 360) % 360); return d > 180 ? 360 - d : d; };
+  function beamDb(st) {
+    if (!cfg.beam || !st || !st.loc || !Geo.validLoc(cfg.myGrid)) return 0;
+    if (st.brg === undefined) st.brg = Geo.bearing(cfg.myGrid, st.loc);
+    const d = angDiff(st.brg, az);
+    return d > 150 ? -5 : 4 - 12 * Math.min(1, (d / 60) ** 2);
+  }
+  const beamLin = (st) => Math.pow(10, beamDb(st) / 20);
+  function setAz(v) { az = ((Math.round(v) % 360) + 360) % 360; Audio.updateBeam(); ui.onAz?.(az); return az; }
   // ---------- caller behaviour ----------
   function spawnCallers() {
     const n = cfg.pileup ? pick([1, 2, 2, 3, 3, 3, 4, 4, 5, 6]) : pick([0, 1, 1, 1, 1, 1]);
     for (let i = 0; i < n; i++) {
       let s = null;
       if (cfg.recs?.length && !cwContest() && R() < cfg.recShare) s = recStation();
-      if (!s && !(cfg.recs?.length && cfg.recShare >= 1 && !cwContest())) { s = randomStation(); if (s && (cwContest() || R() < (cfg.cwShare || 0))) makeCw(s); }
+      if (!s && !(cfg.recs?.length && cfg.recShare >= 1 && !cwContest())) {
+        s = randomStation();
+        if (s && cfg.beam && R() > 0.35 + 0.65 * Math.min(1, beamLin(s) / 1.58)) s = randomStation();   // off my beam they hear my CQ less: often someone else calls
+        if (s && (cwContest() || R() < (cfg.cwShare || 0))) makeCw(s);
+      }
       if (s) callers.push(s);
     }
   }
@@ -724,6 +741,7 @@ const Sim = (() => {
       callers = []; working = null; lastHeard = null; runners = []; qrmers = []; Audio.stopAll();
       buildPool(); return band;
     },
+    setAz, get az() { return az; }, beamDb, get stations() { return stations; },
     get BAND_LO() { return BAND_LO; }, get BAND_HI() { return BAND_HI; }, cwContest, sendCallFix, answerPending,
     get pendingAsk() { return [working, ...callers, ...runners].find(x => x && x.ask) || null; }, provOf, sezByProv, sezByDist, sezNear, sezNearest, national, extraKind, noSerial, get callers() { return callers; }, get qrmers() { return qrmers; }, load, setup, cq, sendExchange, repeat, logQso, stats, get log() { return log; }, get working() { return working; }, get busy() { return busy; },
     abortTx, externalTx(on) { busy = on; Audio.setTxMute(on); ui.onTx?.(on, 'ext'); } };

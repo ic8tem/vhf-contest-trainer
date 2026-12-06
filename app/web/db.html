@@ -36,6 +36,7 @@ input[type=search]{background:var(--panel2);color:var(--txt);border:1px solid #3
   <span class="sp"></span>
   <button id="useBuiltin">Database incluso</button>
   <label class="btn">📂 Apri CSV…<input id="file" type="file" accept=".csv,.txt" hidden></label>
+  <label class="btn" title="I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database">📥 Correggi con ADIF / EDI…<input id="logs" type="file" accept=".adi,.adif,.edi,.txt" multiple hidden></label>
   <button id="expClean" disabled>⬇ CSV pulito</button>
   <button id="expErr" disabled>⬇ CSV errori</button>
   <button id="useInTrainer" class="pri" disabled>Usa nel trainer</button>
@@ -45,6 +46,7 @@ input[type=search]{background:var(--panel2);color:var(--txt);border:1px solid #3
     stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga).
     <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.
     <span id="active"></span></div>
+  <div id="merge" class="note" style="display:none;margin-top:10px"></div>
   <div id="cards" class="cards"></div>
   <div style="display:flex;gap:10px;align-items:center"><input id="q" type="search" placeholder="Cerca nominativo o locatore"><span id="count" class="muted"></span></div>
   <table><thead><tr><th>RIGA</th><th>NOMINATIVO</th><th>LOCATORE</th><th>PROBLEMA</th></tr></thead><tbody id="rows"></tbody></table>
