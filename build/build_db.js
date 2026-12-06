@@ -20,6 +20,34 @@ for (let [c, l] of rows) {
   if (/^D0\d/.test(c)) { bad++; continue; }                     // D01ABA = DO1ABA with a zero
   map.set(c, l);
 }
+// ---- slimming: drop the suspects (same rules as the DATABASE page, app/web/js/dbcheck.js) ----
+const ll2 = (l) => [-90 + (l.charCodeAt(1) - 65) * 10 + +l[3] + (l.charCodeAt(5) - 65 + 0.5) / 24, -180 + (l.charCodeAt(0) - 65) * 20 + +l[2] * 2 + (l.charCodeAt(4) - 65 + 0.5) / 12];
+const real = new Set(Object.entries(FIX).filter(([k, v]) => k === v).map(([k]) => k));     // confirmed by hand as real
+// 1) locator far from the country of the prefix
+const FIELDS = [
+  [/^I[A-Z]?[0-9]/, ['JN', 'JM', 'IN', 'IM', 'KN', 'KM']], [/^(D[A-R])[0-9]/, ['JO', 'JN']], [/^O[KL][0-9]/, ['JO', 'JN']],
+  [/^OE[0-9]/, ['JN']], [/^S5[0-9]/, ['JN']], [/^9A[0-9]/, ['JN', 'JM']], [/^HA[0-9]|^HG[0-9]/, ['JN', 'KN']],
+  [/^S[NOPQR][0-9]/, ['JO', 'KO']], [/^F[0-9]|^T[MVOK][0-9]/, ['IN', 'JN', 'JO']], [/^(G|M|2E)[0-9A-Z]?[0-9]/, ['IO', 'JO']],
+  [/^E[A-H][0-9]/, ['IN', 'IM', 'JN', 'JM', 'IL']], [/^O[NOPQRST][0-9]/, ['JO']], [/^P[A-I][0-9]/, ['JO']],
+  [/^HB[09]/, ['JN']], [/^O[M][0-9]/, ['JN', 'KN']], [/^Y[TU][0-9]/, ['KN', 'JN']], [/^LZ[0-9]/, ['KN']],
+  [/^Y[O-R][0-9]/, ['KN']], [/^S[VXZ][0-9]/, ['KM', 'KN', 'JM']], [/^OZ[0-9]|^5[PQ][0-9]/, ['JO']], [/^S[A-M][0-9]/, ['JO', 'JP', 'KP']],
+  [/^E7[0-9]|^T9[0-9]/, ['JN']], [/^Z3[0-9]/, ['KN']], [/^9H[0-9]/, ['JM']], [/^T7[0-9]/, ['JN']],
+];
+let far = 0;
+for (const [c, l] of [...map]) { const f = FIELDS.find(([re]) => re.test(c)); if (f && !c.includes('/') && !real.has(c) && !f[1].includes(l.slice(0, 2))) { map.delete(c); far++; } }
+// 2) a call seen once, one character away from a call seen more often in the same locator (IZ3VTO / IZ3VTH): probably a typo
+const cnt = new Map(), locs = new Map();
+for (let [c, l] of rows) { if (!c || !l) continue; if (FIX[c] && FIX[c] !== c && !c.startsWith('_')) c = FIX[c]; cnt.set(c, (cnt.get(c) || 0) + 1); if (!locs.has(c)) locs.set(c, new Set()); locs.get(c).add(l); }
+const del = new Map();
+for (const c of map.keys()) if (!c.includes('/')) for (let i = 0; i < c.length; i++) { const k = c.slice(0, i) + '_' + c.slice(i + 1); if (!del.has(k)) del.set(k, []); del.get(k).push(c); }
+let clones = 0;
+for (const list of del.values()) if (list.length > 1) for (const a of list) for (const b of list) {
+  if (a === b || !map.has(a) || real.has(a) || (cnt.get(a) || 0) !== 1 || (cnt.get(b) || 0) < 2) continue;
+  const sa = /\d([A-Z]+)$/.exec(a), sb = /\d([A-Z]+)$/.exec(b); if (sa && sb && sa[0] === sb[0]) continue;   // only the prefix differs
+  if (![...(locs.get(b) || [])].includes(map.get(a))) continue;                                        // same locator only
+  map.delete(a); clones++;
+}
+console.log('slimmed: far from country', far, 'probable typos', clones);
 for (const [c, l] of Object.entries(FIX._loc || {})) map.set(c, l);   // locators confirmed by hand
 const out = [...map.entries()];
 fs.mkdirSync(path.join(__dirname, '../app/web/data'), { recursive: true });
