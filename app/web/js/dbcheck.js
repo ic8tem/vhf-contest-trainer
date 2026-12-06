@@ -18,9 +18,11 @@ const DbCheck = (() => {
   const ITA_BAD = /^I(K9|Z9|T[0-8]|S[1-9]|N[0-24-9]|V[0-24-9])/;   // Italian prefixes that do not exist
   const KIND = {
     call: ['err', 'Nominativo non valido'], loc: ['err', 'Locatore non valido'], ita: ['err', 'Prefisso italiano inesistente'],
-    far: ['warn', 'Locatore lontano dal paese'], multi: ['warn', 'Stesso nominativo, locatori lontani'], dup: ['ok', 'Righe doppie (uguali)'],
+    far: ['warn', 'Locatore lontano dal paese'], clone: ['warn', 'Forse un altro nominativo scritto male'], multi: ['warn', 'Stesso nominativo, locatori lontani'], dup: ['ok', 'Righe doppie (uguali)'],
   };
   let rows = [], issues = [], filter = null, srcName = '';
+  const decided = (() => { try { return JSON.parse(localStorage.getItem('vcs_dbfix') || '{}'); } catch (e) { return {}; } })();   // my verdicts on the proposals
+  function decide(key, v) { decided[key] = v; localStorage.setItem('vcs_dbfix', JSON.stringify(decided)); check(); render(); }
 
   function parseCsv(text) {
     return text.split(/\r?\n/).map((l, i) => [i + 1, ...l.split(/[;,\t]/).map(s => s.replace(/^"|"$/g, '').trim().toUpperCase())])
@@ -56,6 +58,10 @@ const DbCheck = (() => {
       return { c, d, loc };
     }).sort((a, b) => a.d - b.d);
     if (hits.length && hits[0].d <= 60) return { call: hits[0].c, sure: true, why: `nel database a ${hits[0].loc}` };
+    // its locator differs by one character only (JN35NU / JN34NU): the locator was mistyped too
+    const ham = (a, b) => [...a].filter((ch, i) => ch !== b[i]).length;
+    for (const h of hits) for (const l of known.get(h.c)) if (LOC.test(r.loc) && ham(l, r.loc) === 1)
+      return { call: h.c, sure: true, why: `nel database a ${l} (anche il locatore ha un carattere sbagliato)` };
     if (hits.length) return { call: hits[0].c, sure: false, why: `esiste, ma a ${Math.round(hits[0].d)} km` };
     return cs.length === 1 ? { call: cs[0], sure: false, why: 'non presente nel database' } : null;
   }
@@ -85,7 +91,26 @@ const DbCheck = (() => {
       for (let i = 0; i < ll.length; i++) for (let j = i + 1; j < ll.length; j++) d = Math.max(d, km(ll[i], ll[j]));
       if (d > 100) issues.push({ n: first.get(c) || 0, call: c, loc: L.slice(0, 6).join(' ') + (L.length > 6 ? ' …' : ''), k: 'multi', why: `${L.length} locatori, distanti fino a ${Math.round(d)} km` });
     }
+    // a call seen once, one character away from a call seen more often in the same place (IZ3VTO / IZ3VTH in JN54PF): probably a typo
+    const cnt = new Map(), locOf = new Map();
+    for (const r of rows) if (CALL.test(r.call) && LOC.test(r.loc) && !r.call.includes('/')) { cnt.set(r.call, (cnt.get(r.call) || 0) + 1); if (!locOf.has(r.call)) locOf.set(r.call, new Set()); locOf.get(r.call).add(r.loc); }
+    const del = new Map();
+    for (const c of cnt.keys()) for (let i = 0; i < c.length; i++) { const k = c.slice(0, i) + '_' + c.slice(i + 1); if (!del.has(k)) del.set(k, []); del.get(k).push(c); }
+    const bad = new Set(issues.map(i => i.n)), flagged = new Set();
+    for (const list of del.values()) if (list.length > 1) for (const a of list) for (const b of list) {
+      if (a === b || cnt.get(a) !== 1 || cnt.get(b) < 2 || flagged.has(a)) continue;
+      const sa = /\d([A-Z]+)$/.exec(a), sb = /\d([A-Z]+)$/.exec(b);
+      if (sa && sb && sa[0] === sb[0]) continue;                       // only the prefix differs (DF0EF / DL0EF): often the same operator with a new licence
+      const la = [...locOf.get(a)][0]; let best = 1e9, bl = '';
+      for (const l of locOf.get(b)) { const d = km(ll2(l), ll2(la)); if (d < best) { best = d; bl = l; } }
+      if (best > 0.5) continue;                                          // same locator only: nearby different calls are normal
+      const r = rows.find(x => x.call === a); if (!r || bad.has(r.n)) continue;
+      flagged.add(a);
+      issues.push({ ...r, k: 'clone', why: `${b} è nel database ${cnt.get(b)} volte${best < 1 ? ' nello stesso locatore' : ` a ${Math.round(best)} km`} (${bl}), ${a} una volta sola`,
+        fix: { call: b, sure: false, why: 'da confermare' }, conf: cnt.get(b) });
+    }
     for (const i of issues) if (i.k === 'call' || i.k === 'ita') i.fix = propose(i);
+    for (const i of issues) if (i.fix) { const v = decided[i.call + ';' + i.loc]; if (v === 'ok') { i.fix.sure = true; i.fix.why = 'confermata da te'; } if (v === 'no') { i.fix = null; i.rejected = true; } }
     issues.sort((a, b) => a.n - b.n);
   }
   function render() {
@@ -96,17 +121,26 @@ const DbCheck = (() => {
     document.querySelectorAll('.card').forEach(c => c.onclick = () => { filter = c.dataset.k || null; render(); });
     const q = $('q').value.trim().toUpperCase();
     const list = issues.filter(i => (!filter || i.k === filter) && (!q || i.call.includes(q) || i.loc.includes(q)));
+    if (filter === 'clone') list.sort((a, b) => b.conf - a.conf || a.n - b.n);      // the most likely ones first
     $('count').textContent = list.length + ' segnalazioni' + (list.length > 1000 ? ' (prime 1000)' : '');
     const esc = (t) => String(t).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
-    const fixTxt = (f) => !f ? '' : `<span style="color:var(--${f.sure ? 'green' : 'amber'})">→ ${esc(f.call)}</span> <span class="muted">${f.sure ? 'sicura' : 'possibile'}: ${esc(f.why)}</span>`;
-    $('rows').innerHTML = list.slice(0, 1000).map(i => `<tr><td class="muted">${i.n || ''}</td><td>${esc(i.call)}</td><td>${esc(i.loc)}</td><td style="color:var(--${KIND[i.k][0] === 'err' ? 'red' : KIND[i.k][0] === 'warn' ? 'amber' : 'dim'})">${KIND[i.k][1]} — ${esc(i.why)}</td><td>${fixTxt(i.fix)}</td></tr>`).join('');
+    const fixTxt = (i) => { const f = i.fix, key = esc(i.call + ';' + i.loc);
+      if (i.rejected) return `<span class="muted">tenuto com'è (scelta tua)</span> <a href="#" data-undo="${key}" style="color:var(--cyan)">annulla</a>`;
+      if (!f) return '';
+      return `<span style="color:var(--${f.sure ? 'green' : 'amber'})">→ ${esc(f.call)}</span> <span class="muted">${f.sure ? 'sicura' : 'possibile'}: ${esc(f.why)}</span>` +
+        (f.why === 'confermata da te' ? ` <a href="#" data-undo="${key}" style="color:var(--cyan)">annulla</a>` : ` <button data-ok="${key}" title="Sì, è questo">✓</button> <button data-no="${key}" title="No, il nominativo è giusto">✗</button>`); };
+    $('rows').innerHTML = list.slice(0, 1000).map(i => `<tr><td class="muted">${i.n || ''}</td><td>${esc(i.call)}</td><td>${esc(i.loc)}</td><td style="color:var(--${KIND[i.k][0] === 'err' ? 'red' : KIND[i.k][0] === 'warn' ? 'amber' : 'dim'})">${KIND[i.k][1]} — ${esc(i.why)}</td><td>${fixTxt(i)}</td></tr>`).join('');
+    $('rows').querySelectorAll('[data-ok]').forEach(b => b.onclick = () => decide(b.dataset.ok, 'ok'));
+    $('rows').querySelectorAll('[data-no]').forEach(b => b.onclick = () => decide(b.dataset.no, 'no'));
+    $('rows').querySelectorAll('[data-undo]').forEach(b => b.onclick = (e) => { e.preventDefault(); delete decided[b.dataset.undo]; localStorage.setItem('vcs_dbfix', JSON.stringify(decided)); check(); render(); });
     $('src').textContent = srcName; for (const b of ['expClean', 'expErr', 'useInTrainer']) $(b).disabled = !rows.length;
     const act = localStorage.getItem(STORE + '_name');
     $('active').innerHTML = act ? `<br>Nel trainer ora è attivo: <b>${esc(act)}</b> (<a href="#" id="reset" style="color:var(--cyan)">torna al database incluso</a>)` : '<br>Nel trainer ora è attivo il database incluso.';
     if ($('reset')) $('reset').onclick = (e) => { e.preventDefault(); localStorage.removeItem(STORE); localStorage.removeItem(STORE + '_name'); render(); };
   }
   function clean() {                    // one locator per call (the last), without errors and without 'far' entries; sure corrections kept
-    const drop = new Set(issues.filter(i => i.k !== 'multi').map(i => i.n)), m = new Map();
+    const dropIt = (i) => i.k === 'multi' ? false : i.k === 'clone' ? !!(i.fix && i.fix.sure) : !i.rejected;   // a clone goes only if I confirmed it
+    const drop = new Set(issues.filter(dropIt).map(i => i.n)), m = new Map();
     for (const r of rows) if (!drop.has(r.n)) m.set(r.call, r.loc);
     for (const i of issues) if (i.fix && i.fix.sure && LOC.test(i.loc) && !m.has(i.fix.call)) m.set(i.fix.call, i.loc);
     return [...m.entries()];

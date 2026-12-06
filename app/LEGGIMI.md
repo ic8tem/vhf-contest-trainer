@@ -136,7 +136,11 @@ del prefisso e stesso nominativo con locatori distanti più di 100 km.
 Per i nominativi sbagliati propone la **correzione**: il tasto sotto la cifra sulla tastiera (I22NNZ → IW2NNZ, la W è sotto il 2),
 la cifra battuta due volte (IK33LLS → IK3LLS), la O scambiata con lo zero (0K1CL → OK1CL, DJOLM → DJ0LM), il trattino al posto
 della barra (G8XVJ-P → G8XVJ/P). È **sicura** quando il nominativo corretto è già nel database a meno di 60 km dal locatore della riga:
-in quel caso il CSV pulito lo tiene corretto invece di scartarlo. Puoi scaricare il CSV pulito e quello degli errori,
+in quel caso il CSV pulito lo tiene corretto invece di scartarlo.
+Anche un locatore con un solo carattere diverso conta come conferma (IZ21BPN JN35NU → IZ1BPN, nel database a JN34NU).
+La categoria **Forse un altro nominativo scritto male** trova i nominativi visti una volta sola, a un carattere da un nominativo
+visto più volte nello stesso locatore (IZ3VTO → IZ3VTH, entrambi in JN54PF); i più probabili sono in cima.
+Su ogni proposta premi **✓** (correggi) o **✗** (il nominativo è giusto): le tue scelte restano salvate e valgono per il CSV pulito. Puoi scaricare il CSV pulito e quello degli errori,
 oppure **Usa nel trainer**: i prossimi contest useranno la versione pulita (si torna a quello incluso dallo stesso punto).
 Con **Correggi con ADIF / EDI** carichi i tuoi log dei contest (anche più file): i nominativi nuovi vengono aggiunti e,
 dove il database ha un locatore diverso da quello che hai loggato, vale il tuo log (l'elenco delle correzioni compare in alto).
