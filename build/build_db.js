@@ -9,8 +9,10 @@ const LOC = /^[A-R]{2}[0-9]{2}[A-X]{2}$/;
 const map = new Map(); let bad = 0, fixed = 0;
 // confirmed corrections (wrong call -> right call), see data/corrections.json
 const FIX = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/corrections.json'), 'utf8'));
+const lateFix = [];
 for (let [c, l] of rows) {
-  if (c && typeof FIX[c] === 'string' && !c.startsWith('_') && FIX[c] !== c) { c = FIX[c]; fixed++; }
+  let wasFixed = false;
+  if (c && typeof FIX[c] === 'string' && !c.startsWith('_') && FIX[c] !== c) { c = FIX[c]; fixed++; wasFixed = true; }
   if (!c || !l || !CALL.test(c) || !LOC.test(l) || /^0/.test(c)) { bad++; continue; }
   if (c.includes('/') && !/\/P$/.test(c)) { bad++; continue; } // keep only /P suffix (common in VHF)
   // Italian prefixes that do not exist: IK9 / IZ9, and regional prefixes with another area digit (IT only 9, IS only 0, IN and IV only 3)
@@ -18,8 +20,11 @@ for (let [c, l] of rows) {
   // two area digits on an ordinary Italian call (I22NNZ, IK33LLS, IZ21BPN): a typo; special event prefixes (II, IO, IQ, IR, IY) may have them
   if (/^(I|I[KZWUNSTV])\d\d/.test(c)) { bad++; continue; }
   if (/^D0\d/.test(c)) { bad++; continue; }                     // D01ABA = DO1ABA with a zero
+  // a corrected typo brings its call, not its locator: it never overrides the locator of the real station
+  if (wasFixed) { if (!map.has(c)) lateFix.push([c, l]); continue; }
   map.set(c, l);
 }
+for (const [c, l] of lateFix) if (!map.has(c)) map.set(c, l);
 // ---- slimming: drop the suspects (same rules as the DATABASE page, app/web/js/dbcheck.js) ----
 const ll2 = (l) => [-90 + (l.charCodeAt(1) - 65) * 10 + +l[3] + (l.charCodeAt(5) - 65 + 0.5) / 24, -180 + (l.charCodeAt(0) - 65) * 20 + +l[2] * 2 + (l.charCodeAt(4) - 65 + 0.5) / 12];
 const real = new Set(Object.entries(FIX).filter(([k, v]) => k === v).map(([k]) => k));     // confirmed by hand as real
