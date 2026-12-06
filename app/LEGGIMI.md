@@ -110,7 +110,7 @@ Tutte le stazioni sono in CW, anche tu trasmetti in CW (F1, F2, Invio funzionano
 
 ## Allenarsi in CW
 Con il Marconi (o con RISPOSTE IN CW) il setup mostra le impostazioni CW: **MY CW SPEED** (la tua velocità in WPM),
-**CW SPEED STAZIONI** (lento 12–20, normale 16–28, veloce 22–32, molto veloce 28–40 WPM) e **CW PITCH** (il tuo tono di nota).
+**CW SPEED STAZIONI** (lento 12–20, normale 16–28, veloce 22–32, molto veloce 28–40 WPM) e **CW PITCH** (il tuo tono di nota, da 400 a 1000 Hz).
 Nel Marconi spariscono le impostazioni della voce e il CW Skimmer è sempre acceso. In gara:
 - **F12** o il pulsante **FILTRO**: filtro CW stretto da 500 Hz sul pitch (le stazioni lontane dal pitch spariscono);
 - **Ctrl+Invio**: trasmetti in CW il testo scritto nella riga (es. QRL?, TU, 73): le stazioni non reagiscono;
