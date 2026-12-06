@@ -110,6 +110,12 @@ const DbCheck = (() => {
       issues.push({ ...r, k: 'clone', why: `${b} è nel database ${cnt.get(b)} volte${best < 1 ? ' nello stesso locatore' : ` a ${Math.round(best)} km`} (${bl}), ${a} una volta sola`,
         fix: { call: b, sure: false, why: 'da confermare' }, conf: cnt.get(b) });
     }
+    // I0-I8 and IK0-IK8 are the same kind of licence: the same suffix in the same zone cannot belong to two people (I5EKX / IK5EKX)
+    for (const a of cnt.keys()) { const x = /^I([0-8])([A-Z]{2,3})$/.exec(a); if (!x) continue; const b = 'IK' + x[1] + x[2]; if (!cnt.has(b)) continue;
+      const [lo, hi] = cnt.get(a) < cnt.get(b) ? [a, b] : cnt.get(b) < cnt.get(a) ? [b, a] : [b, a];
+      const r = rows.find(y => y.call === lo); if (!r || bad.has(r.n) || flagged.has(lo)) continue; flagged.add(lo);
+      issues.push({ ...r, k: 'clone', why: `I${x[1]} e IK${x[1]} sono la stessa licenza: ${lo} (${cnt.get(lo)} volte) e ${hi} (${cnt.get(hi)} volte) non possono esistere entrambi`,
+        fix: { call: hi, sure: false, why: cnt.get(lo) === cnt.get(hi) ? 'stesso numero di presenze: scegli tu' : 'da confermare' }, conf: cnt.get(hi) }); }
     for (const i of issues) if (i.k === 'call' || i.k === 'ita') i.fix = propose(i);
     const fixOf = (c) => typeof FIXED[c] === 'string' && !c.startsWith('_') ? FIXED[c] : null;
     for (const i of issues) { const f = fixOf(i.call); if (f === i.call) { i.fix = null; i.rejected = true; } else if (f) i.fix = { call: f, sure: true, why: 'correzione confermata (elenco del trainer)' }; }

@@ -69,6 +69,12 @@ for (const list of del.values()) if (list.length > 1) for (const a of list) for 
   if (![...(locs.get(b) || [])].includes(map.get(a))) continue;                                        // same locator only
   map.delete(a); clones++;
 }
+// 2b) I0-I8 and IK0-IK8 are the same kind of licence: the same suffix in the same zone is one station; keep the real one, else the more frequent
+let ikTwins = 0;
+for (const c of [...map.keys()]) { const x = /^I([0-8])([A-Z]{2,3})$/.exec(c); if (!x) continue; const k = 'IK' + x[1] + x[2]; if (!map.has(c) || !map.has(k)) continue;
+  const rc = real.has(c), rk = real.has(k), nc = cnt.get(c) || 0, nk = cnt.get(k) || 0;
+  if (rc && rk) continue;
+  if (rc || (!rk && nc > nk)) { map.delete(k); ikTwins++; } else if (rk || nk > nc) { map.delete(c); ikTwins++; } }   // same count and no log: both kept
 // 3) X/P from the home locator duplicates X; prefixes that do not exist (UK novices are 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 is not allocated)
 let portDup = 0, noPfx = 0;
 for (const [c, l] of [...map]) {
@@ -78,7 +84,7 @@ for (const [c, l] of [...map]) {
 console.log('from my log: new', fromLog, 'locator corrected', locFromLog);
 console.log('from my 432 MHz log: new', from432, 'locator corrected', loc432);
 console.log('from my 50 MHz log: new', from50);
-console.log('slimmed: far from country', far, 'probable typos', clones, '/P at home', portDup, 'prefix that does not exist', noPfx);
+console.log('slimmed: far from country', far, 'probable typos', clones, '/P at home', portDup, 'prefix that does not exist', noPfx, 'I/IK twins', ikTwins);
 for (const [c, l] of Object.entries(FIX._loc || {})) map.set(c, l);   // locators confirmed by hand
 const out = [...map.entries()];
 fs.mkdirSync(path.join(__dirname, '../app/web/data'), { recursive: true });
