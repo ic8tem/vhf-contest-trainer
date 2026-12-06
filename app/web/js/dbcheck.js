@@ -39,6 +39,8 @@ const DbCheck = (() => {
       if (!LOC.test(r.loc)) { issues.push({ ...r, k: 'loc', why: r.loc ? 'formato del locatore (6 caratteri, es. JN70CN)' : 'manca il locatore' }); continue; }
       const base = r.call.split('/').find(x => /\d[A-Z]{1,4}$/.test(x) && x.length >= 3) || r.call;   // the home call in OE/DL1ABC or DL1ABC/P
       if (ITA_BAD.test(base)) { issues.push({ ...r, k: 'ita', why: 'non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)' }); continue; }
+      if (/^(I|I[KZWUNSTV])\d\d/.test(base)) { issues.push({ ...r, k: 'ita', why: 'due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ → IZ2NNZ?)' }); continue; }
+      if (/^D0\d/.test(base)) { issues.push({ ...r, k: 'call', why: 'D0 seguito da cifra: probabilmente DO con la O scritta come zero' }); continue; }
       const f = FIELDS.find(([re]) => re.test(base));
       if (f && !r.call.includes('/') && !f[1].includes(r.loc.slice(0, 2))) issues.push({ ...r, k: 'far', why: `${r.loc.slice(0, 2)}: atteso ${f[1].join(' / ')}` });
       if (!r.call.includes('/')) { if (!locs.has(base)) locs.set(base, new Set()); locs.get(base).add(r.loc); }   // portables move: not counted

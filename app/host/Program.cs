@@ -205,7 +205,7 @@ if (openBrowser)
     var br = cands.FirstOrDefault(p => !p.Contains('%') && File.Exists(p));
     try
     {
-        if (br != null) Process.Start(br, $"--app={url} --autoplay-policy=no-user-gesture-required --use-fake-ui-for-media-stream");   // auto-allow the microphone: the sound cards show their names
+        if (br != null) Process.Start(br, $"--app={url} --autoplay-policy=no-user-gesture-required");
         else Process.Start(new ProcessStartInfo(url) { UseShellExecute = true });
     }
     catch { Console.WriteLine("Open " + url + " in your browser."); }

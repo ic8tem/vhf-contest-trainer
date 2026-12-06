@@ -291,7 +291,7 @@
   $('bandSel').onchange = () => { setBand($('bandSel').value); $('entry').focus(); };
   function logRow(q) {
     const tr = q.tr; tr.className = q.ok ? '' : 'bad'; tr.title = q.ok ? '' : 'Errore: ' + q.err.join(', ') + (q.truth ? '  — corretto: ' + q.truth : '');
-    tr.innerHTML = `<td>${q.utc}</td>${$('thBand').classList.contains('hidden') ? '' : '<td>' + (q.band || '144') + '</td>'}<td class=call>${q.call}</td><td>${q.rsS}</td><td>${q.nrS}</td><td>${q.rsR}</td><td>${String(q.nrR).padStart(3, '0')}</td><td>${q.loc}</td>${$('thExtra').classList.contains('hidden') ? '' : '<td>' + (q.extra || '') + '</td>'}<td>${q.km}</td><td class=pts>${q.pts}${q.bonus ? ' <small class=amber>+' + q.bonus + '</small>' : ''}</td>`;
+    tr.innerHTML = `<td>${q.utc}</td>${$('thBand').classList.contains('hidden') ? '' : '<td>' + (q.band || '144') + '</td>'}<td class=call>${q.call}</td><td>${q.rsS}</td><td>${q.nrS}</td><td>${q.rsR}</td><td>${q.nrR ? String(q.nrR).padStart(3, '0') : '---'}</td><td>${q.loc}</td>${$('thExtra').classList.contains('hidden') ? '' : '<td>' + (q.extra || '') + '</td>'}<td>${q.km}</td><td class=pts>${q.pts}${q.bonus ? ' <small class=amber>+' + q.bonus + '</small>' : ''}</td>`;
   }
   function updStats() {
     const s = Sim.stats();

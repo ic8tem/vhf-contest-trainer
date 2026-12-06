@@ -12,6 +12,9 @@ for (const [c, l] of rows) {
   if (c.includes('/') && !/\/P$/.test(c)) { bad++; continue; } // keep only /P suffix (common in VHF)
   // Italian prefixes that do not exist: IK9 / IZ9, and regional prefixes with another area digit (IT only 9, IS only 0, IN and IV only 3)
   if (/^I(K9|Z9|T[0-8]|S[1-9]|N[0-24-9]|V[0-24-9])/.test(c)) { bad++; continue; }
+  // two area digits on an ordinary Italian call (I22NNZ, IK33LLS, IZ21BPN): a typo; special event prefixes (II, IO, IQ, IR, IY) may have them
+  if (/^(I|I[KZWUNSTV])\d\d/.test(c)) { bad++; continue; }
+  if (/^D0\d/.test(c)) { bad++; continue; }                     // D01ABA = DO1ABA with a zero
   map.set(c, l);
 }
 const out = [...map.entries()];
