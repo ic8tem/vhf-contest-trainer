@@ -23,6 +23,11 @@ for (let [c, l] of rows) {
 // ---- slimming: drop the suspects (same rules as the DATABASE page, app/web/js/dbcheck.js) ----
 const ll2 = (l) => [-90 + (l.charCodeAt(1) - 65) * 10 + +l[3] + (l.charCodeAt(5) - 65 + 0.5) / 24, -180 + (l.charCodeAt(0) - 65) * 20 + +l[2] * 2 + (l.charCodeAt(4) - 65 + 0.5) / 12];
 const real = new Set(Object.entries(FIX).filter(([k, v]) => k === v).map(([k]) => k));     // confirmed by hand as real
+// stations really worked (log of IC8TEM): they exist, and their locator is the one copied in the QSO
+let LOG = {}; try { LOG = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/log_calls.json'), 'utf8')); } catch (e) {}
+let fromLog = 0, locFromLog = 0;
+for (const [c, l] of Object.entries(LOG)) { if (c.startsWith('_') || !CALL.test(c) || !LOC.test(l)) continue; real.add(c);
+  if (!map.has(c)) fromLog++; else if (map.get(c) !== l) locFromLog++; map.set(c, l); }
 // 1) locator far from the country of the prefix
 const FIELDS = [
   [/^I[A-Z]?[0-9]/, ['JN', 'JM', 'IN', 'IM', 'KN', 'KM']], [/^(D[A-R])[0-9]/, ['JO', 'JN']], [/^O[KL][0-9]/, ['JO', 'JN']],
@@ -53,6 +58,7 @@ for (const [c, l] of [...map]) {
   if (c.endsWith('/P') && map.get(c.slice(0, -2)) === l && !real.has(c)) { map.delete(c); portDup++; continue; }
   if (/^(2[^EWMIDJU0-9]\d|E0)/.test(c.replace(/^[A-Z0-9]{1,4}\//, '')) && !real.has(c)) { map.delete(c); noPfx++; }
 }
+console.log('from my log: new', fromLog, 'locator corrected', locFromLog);
 console.log('slimmed: far from country', far, 'probable typos', clones, '/P at home', portDup, 'prefix that does not exist', noPfx);
 for (const [c, l] of Object.entries(FIX._loc || {})) map.set(c, l);   // locators confirmed by hand
 const out = [...map.entries()];
