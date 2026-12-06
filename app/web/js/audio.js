@@ -114,6 +114,8 @@ const Audio = (() => {
     for (const [t, f] of [['highpass', 300], ['highpass', 300], ['lowpass', 2800], ['lowpass', 2800], ['lowpass', 2800]]) {
       const b = ctx.createBiquadFilter(); b.type = t; b.frequency.value = f; b.Q.value = 0.707; node.connect(b); node = b;
     }
+    cwBp = [];                                                   // CW filter: two band-pass stages on the pitch, all-pass when off
+    for (let i = 0; i < 2; i++) { const b = ctx.createBiquadFilter(); b.type = 'allpass'; b.frequency.value = 600; node.connect(b); node = b; cwBp.push(b); }
     agc = ctx.createGain(); master = ctx.createGain(); master.gain.value = 0.9;
     node.connect(agc); agc.connect(master); master.connect(ctx.destination);
     if (hasWorklet && typeof Skimmer !== 'undefined') Skimmer.attach(ctx, agc);   // CW Skimmer listens to what I hear
@@ -373,13 +375,19 @@ const Audio = (() => {
     return { t0, t1: t0 + dur };
   }
   // my transmission in CW (Marconi contest, or answering a CW station): side tone on the monitor
-  function ownCw(text, wpm, monitor) {
-    const x = cw(text || 'E', wpm, 650);
+  function ownCw(text, wpm, monitor, pitch = 650) {
+    const x = cw(text || 'E', wpm, pitch);
     for (let i = 0; i < x.length; i++) x[i] *= 0.35;
     const t0 = ctx.currentTime + 0.05, dur = Math.max(0.4, x.length / SR);
     if (monitor) { const buf = ctx.createBuffer(1, x.length, SR); buf.getChannelData(0).set(x);
       const s = ctx.createBufferSource(); s.buffer = buf; s.connect(monitorGain); s.start(t0); ownSrc = s; }
     return { t0, t1: t0 + dur };
+  }
+  // narrow CW filter (about 500 Hz) centred on the pitch
+  let cwBp = [];
+  function setCwFilter(on, pitch = 600) {
+    for (const b of cwBp) { b.type = on ? 'bandpass' : 'allpass'; b.frequency.value = pitch; b.Q.value = on ? pitch / 380 : 0.707; }
+    if (on) for (const b of cwBp) b.gain.value = 0;
   }
   // Esc: my transmission stops here
   let ownSrc = null;
@@ -400,7 +408,7 @@ const Audio = (() => {
     noiseGain.gain.setTargetAtTime(noiseLevel, now, 0.1);
   }
   return {
-    init, compose, transmit, stop, stopAll, ownTx, ownCw, cutOwn, voicesFor, hasClip, hasVoice, SR,
+    init, compose, transmit, stop, stopAll, ownTx, ownCw, setCwFilter, cutOwn, voicesFor, hasClip, hasVoice, SR,
     get vfo() { return vfo; }, get active() { return active; },
     setVfo(hz) { vfo = Math.round(hz); for (const t of active) if (t.sh) t.sh.parameters.get('shift').setTargetAtTime(t.st.freq - vfo, ctx.currentTime, 0.02); },
     get ctx() { return ctx; }, get worklet() { return hasWorklet; },

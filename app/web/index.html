@@ -13,7 +13,7 @@
   <div class="card">
     <div class="card-head">
       <div class="title"><svg viewBox="0 0 24 24" class="ic cyan"><path d="M12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7zm7.4-2.5.1-1-.1-1 2.1-1.6-2-3.5-2.5 1a7 7 0 0 0-1.7-1l-.4-2.6h-4l-.4 2.6a7 7 0 0 0-1.7 1l-2.5-1-2 3.5L4.6 11l-.1 1 .1 1-2.1 1.6 2 3.5 2.5-1a7 7 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7 7 0 0 0 1.7-1l2.5 1 2-3.5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>CONTEST SETUP</div>
-      <nav class="tabs"><a data-tab="cfg" class="on">CONFIGURE</a><a data-tab="rec">REGISTRAZIONI</a><a data-tab="lb">LEADERBOARD</a><a href="help.html" target="_blank" title="Guida in italiano e inglese">HELP</a></nav>
+      <nav class="tabs"><a data-tab="cfg" class="on">CONFIGURE</a><a data-tab="rec">REGISTRAZIONI</a><a data-tab="lb">LEADERBOARD</a><a href="db.html" target="_blank" title="Verifica il database delle stazioni (nominativi e locatori)">DATABASE</a><a href="help.html" target="_blank" title="Guida in italiano e inglese">HELP</a></nav>
     </div>
     <div class="card-body" id="tab-cfg">
       <div class="grid2">
@@ -23,19 +23,22 @@
         <label class="span2" id="coefBox">COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)<input id="coefs" value="432=2 1296=3 2320=4 5760=5 10368=6 24048=8" spellcheck="false" title="Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)"></label>
         <label>MY PROV<input id="myProv" class="mono" maxlength="2" spellcheck="false" placeholder="auto"></label>
         <label>MY SEZ ARI<input id="mySez" class="mono" maxlength="3" spellcheck="false" placeholder="vuoto = non socio"></label>
-        <label>SPELLING SPEED<select id="speed"><option value="vslow">Molto lento</option><option value="slow">Lento</option><option value="normal">Normale</option><option value="fast" selected>Veloce</option><option value="vfast">Molto veloce</option><option value="mixed">Misto (ogni stazione diversa)</option></select></label>
-        <label>MY VOICE (TX)<select id="myVoice"><option value="auto">Sintetica (automatica)</option><option value="mine">La mia voce registrata (spelling inglese)</option></select></label>
-        <label>VOICE STYLE<select id="voiceStyle"><option value="lilt">Cantilena (operatori anziani)</option><option value="mixed">Misto</option><option value="flat">Speller neutro</option></select></label>
+        <label class="ssbOnly">SPELLING SPEED<select id="speed"><option value="vslow">Molto lento</option><option value="slow">Lento</option><option value="normal">Normale</option><option value="fast" selected>Veloce</option><option value="vfast">Molto veloce</option><option value="mixed">Misto (ogni stazione diversa)</option></select></label>
+        <label class="ssbOnly">MY VOICE (TX)<select id="myVoice"><option value="auto">Sintetica (automatica)</option><option value="mine">La mia voce registrata (IC8TEM)</option></select></label>
+        <label class="ssbOnly">VOICE STYLE<select id="voiceStyle"><option value="lilt">Cantilena (operatori anziani)</option><option value="mixed">Misto</option><option value="flat">Speller neutro</option></select></label>
         <label>DURATION<select id="duration"><option>5</option><option>10</option><option selected>15</option><option>30</option><option>60</option></select></label>
         <label>LOGGER<select id="logger"><option value="internal">Interno</option><option value="n1mm">N1MM Logger+ (UDP)</option><option value="qartest">QARTest (UDP)</option></select></label>
-        <label>MIC LANG<select id="micLang"><option value="en-US">English</option><option value="it-IT">Italiano</option></select></label>
-        <label>MIC ENGINE<select id="micEngine"><option value="vosk">Offline (Vosk, senza internet)</option><option value="web">Online (Edge/Chrome)</option></select></label>
+        <label class="ssbOnly">MIC LANG<select id="micLang"><option value="en-US">English</option><option value="it-IT">Italiano</option></select></label>
+        <label class="ssbOnly">MIC ENGINE<select id="micEngine"><option value="vosk">Offline (Vosk, senza internet)</option><option value="web">Online (Edge/Chrome)</option></select></label>
         <label>NOISE<select id="noise"><option value="0.6">Basso</option><option value="1" selected>Normale</option><option value="1.6">Alto</option></select></label>
         <label>BAND ACTIVITY (S&amp;P)<select id="activity"><option value="0">Nessuna (solo RUN)</option><option value="5">5 stazioni in CQ</option><option value="10" selected>10 stazioni in CQ</option><option value="20">20 stazioni in CQ</option></select></label>
         <label>RUN FREQ (MHz)<input id="runFreq" class="mono" value="144.300" spellcheck="false"></label>
         <label>RISPOSTE IN CW (QSO MISTI)<select id="cwShare"><option value="0">Nessuna</option><option value="0.08" selected>Qualcuna</option><option value="0.2">Spesso</option></select></label>
         <label>QRM IN RUN<select id="qrm"><option value="0">Nessuno</option><option value="1">Leggero (1 stazione)</option><option value="2">Forte (2–3 stazioni)</option></select></label>
         <label>RUMORI INTERMITTENTI<select id="bursts"><option value="0">Nessuno</option><option value="1" selected>Ogni tanto</option><option value="2">Spesso</option></select></label>
+        <label class="cwOnly">MY CW SPEED (WPM)<select id="myWpm"><option>16</option><option>18</option><option>20</option><option selected>22</option><option>24</option><option>26</option><option>28</option><option>30</option><option>32</option><option>35</option></select></label>
+        <label class="cwOnly">CW SPEED STAZIONI<select id="cwWpm"><option value="12-20">Lento (12–20 WPM)</option><option value="16-28" selected>Normale (16–28 WPM)</option><option value="22-32">Veloce (22–32 WPM)</option><option value="28-40">Molto veloce (28–40 WPM)</option></select></label>
+        <label class="cwOnly">CW PITCH<select id="cwPitch"><option value="500">500 Hz</option><option value="600" selected>600 Hz</option><option value="700">700 Hz</option><option value="800">800 Hz</option></select></label>
       </div>
       <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic green"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>English Only</span><input type="checkbox" id="englishOnly"><i></i></div>
       <div class="toggle"><span><svg viewBox="0 0 24 24" class="ic amber"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Pileup Mode</span><input type="checkbox" id="pileup" checked><i></i></div>
@@ -88,7 +91,7 @@
         <div id="logEmpty" class="empty">(( · )) &nbsp; NESSUN QSO</div>
       </div>
       <div class="panel monitor">
-        <div class="ph"><span id="bandName">∿ 144 MHz SSB</span><select id="bandSel" class="mini hidden" title="Cambio banda (Ctrl+↑ / Ctrl+↓)"><option value="144">144</option><option value="432">432</option><option value="1296">1296</option><option value="2320">2320</option><option value="5760">5760</option><option value="10368">10368</option><option value="24048">24048</option></select><span id="vfo" class="vfo" title="Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz">144.300.00</span><span id="dOff" class="dim"></span><span class="spacer"></span>
+        <div class="ph"><span id="bandName">∿ 144 MHz SSB</span><button id="cwFilt" class="mini cwbtn hidden" title="F12: filtro CW stretto 500 Hz sul pitch">FILTRO 2.7k</button><span id="txVoice" class="vbadge hidden" title="Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)">🎙 TX: la mia voce</span><select id="bandSel" class="mini hidden" title="Cambio banda (Ctrl+↑ / Ctrl+↓)"><option value="144">144</option><option value="432">432</option><option value="1296">1296</option><option value="2320">2320</option><option value="5760">5760</option><option value="10368">10368</option><option value="24048">24048</option></select><span id="vfo" class="vfo" title="Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz">144.300.00</span><span id="dOff" class="dim"></span><span class="spacer"></span>
           <button id="btnSpd" class="mini" title="Velocità spelling (tasti + / −)">VEL</button><button id="btnZoom" class="mini" title="Zoom ±25 kHz">ZOOM</button><button id="btnRun" class="mini amber" title="Torna alla frequenza di RUN">RUN</button></div>
         <div class="wfbox"><canvas id="wf"></canvas><canvas id="ov" title="Clic: sintonizza · rotella: VFO"></canvas></div>
         <div id="skim" class="skim mono hidden" title="CW Skimmer: testo decodificato dall'audio che senti">CW SKIMMER · in ascolto</div>
@@ -120,7 +123,7 @@
       </div>
     </aside>
   </main>
-  <footer class="status"><span class="dot"></span><span id="status">READY</span><span>F1: CQ</span><span>F5: REPEAT</span><span>F6: NR?</span><span>F7: LOC?</span><span>ESC: STOP TX</span><span>↑↓ / ROTELLA: VFO</span><span>PGUP/PGDN: ±1 kHz</span><span>+ / −: VEL</span><span>CTRL+↑↓: BANDA</span><a href="help.html" target="_blank" style="color:inherit">? HELP</a><span id="utc"></span></footer>
+  <footer class="status"><span class="dot"></span><span id="status">READY</span><span>F1: CQ</span><span>F5: REPEAT</span><span>F6: NR?</span><span>F7: LOC?</span><span>ESC: STOP TX</span><span class="cwKeys hidden">CTRL+INVIO: TESTO IN CW</span><span class="cwKeys hidden">F12: FILTRO CW</span><span>↑↓ / ROTELLA: VFO</span><span>PGUP/PGDN: ±1 kHz</span><span>+ / −: VEL</span><span>CTRL+↑↓: BANDA</span><a href="help.html" target="_blank" style="color:inherit">? HELP</a><span id="utc"></span></footer>
 </section>
 
 <script src="data/province.js"></script>

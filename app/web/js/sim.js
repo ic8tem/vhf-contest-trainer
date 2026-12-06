@@ -32,7 +32,10 @@ const Sim = (() => {
   }
 
   let stationLoc = new Map();
-  async function load() { stations = await (await fetch('data/stations.json')).json(); stationLoc = new Map(stations); }
+  async function load() {
+    let own = null; try { own = JSON.parse(localStorage.getItem('vcs_stations') || 'null'); } catch (e) {}   // cleaned with db.html
+    stations = Array.isArray(own) && own.length > 100 ? own : await (await fetch('data/stations.json')).json(); stationLoc = new Map(stations);
+  }
 
   // ---------- contest profiles ----------
   // iaru: RS+NR+LOC, 1 pt/km | lazio: +PROV, km x max(coef) | sezioni: +SEZ ARI, km x n.sezioni | ita: +PROV, 1 pt/km
@@ -333,7 +336,7 @@ const Sim = (() => {
     // stations are cut off while I transmit (I can't hear them)
     busy = true; ui.onTx?.(true, kind);
     Audio.setTxMute(true);
-    const t = txCw(peer) ? Audio.ownCw(myCwText(kind, call, peer), MY_WPM[mySpeed()] || 22, cfg.monitor)
+    const t = txCw(peer) ? Audio.ownCw(myCwText(kind, call, peer), cfg.myWpm || MY_WPM[mySpeed()] || 22, cfg.monitor, cfg.cwPitch || 650)
       : await Audio.ownTx(cfg.monitorVoice, mySpeed(), myTokens(kind, call, peer), cfg.monitor);
     // wait for the end of my message, or for Esc (abortTx) that cuts it short
     const aborted = await new Promise(r => { const id = setTimeout(() => { cutTx = null; r(false); }, Math.max(0, (t.t1 - Audio.ctx.currentTime) * 1000));
@@ -384,7 +387,8 @@ const Sim = (() => {
   }
   // mixed-mode QSO: he answers in CW (my SSB, his CW: I give 599)
   function makeCw(st) {
-    st.cw = true; st.wpm = rr(16, 28); st.tone = rr(300, 800); st.mode = 'en'; st.lang = 'en'; st.speed = 'fast'; st.gapMul = 1;
+    const [lo, hi] = cfg.cwWpm || [16, 28];
+    st.cw = true; st.wpm = rr(lo, hi); st.tone = (cfg.cwPitch || 600) + (R() < 0.6 ? rr(-60, 60) : rr(-250, 250)); st.mode = 'en';   // tone = my pitch + how far off he is st.lang = 'en'; st.speed = 'fast'; st.gapMul = 1;
     st.offset = rr(-40, 40);
     return st;
   }

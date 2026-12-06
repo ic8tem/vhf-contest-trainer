@@ -4,8 +4,13 @@
   let running = false, endAt = 0, sentTo = null, cfg = null, es = null, extCall = '', extTx = false, extCaption = '';
 
   // ---------- setup ----------
-  for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'myVoice', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).value = v; }
+  for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'myVoice', 'myWpm', 'cwWpm', 'cwPitch', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).value = v; }
   for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn', 'skimmer']) { const v = localStorage.getItem('vcs_' + k); if (v) $(k).checked = v === '1'; }
+  // my recorded voice is the default for IC8TEM (whose voice it is), until the setting is changed by hand
+  const myVoiceDefault = () => { if (localStorage.getItem('vcs_myVoiceSet') !== '1') $('myVoice').value = /^IC8TEM(\/|$)/.test($('myCall').value.trim().toUpperCase()) ? 'mine' : 'auto'; };
+  myVoiceDefault();
+  $('myCall').addEventListener('input', myVoiceDefault);
+  $('myVoice').addEventListener('change', () => localStorage.setItem('vcs_myVoiceSet', '1'));
   document.querySelectorAll('.tabs a[data-tab]').forEach(a => a.onclick = () => {
     document.querySelectorAll('.tabs a[data-tab]').forEach(b => b.classList.toggle('on', b === a));
     for (const t of ['cfg', 'rec', 'lb']) $('tab-' + t).classList.toggle('hidden', a.dataset.tab !== t);
@@ -56,12 +61,19 @@
 
   const coefVis = () => $('coefBox').classList.toggle('hidden', $('contestType').value !== 'multi');
   $('contestType').addEventListener('change', coefVis); coefVis();
+  // CW: the Marconi contest (all CW) hides the voice settings; the CW settings show with any CW
+  function cwVis() {
+    const allCw = $('contestType').value === 'marconi', anyCw = allCw || +$('cwShare').value > 0;
+    document.querySelectorAll('.ssbOnly').forEach(e => e.classList.toggle('hidden', allCw));
+    document.querySelectorAll('.cwOnly').forEach(e => e.classList.toggle('hidden', !anyCw));
+  }
+  $('contestType').addEventListener('change', cwVis); $('cwShare').addEventListener('change', cwVis); cwVis();
   $('start').onclick = async () => {
     const myCall = $('myCall').value.trim().toUpperCase(), myGrid = $('myGrid').value.trim().toUpperCase();
     const rf = parseFloat($('runFreq').value.replace(',', '.'));
     if (!(rf >= 144.0 && rf <= 146.0)) { $('loadMsg').textContent = 'RUN FREQ deve essere tra 144.000 e 146.000 MHz.'; return; }
     if (!/^[A-Z0-9\/]{3,}$/.test(myCall) || !Geo.validLoc(myGrid)) { $('loadMsg').textContent = 'Controlla nominativo e locator (6 caratteri).'; return; }
-    for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'myVoice', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) localStorage.setItem('vcs_' + k, $(k).value.toUpperCase ? $(k).value : '');
+    for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'myVoice', 'myWpm', 'cwWpm', 'cwPitch', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) localStorage.setItem('vcs_' + k, $(k).value.toUpperCase ? $(k).value : '');
     for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn', 'skimmer']) localStorage.setItem('vcs_' + k, $(k).checked ? '1' : '0');
     $('start').disabled = true; $('loadMsg').textContent = 'Caricamento voci e database…';
     try {
@@ -70,6 +82,7 @@
     } catch (e) { $('loadMsg').textContent = 'Errore: ' + e.message + ' (avvia tramite VHFContestTrainer.exe)'; $('start').disabled = false; return; }
     const logger = $('logger').value;
     cfg = { myCall, myGrid, speed: $('speed').value, englishOnly: $('englishOnly').checked, pileup: $('pileup').checked,
+      myWpm: +$('myWpm').value, cwWpm: $('cwWpm').value.split('-').map(Number), cwPitch: +$('cwPitch').value,
       monitor: $('monitor').checked && logger === 'internal', monitorVoice: Audio.voicesFor('en').includes('en_alan') ? 'en_alan' : Audio.voicesFor('en')[0],
       contest: $('contestType').value, myProv: ($('myProv').value.trim().toUpperCase() || Sim.provOf(myGrid)), mySez: $('mySez').value.trim().toUpperCase(),          // empty = not an ARI member: no section in my exchange
       micLang: $('micLang').value, micEngine: $('micEngine').value, voiceStyle: $('voiceStyle').value, activity: +$('activity').value,
@@ -79,13 +92,19 @@
     cfg.monitor = cfg.monitor && !cfg.voice;
     if ((cfg.contest !== 'iaru' || /^I/.test(myCall)) && !cfg.englishOnly) { const iv = Audio.voicesFor('it'); if (iv.length) cfg.monitorVoice = iv.includes('it_cosimo') ? 'it_cosimo' : iv[0]; }
     if ($('myVoice').value === 'mine' && Audio.hasVoice('my_voice')) cfg.monitorVoice = 'my_voice';   // my recorded spelling (English); missing words from a synthetic voice
-    const xk = cfg.contest === 'sezioni' ? 'SEZ' : cfg.contest === 'iaru' ? '' : 'PROV';
+    $('txVoice').classList.toggle('hidden', cfg.monitorVoice !== 'my_voice' || !!cfg.external || cfg.contest === 'marconi');   // Marconi: I send CW
+    const xk = cfg.contest === 'sezioni' ? 'SEZ' : (cfg.contest === 'lazio' || cfg.contest === 'ita') ? 'PROV' : '';   // same rule as Sim extraKind
     $('thExtra').textContent = xk; $('thExtra').classList.toggle('hidden', !xk); $('fExtraBox').classList.toggle('hidden', !xk);
     document.querySelector('.fields').classList.toggle('four', !!xk); $('fExtraLbl').textContent = '⌂ ' + (xk === 'SEZ' ? 'SEZIONE ARI' : 'PROVINCIA');
     $('multBox').classList.toggle('hidden', cfg.contest !== 'sezioni');
     const mb = cfg.contest === 'multi';
     $('bandSel').classList.toggle('hidden', !mb); $('thBand').classList.toggle('hidden', !mb); $('bandBox').classList.toggle('hidden', !mb); $('bandPtsBox').classList.toggle('hidden', !mb);
-    Skimmer.setEnabled($('skimmer').checked); Skimmer.setMyCall(myCall); $('skim').classList.toggle('hidden', !$('skimmer').checked); $('skim').textContent = 'CW SKIMMER · in ascolto';
+    const allCw = cfg.contest === 'marconi', anyCw = allCw || cfg.cwShare > 0, skimOn = $('skimmer').checked || allCw;   // Marconi: skimmer always on
+    Skimmer.setEnabled(skimOn); Skimmer.setMyCall(myCall); $('skim').classList.toggle('hidden', !skimOn);
+    $('cwFilt').classList.toggle('hidden', !anyCw); document.querySelectorAll('.cwKeys').forEach(e => e.classList.toggle('hidden', !anyCw));
+    cwFilter = false; Audio.setCwFilter(false); $('cwFilt').classList.remove('on'); $('cwFilt').textContent = 'FILTRO 2.7k';
+    $('entry').placeholder = allCw ? 'ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)'
+      : 'ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)'; $('skim').textContent = 'CW SKIMMER · in ascolto';
     Audio.setNoise(+$('noise').value); Audio.setBursts(+$('bursts').value); Audio.setVolume(0.9 * +$('vol').value);
     Sim.setup(cfg, { onLog, onLogFix, onDouble, onAbort, onAsk, onTx, onHeard, onVfo, running: () => running });
     showBand(); onVfo(Sim.vfo); showSpeed(); zoom = false; $('btnZoom').classList.remove('on'); wf.width = 0;
@@ -122,6 +141,7 @@
   }, 250);
 
   // ---------- entry parsing ----------
+  const defRs = () => (Sim.cwContest?.() || Sim.working?.cw) ? '599' : '59';    // CW: RST
   function parse(txt) {
     const r = { call: '', rs: '', nr: '', loc: '', extra: '', cmd: '' };
     const t = txt.toUpperCase().trim();
@@ -150,7 +170,7 @@
   }
   $('entry').addEventListener('input', () => {
     const p = parse($('entry').value);
-    $('fCall').textContent = p.call || '------'; $('fNr').textContent = (p.rs || '59') + (p.nr ? p.nr.padStart(3, '0') : '---'); $('fLoc').textContent = p.loc || '------'; $('fExtra').textContent = p.extra || '--';
+    $('fCall').textContent = p.call || '------'; $('fNr').textContent = (p.rs || defRs()) + (p.nr ? p.nr.padStart(3, '0') : '---'); $('fLoc').textContent = p.loc || '------'; $('fExtra').textContent = p.extra || '--';
   });
   function enter() {
     if (!running || Sim.busy) return;
@@ -159,7 +179,7 @@
     if (!p.call && Sim.pendingAsk) { Sim.answerPending(); return; }          // he asked number/locator again: Enter repeats only that
     if (!p.call) { Sim.cq(); clearEntry(); sentTo = null; return; }
     if (p.call && (p.nr || Sim.noSerial()) && p.loc && sentTo === p.call) {
-      Sim.logQso({ call: p.call, rs: p.rs || '59', nr: p.nr, loc: p.loc, extra: p.extra }); clearEntry(); sentTo = null; return;
+      Sim.logQso({ call: p.call, rs: p.rs || defRs(), nr: p.nr, loc: p.loc, extra: p.extra }); clearEntry(); sentTo = null; return;
     }
     const part = Sim.isPartial(p.call);
     if (!part && sentTo && p.call !== sentTo && Sim.working && !Sim.working.runner) {   // I fixed only the call: send just the call
@@ -171,13 +191,27 @@
   }
   function clearEntry() { $('entry').value = ''; $('entry').dispatchEvent(new Event('input')); }
   $('btnEnter').onclick = () => { enter(); $('entry').focus(); };
+  // CW: narrow filter and free text (sent with my keyer; the stations do not react to it)
+  let cwFilter = false;
+  function toggleCwFilter() {
+    if (!running) return;
+    cwFilter = !cwFilter; Audio.setCwFilter(cwFilter, cfg.cwPitch || 600);
+    $('cwFilt').classList.toggle('on', cwFilter); $('cwFilt').textContent = cwFilter ? 'FILTRO 500' : 'FILTRO 2.7k';
+  }
+  $('cwFilt').onclick = () => { toggleCwFilter(); $('entry').focus(); };
+  function sendCwText() {
+    const t = $('entry').value.trim().toUpperCase(); if (!t || !running) return;
+    Audio.ownCw(t, cfg.myWpm || 22, true, cfg.cwPitch || 650); setStatus('CW › ' + t); clearEntry();
+  }
   $('btnAgain').onclick = () => { Sim.repeat('agn'); $('entry').focus(); };
   $('btnNr').onclick = () => { if (running) Sim.repeat('nr'); $('entry').focus(); };
   $('btnLoc').onclick = () => { if (running) Sim.repeat('loc'); $('entry').focus(); };
   document.addEventListener('keydown', (e) => {
     if (!running) return;
     const k = e.key;
-    if (k === 'Enter') { e.preventDefault(); enter(); }
+    if (k === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); sendCwText(); }
+    else if (k === 'Enter') { e.preventDefault(); enter(); }
+    else if (k === 'F12') { e.preventDefault(); toggleCwFilter(); }
     else if (k === 'F1') { e.preventDefault(); Sim.cq(); sentTo = null; }
     else if (k === 'F2') { e.preventDefault(); const p = parse($('entry').value); if (Sim.pendingAsk && (!p.call || p.call === sentTo)) Sim.answerPending(); else if (p.call) { Sim.sendExchange(p.call); sentTo = p.call; } }
     else if (k === 'F5') { e.preventDefault(); Sim.repeat('agn'); }

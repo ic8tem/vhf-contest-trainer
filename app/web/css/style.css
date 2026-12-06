@@ -56,6 +56,9 @@ button{cursor:pointer;border:none;font-family:inherit}
 .mini{background:#1d1d20;border:1px solid #3a3a40;color:#ccc;font-family:var(--mono);font-size:10px;padding:4px 9px;border-radius:4px}
 .mini.on{border-color:var(--cyan);color:var(--cyan)}.mini.amber{color:var(--amber)}
 .wfbox{flex:1;position:relative;margin:0 0 4px;background:#000;overflow:hidden}
+.cwbtn{margin-left:10px;font:700 11px Consolas,monospace;color:#22d3ee;background:#0b2a33;border:1px solid #155e75;border-radius:4px;padding:1px 8px;cursor:pointer}
+.cwbtn.on{color:#0b2a33;background:#22d3ee}
+.vbadge{margin-left:10px;padding:1px 8px;border-radius:10px;font-size:11px;font-weight:600;color:#fde68a;background:#3a2f0b;border:1px solid #a16207;vertical-align:middle}
 .sq.ask{width:70px;font:700 15px Consolas,monospace;color:#22d3ee;background:#0b2a33;border:1px solid #155e75}
 .sq.ask:hover{background:#0e3a46}
 .skim{font-size:12px;color:#22d3ee;background:#000;padding:3px 8px;margin:0 0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-radius:4px}

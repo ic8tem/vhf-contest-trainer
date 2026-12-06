@@ -108,6 +108,21 @@ QRM IN RUN: una o più stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 1
 Nel setup, CONTEST = **Marconi Memorial CW**: il contest IARU R1 di novembre, solo CW su 144 MHz (segmento 144.025–144.150, run di default a 144.100).
 Tutte le stazioni sono in CW, anche tu trasmetti in CW (F1, F2, Invio funzionano come sempre), scambio RST + progressivo + locatore, 1 punto per km.
 
+## Allenarsi in CW
+Con il Marconi (o con RISPOSTE IN CW) il setup mostra le impostazioni CW: **MY CW SPEED** (la tua velocità in WPM),
+**CW SPEED STAZIONI** (lento 12–20, normale 16–28, veloce 22–32, molto veloce 28–40 WPM) e **CW PITCH** (il tuo tono di nota).
+Nel Marconi spariscono le impostazioni della voce e il CW Skimmer è sempre acceso. In gara:
+- **F12** o il pulsante **FILTRO**: filtro CW stretto da 500 Hz sul pitch (le stazioni lontane dal pitch spariscono);
+- **Ctrl+Invio**: trasmetti in CW il testo scritto nella riga (es. QRL?, TU, 73): le stazioni non reagiscono;
+- la riga di log propone 599 come rapporto.
+Le stazioni CW arrivano vicino al tuo pitch (±60 Hz), qualcuna più fuori (±250 Hz) da sintonizzare.
+
+## Verifica del database
+Nella pagina iniziale, scheda **DATABASE**: controlla il database delle stazioni incluso o un CSV scaricato dal robot IARU
+(`"CALL";"LOCATOR"`). Segnala nominativi o locatori non validi, prefissi italiani inesistenti, locatori lontani dal paese
+del prefisso e stesso nominativo con locatori distanti più di 100 km. Puoi scaricare il CSV pulito e quello degli errori,
+oppure **Usa nel trainer**: i prossimi contest useranno la versione pulita (si torna a quello incluso dallo stesso punto).
+
 ## Trasmettere in CW
 Se ti chiama una stazione in CW (anche negli altri contest), le tue risposte partono in CW: rapporto 599, progressivo e locatore.
 Nella riga di log puoi scrivere 599 (o 5NN): è il rapporto, non il progressivo.

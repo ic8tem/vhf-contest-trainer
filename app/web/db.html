@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>VHF Contest Trainer — Verifica database</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{--bg:#060607;--panel:#151517;--panel2:#1c1c1f;--line:#2c2c30;--txt:#e6e6e8;--dim:#8a8a92;--cyan:#22d3ee;--amber:#f5b301;--red:#f87171;--green:#4ade80}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 "Segoe UI",system-ui,sans-serif}
+header{position:sticky;top:0;background:#0b0b0d;border-bottom:1px solid var(--line);padding:12px 24px;display:flex;align-items:center;gap:14px;z-index:2;flex-wrap:wrap}
+header h1{font-size:15px;margin:0}
+.sp{flex:1}
+button,label.btn{background:var(--panel2);color:var(--txt);border:1px solid #38383d;border-radius:8px;padding:7px 14px;font:600 12px "Segoe UI";cursor:pointer}
+button.pri{color:#06262b;background:var(--cyan);border-color:var(--cyan)}
+button:disabled{opacity:.4;cursor:default}
+main{max-width:1100px;margin:0 auto;padding:16px 24px 80px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin:12px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer}
+.card.on{border-color:var(--cyan)}
+.card b{display:block;font:700 22px Consolas,monospace}
+.card.err b{color:var(--red)}.card.warn b{color:var(--amber)}.card.ok b{color:var(--green)}
+.card span{color:var(--dim);font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin-top:8px}
+td,th{border-top:1px solid var(--line);padding:5px 8px;text-align:left;font-family:Consolas,monospace}
+th{color:var(--dim);font:600 11px "Segoe UI";letter-spacing:.8px;position:sticky;top:58px;background:var(--bg)}
+.muted{color:var(--dim)}
+input[type=search]{background:var(--panel2);color:var(--txt);border:1px solid #38383d;border-radius:8px;padding:7px 10px;width:220px}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;color:var(--dim);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+  <h1>🗂 Verifica database stazioni</h1>
+  <span id="src" class="muted">—</span>
+  <span class="sp"></span>
+  <button id="useBuiltin">Database incluso</button>
+  <label class="btn">📂 Apri CSV…<input id="file" type="file" accept=".csv,.txt" hidden></label>
+  <button id="expClean" disabled>⬇ CSV pulito</button>
+  <button id="expErr" disabled>⬇ CSV errori</button>
+  <button id="useInTrainer" class="pri" disabled>Usa nel trainer</button>
+</header>
+<main>
+  <div class="note">Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso,
+    stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga).
+    <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.
+    <span id="active"></span></div>
+  <div id="cards" class="cards"></div>
+  <div style="display:flex;gap:10px;align-items:center"><input id="q" type="search" placeholder="Cerca nominativo o locatore"><span id="count" class="muted"></span></div>
+  <table><thead><tr><th>RIGA</th><th>NOMINATIVO</th><th>LOCATORE</th><th>PROBLEMA</th></tr></thead><tbody id="rows"></tbody></table>
+</main>
+<script src="js/dbcheck.js"></script>
+</body>
+</html>
