@@ -31,7 +31,7 @@ const FIELDS = [
   [/^E[A-H][0-9]/, ['IN', 'IM', 'JN', 'JM', 'IL']], [/^O[NOPQRST][0-9]/, ['JO']], [/^P[A-I][0-9]/, ['JO']],
   [/^HB[09]/, ['JN']], [/^O[M][0-9]/, ['JN', 'KN']], [/^Y[TU][0-9]/, ['KN', 'JN']], [/^LZ[0-9]/, ['KN']],
   [/^Y[O-R][0-9]/, ['KN']], [/^S[VXZ][0-9]/, ['KM', 'KN', 'JM']], [/^OZ[0-9]|^5[PQ][0-9]/, ['JO']], [/^S[A-M][0-9]/, ['JO', 'JP', 'KP']],
-  [/^E7[0-9]|^T9[0-9]/, ['JN']], [/^Z3[0-9]/, ['KN']], [/^9H[0-9]/, ['JM']], [/^T7[0-9]/, ['JN']],
+  [/^E7[0-9]|^T9[0-9]/, ['JN']], [/^Z3[0-9]/, ['KN']], [/^9H[0-9]/, ['JM']], [/^E2[0-9]/, ['NJ', 'NK', 'OJ', 'OK', 'OL']], [/^T7[0-9]/, ['JN']],
 ];
 let far = 0;
 for (const [c, l] of [...map]) { const f = FIELDS.find(([re]) => re.test(c)); if (f && !c.includes('/') && !real.has(c) && !f[1].includes(l.slice(0, 2))) { map.delete(c); far++; } }
@@ -47,7 +47,13 @@ for (const list of del.values()) if (list.length > 1) for (const a of list) for 
   if (![...(locs.get(b) || [])].includes(map.get(a))) continue;                                        // same locator only
   map.delete(a); clones++;
 }
-console.log('slimmed: far from country', far, 'probable typos', clones);
+// 3) X/P from the home locator duplicates X; prefixes that do not exist (UK novices are 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 is not allocated)
+let portDup = 0, noPfx = 0;
+for (const [c, l] of [...map]) {
+  if (c.endsWith('/P') && map.get(c.slice(0, -2)) === l && !real.has(c)) { map.delete(c); portDup++; continue; }
+  if (/^(2[^EWMIDJU0-9]\d|E0)/.test(c.replace(/^[A-Z0-9]{1,4}\//, '')) && !real.has(c)) { map.delete(c); noPfx++; }
+}
+console.log('slimmed: far from country', far, 'probable typos', clones, '/P at home', portDup, 'prefix that does not exist', noPfx);
 for (const [c, l] of Object.entries(FIX._loc || {})) map.set(c, l);   // locators confirmed by hand
 const out = [...map.entries()];
 fs.mkdirSync(path.join(__dirname, '../app/web/data'), { recursive: true });

@@ -13,7 +13,7 @@ const DbCheck = (() => {
     [/^E[A-H][0-9]/, ['IN', 'IM', 'JN', 'JM', 'IL']], [/^O[NOPQRST][0-9]/, ['JO']], [/^P[A-I][0-9]/, ['JO']],
     [/^HB[09]/, ['JN']], [/^O[M][0-9]/, ['JN', 'KN']], [/^Y[TU][0-9]/, ['KN', 'JN']], [/^LZ[0-9]/, ['KN']],
     [/^Y[O-R][0-9]/, ['KN']], [/^S[VXZ][0-9]/, ['KM', 'KN', 'JM']], [/^OZ[0-9]|^5[PQ][0-9]/, ['JO']], [/^S[A-M][0-9]/, ['JO', 'JP', 'KP']],
-    [/^E7[0-9]|^T9[0-9]/, ['JN']], [/^Z3[0-9]/, ['KN']], [/^4O[0-9]|^YT/, ['JN', 'KN']], [/^9H[0-9]/, ['JM']], [/^T7[0-9]/, ['JN']],
+    [/^E7[0-9]|^T9[0-9]/, ['JN']], [/^Z3[0-9]/, ['KN']], [/^4O[0-9]|^YT/, ['JN', 'KN']], [/^9H[0-9]/, ['JM']], [/^E2[0-9]/, ['NJ', 'NK', 'OJ', 'OK', 'OL']], [/^T7[0-9]/, ['JN']],
   ];
   const ITA_BAD = /^I(K9|Z9|T[0-8]|S[1-9]|N[0-24-9]|V[0-24-9])/;   // Italian prefixes that do not exist
   const KIND = {
@@ -79,6 +79,7 @@ const DbCheck = (() => {
       const base = r.call.split('/').find(x => /\d[A-Z]{1,4}$/.test(x) && x.length >= 3) || r.call;   // the home call in OE/DL1ABC or DL1ABC/P
       if (ITA_BAD.test(base)) { issues.push({ ...r, k: 'ita', why: 'non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)' }); continue; }
       if (/^(I|I[KZWUNSTV])\d\d/.test(base)) { issues.push({ ...r, k: 'ita', why: 'due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)' }); continue; }
+      if (/^(2[^EWMIDJU0-9]\d|E0)/.test(base)) { issues.push({ ...r, k: 'call', why: 'prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)' }); continue; }
       if (/^D0\d/.test(base)) { issues.push({ ...r, k: 'call', why: 'D0 seguito da cifra: probabilmente DO con la O scritta come zero' }); continue; }
       const f = FIELDS.find(([re]) => re.test(base));
       if (f && !r.call.includes('/') && !f[1].includes(r.loc.slice(0, 2))) issues.push({ ...r, k: 'far', why: `${r.loc.slice(0, 2)}: atteso ${f[1].join(' / ')}` });
