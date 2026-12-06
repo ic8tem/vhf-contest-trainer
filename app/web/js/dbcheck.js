@@ -29,7 +29,40 @@ const DbCheck = (() => {
   const ll2 = (l) => { const a = l.charCodeAt(0) - 65, b = l.charCodeAt(1) - 65, c = +l[2], d = +l[3], e = l.charCodeAt(4) - 65, f = l.charCodeAt(5) - 65;
     return [-90 + b * 10 + d + (f + 0.5) / 24, -180 + a * 20 + c * 2 + (e + 0.5) / 12]; };
   const km = (p, q) => { const r = Math.PI / 180, x = Math.sin((q[0] - p[0]) * r / 2) ** 2 + Math.cos(p[0] * r) * Math.cos(q[0] * r) * Math.sin((q[1] - p[1]) * r / 2) ** 2; return 12742 * Math.asin(Math.sqrt(x)); };
+  // ---------- correction proposals: the typing mistakes we see in contest logs ----------
+  // on the keyboard (QWERTY / QWERTZ) the letter under a digit is the usual slip: I22NNZ = IW2NNZ (W is under the 2)
+  const UNDER = { 1: 'Q', 2: 'QW', 3: 'WE', 4: 'ER', 5: 'RT', 6: 'TYZ', 7: 'YZU', 8: 'UI', 9: 'IO', 0: 'OP' };
+  const ITA2 = 'KZWUVQTNSRYOEPI';
+  function candidates(call) {
+    const c = call.replace(/\*/g, '').replace(/-(P|M|QRP)$/, '/$1').replace(/-\d+$/, ''), out = new Set();
+    const ok = (x) => CALL.test(x) && !ITA_BAD.test(x) && !/^(I|I[KZWUNSTV])\d\d/.test(x) && !/^D0\d/.test(x) && !/^0/.test(x);
+    if (c !== call && ok(c)) out.add(c);
+    let m = /^I(\d)(\d.*)$/.exec(c);                                  // I22NNZ -> IW2NNZ / IQ2NNZ
+    if (m) for (const L of UNDER[m[1]]) if (ITA2.includes(L)) out.add('I' + L + m[2]);
+    m = /^([A-Z0-9]*?[A-Z])(\d)(\d)([A-Z].*)$/.exec(c);                  // IK33LLS -> IK3LLS (a digit typed twice / one too many)
+    if (m) { out.add(m[1] + m[2] + m[4]); out.add(m[1] + m[3] + m[4]); }
+    for (let i = 0; i < c.length; i++) {                                 // O and zero swapped: 0K1CL -> OK1CL, DJOLM -> DJ0LM
+      if (c[i] === '0') out.add(c.slice(0, i) + 'O' + c.slice(i + 1));
+      if (c[i] === 'O') out.add(c.slice(0, i) + '0' + c.slice(i + 1));
+    }
+    return [...out].filter(x => x !== call && ok(x));
+  }
+  let known = new Map();                                                 // call -> locators, from this file and the built-in list
+  function propose(r) {
+    const cs = candidates(r.call); if (!cs.length) return null;
+    const hits = cs.filter(c => known.has(c)).map(c => {
+      let d = 1e9, loc = [...known.get(c)][0];
+      if (LOC.test(r.loc)) for (const l of known.get(c)) { const k = km(ll2(l), ll2(r.loc)); if (k < d) { d = k; loc = l; } }   // its nearest locator
+      return { c, d, loc };
+    }).sort((a, b) => a.d - b.d);
+    if (hits.length && hits[0].d <= 60) return { call: hits[0].c, sure: true, why: `nel database a ${hits[0].loc}` };
+    if (hits.length) return { call: hits[0].c, sure: false, why: `esiste, ma a ${Math.round(hits[0].d)} km` };
+    return cs.length === 1 ? { call: cs[0], sure: false, why: 'non presente nel database' } : null;
+  }
   function check() {
+    known = new Map();
+    for (const r of rows) if (CALL.test(r.call) && LOC.test(r.loc)) { if (!known.has(r.call)) known.set(r.call, new Set()); known.get(r.call).add(r.loc); }
+    for (const [c, l] of builtinList) { if (!known.has(c)) known.set(c, new Set()); known.get(c).add(l); }
     issues = []; const seen = new Map(), locs = new Map();
     for (const r of rows) {
       const key = r.call + ';' + r.loc;
@@ -39,7 +72,7 @@ const DbCheck = (() => {
       if (!LOC.test(r.loc)) { issues.push({ ...r, k: 'loc', why: r.loc ? 'formato del locatore (6 caratteri, es. JN70CN)' : 'manca il locatore' }); continue; }
       const base = r.call.split('/').find(x => /\d[A-Z]{1,4}$/.test(x) && x.length >= 3) || r.call;   // the home call in OE/DL1ABC or DL1ABC/P
       if (ITA_BAD.test(base)) { issues.push({ ...r, k: 'ita', why: 'non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)' }); continue; }
-      if (/^(I|I[KZWUNSTV])\d\d/.test(base)) { issues.push({ ...r, k: 'ita', why: 'due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ → IZ2NNZ?)' }); continue; }
+      if (/^(I|I[KZWUNSTV])\d\d/.test(base)) { issues.push({ ...r, k: 'ita', why: 'due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)' }); continue; }
       if (/^D0\d/.test(base)) { issues.push({ ...r, k: 'call', why: 'D0 seguito da cifra: probabilmente DO con la O scritta come zero' }); continue; }
       const f = FIELDS.find(([re]) => re.test(base));
       if (f && !r.call.includes('/') && !f[1].includes(r.loc.slice(0, 2))) issues.push({ ...r, k: 'far', why: `${r.loc.slice(0, 2)}: atteso ${f[1].join(' / ')}` });
@@ -52,6 +85,7 @@ const DbCheck = (() => {
       for (let i = 0; i < ll.length; i++) for (let j = i + 1; j < ll.length; j++) d = Math.max(d, km(ll[i], ll[j]));
       if (d > 100) issues.push({ n: first.get(c) || 0, call: c, loc: L.slice(0, 6).join(' ') + (L.length > 6 ? ' …' : ''), k: 'multi', why: `${L.length} locatori, distanti fino a ${Math.round(d)} km` });
     }
+    for (const i of issues) if (i.k === 'call' || i.k === 'ita') i.fix = propose(i);
     issues.sort((a, b) => a.n - b.n);
   }
   function render() {
@@ -64,23 +98,26 @@ const DbCheck = (() => {
     const list = issues.filter(i => (!filter || i.k === filter) && (!q || i.call.includes(q) || i.loc.includes(q)));
     $('count').textContent = list.length + ' segnalazioni' + (list.length > 1000 ? ' (prime 1000)' : '');
     const esc = (t) => String(t).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
-    $('rows').innerHTML = list.slice(0, 1000).map(i => `<tr><td class="muted">${i.n || ''}</td><td>${esc(i.call)}</td><td>${esc(i.loc)}</td><td style="color:var(--${KIND[i.k][0] === 'err' ? 'red' : KIND[i.k][0] === 'warn' ? 'amber' : 'dim'})">${KIND[i.k][1]} — ${esc(i.why)}</td></tr>`).join('');
+    const fixTxt = (f) => !f ? '' : `<span style="color:var(--${f.sure ? 'green' : 'amber'})">→ ${esc(f.call)}</span> <span class="muted">${f.sure ? 'sicura' : 'possibile'}: ${esc(f.why)}</span>`;
+    $('rows').innerHTML = list.slice(0, 1000).map(i => `<tr><td class="muted">${i.n || ''}</td><td>${esc(i.call)}</td><td>${esc(i.loc)}</td><td style="color:var(--${KIND[i.k][0] === 'err' ? 'red' : KIND[i.k][0] === 'warn' ? 'amber' : 'dim'})">${KIND[i.k][1]} — ${esc(i.why)}</td><td>${fixTxt(i.fix)}</td></tr>`).join('');
     $('src').textContent = srcName; for (const b of ['expClean', 'expErr', 'useInTrainer']) $(b).disabled = !rows.length;
     const act = localStorage.getItem(STORE + '_name');
     $('active').innerHTML = act ? `<br>Nel trainer ora è attivo: <b>${esc(act)}</b> (<a href="#" id="reset" style="color:var(--cyan)">torna al database incluso</a>)` : '<br>Nel trainer ora è attivo il database incluso.';
     if ($('reset')) $('reset').onclick = (e) => { e.preventDefault(); localStorage.removeItem(STORE); localStorage.removeItem(STORE + '_name'); render(); };
   }
-  function clean() {                    // one locator per call (the last), without errors and without 'far' entries
+  function clean() {                    // one locator per call (the last), without errors and without 'far' entries; sure corrections kept
     const drop = new Set(issues.filter(i => i.k !== 'multi').map(i => i.n)), m = new Map();
     for (const r of rows) if (!drop.has(r.n)) m.set(r.call, r.loc);
+    for (const i of issues) if (i.fix && i.fix.sure && LOC.test(i.loc) && !m.has(i.fix.call)) m.set(i.fix.call, i.loc);
     return [...m.entries()];
   }
   function download(name, text) {
     const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type: 'text/csv' })); a.download = name; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 2000);
   }
+  let builtinList = [];
   async function builtin() {
-    const st = await (await fetch('data/stations.json')).json();
+    const st = await (await fetch('data/stations.json')).json(); builtinList = st;
     rows = st.map(([call, loc], i) => ({ n: i + 1, call, loc })); srcName = 'database incluso (' + rows.length + ' stazioni)'; check(); render();
   }
   // ---------- my contest logs (ADIF / EDI): real QSOs correct the database ----------
@@ -136,7 +173,7 @@ const DbCheck = (() => {
   };
   $('q').oninput = render;
   $('expClean').onclick = () => download('stazioni_pulite.csv', clean().map(([c, l]) => `"${c}";"${l}"`).join('\r\n') + '\r\n');
-  $('expErr').onclick = () => download('stazioni_errori.csv', 'riga;nominativo;locatore;problema\r\n' + issues.map(i => [i.n, i.call, i.loc, KIND[i.k][1] + ' - ' + i.why].map(v => '"' + String(v).replace(/"/g, "'") + '"').join(';')).join('\r\n') + '\r\n');
+  $('expErr').onclick = () => download('stazioni_errori.csv', 'riga;nominativo;locatore;problema;proposta\r\n' + issues.map(i => [i.n, i.call, i.loc, KIND[i.k][1] + ' - ' + i.why, i.fix ? i.fix.call + (i.fix.sure ? ' (sicura)' : ' (possibile)') : ''].map(v => '"' + String(v).replace(/"/g, "'") + '"').join(';')).join('\r\n') + '\r\n');
   $('useInTrainer').onclick = () => {
     const c = clean();
     try { localStorage.setItem(STORE, JSON.stringify(c)); localStorage.setItem(STORE + '_name', srcName + ' — ' + c.length + ' stazioni pulite'); }

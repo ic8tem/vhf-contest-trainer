@@ -132,7 +132,11 @@ Interruttore **Aiuto database** (spento di default): sotto i campi compare una r
 ## Verifica del database
 Nella pagina iniziale, scheda **DATABASE**: controlla il database delle stazioni incluso o un CSV scaricato dal robot IARU
 (`"CALL";"LOCATOR"`). Segnala nominativi o locatori non validi, prefissi italiani inesistenti, locatori lontani dal paese
-del prefisso e stesso nominativo con locatori distanti più di 100 km. Puoi scaricare il CSV pulito e quello degli errori,
+del prefisso e stesso nominativo con locatori distanti più di 100 km.
+Per i nominativi sbagliati propone la **correzione**: il tasto sotto la cifra sulla tastiera (I22NNZ → IW2NNZ, la W è sotto il 2),
+la cifra battuta due volte (IK33LLS → IK3LLS), la O scambiata con lo zero (0K1CL → OK1CL, DJOLM → DJ0LM), il trattino al posto
+della barra (G8XVJ-P → G8XVJ/P). È **sicura** quando il nominativo corretto è già nel database a meno di 60 km dal locatore della riga:
+in quel caso il CSV pulito lo tiene corretto invece di scartarlo. Puoi scaricare il CSV pulito e quello degli errori,
 oppure **Usa nel trainer**: i prossimi contest useranno la versione pulita (si torna a quello incluso dallo stesso punto).
 Con **Correggi con ADIF / EDI** carichi i tuoi log dei contest (anche più file): i nominativi nuovi vengono aggiunti e,
 dove il database ha un locatore diverso da quello che hai loggato, vale il tuo log (l'elenco delle correzioni compare in alto).
