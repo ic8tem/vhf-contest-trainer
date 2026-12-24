@@ -26,8 +26,10 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           if [ "$RELEASE" = "true" ]; then
+            # con il tag gia' presente la destinazione non serve (e il nome di un tag non e' accettato)
+            if [ "$GITHUB_REF_TYPE" = "tag" ]; then T="--verify-tag"; else T="--target=$GITHUB_REF_NAME"; fi
             gh release view "$TAG" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1 || \
-              gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_REF_NAME" --title "VHF Contest Trainer ${TAG#v}" \
+              gh release create "$TAG" --repo "$GITHUB_REPOSITORY" "$T" --title "VHF Contest Trainer ${TAG#v}" \
                 --notes "Windows: installer (Setup) o exe unico. Linux: tar.gz. macOS: zip con l'app (non firmata: la prima volta clic destro > Apri)."
             exit 0
           fi
