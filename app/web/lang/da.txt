@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Kontrollér stationsdatabasen (kaldesignaler og lokatorer)
+Guida	Vejledning
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Hvert bånd: point i km. I alt = 144 + sum(bånd × koefficient)
+vuoto = non socio	tomt = ikke medlem
+Livello audio in uscita — clic per riattivare l'audio	Lydniveau ud — klik for at slå lyden til igen
+F12: filtro CW stretto 500 Hz sul pitch	F12: smalt CW-filter 500 Hz på tonehøjden
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Antenne: Ctrl+← → ±10°, Ctrl+Shift ±45°, klik eller musehjul på kompasset
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Dine udsendelser bruger din optagne stemme (MIN STEMME i opsætningen)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Skift bånd (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Musehjul: 20 Hz · Shift+musehjul: 500 Hz · Ctrl+musehjul: 5 kHz
+Velocità spelling (tasti + / −)	Stavehastighed (tasterne + / −)
+Zoom ±25 kHz	Zoom ±25 kHz
+Torna alla frequenza di RUN	Tilbage til RUN-frekvensen
+Clic: sintonizza · rotella: VFO	Klik: stil ind · musehjul: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: tekst afkodet fra den lyd, du hører
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / kald / log   (F1 CQ · F5 gentag · F6 NR? · F7 LOC? · Esc stopper TX / rydder)
+F6: chiedi di ripetere solo il progressivo	F6: bed kun om gentagelse af løbenummeret
+F7: chiedi di ripetere solo il locatore	F7: bed kun om gentagelse af lokatoren
+CONTEST SETUP	CONTESTOPSÆTNING
+CONFIGURE	OPSÆTNING
+REGISTRAZIONI	OPTAGELSER
+LEADERBOARD	RANGLISTE
+HELP	HJÆLP
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 november (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Contest Lazio (RS + NR + LOC + PROV · km × zonefaktor)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	ARI-sektionernes contest (RS + NR + LOC + SEZ · km × antal sektioner)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, uden løbenummer · km + feltbonus)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Almindelig italiensk contest (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Multibånd 144 MHz – 24 GHz (RS + NR + LOC · km pr. bånd, samlet × koeff.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	SAMLEDE KOEFFICIENTER (kun fra 432 og op; 144 = 1)
+MY PROV	MIN PROVINS
+MY SEZ ARI	MIN ARI-SEKTION
+SPELLING SPEED	STAVEHASTIGHED
+Molto lento	Meget langsom
+Lento	Langsom
+Normale	Normal
+Veloce	Hurtig
+Molto veloce	Meget hurtig
+Misto (ogni stazione diversa)	Blandet (hver station forskellig)
+MY VOICE (TX)	MIN STEMME (TX)
+Sintetica (automatica)	Syntetisk (automatisk)
+La mia voce registrata (IC8TEM)	Min optagne stemme (IC8TEM)
+VOICE STYLE	STEMMESTIL
+Cantilena (operatori anziani)	Syngende (ældre operatører)
+Misto	Blandet
+Speller neutro	Neutral stavning
+DURATION	VARIGHED
+Interno	Intern
+MIC LANG	MIKROFONSPROG
+MIC ENGINE	TALEGENKENDELSE
+Offline (Vosk, senza internet)	Offline (Vosk, uden internet)
+Online (Edge/Chrome)	Online (Edge/Chrome)
+NOISE	STØJ
+Basso	Lav
+Alto	Høj
+BAND ACTIVITY (S&P)	BÅNDAKTIVITET (S&P)
+Nessuna (solo RUN)	Ingen (kun RUN)
+5 stazioni in CQ	5 stationer kalder CQ
+10 stazioni in CQ	10 stationer kalder CQ
+20 stazioni in CQ	20 stationer kalder CQ
+RUN FREQ (MHz)	RUN-FREKVENS (MHz)
+RISPOSTE IN CW (QSO MISTI)	SVAR I CW (BLANDEDE QSO'ER)
+Nessuna	Ingen
+Qualcuna	Nogle
+Spesso	Ofte
+QRM IN RUN	QRM UNDER RUN
+Nessuno	Ingen
+Leggero (1 stazione)	Let (1 station)
+Forte (2–3 stazioni)	Kraftig (2–3 stationer)
+RUMORI INTERMITTENTI	SKIFTENDE STØJ
+Ogni tanto	Af og til
+MY CW SPEED (WPM)	MIN CW-HASTIGHED (WPM)
+CW SPEED STAZIONI	STATIONERNES CW-HASTIGHED
+Lento (12–20 WPM)	Langsom (12–20 WPM)
+Normale (16–28 WPM)	Normal (16–28 WPM)
+Veloce (22–32 WPM)	Hurtig (22–32 WPM)
+Molto veloce (28–40 WPM)	Meget hurtig (28–40 WPM)
+English Only	Kun engelsk
+Pileup Mode	Pileup-tilstand
+TX Monitor (ascolta la mia trasmissione)	TX-monitor (hør min egen udsendelse)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (afkoder, hvem der kalder dig i CW)
+Antenna direttiva (puntala con Ctrl+← →)	Retningsantenne (drej den med Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Databasehjælp (kaldesignal ↔ lokator, allerede i loggen)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Taleindtastning (tal i mikrofonen: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	LYDUDGANG
+Predefinita di sistema	Systemets standard
+MICROFONO (Voice Input)	MIKROFON (Taleindtastning)
+Predefinito di sistema	Systemets standard
+MODALITÀ AUDIO	LYDTILSTAND
+Standard (16 kHz)	Standard (16 kHz)
+Compatibile (frequenza della scheda)	Kompatibel (lydkortets frekvens)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 VIS LYDKORT (udgange og mikrofoner med navn: browseren beder om tilladelse til mikrofonen)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 LYDTEST: støj + stemme, derefter et BIP
+START SIMULATION	START SIMULERING
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Indlæs WAV-filer med QSO'er optaget af N1MM (også andre programmer). Offline-genkendelsen finder kaldesignalet og stedet, hvor det siges: i contesten kalder de rigtige stemmer dig sammen med de syntetiske. Står kaldesignalet i filnavnet (som hos N1MM), bruges det. Kontrollér kolonnen CALL og ret den om nødvendigt. Filerne bliver kun på denne computer.
+LINGUA DELLE REGISTRAZIONI	OPTAGELSERNES SPROG
+USO NEL CONTEST	BRUG I CONTESTEN
+Non usare	Brug ikke
+1 chiamata su 5	1 kald ud af 5
+Metà delle chiamate	Halvdelen af kaldene
+Solo le mie registrazioni	Kun mine optagelser
+📂 CARICA FILE WAV	📂 INDLÆS WAV-FILER
+SENTITO	HØRT
+SEC	SEK
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 SLET ALLE OPTAGELSER
+DATA	DATO
+PUNTI	POINT
+ERR	FEJL
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   INGEN QSO
+FILTRO 2.7k	FILTER 2.7k
+🎙 TX: la mia voce	🎙 TX: min stemme
+VEL	HAST
+CW SKIMMER · in ascolto	CW SKIMMER · lytter
+▣ CALLSIGN	▣ KALDESIGNAL
+▢ RCVD SERIAL	▢ MODTAGET NR
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) NÆSTE NR
+🏆 LIVE STATS	🏆 LIVE-STATISTIK
+TOTAL POINTS	POINT I ALT
+VALID QSOS	GYLDIGE QSO'ER
+ERRORS	FEJL
+RATE/H	QSO/T
+AVG QRB	GNS. QRB
+SEZIONI (MOLT.)	SEKTIONER (MULT.)
+PUNTI PER BANDA	POINT PR. BÅND
+BEST DX	BEDSTE DX
+READY	KLAR
+F5: REPEAT	F5: GENTAG
+ESC: STOP TX	ESC: STOP TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: TEKST I CW
+F12: FILTRO CW	F12: CW-FILTER
+↑↓ / ROTELLA: VFO	↑↓ / MUSEHJUL: VFO
++ / −: VEL	+ / −: HAST
+CTRL+↑↓: BANDA	CTRL+↑↓: BÅND
+? HELP	? HJÆLP
+Archivio non disponibile: {0}	Arkivet er ikke tilgængeligt: {0}
+Ascolta il pezzo usato	Lyt til det anvendte stykke
+Elimina	Slet
+Nessuna registrazione.	Ingen optagelser.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	{0} optagelser, {1} klar til contesten (skriv CALL, hvor det er rødt).
+{0} registrazioni, {1} pronte per il contest.	{0} optagelser, {1} klar til contesten.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Fil {0}/{1}: {2}  (første gang indlæses genkendelsen, nogle sekunder)
+Errore: {0}	Fejl: {0}
+Cancellare tutte le registrazioni caricate?	Slet alle indlæste optagelser?
+Nessun risultato	Ingen resultater
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	RUN-FREKVENSEN skal ligge mellem 144.000 og 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	Kontrollér kaldesignal og lokator (6 tegn).
+Caricamento voci e database…	Indlæser stemmer og database…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Fejl: {0} (start det med VHFContestTrainer.exe)
+SEZIONE ARI	ARI-SEKTION
+PROVINCIA	PROVINS
+DATABASE · scrivi un pezzo di nominativo o un locatore	DATABASE · skriv en del af et kaldesignal eller en lokator
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / kald / log   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter tekst i CW · F12 filter 500 Hz · Esc stopper TX)
+LOG INTERNO	INTERN LOG
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Venter på {0} (UDP 12060)… tryk F1/CQ i logprogrammet
+READY — premi Invio o F1 per chiamare CQ	KLAR — tryk Enter eller F1 for at kalde CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	CONTEST SLUT — QSO: {0} · gyldige: {1} · point: {2} · fejl: {3}% · tempo: {4}/t
+FILTRO 500	FILTER 500
+NIL: nessuna stazione {0}	NIL: ingen station {0}
+NON COPIATO: {0}	IKKE OPFATTET: {0}
+QSO {0} ERRATO: {1}	QSO {0} FORKERT: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: nu har han opfattet dig  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} HAR IKKE OPFATTET DIG: {1}. Gentag (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} beder dig gentage {1}: tryk F2 eller Enter (tom linje) for kun at sende det
+✓ A LOG	✓ I LOGGEN
+nessun nominativo con {0}	intet kaldesignal med {0}
+a log: {0}	i loggen: {0}
+nessuna stazione nel database	ingen station i databasen
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX AFBRUDT: {0} hørte kun en del. Gentag (F2)
+TX INTERROTTA	TX AFBRUDT
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	DOBBELT med {0}: han sendte stadig og hørte dig ikke. Vent, til han er færdig, og gentag så (F2)
+Finisci il QSO prima di cambiare banda	Afslut QSO'en, før du skifter bånd
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — løbenummer {1}. Kald CQ (F1) eller søg på båndet
+  — corretto: {0}	  — korrekt: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	HAST: {0}
+Velocità spelling: {0}	Stavehastighed: {0}
+Collegato al ponte UDP — in ascolto di {0}	Forbundet til UDP-broen — lytter til {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	UDP-broen kan ikke nås: start programmet med VHFContestTrainer.exe
+Microfono: {0}	Mikrofon: {0}
+AUDIO OFF — clic qui	LYD FRA — klik her
+(scheda scelta non collegata)	(det valgte kort er ikke tilsluttet)
+Uscita	Udgang
+Microfono	Mikrofon
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	Denne browser lader dig ikke vælge udgang: brug Chrome eller Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Mikrofon valgt: gælder fra næste start af taleindtastningen (offline/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Ingen lydindgang fundet: uden mikrofon (radioens USB-codec tæller også) viser Edge og Chrome ikke lydkortenes navne. Tilslut eller aktivér en indgang, og prøv igen.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	Mikrofonen bruges af et andet program: luk det, og prøv igen.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Tilladelse til mikrofonen nægtet. I Edge: hængelåsen (eller kameraet) øverst → Mikrofon → Tillad. I Windows: Indstillinger › Beskyttelse af personlige oplysninger › Mikrofon → "Lad skrivebordsapps få adgang til mikrofonen". Prøv derefter igen.
+{0} schede audio trovate.	{0} lydkort fundet.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Intet kort med navn: tilslut kortet, og prøv igen.
+Uscita non disponibile: {0}	Udgangen er ikke tilgængelig: {0}
+Prova audio…	Lydtest…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Lydstatus: {0} · {1} Hz · niveau {2} dBFS. Om lidt kommer et BIP.
+BEEP bloccato: {0}	BIP blokeret: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Hører du kun BIPPET? Sæt LYDTILSTAND = Kompatibel. Hører du ingenting? Vælg en anden enhed under LYDUDGANG (tryk først på VIS LYDKORT), og prøv igen.
+Errore audio: {0}	Lydfejl: {0}
+lib/vosk.js mancante	lib/vosk.js mangler
+carico il riconoscimento offline ({0})…	indlæser offline-genkendelsen ({0})…
+riconoscimento offline pronto ({0} parole)	offline-genkendelsen er klar ({0} ord)
+riconoscimento del browser non disponibile: usa Edge o Chrome	browserens talegenkendelse er ikke tilgængelig: brug Edge eller Chrome
+riconoscimento…	genkendelse…
+il PROGRESSIVO	LØBENUMMERET
+il LOCATORE	LOKATOREN
+la PROVINCIA	PROVINSEN
+la SEZIONE ARI	ARI-SEKTIONEN
+MOLTO LENTO	MEGET LANGSOM
+LENTO	LANGSOM
+NORMALE	NORMAL
+VELOCE	HURTIG
+MOLTO VELOCE	MEGET HURTIG
+MISTO	BLANDET
+hai interrotto la trasmissione	du afbrød udsendelsen
+hai trasmesso sopra di lui	du sendte oven i ham
+(nessuna)	(ingen)
+SEZ	SEK
+ripeti	gentag
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Kontrol af stationsdatabasen
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Dine contestlogge: rigtige kaldesignaler og lokatorer hentes fra dem for at rette databasen
+Cerca nominativo o locatore	Søg kaldesignal eller lokator
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Kontrollerer kaldesignaler og lokatorer: format, italienske præfikser, der ikke findes, lokator langt fra præfiksets land, samme kaldesignal med flere lokatorer. CSV-filen er IARU-robottens (<code>"CALL";"LOCATOR"</code> pr. linje). <b>Brug i traineren</b> gemmer den rensede version i denne browser: contesten bruger den i stedet for den indbyggede database.
+🗂 Verifica database stazioni	🗂 Kontrol af stationsdatabasen
+Database incluso	Indbygget database
+📂 Apri CSV…	📂 Åbn CSV…
+📥 Correggi con ADIF / EDI…	📥 Ret med ADIF / EDI…
+⬇ CSV pulito	⬇ Renset CSV
+⬇ CSV errori	⬇ CSV med fejl
+Usa nel trainer	Brug i traineren
+RIGA	LINJE
+NOMINATIVO	KALDESIGNAL
+LOCATORE	LOKATOR
+PROBLEMA	PROBLEM
+CORREZIONE PROPOSTA	FORESLÅET RETTELSE
+nel database a {0}	i databasen i {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	i databasen i {0} (lokatoren har også et forkert tegn)
+esiste, ma a {0} km	findes, men {0} km væk
+non presente nel database	findes ikke i databasen
+uguale alla riga {0}	samme som linje {0}
+formato del nominativo	kaldesignalets format
+manca il nominativo	kaldesignal mangler
+formato del locatore (6 caratteri, es. JN70CN)	lokatorens format (6 tegn, f.eks. JN70CN)
+manca il locatore	lokator mangler
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	findes ikke i Italien (IK9/IZ9, IT kun 9, IS kun 0, IN og IV kun 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	to områdecifre: et almindeligt italiensk kaldesignal har ét (f.eks. I22NNZ: W sidder under 2, altså IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	præfikset findes ikke (britiske begyndere er 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 er ikke tildelt)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 efterfulgt af et ciffer: sandsynligvis DO med bogstavet O skrevet som nul
+{0}: atteso {1}	{0}: forventet {1}
+{0} locatori, distanti fino a {1} km	{0} lokatorer, op til {1} km fra hinanden
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} er {1} gange i databasen i samme lokator ({2}), {3} kun én gang
+da confermare	skal bekræftes
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} og IK{0} er samme licens: {1} ({2} gange) og {3} ({4} gange) kan ikke begge findes
+stesso numero di presenze: scegli tu	lige mange forekomster: vælg selv
+nell'elenco delle correzioni confermate	på listen over bekræftede rettelser
+{0} — {1} stazioni pulite	{0} — {1} rensede stationer
+database incluso ({0} stazioni)	indbygget database ({0} stationer)
+database corretto con {0} log	database rettet med {0} logge
+righe · {0} buone	linjer · {0} gode
+{0} segnalazioni (prime 1000)	{0} bemærkninger (de første 1000)
+{0} segnalazioni	{0} bemærkninger
+tenuto com'è (scelta tua)	beholdt som den er (dit valg)
+annulla	fortryd
+sicura	sikker
+possibile	mulig
+Sì, è questo	Ja, det er den
+No, il nominativo è giusto	Nej, kaldesignalet er rigtigt
+Nel trainer ora è attivo: {0}	Nu aktiv i traineren: {0}
+torna al database incluso	tilbage til den indbyggede database
+Nel trainer ora è attivo il database incluso.	Den indbyggede database er nu aktiv i traineren.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	Ingen gyldig QSO i filerne (kaldesignal og lokator med 6 tegn er nødvendige).
+Dai tuoi log	Fra dine logge
+{0} QSO, {1} stazioni	{0} QSO'er, {1} stationer
+{0} nuove	{0} nye
+{0} locatori corretti	{0} lokatorer rettet
+{0} confermate	{0} bekræftet
+Correzioni:	Rettelser:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Tryk på <b>Brug i traineren</b> for at bruge den i de næste contester.
+Spazio del browser esaurito: database troppo grande.	Browserens plads er brugt op: databasen er for stor.
+Fatto: il prossimo contest userà {0} stazioni.	Færdig: den næste contest bruger {0} stationer.
+Nominativo non valido	Ugyldigt kaldesignal
+Locatore non valido	Ugyldig lokator
+Prefisso italiano inesistente	Italiensk præfiks, der ikke findes
+Locatore lontano dal paese	Lokator langt fra landet
+Forse un altro nominativo scritto male	Måske et andet, forkert skrevet kaldesignal
+Stesso nominativo, locatori lontani	Samme kaldesignal, fjerne lokatorer
+Righe doppie (uguali)	Dobbelte linjer (ens)
+confermata da te	bekræftet af dig
+correzione confermata (elenco del trainer)	bekræftet rettelse (trainerens liste)
+Finestra chiusa: il programma si chiude.	Vinduet er lukket: programmet afsluttes.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	UDP-broen lytter på port {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Luk dette vindue for at afslutte.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: DeepCW-model indlæst
+Pacchetto UDP non XML ignorato: {0}	UDP-pakke, der ikke er XML, ignoreret: {0}
+Porta UDP {0} non disponibile: {1}	UDP-port {0} ikke tilgængelig: {1}
+Apri {0} nel browser.	Åbn {0} i browseren.

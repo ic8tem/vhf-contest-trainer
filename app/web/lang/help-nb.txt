@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	Treningssimulator for VHF-contester på fone, lik Morse Runner, men med stemmer. Stasjonene svarer på CQ-en din, også i pileup, kaller CQ på båndet for S&amp;P og gir utvekslingen i den valgte contesten. Lyden er som fra en SSB-mottaker: bånd 300–2800 Hz, kompresjon, støy, knitring, QSB og AGC.
+Avvio	Oppstart
+Il setup	Oppsettet
+Contest disponibili	Tilgjengelige contester
+Tastiera e log	Tastatur og logg
+Pileup, waterfall e S&amp;P	Pileup, fossefall og S&amp;P
+Doppio	Dobling
+QSO misti SSB/CW	Blandede QSO-er SSB/CW
+QRM in RUN	QRM under RUN
+Multibanda	Multibånd
+Propagazione	Utbredelse
+Voci e lingue	Stemmer og språk
+Sezioni ARI	ARI-seksjoner
+Le mie registrazioni	Mine opptak
+Voice Input (microfono)	Taleinndata (mikrofon)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	Lydproblemer
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	Dobbeltklikk på <code>VHFContestTrainer.exe</code>. Det er én enkelt fil med sider, stemmer og talegjenkjenning, og den virker uten internett. Et Edge- eller Chrome-vindu åpnes. Lukk vinduet for å avslutte: programmet avslutter av seg selv etter noen minutter, eller lukk det svarte vinduet med en gang.
+CAMPO	FELT
+A COSA SERVE	HVA DET BRUKES TIL
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	Ditt kallesignal og din lokator. Avstander og poeng regnes herfra.
+Il regolamento: scambio e punteggio (vedi sotto).	Reglene: utveksling og poeng (se nedenfor).
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	Din provins (tomt: utledes av lokatoren) og din ARI-seksjon (tomt: du er ikke medlem og gir ingen seksjon).
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	Stasjonenes bokstaveringshastighet, fra svært langsom til svært rask. "Blandet" gir hver stasjon sitt eget tempo.
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	Syngende (eldre operatører, 85 % av stasjonene), blandet eller nøytral bokstavering.
+Durata della sessione in minuti.	Øktens varighet i minutter.
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	Intern logg, eller N1MM Logger+ / QARTest via UDP.
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	Språk og metode for talegjenkjenningen (frakoblet med Vosk eller på nett).
+Livello del rumore di banda.	Nivået på båndstøyen.
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	Hvor mange stasjoner som kaller CQ på båndet for S&amp;P (0 = bare RUN).
+La tua frequenza di CQ iniziale.	Din første CQ-frekvens.
+Quante stazioni ti rispondono in telegrafia (QSO misti).	Hvor mange stasjoner som svarer deg på telegrafi (blandede QSO-er).
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	Forstyrrende stasjoner: 7 av 10 ganger 1 kHz over eller under, 3 av 10 ganger nøyaktig på din frekvens.
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	IARU R1-contesten i november: bare CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Du sender også i CW.
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	Be om bare løpenummeret eller bare lokatoren på nytt. Er det stasjonen som spør deg: F2 eller Enter på tom linje sender bare den delen.
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	Dekoder direkte (DeepCW-modell) stasjonene som kaller deg i CW: tekst under fossefallet, kallesignal ved siden av sporet. Bare på skjermen.
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	Lokal støy som kommer og går: elektrisk gjerde, bil som kjører forbi, kraftlinje, glidende bærebølge, splatter fra en nær stasjon, svitsjet strømforsyning.
+Tutti parlano inglese, anche gli italiani.	Alle snakker engelsk, også italienerne.
+Rispondono più stazioni insieme (fino a 6).	Flere stasjoner svarer samtidig (opptil 6).
+Senti la tua trasmissione, con una voce sintetica.	Du hører din egen sending med en syntetisk stemme.
+Parli al microfono invece di usare la tastiera.	Du snakker i mikrofonen i stedet for å skrive.
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	Lydkort for utgangen; "Kompatibel" hvis du ikke hører noe med enkelte drivere.
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"Min innspilte stemme": sendingene dine med dine egne opptak (engelsk bokstavering); ord som mangler, med en syntetisk stemme.
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	Mikrofonen for taleinndata (frakoblet). Trykk på VIS LYDKORT for å se navnene; listen oppdateres av seg selv når du kobler til et USB-lydkort. Gjenkjenningen på nett bruker alltid standardmikrofonen.
+PROFILO	PROFIL
+SCAMBIO	UTVEKSLING
+PUNTI	POENG
+RS + progressivo + locatore	RS + løpenummer + lokator
+km troncati + 1	avkortede km + 1
+Contest Lazio	Contest Lazio
+RS + progressivo + locatore + provincia	RS + løpenummer + lokator + provins
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × høyeste koeffisient (Nord ×1, Midt ×2, Sør/Lazio ×4, utlandet ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + løpenummer + lokator + seksjonskode (f.eks. C17)
+km × numero di sezioni (estero = 0)	km × antall seksjoner (utlandet = 0)
+RS + locatore (senza progressivo)	RS + lokator (uten løpenummer)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + bonus for hver ny italiensk rute
+Nazionale IT generico	Generell italiensk contest
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	Multibånd 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + løpenummer (ett per bånd) + lokator
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	1 pt/km på hvert bånd; totalt = 144 + sum(bånd × koeffisient), koeffisienter bare fra 432 og opp
+Tutto si scrive in una sola riga, come in Tucnak.	Alt skrives på én linje, som i Tucnak.
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	<kbd>Enter</kbd> på tom linje eller <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	Skriv kallesignalet og trykk <kbd>Enter</kbd>: du gir rapporten. <kbd>F2</kbd> gjentar den.
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	Legg til det du mottar, for eksempel <code>S51VC 59012 JN76XP</code> (med <code>NA</code> eller <code>C17</code> om nødvendig), og trykk <kbd>Enter</kbd>: QSO-en logges.
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	En del av et kallesignal (<code>IK4</code>, <code>S5?</code>) og <kbd>Enter</kbd>: du bokstaverer delen og sier "QRZ?". Bare stasjonene som passer, gjentar.
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> ber om gjentakelse, <kbd>F6</kbd> spør etter nummeret, <kbd>F7</kbd> etter lokatoren (eller provins/seksjon). <kbd>Esc</kbd> stopper sendingen din (stasjonen hører bare en del, og du må gjenta); hvis du ikke sender, tømmes linjen.
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> og <kbd>−</kbd> endrer bokstaveringshastigheten under contesten.
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	Røde linjer i loggen er feil QSO-er: hold musen over dem for å se feilen og de riktige dataene.
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	Fossefallet viser 144.150–144.400 MHz (ZOOM: ±25 kHz). VFO er det grønne tallet; den gule linjen er din RUN-frekvens.
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	<b>Musehjulet</b>: 20 Hz per trinn, med Shift 500 Hz, med Ctrl 5 kHz. Pilene <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Under run virker hjulet som RIT: nesten alle stasjonene ligger litt feil (40–100 Hz, noen ganger opptil 200 Hz). "Δ" viser avviket.
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	<b>Klikk</b> på et spor: du stiller inn på en stasjon som kaller CQ. Skriv kallesignalet og <kbd>Enter</kbd> for å kalle den.
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> tar deg tilbake til CQ-frekvensen. Kaller du CQ et annet sted, blir det den nye RUN-frekvensen.
+Doppio: non trasmettere sopra la stazione	Dobling: ikke send oppå stasjonen
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	Hvis du starter mens stasjonen fortsatt bokstaverer, hører den deg ikke: den sender. Den oppfatter bare den delen av meldingen din som kommer etter at den er ferdig. Gikk den glipp av begynnelsen, har den ikke oppfattet deg: den er stille eller, oftere, spør "again?".
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	Vent til den er ferdig, og gjenta meldingen (<kbd>F2</kbd>). Logger du uten å være oppfattet, er QSO-en feil: "IKKE OPPFATTET". Det samme gjelder i S&amp;P. Kaller du oppå CQ-en dens, hører den deg ikke; gir du rapporten din oppå dens, ber den om den på nytt, og QSO-en er feil til du gjentar den.
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	Med SVAR I CW svarer noen stasjoner på telegrafi, med tone mellom 300 og 800 Hz og hastighet mellom 16 og 28 WPM. De gir RST ("5NN", "579"). Du svarer på fone og gir <b>599</b> i stedet for 59, slik det er ment for blandede QSO-er. I loggen har rapporten 3 sifre.
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	Stasjoner som ikke hører deg, kaller CQ og kjører QSO-er, 7 av 10 ganger 1 kHz over eller under (du hører dem forskjøvet i filteret), 3 av 10 ganger nøyaktig på din frekvens. Den som kjører nøyaktig på din frekvens, er 10 dB svakere enn på HF. "Lett" er én stasjon, "Kraftig" er 2–3.
+Contest multibanda	Multibåndscontest
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	Båndene 144, 432, 1296, 2320, 5760, 10368 og 24048 MHz. Bytt bånd med <b>Ctrl+↑ / Ctrl+↓</b> eller med menyen ved siden av båndnavnet (når QSO-en er ferdig). Hvert bånd har egne løpenumre, og du kan kjøre samme stasjon igjen på et annet bånd. Jo høyere frekvens, desto færre stasjoner og kortere rekkevidde: på 432 når du litt kortere enn på 144, på 24 GHz bare nære stasjoner. Poeng: km på hvert bånd; i totalen ganges båndene fra 432 og opp med sin koeffisient (feltet KOEFFISIENTER TOTALT, for eksempel <code>432=2 1296=3</code>), 144 teller 1.
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	Innenfor cirka 350 km er signalene kraftige og dekker nesten støyen.
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	Mellom 500 og 1000 km er de svake, nær støyen. Normal rekkevidde er cirka 1000 km.
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: når et fly passerer, stiger signalet i 10–25 sekunder, med rask flutter og et lite dopplerskift. Det skjer allerede fra 450–500 km og gir forbindelser opptil cirka 1100 km.
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: over 1000 km kommer det av og til noen gjennom i noen minutter med god tropo, med et stabilt signal som så synker ned i støyen.
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	Mannsstemmer på italiensk, engelsk, tysk, fransk, spansk, russisk og ukrainsk: Piper, Windows (Cosimo) og nevrale Edge-stemmer, allerede inkludert. Hver stasjon har også sin egen klangfarge, så samme stemme høres ut som ulike personer.
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	Er kallesignalet ditt italiensk, eller er contesten nasjonal, svarer 95 % av italienerne på italiensk. Bokstaveringen veksler mellom ICAO og de vanlige italienske ordene (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	Mange italienere sier prefikset som ett ord: "ikappa", "izeta", "itinove", "iessezero". For IW høyst "ivudoppia".
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	Utlendinger snakker sitt eget språk, engelsk, eller engelsk med sin aksent.
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	Stemmen din følger stasjonen: italiensk med italienere, engelsk med utlendinger. Ved CQ avgjør contesten.
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	Hver ARI-seksjon ligger i sin egen by. En stasjon gir seksjonen nærmest lokatoren sin, noen ganger en annen innenfor omtrent ti km (Torre del Greco: Portici, Castellammare, Pompei eller Napoli). Seksjonsstasjoner (IQ…) sender fra byen sin. 10 % er ikke medlem av ARI og gir ingen seksjon.
+Le mie registrazioni (WAV di N1MM)	Mine opptak (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	Fanen <b>OPPTAK</b> → <b>LAST INN WAV-FILER</b>. Velg QSO-filene tatt opp av N1MM (andre programmer går også bra).
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	Den frakoblede gjenkjenningen finner kallesignalet og stedet der det sies, og beholder bare det utdraget. Står kallesignalet i filnavnet, som hos N1MM, brukes det.
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	Med ▶ lytter du til det valgte utdraget. Er CALL feil eller mangler (rødt), så rett det.
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	BRUK I CONTESTEN bestemmer hvor mange anrop som kommer fra opptakene, opp til "Bare mine opptak".
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	I contesten kaller de ekte stemmene deg; deretter tar den syntetiske stemmen utvekslingen. Filene blir bare på denne datamaskinen.
+Voice Input (parli al microfono)	Taleinndata (snakk i mikrofonen)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" starter CQ.
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	Kallesignalet fulgt av "cinque nove…" eller "five nine…" gir rapporten. "ripeti", "numero?", "locatore?" (engelsk "again", "number?", "locator?") ber om gjentakelse. Med dataene på linjen logger "QSL grazie" QSO-en.
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	En del av et kallesignal fulgt av "QRZ?" er et delvis anrop.
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	Bruk hodetelefoner. Den frakoblede gjenkjenningen (Vosk) virker uten internett; første gang tar det noen sekunder å laste den.
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Kryss av for Radio, Contacts og External Call Lookup, med mål <code>127.0.0.1:12060</code>.<br> QARTest: Options &gt; External Broadcast Data. Aktiver QSO, Call Lookup og Radio info, med IP 127.0.0.1 og port 12060.
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	Velg LOGGER = N1MM eller QARTest i oppsettet. Loggprogrammets funksjonstaster styrer traineren, som vurderer de loggede QSO-ene.
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	Hører du ingenting? Bruk <b>LYDTEST</b> i oppsettet. Kontroller Windows-volumet, glidebryteren VOL og LYDUTGANG. Hvis måleren 🔊 beveger seg, men du ikke hører noe, prøv LYDMODUS = Kompatibel.
