@@ -135,7 +135,7 @@ const voices = [
   { id: 'es_davefx', lang: 'es', model: 'es_ES-davefx-medium' },
   { id: 'es_carlfm', lang: 'es', model: 'es_ES-carlfm-x_low' },
   { id: 'es_ald', lang: 'es', model: 'es_MX-ald-medium' },
-  // not in the repository until its licence is settled (see README, "Voce slovena"); without it S5 stations use the other voices
+  // licences and credits: app/web/voices/CREDITI-VOCE-SL.txt
   { id: 'sl_artur', lang: 'sl', model: 'sl_SI-artur-medium' },
   // Edge neural voices (more natural; generated once at build time, then fully offline)
   { id: 'it_diego', lang: 'it', engine: 'edge', model: 'it-IT-DiegoNeural', locale: 'it-IT' },

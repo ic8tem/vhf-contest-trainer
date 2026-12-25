@@ -1,0 +1,13 @@
+Voce slovena / Slovenian voice: sl_artur.bin
+
+IT  Le clip in sl_artur.bin sono state sintetizzate con il modello Piper "sl_SI-artur-medium",
+    addestrato da ppisljar (https://github.com/ppisljar) su ppisljar/artur_studio_tts, ricavato dalle registrazioni
+    in studio del corpus "ASR database ARTUR 1.0 (audio)", CLARIN.SI, http://hdl.handle.net/11356/1776.
+    Modifiche: sintesi di parole singole, taglio dei silenzi, filtro e riduzione a 8 kHz.
+    Licenze dichiarate: modello CC BY 4.0, insieme di dati CC BY 3.0, corpus CC BY-SA 4.0.
+    Per rispettare la piu' restrittiva, sl_artur.bin e' distribuito con licenza CC BY-SA 4.0:
+    https://creativecommons.org/licenses/by-sa/4.0/   La licenza riguarda solo questo file, non il programma.
+
+EN  Clips synthesized with the Piper model "sl_SI-artur-medium" by ppisljar (model: CC BY 4.0; dataset
+    ppisljar/artur_studio_tts: CC BY 3.0; source corpus ARTUR 1.0, CLARIN.SI, hdl.handle.net/11356/1776: CC BY-SA 4.0).
+    Changes: single words, silence trimmed, filtered and resampled to 8 kHz. This file only is distributed under CC BY-SA 4.0.
