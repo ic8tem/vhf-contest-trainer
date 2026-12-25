@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	स्टेशन डेटाबेस जाँचें (कॉल साइन और लोकेटर)
+Guida	मार्गदर्शिका
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	हर बैंड: अंक km में। कुल = 144 + योग(बैंड × गुणांक)
+vuoto = non socio	खाली = सदस्य नहीं
+Livello audio in uscita — clic per riattivare l'audio	ऑडियो आउटपुट स्तर — ऑडियो फिर चालू करने के लिए क्लिक करें
+F12: filtro CW stretto 500 Hz sul pitch	F12: टोन पर 500 Hz का संकरा CW फ़िल्टर
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	एंटीना: Ctrl+← → ±10°, Ctrl+Shift ±45°, कंपास पर क्लिक या व्हील
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	आपके प्रसारण आपकी रिकॉर्ड की गई आवाज़ का उपयोग करते हैं (सेटअप में मेरी आवाज़)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	बैंड बदलें (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	व्हील: 20 Hz · Shift+व्हील: 500 Hz · Ctrl+व्हील: 5 kHz
+Velocità spelling (tasti + / −)	वर्तनी की गति (कुंजियाँ + / −)
+Zoom ±25 kHz	ज़ूम ±25 kHz
+Torna alla frequenza di RUN	RUN आवृत्ति पर लौटें
+Clic: sintonizza · rotella: VFO	क्लिक: ट्यून · व्हील: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: सुनाई देने वाले ऑडियो से डीकोड किया पाठ
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / कॉल / लॉग   (F1 CQ · F5 दोहराएँ · F6 NR? · F7 LOC? · Esc से TX बंद / साफ़)
+F6: chiedi di ripetere solo il progressivo	F6: केवल सीरियल नंबर दोहराने को कहें
+F7: chiedi di ripetere solo il locatore	F7: केवल लोकेटर दोहराने को कहें
+CONTEST SETUP	प्रतियोगिता सेटअप
+CONFIGURE	सेटिंग
+REGISTRAZIONI	रिकॉर्डिंग
+LEADERBOARD	रैंकिंग
+HELP	सहायता
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 नवंबर (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Lazio प्रतियोगिता (RS + NR + LOC + PROV · km × ज़ोन गुणांक)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	ARI सेक्शन प्रतियोगिता (RS + NR + LOC + SEZ · km × सेक्शनों की संख्या)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, सीरियल के बिना · km + वर्ग बोनस)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	सामान्य इतालवी राष्ट्रीय (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	मल्टीबैंड 144 MHz – 24 GHz (RS + NR + LOC · प्रति बैंड km, कुल × गुणांक)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	कुल के गुणांक (केवल 432 और ऊपर; 144 = 1)
+MY PROV	मेरा प्रांत
+MY SEZ ARI	मेरा ARI सेक्शन
+SPELLING SPEED	वर्तनी की गति
+Molto lento	बहुत धीमी
+Lento	धीमी
+Normale	सामान्य
+Veloce	तेज़
+Molto veloce	बहुत तेज़
+Misto (ogni stazione diversa)	मिश्रित (हर स्टेशन अलग)
+MY VOICE (TX)	मेरी आवाज़ (TX)
+Sintetica (automatica)	कृत्रिम (स्वचालित)
+La mia voce registrata (IC8TEM)	मेरी रिकॉर्ड की आवाज़ (IC8TEM)
+VOICE STYLE	आवाज़ की शैली
+Cantilena (operatori anziani)	लयदार (वरिष्ठ ऑपरेटर)
+Misto	मिश्रित
+Speller neutro	सपाट वर्तनी
+DURATION	अवधि
+Interno	आंतरिक
+MIC LANG	माइक की भाषा
+MIC ENGINE	वाक् पहचान
+Offline (Vosk, senza internet)	ऑफ़लाइन (Vosk, बिना इंटरनेट)
+Online (Edge/Chrome)	ऑनलाइन (Edge/Chrome)
+NOISE	शोर
+Basso	कम
+Alto	अधिक
+BAND ACTIVITY (S&P)	बैंड गतिविधि (S&P)
+Nessuna (solo RUN)	कोई नहीं (केवल RUN)
+5 stazioni in CQ	5 स्टेशन CQ पुकारते हुए
+10 stazioni in CQ	10 स्टेशन CQ पुकारते हुए
+20 stazioni in CQ	20 स्टेशन CQ पुकारते हुए
+RUN FREQ (MHz)	RUN आवृत्ति (MHz)
+RISPOSTE IN CW (QSO MISTI)	CW में उत्तर (मिश्रित QSO)
+Nessuna	कोई नहीं
+Qualcuna	कुछ
+Spesso	अक्सर
+QRM IN RUN	RUN में QRM
+Nessuno	कोई नहीं
+Leggero (1 stazione)	हल्का (1 स्टेशन)
+Forte (2–3 stazioni)	तेज़ (2–3 स्टेशन)
+RUMORI INTERMITTENTI	रुक-रुक कर शोर
+Ogni tanto	कभी-कभी
+MY CW SPEED (WPM)	मेरी CW गति (WPM)
+CW SPEED STAZIONI	स्टेशनों की CW गति
+Lento (12–20 WPM)	धीमी (12–20 WPM)
+Normale (16–28 WPM)	सामान्य (16–28 WPM)
+Veloce (22–32 WPM)	तेज़ (22–32 WPM)
+Molto veloce (28–40 WPM)	बहुत तेज़ (28–40 WPM)
+English Only	केवल अंग्रेज़ी
+Pileup Mode	Pileup मोड
+TX Monitor (ascolta la mia trasmissione)	TX मॉनिटर (अपना प्रसारण सुनूँ)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (CW में पुकारने वाले को डीकोड करता है)
+Antenna direttiva (puntala con Ctrl+← →)	दिशात्मक एंटीना (Ctrl+← → से घुमाएँ)
+Aiuto database (nominativo ↔ locatore, già a log)	डेटाबेस सहायता (कॉल साइन ↔ लोकेटर, पहले से लॉग में)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	वॉइस इनपुट (माइक में बोलें: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	ऑडियो आउटपुट
+Predefinita di sistema	सिस्टम डिफ़ॉल्ट
+MICROFONO (Voice Input)	माइक्रोफ़ोन (वॉइस इनपुट)
+Predefinito di sistema	सिस्टम डिफ़ॉल्ट
+MODALITÀ AUDIO	ऑडियो मोड
+Standard (16 kHz)	मानक (16 kHz)
+Compatibile (frequenza della scheda)	संगत (साउंड कार्ड की आवृत्ति)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 साउंड कार्ड की सूची (नाम सहित आउटपुट और माइक: ब्राउज़र माइक की अनुमति माँगता है)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 ऑडियो परीक्षण: शोर + आवाज़, फिर एक बीप
+START SIMULATION	सिमुलेशन शुरू करें
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	N1MM (या अन्य प्रोग्राम) से रिकॉर्ड किए QSO की WAV फ़ाइलें लोड करें। ऑफ़लाइन पहचान कॉल साइन और उसके बोले जाने का स्थान ढूँढती है: प्रतियोगिता में ये असली आवाज़ें कृत्रिम आवाज़ों के साथ आपको पुकारती हैं। यदि कॉल साइन फ़ाइल के नाम में है (जैसा N1MM करता है) तो वही उपयोग होता है। CALL स्तंभ जाँचें और ज़रूरत हो तो सुधारें। फ़ाइलें केवल इसी कंप्यूटर पर रहती हैं।
+LINGUA DELLE REGISTRAZIONI	रिकॉर्डिंग की भाषा
+USO NEL CONTEST	प्रतियोगिता में उपयोग
+Non usare	उपयोग न करें
+1 chiamata su 5	हर 5 में से 1 कॉल
+Metà delle chiamate	आधी कॉलें
+Solo le mie registrazioni	केवल मेरी रिकॉर्डिंग
+📂 CARICA FILE WAV	📂 WAV फ़ाइलें लोड करें
+SENTITO	सुना गया
+SEC	से.
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 सभी रिकॉर्डिंग मिटाएँ
+DATA	तिथि
+PUNTI	अंक
+ERR	त्रुटि
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   कोई QSO नहीं
+FILTRO 2.7k	फ़िल्टर 2.7k
+🎙 TX: la mia voce	🎙 TX: मेरी आवाज़
+VEL	गति
+CW SKIMMER · in ascolto	CW SKIMMER · सुन रहा है
+▣ CALLSIGN	▣ कॉल साइन
+▢ RCVD SERIAL	▢ प्राप्त नंबर
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) अगला नंबर
+🏆 LIVE STATS	🏆 लाइव आँकड़े
+TOTAL POINTS	कुल अंक
+VALID QSOS	मान्य QSO
+ERRORS	त्रुटियाँ
+RATE/H	QSO/घंटा
+AVG QRB	औसत QRB
+SEZIONI (MOLT.)	सेक्शन (गुणक)
+PUNTI PER BANDA	प्रति बैंड अंक
+BEST DX	सर्वश्रेष्ठ DX
+READY	तैयार
+F5: REPEAT	F5: दोहराएँ
+ESC: STOP TX	ESC: TX बंद
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: CW में पाठ
+F12: FILTRO CW	F12: CW फ़िल्टर
+↑↓ / ROTELLA: VFO	↑↓ / माउस व्हील: VFO
++ / −: VEL	+ / −: गति
+CTRL+↑↓: BANDA	CTRL+↑↓: बैंड
+? HELP	? सहायता
+Archivio non disponibile: {0}	संग्रह उपलब्ध नहीं: {0}
+Ascolta il pezzo usato	उपयोग किया गया अंश सुनें
+Elimina	हटाएँ
+Nessuna registrazione.	कोई रिकॉर्डिंग नहीं।
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	{0} रिकॉर्डिंग, {1} प्रतियोगिता के लिए तैयार (जहाँ लाल है वहाँ CALL लिखें)।
+{0} registrazioni, {1} pronte per il contest.	{0} रिकॉर्डिंग, {1} प्रतियोगिता के लिए तैयार।
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	फ़ाइल {0}/{1}: {2}  (पहली बार पहचान लोड होती है, कुछ सेकंड)
+Errore: {0}	त्रुटि: {0}
+Cancellare tutte le registrazioni caricate?	क्या सभी लोड की गई रिकॉर्डिंग मिटाएँ?
+Nessun risultato	कोई परिणाम नहीं
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	RUN आवृत्ति 144.000 और 146.000 MHz के बीच होनी चाहिए।
+Controlla nominativo e locator (6 caratteri).	कॉल साइन और लोकेटर जाँचें (6 वर्ण)।
+Caricamento voci e database…	आवाज़ें और डेटाबेस लोड हो रहे हैं…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	त्रुटि: {0} (इसे VHFContestTrainer.exe से चलाएँ)
+SEZIONE ARI	ARI सेक्शन
+PROVINCIA	प्रांत
+DATABASE · scrivi un pezzo di nominativo o un locatore	डेटाबेस · कॉल साइन का अंश या लोकेटर लिखें
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / कॉल / लॉग   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter CW में पाठ · F12 500 Hz फ़िल्टर · Esc से TX बंद)
+LOG INTERNO	आंतरिक लॉग
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	{0} की प्रतीक्षा (UDP 12060)… लॉगर में F1/CQ दबाएँ
+READY — premi Invio o F1 per chiamare CQ	तैयार — CQ पुकारने के लिए Enter या F1 दबाएँ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	प्रतियोगिता समाप्त — QSO: {0} · मान्य: {1} · अंक: {2} · त्रुटियाँ: {3}% · दर: {4}/घंटा
+FILTRO 500	फ़िल्टर 500
+NIL: nessuna stazione {0}	NIL: स्टेशन {0} नहीं है
+NON COPIATO: {0}	कॉपी नहीं हुआ: {0}
+QSO {0} ERRATO: {1}	QSO {0} ग़लत: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: अब उसने आपको कॉपी किया  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} ने आपको कॉपी नहीं किया: {1}। दोहराएँ (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} दोहराने को कह रहा है: {1}। केवल वही भेजने के लिए F2 या Enter (खाली पंक्ति) दबाएँ
+✓ A LOG	✓ लॉग में
+nessun nominativo con {0}	{0} वाला कोई कॉल साइन नहीं
+a log: {0}	लॉग में: {0}
+nessuna stazione nel database	डेटाबेस में कोई स्टेशन नहीं
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX बाधित: {0} ने केवल कुछ भाग सुना। दोहराएँ (F2)
+TX INTERROTTA	TX बाधित
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	{0} के साथ टकराव: वह अभी प्रसारण कर रहा था और आपको नहीं सुना। उसके समाप्त होने तक रुकें, फिर दोहराएँ (F2)
+Finisci il QSO prima di cambiare banda	बैंड बदलने से पहले QSO पूरा करें
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — सीरियल नंबर {1}। CQ पुकारें (F1) या बैंड पर खोजें
+  — corretto: {0}	  — सही: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	गति: {0}
+Velocità spelling: {0}	वर्तनी की गति: {0}
+Collegato al ponte UDP — in ascolto di {0}	UDP ब्रिज से जुड़ा — {0} को सुन रहा है
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	UDP ब्रिज तक पहुँच नहीं: प्रोग्राम को VHFContestTrainer.exe से चलाएँ
+Microfono: {0}	माइक्रोफ़ोन: {0}
+AUDIO OFF — clic qui	ऑडियो बंद — यहाँ क्लिक करें
+(scheda scelta non collegata)	(चुना गया कार्ड जुड़ा नहीं है)
+Uscita	आउटपुट
+Microfono	माइक्रोफ़ोन
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	यह ब्राउज़र आउटपुट चुनने नहीं देता: Chrome या Edge का उपयोग करें
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	माइक चुना गया: वॉइस इनपुट की अगली शुरुआत से लागू (ऑफ़लाइन/Vosk)।
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	कोई ऑडियो इनपुट नहीं मिला: माइक के बिना (रेडियो का USB कोडेक भी चलेगा) Edge और Chrome कार्डों के नाम नहीं दिखाते। कोई इनपुट जोड़ें या चालू करें और फिर प्रयास करें।
+Il microfono è occupato da un altro programma: chiudilo e riprova.	माइक किसी अन्य प्रोग्राम के उपयोग में है: उसे बंद करें और फिर प्रयास करें।
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	माइक की अनुमति नहीं मिली। Edge में: ऊपर ताले (या कैमरे) का चिह्न → माइक्रोफ़ोन → अनुमति दें। Windows में: सेटिंग › गोपनीयता › माइक्रोफ़ोन → "डेस्कटॉप ऐप्स को माइक्रोफ़ोन तक पहुँचने दें"। फिर प्रयास करें।
+{0} schede audio trovate.	{0} साउंड कार्ड मिले।
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	किसी कार्ड का नाम नहीं: कार्ड जोड़ें और फिर प्रयास करें।
+Uscita non disponibile: {0}	आउटपुट उपलब्ध नहीं: {0}
+Prova audio…	ऑडियो परीक्षण…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	ऑडियो स्थिति: {0} · {1} Hz · स्तर {2} dBFS। अभी एक बीप आएगी।
+BEEP bloccato: {0}	बीप अवरुद्ध: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	केवल बीप सुनाई देती है? ऑडियो मोड = संगत रखें। कुछ नहीं सुनाई देता? ऑडियो आउटपुट में दूसरा उपकरण चुनें (पहले साउंड कार्ड की सूची दबाएँ) और फिर प्रयास करें।
+Errore audio: {0}	ऑडियो त्रुटि: {0}
+lib/vosk.js mancante	lib/vosk.js नहीं मिली
+carico il riconoscimento offline ({0})…	ऑफ़लाइन पहचान लोड हो रही है ({0})…
+riconoscimento offline pronto ({0} parole)	ऑफ़लाइन पहचान तैयार ({0} शब्द)
+riconoscimento del browser non disponibile: usa Edge o Chrome	ब्राउज़र की वाक् पहचान उपलब्ध नहीं: Edge या Chrome का उपयोग करें
+riconoscimento…	पहचान जारी…
+il PROGRESSIVO	सीरियल नंबर
+il LOCATORE	लोकेटर
+la PROVINCIA	प्रांत
+la SEZIONE ARI	ARI सेक्शन
+MOLTO LENTO	बहुत धीमी
+LENTO	धीमी
+NORMALE	सामान्य
+VELOCE	तेज़
+MOLTO VELOCE	बहुत तेज़
+MISTO	मिश्रित
+hai interrotto la trasmissione	आपने प्रसारण बीच में रोका
+hai trasmesso sopra di lui	आपने उसके ऊपर प्रसारण किया
+(nessuna)	(कोई नहीं)
+SEZ	सेक्शन
+ripeti	दोहराएँ
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — स्टेशन डेटाबेस की जाँच
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	आपके प्रतियोगिता लॉग: इनसे असली कॉल साइन और लोकेटर लेकर डेटाबेस सुधारा जाता है
+Cerca nominativo o locatore	कॉल साइन या लोकेटर खोजें
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	कॉल साइन और लोकेटर जाँचता है: प्रारूप, अस्तित्वहीन इतालवी उपसर्ग, उपसर्ग के देश से दूर लोकेटर, एक ही कॉल साइन के कई लोकेटर। CSV वही IARU रोबोट की है (हर पंक्ति में <code>"CALL";"LOCATOR"</code>)। <b>ट्रेनर में उपयोग करें</b> साफ़ संस्करण इस ब्राउज़र में सहेजता है: प्रतियोगिता अंतर्निहित डेटाबेस की जगह उसी का उपयोग करेगी।
+🗂 Verifica database stazioni	🗂 स्टेशन डेटाबेस की जाँच
+Database incluso	अंतर्निहित डेटाबेस
+📂 Apri CSV…	📂 CSV खोलें…
+📥 Correggi con ADIF / EDI…	📥 ADIF / EDI से सुधारें…
+⬇ CSV pulito	⬇ साफ़ CSV
+⬇ CSV errori	⬇ त्रुटियों की CSV
+Usa nel trainer	ट्रेनर में उपयोग करें
+RIGA	पंक्ति
+NOMINATIVO	कॉल साइन
+LOCATORE	लोकेटर
+PROBLEMA	समस्या
+CORREZIONE PROPOSTA	प्रस्तावित सुधार
+nel database a {0}	डेटाबेस में {0} पर
+nel database a {0} (anche il locatore ha un carattere sbagliato)	डेटाबेस में {0} पर (लोकेटर का भी एक वर्ण ग़लत है)
+esiste, ma a {0} km	मौजूद है, पर {0} km दूर
+non presente nel database	डेटाबेस में नहीं
+uguale alla riga {0}	पंक्ति {0} के समान
+formato del nominativo	कॉल साइन का प्रारूप
+manca il nominativo	कॉल साइन नहीं है
+formato del locatore (6 caratteri, es. JN70CN)	लोकेटर का प्रारूप (6 वर्ण, जैसे JN70CN)
+manca il locatore	लोकेटर नहीं है
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	इटली में नहीं है (IK9/IZ9, IT केवल 9, IS केवल 0, IN और IV केवल 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	क्षेत्र के दो अंक: सामान्य इतालवी कॉल साइन में एक होता है (जैसे I22NNZ: W अंक 2 के नीचे है, इसलिए IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	उपसर्ग नहीं है (UK के नौसिखिए 2E0 2W0 2M0 2I0 2D0 2J0 2U0 हैं; E0 आवंटित नहीं)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 के बाद अंक: संभवतः DO, जिसमें अक्षर O शून्य लिखा गया
+{0}: atteso {1}	{0}: अपेक्षित {1}
+{0} locatori, distanti fino a {1} km	{0} लोकेटर, {1} km तक दूर
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} डेटाबेस में उसी लोकेटर में {1} बार है ({2}), {3} केवल एक बार
+da confermare	पुष्टि बाक़ी
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} और IK{0} एक ही लाइसेंस हैं: {1} ({2} बार) और {3} ({4} बार) दोनों नहीं हो सकते
+stesso numero di presenze: scegli tu	प्रविष्टियाँ बराबर: आप चुनें
+nell'elenco delle correzioni confermate	पुष्ट सुधारों की सूची में
+{0} — {1} stazioni pulite	{0} — {1} साफ़ स्टेशन
+database incluso ({0} stazioni)	अंतर्निहित डेटाबेस ({0} स्टेशन)
+database corretto con {0} log	{0} लॉग से सुधारा गया डेटाबेस
+righe · {0} buone	पंक्तियाँ · {0} सही
+{0} segnalazioni (prime 1000)	{0} सूचनाएँ (पहले 1000)
+{0} segnalazioni	{0} सूचनाएँ
+tenuto com'è (scelta tua)	जैसा है वैसा रखा (आपकी पसंद)
+annulla	वापस लें
+sicura	पक्का
+possibile	संभव
+Sì, è questo	हाँ, यही है
+No, il nominativo è giusto	नहीं, कॉल साइन सही है
+Nel trainer ora è attivo: {0}	ट्रेनर में अब सक्रिय: {0}
+torna al database incluso	अंतर्निहित डेटाबेस पर लौटें
+Nel trainer ora è attivo il database incluso.	ट्रेनर में अब अंतर्निहित डेटाबेस सक्रिय है।
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	फ़ाइलों में कोई मान्य QSO नहीं मिला (कॉल साइन और 6 वर्ण का लोकेटर चाहिए)।
+Dai tuoi log	आपके लॉग से
+{0} QSO, {1} stazioni	{0} QSO, {1} स्टेशन
+{0} nuove	{0} नए
+{0} locatori corretti	{0} लोकेटर सुधारे
+{0} confermate	{0} पुष्ट
+Correzioni:	सुधार:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	अगली प्रतियोगिताओं में उपयोग के लिए <b>ट्रेनर में उपयोग करें</b> दबाएँ।
+Spazio del browser esaurito: database troppo grande.	ब्राउज़र की जगह भर गई: डेटाबेस बहुत बड़ा है।
+Fatto: il prossimo contest userà {0} stazioni.	हो गया: अगली प्रतियोगिता {0} स्टेशन उपयोग करेगी।
+Nominativo non valido	अमान्य कॉल साइन
+Locatore non valido	अमान्य लोकेटर
+Prefisso italiano inesistente	अस्तित्वहीन इतालवी उपसर्ग
+Locatore lontano dal paese	देश से दूर लोकेटर
+Forse un altro nominativo scritto male	शायद ग़लत लिखा कोई और कॉल साइन
+Stesso nominativo, locatori lontani	एक कॉल साइन, दूर-दूर के लोकेटर
+Righe doppie (uguali)	दोहरी पंक्तियाँ (समान)
+confermata da te	आपके द्वारा पुष्ट
+correzione confermata (elenco del trainer)	पुष्ट सुधार (ट्रेनर की सूची)
+Finestra chiusa: il programma si chiude.	विंडो बंद हुई: प्रोग्राम बंद हो रहा है।
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	UDP ब्रिज पोर्ट {0} पर सुन रहा है (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	बाहर निकलने के लिए यह विंडो बंद करें।
+CW Skimmer: modello DeepCW caricato	CW Skimmer: DeepCW मॉडल लोड हुआ
+Pacchetto UDP non XML ignorato: {0}	ग़ैर-XML UDP पैकेट अनदेखा: {0}
+Porta UDP {0} non disponibile: {1}	UDP पोर्ट {0} उपलब्ध नहीं: {1}
+Apri {0} nel browser.	अपने ब्राउज़र में {0} खोलें।

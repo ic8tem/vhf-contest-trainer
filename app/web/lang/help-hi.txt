@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	फ़ोन पर VHF प्रतियोगिताओं का अभ्यास सिम्युलेटर, Morse Runner जैसा पर आवाज़ों के साथ। स्टेशन आपके CQ का उत्तर देते हैं, pileup में भी, S&amp;P के लिए बैंड पर CQ पुकारते हैं और चुनी प्रतियोगिता का आदान-प्रदान देते हैं। ध्वनि SSB रिसीवर जैसी है: 300–2800 Hz बैंड, कम्प्रेशन, शोर, चटचटाहट, QSB और AGC।
+Avvio	शुरुआत
+Il setup	सेटअप
+Contest disponibili	उपलब्ध प्रतियोगिताएँ
+Tastiera e log	कीबोर्ड और लॉग
+Pileup, waterfall e S&amp;P	Pileup, वॉटरफ़ॉल और S&amp;P
+Doppio	टकराव
+QSO misti SSB/CW	मिश्रित QSO SSB/CW
+QRM in RUN	RUN में QRM
+Multibanda	मल्टीबैंड
+Propagazione	प्रसार
+Voci e lingue	आवाज़ें और भाषाएँ
+Sezioni ARI	ARI सेक्शन
+Le mie registrazioni	मेरी रिकॉर्डिंग
+Voice Input (microfono)	वॉइस इनपुट (माइक्रोफ़ोन)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	ऑडियो समस्याएँ
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	<code>VHFContestTrainer.exe</code> पर डबल क्लिक करें। यह एक ही फ़ाइल है जिसमें पृष्ठ, आवाज़ें और वाक् पहचान हैं, और यह बिना इंटरनेट चलती है। Edge या Chrome की विंडो खुलती है। बाहर निकलने के लिए विंडो बंद करें: प्रोग्राम कुछ मिनट बाद अपने आप बंद हो जाता है, या काली विंडो तुरंत बंद कर दें।
+CAMPO	फ़ील्ड
+A COSA SERVE	किस काम का
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	आपका कॉल साइन और लोकेटर। दूरियाँ और अंक यहीं से गिने जाते हैं।
+Il regolamento: scambio e punteggio (vedi sotto).	नियम: आदान-प्रदान और अंक (नीचे देखें)।
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	आपका प्रांत (खाली: लोकेटर से निकाला जाता है) और आपका ARI सेक्शन (खाली: आप सदस्य नहीं हैं और सेक्शन नहीं देते)।
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	स्टेशनों की वर्तनी गति, बहुत धीमी से बहुत तेज़ तक। "मिश्रित" हर स्टेशन को अपनी गति देता है।
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	लयदार (वरिष्ठ ऑपरेटर, 85% स्टेशन), मिश्रित, या सपाट वर्तनी।
+Durata della sessione in minuti.	सत्र की अवधि मिनटों में।
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	आंतरिक लॉग, या UDP से N1MM Logger+ / QARTest।
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	वाक् पहचान की भाषा और विधि (Vosk ऑफ़लाइन या ऑनलाइन)।
+Livello del rumore di banda.	बैंड के शोर का स्तर।
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	S&amp;P के लिए बैंड पर कितने स्टेशन CQ पुकारते हैं (0 = केवल RUN)।
+La tua frequenza di CQ iniziale.	आपकी शुरुआती CQ आवृत्ति।
+Quante stazioni ti rispondono in telegrafia (QSO misti).	कितने स्टेशन टेलीग्राफ़ी में उत्तर देते हैं (मिश्रित QSO)।
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	बाधा डालने वाले स्टेशन: 10 में से 7 बार 1 kHz ऊपर या नीचे, 10 में से 3 बार ठीक आपकी आवृत्ति पर।
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	IARU R1 की नवंबर प्रतियोगिता: केवल CW, 144.025–144.150, RST + NR + LOC, 1 pt/km। आप भी CW में प्रसारण करते हैं।
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	केवल सीरियल नंबर या केवल लोकेटर दोहराने को कहें। यदि स्टेशन आपसे माँगे: F2 या खाली पंक्ति पर Enter केवल वही भाग भेजता है।
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	CW में पुकारने वाले स्टेशनों को सीधे डीकोड करता है (DeepCW मॉडल): पाठ वॉटरफ़ॉल के नीचे, कॉल साइन निशान के पास। केवल स्क्रीन पर।
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	आते-जाते स्थानीय व्यवधान: बिजली की बाड़, गुज़रती कार, बिजली की लाइन, खिसकता कैरियर, पास के स्टेशन का splatter, स्विचिंग पावर सप्लाई।
+Tutti parlano inglese, anche gli italiani.	सब अंग्रेज़ी बोलते हैं, इतालवी भी।
+Rispondono più stazioni insieme (fino a 6).	कई स्टेशन एक साथ उत्तर देते हैं (6 तक)।
+Senti la tua trasmissione, con una voce sintetica.	आप अपना प्रसारण कृत्रिम आवाज़ में सुनते हैं।
+Parli al microfono invece di usare la tastiera.	कीबोर्ड की जगह आप माइक में बोलते हैं।
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	आउटपुट साउंड कार्ड; कुछ ड्राइवरों के साथ कुछ न सुनाई दे तो "संगत"।
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"मेरी रिकॉर्ड की आवाज़": आपके प्रसारण आपकी रिकॉर्डिंग से (अंग्रेज़ी वर्तनी); बाक़ी शब्द कृत्रिम आवाज़ में।
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	वॉइस इनपुट का माइक (ऑफ़लाइन)। नाम देखने के लिए साउंड कार्ड की सूची दबाएँ; USB कार्ड जोड़ने पर सूची अपने आप ताज़ा होती है। ऑनलाइन पहचान हमेशा डिफ़ॉल्ट माइक का उपयोग करती है।
+PROFILO	प्रतियोगिता
+SCAMBIO	आदान-प्रदान
+PUNTI	अंक
+RS + progressivo + locatore	RS + सीरियल नंबर + लोकेटर
+km troncati + 1	पूर्ण km + 1
+Contest Lazio	Lazio प्रतियोगिता
+RS + progressivo + locatore + provincia	RS + सीरियल नंबर + लोकेटर + प्रांत
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × सबसे बड़ा गुणांक (उत्तर ×1, मध्य ×2, दक्षिण/Lazio ×4, विदेश ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + सीरियल नंबर + लोकेटर + सेक्शन कोड (जैसे C17)
+km × numero di sezioni (estero = 0)	km × सेक्शनों की संख्या (विदेश = 0)
+RS + locatore (senza progressivo)	RS + लोकेटर (सीरियल के बिना)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + हर नए इतालवी वर्ग पर बोनस
+Nazionale IT generico	सामान्य इतालवी राष्ट्रीय
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	मल्टीबैंड 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + सीरियल नंबर (हर बैंड का अलग) + लोकेटर
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	हर बैंड पर 1 pt/km; कुल = 144 + योग(बैंड × गुणांक), गुणांक केवल 432 और ऊपर
+Tutto si scrive in una sola riga, come in Tucnak.	सब कुछ एक ही पंक्ति में लिखा जाता है, जैसे Tucnak में।
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	खाली पंक्ति पर <kbd>Enter</kbd> या <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?")।
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	कॉल साइन लिखें और <kbd>Enter</kbd> दबाएँ: आप रिपोर्ट देते हैं। <kbd>F2</kbd> उसे दोहराता है।
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	जो प्राप्त हो वह जोड़ें, जैसे <code>S51VC 59012 JN76XP</code> (ज़रूरत हो तो <code>NA</code> या <code>C17</code> के साथ), और <kbd>Enter</kbd> दबाएँ: QSO लॉग में चला जाता है।
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	कॉल साइन का अंश (<code>IK4</code>, <code>S5?</code>) और <kbd>Enter</kbd>: आप उस अंश की वर्तनी करके "QRZ?" कहते हैं। केवल मेल खाने वाले स्टेशन दोहराते हैं।
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> दोहराने को कहता है, <kbd>F6</kbd> नंबर, <kbd>F7</kbd> लोकेटर (या प्रांत/सेक्शन) माँगता है। <kbd>Esc</kbd> आपका प्रसारण रोकता है (स्टेशन केवल कुछ भाग सुनता है और आपको दोहराना होता है); प्रसारण न हो तो पंक्ति साफ़ करता है।
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> और <kbd>−</kbd> प्रतियोगिता के दौरान वर्तनी की गति बदलते हैं।
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	लॉग की लाल पंक्तियाँ ग़लत QSO हैं: त्रुटि और सही जानकारी देखने के लिए उन पर माउस ले जाएँ।
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	वॉटरफ़ॉल 144.150–144.400 MHz दिखाता है (ZOOM: ±25 kHz)। VFO हरी संख्या है; पीली रेखा आपकी RUN आवृत्ति है।
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	माउस <b>व्हील</b>: हर क़दम 20 Hz, Shift के साथ 500 Hz, Ctrl के साथ 5 kHz। तीर <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz। run में व्हील RIT का काम करता है: लगभग सभी स्टेशन थोड़े हटे होते हैं (40–100 Hz, कभी 200 Hz तक)। "Δ" अंतर दिखाता है।
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	किसी निशान पर <b>क्लिक</b>: आप CQ पुकारने वाले स्टेशन पर ट्यून हो जाते हैं। पुकारने के लिए कॉल साइन लिखें और <kbd>Enter</kbd> दबाएँ।
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> आपको CQ आवृत्ति पर लौटाता है। कहीं और CQ पुकारें तो वही नई RUN आवृत्ति बन जाती है।
+Doppio: non trasmettere sopra la stazione	टकराव: स्टेशन के ऊपर प्रसारण न करें
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	यदि आप तब शुरू करें जब स्टेशन अभी वर्तनी कर रहा हो, तो वह आपको नहीं सुनता: वह प्रसारण कर रहा है। वह आपके संदेश का केवल वह भाग लेता है जो उसके समाप्त होने के बाद आए। शुरुआत छूट गई तो उसने आपको कॉपी नहीं किया: वह चुप रहता है या, अधिकतर, पूछता है "again?"।
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	उसके समाप्त होने तक रुकें और संदेश दोहराएँ (<kbd>F2</kbd>)। बिना कॉपी हुए लॉग करें तो QSO ग़लत है: "कॉपी नहीं हुआ"। S&amp;P में भी यही है। उसके CQ के ऊपर पुकारें तो वह नहीं सुनता; उसकी रिपोर्ट के ऊपर अपनी रिपोर्ट दें तो वह फिर माँगता है और दोहराने तक QSO ग़लत रहता है।
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	CW में उत्तर के साथ कुछ स्टेशन टेलीग्राफ़ी में उत्तर देते हैं, टोन 300 से 800 Hz और गति 16 से 28 WPM। वे RST देते हैं ("5NN", "579")। आप फ़ोन पर उत्तर देते हैं और 59 की जगह <b>599</b> देते हैं, जैसा मिश्रित QSO के लिए निर्धारित है। लॉग में रिपोर्ट 3 अंकों की है।
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	जो स्टेशन आपको नहीं सुनते वे CQ पुकारते और QSO करते हैं, 10 में से 7 बार 1 kHz ऊपर या नीचे (फ़िल्टर में हटे हुए सुनाई देते हैं), 10 में से 3 बार ठीक आपकी आवृत्ति पर। ठीक आपकी आवृत्ति वाला HF की तुलना में 10 dB कमज़ोर आता है। "हल्का" एक स्टेशन, "तेज़" 2–3 हैं।
+Contest multibanda	मल्टीबैंड प्रतियोगिता
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	बैंड 144, 432, 1296, 2320, 5760, 10368 और 24048 MHz। बैंड <b>Ctrl+↑ / Ctrl+↓</b> से या बैंड के नाम के पास वाले मेनू से बदलें (QSO पूरा होने पर)। हर बैंड के अपने सीरियल नंबर हैं और वही स्टेशन दूसरे बैंड पर फिर कर सकते हैं। आवृत्ति जितनी ऊँची, स्टेशन उतने कम और पहुँच उतनी छोटी: 432 पर 144 से थोड़ी कम दूर, 24 GHz पर केवल पास के स्टेशन। अंक: हर बैंड पर km; कुल में 432 और ऊपर के बैंड अपने गुणांक से गुणा होते हैं (फ़ील्ड कुल के गुणांक, जैसे <code>432=2 1296=3</code>), 144 का मान 1 है।
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	लगभग 350 km तक सिग्नल मज़बूत होते हैं और शोर को लगभग ढक लेते हैं।
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	500 से 1000 km के बीच कमज़ोर, शोर के पास। सामान्य पहुँच लगभग 1000 km है।
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: जब विमान गुज़रता है, सिग्नल 10–25 सेकंड के लिए बढ़ता है, तेज़ कंपन और छोटे डॉप्लर विस्थापन के साथ। यह 450–500 km से ही होता है और लगभग 1100 km तक संपर्क संभव करता है।
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: 1000 km से आगे कभी-कभी अच्छे tropo के कुछ मिनटों में कोई आ जाता है, स्थिर सिग्नल के साथ जो फिर शोर में डूब जाता है।
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	इतालवी, अंग्रेज़ी, जर्मन, फ़्रेंच, स्पेनिश, रूसी और यूक्रेनी में पुरुष आवाज़ें: Piper, Windows (Cosimo) और Edge की न्यूरल आवाज़ें, सब शामिल। हर स्टेशन का अपना स्वर-रंग भी है, इसलिए एक ही आवाज़ अलग-अलग लोगों की लगती है।
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	यदि आपका कॉल साइन इतालवी है या प्रतियोगिता इतालवी राष्ट्रीय है, तो 95% इतालवी इतालवी में उत्तर देते हैं। वर्तनी में ICAO और प्रचलित इतालवी शब्द बारी-बारी आते हैं (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara)।
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	कई इतालवी उपसर्ग एक शब्द में बोलते हैं: "ikappa", "izeta", "itinove", "iessezero"। IW के लिए अधिक से अधिक "ivudoppia"।
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	विदेशी अपनी भाषा में, अंग्रेज़ी में, या अपने उच्चारण वाली अंग्रेज़ी में बोलते हैं।
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	आपकी आवाज़ स्टेशन के अनुसार होती है: इतालवियों से इतालवी, विदेशियों से अंग्रेज़ी। CQ में प्रतियोगिता तय करती है।
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	हर ARI सेक्शन अपने शहर में रखा गया है। स्टेशन अपने लोकेटर का निकटतम सेक्शन देता है, कभी लगभग दस km के भीतर कोई और (Torre del Greco: Portici, Castellammare, Pompei या Napoli)। सेक्शन स्टेशन (IQ…) अपने शहर से प्रसारण करते हैं। 10% ARI के सदस्य नहीं हैं और सेक्शन नहीं देते।
+Le mie registrazioni (WAV di N1MM)	मेरी रिकॉर्डिंग (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	टैब <b>रिकॉर्डिंग</b> → <b>WAV फ़ाइलें लोड करें</b>। N1MM से रिकॉर्ड की QSO फ़ाइलें चुनें (अन्य प्रोग्राम भी ठीक हैं)।
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	ऑफ़लाइन पहचान कॉल साइन और उसके बोले जाने का स्थान ढूँढती है, और केवल वही अंश रखती है। कॉल साइन फ़ाइल के नाम में हो, जैसे N1MM में, तो वही उपयोग होता है।
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	▶ से चुना अंश सुनें। CALL ग़लत या खाली हो (लाल) तो सुधारें।
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	प्रतियोगिता में उपयोग तय करता है कि कितनी कॉलें रिकॉर्डिंग से आएँ, "केवल मेरी रिकॉर्डिंग" तक।
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	प्रतियोगिता में ये असली आवाज़ें आपको पुकारती हैं; फिर आदान-प्रदान कृत्रिम आवाज़ करती है। फ़ाइलें केवल इसी कंप्यूटर पर रहती हैं।
+Voice Input (parli al microfono)	वॉइस इनपुट (माइक में बोलें)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" से CQ शुरू होता है।
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	कॉल साइन के बाद "cinque nove…" या "five nine…" रिपोर्ट देता है। "ripeti", "numero?", "locatore?" (अंग्रेज़ी में "again", "number?", "locator?") दोहराने को कहते हैं। जानकारी पंक्ति में हो तो "QSL grazie" QSO को लॉग करता है।
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	कॉल साइन के अंश के बाद "QRZ?" आंशिक कॉल है।
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	हेडफ़ोन का उपयोग करें। ऑफ़लाइन पहचान (Vosk) बिना इंटरनेट चलती है; पहली बार लोड होने में कुछ सेकंड लगते हैं।
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data। Radio, Contacts और External Call Lookup पर निशान लगाएँ, गंतव्य <code>127.0.0.1:12060</code>।<br> QARTest: Options &gt; External Broadcast Data। QSO, Call Lookup और Radio info चालू करें, IP 127.0.0.1 और पोर्ट 12060।
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	सेटअप में LOGGER = N1MM या QARTest चुनें। लॉगर की फ़ंक्शन कुंजियाँ ट्रेनर को चलाती हैं, जो दर्ज QSO का मूल्यांकन करता है।
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	कुछ नहीं सुनाई देता? सेटअप में <b>ऑडियो परीक्षण</b> का उपयोग करें। Windows की ध्वनि, VOL स्लाइडर और ऑडियो आउटपुट जाँचें। यदि 🔊 संकेतक हिलता है पर सुनाई नहीं देता, तो ऑडियो मोड = संगत आज़माएँ।

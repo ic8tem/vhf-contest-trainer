@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	اسٹیشنوں کا ڈیٹابیس جانچیں (کال سائن اور لوکیٹر)
+Guida	رہنما
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	ہر بینڈ: پوائنٹس کلومیٹر میں۔ کل = 144 + مجموعہ(بینڈ × ضریب)
+vuoto = non socio	خالی = رکن نہیں
+Livello audio in uscita — clic per riattivare l'audio	آڈیو آؤٹ پٹ کی سطح — آڈیو دوبارہ چلانے کے لیے کلک کریں
+F12: filtro CW stretto 500 Hz sul pitch	F12: سُر پر 500 Hz کا تنگ CW فلٹر
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	اینٹینا: Ctrl+← → ±10°، Ctrl+Shift ±45°، قطب نما پر کلک یا وہیل
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	آپ کی نشریات آپ کی ریکارڈ شدہ آواز استعمال کرتی ہیں (سیٹ اپ میں میری آواز)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	بینڈ بدلیں (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	وہیل: 20 Hz · Shift+وہیل: 500 Hz · Ctrl+وہیل: 5 kHz
+Velocità spelling (tasti + / −)	ہجے کی رفتار (کلیدیں + / −)
+Zoom ±25 kHz	زوم ±25 kHz
+Torna alla frequenza di RUN	RUN فریکوئنسی پر واپس
+Clic: sintonizza · rotella: VFO	کلک: ٹیون · وہیل: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: سنائی دینے والی آڈیو سے ڈی کوڈ شدہ متن
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / کال / لاگ   (F1 CQ · F5 دہرائیں · F6 NR? · F7 LOC? · Esc سے TX بند / صاف)
+F6: chiedi di ripetere solo il progressivo	F6: صرف سیریل نمبر دہرانے کو کہیں
+F7: chiedi di ripetere solo il locatore	F7: صرف لوکیٹر دہرانے کو کہیں
+CONTEST SETUP	مقابلے کی ترتیبات
+CONFIGURE	ترتیبات
+REGISTRAZIONI	ریکارڈنگز
+LEADERBOARD	درجہ بندی
+HELP	مدد
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 نومبر (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Lazio مقابلہ (RS + NR + LOC + PROV · km × زون کا ضریب)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	ARI سیکشنز کا مقابلہ (RS + NR + LOC + SEZ · km × سیکشنز کی تعداد)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, سیریل نمبر کے بغیر · km + مربعوں کا بونس)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	عام اطالوی قومی (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	ملٹی بینڈ 144 MHz – 24 GHz (RS + NR + LOC · فی بینڈ کلومیٹر، مجموعی × ضریب)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	مجموعی ضرائب (صرف 432 اور اوپر؛ 144 = 1)
+MY PROV	میرا صوبہ
+MY SEZ ARI	میرا ARI سیکشن
+SPELLING SPEED	ہجے کی رفتار
+Molto lento	بہت آہستہ
+Lento	آہستہ
+Normale	عام
+Veloce	تیز
+Molto veloce	بہت تیز
+Misto (ogni stazione diversa)	ملا جلا (ہر اسٹیشن الگ)
+MY VOICE (TX)	میری آواز (TX)
+Sintetica (automatica)	مصنوعی (خودکار)
+La mia voce registrata (IC8TEM)	میری ریکارڈ شدہ آواز (IC8TEM)
+VOICE STYLE	آواز کا انداز
+Cantilena (operatori anziani)	لے دار (بزرگ آپریٹر)
+Misto	ملا جلا
+Speller neutro	سادہ ہجے
+DURATION	دورانیہ
+Interno	اندرونی
+MIC LANG	مائیک کی زبان
+MIC ENGINE	آواز کی شناخت
+Offline (Vosk, senza internet)	آف لائن (Vosk، انٹرنیٹ کے بغیر)
+Online (Edge/Chrome)	آن لائن (Edge/Chrome)
+NOISE	شور
+Basso	کم
+Alto	زیادہ
+BAND ACTIVITY (S&P)	بینڈ پر سرگرمی (S&P)
+Nessuna (solo RUN)	کوئی نہیں (صرف RUN)
+5 stazioni in CQ	5 اسٹیشن CQ پکار رہے ہیں
+10 stazioni in CQ	10 اسٹیشن CQ پکار رہے ہیں
+20 stazioni in CQ	20 اسٹیشن CQ پکار رہے ہیں
+RUN FREQ (MHz)	RUN فریکوئنسی (MHz)
+RISPOSTE IN CW (QSO MISTI)	CW میں جوابات (ملے جلے QSO)
+Nessuna	کوئی نہیں
+Qualcuna	چند
+Spesso	اکثر
+QRM IN RUN	RUN کے دوران QRM
+Nessuno	کوئی نہیں
+Leggero (1 stazione)	ہلکا (1 اسٹیشن)
+Forte (2–3 stazioni)	شدید (2–3 اسٹیشن)
+RUMORI INTERMITTENTI	وقفے وقفے کا شور
+Ogni tanto	کبھی کبھار
+MY CW SPEED (WPM)	میری CW رفتار (WPM)
+CW SPEED STAZIONI	اسٹیشنوں کی CW رفتار
+Lento (12–20 WPM)	آہستہ (12–20 WPM)
+Normale (16–28 WPM)	عام (16–28 WPM)
+Veloce (22–32 WPM)	تیز (22–32 WPM)
+Molto veloce (28–40 WPM)	بہت تیز (28–40 WPM)
+English Only	صرف انگریزی
+Pileup Mode	Pileup موڈ
+TX Monitor (ascolta la mia trasmissione)	TX مانیٹر (اپنی نشریات سنوں)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (CW میں پکارنے والے کو ڈی کوڈ کرتا ہے)
+Antenna direttiva (puntala con Ctrl+← →)	سمتی اینٹینا (Ctrl+← → سے گھمائیں)
+Aiuto database (nominativo ↔ locatore, già a log)	ڈیٹابیس کی مدد (کال سائن ↔ لوکیٹر، پہلے سے لاگ میں)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	صوتی ان پٹ (مائیک میں بولیں: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	آڈیو آؤٹ پٹ
+Predefinita di sistema	سسٹم ڈیفالٹ
+MICROFONO (Voice Input)	مائیکروفون (صوتی ان پٹ)
+Predefinito di sistema	سسٹم ڈیفالٹ
+MODALITÀ AUDIO	آڈیو موڈ
+Standard (16 kHz)	معیاری (16 kHz)
+Compatibile (frequenza della scheda)	موافق (ساؤنڈ کارڈ کی فریکوئنسی)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 ساؤنڈ کارڈز کی فہرست (آؤٹ پٹ اور مائیک ناموں کے ساتھ: براؤزر مائیک کی اجازت مانگتا ہے)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 آڈیو ٹیسٹ: شور + آواز، پھر ایک بیپ
+START SIMULATION	سمولیشن شروع کریں
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	N1MM (یا دوسرے پروگراموں) سے ریکارڈ شدہ QSO کی WAV فائلیں لوڈ کریں۔ آف لائن شناخت کال سائن اور وہ جگہ ڈھونڈتی ہے جہاں وہ بولا گیا: مقابلے میں یہ اصلی آوازیں مصنوعی آوازوں کے ساتھ آپ کو پکارتی ہیں۔ اگر کال سائن فائل کے نام میں ہو (جیسے N1MM کرتا ہے) تو وہی استعمال ہوتا ہے۔ CALL کالم دیکھیں اور ضرورت ہو تو درست کریں۔ فائلیں صرف اسی کمپیوٹر پر رہتی ہیں۔
+LINGUA DELLE REGISTRAZIONI	ریکارڈنگز کی زبان
+USO NEL CONTEST	مقابلے میں استعمال
+Non usare	استعمال نہ کریں
+1 chiamata su 5	ہر 5 میں سے 1 کال
+Metà delle chiamate	آدھی کالیں
+Solo le mie registrazioni	صرف میری ریکارڈنگز
+📂 CARICA FILE WAV	📂 WAV فائلیں لوڈ کریں
+SENTITO	سنا گیا
+SEC	سیکنڈ
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 تمام ریکارڈنگز حذف کریں
+DATA	تاریخ
+PUNTI	پوائنٹس
+ERR	غلط
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   کوئی QSO نہیں
+FILTRO 2.7k	فلٹر 2.7k
+🎙 TX: la mia voce	🎙 TX: میری آواز
+VEL	رفتار
+CW SKIMMER · in ascolto	CW SKIMMER · سن رہا ہے
+▣ CALLSIGN	▣ کال سائن
+▢ RCVD SERIAL	▢ موصولہ نمبر
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) اگلا نمبر
+🏆 LIVE STATS	🏆 براہ راست اعداد
+TOTAL POINTS	کل پوائنٹس
+VALID QSOS	درست QSO
+ERRORS	غلطیاں
+RATE/H	QSO/گھنٹہ
+AVG QRB	اوسط QRB
+SEZIONI (MOLT.)	سیکشن (ضارب)
+PUNTI PER BANDA	فی بینڈ پوائنٹس
+BEST DX	بہترین DX
+READY	تیار
+F5: REPEAT	F5: دہرائیں
+ESC: STOP TX	ESC: TX بند
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: CW میں متن
+F12: FILTRO CW	F12: CW فلٹر
+↑↓ / ROTELLA: VFO	↑↓ / ماؤس وہیل: VFO
++ / −: VEL	+ / −: رفتار
+CTRL+↑↓: BANDA	CTRL+↑↓: بینڈ
+? HELP	? مدد
+Archivio non disponibile: {0}	آرکائیو دستیاب نہیں: {0}
+Ascolta il pezzo usato	استعمال ہونے والا حصہ سنیں
+Elimina	حذف کریں
+Nessuna registrazione.	کوئی ریکارڈنگ نہیں۔
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	{0} ریکارڈنگز، {1} مقابلے کے لیے تیار (جہاں سرخ ہے وہاں CALL لکھیں)۔
+{0} registrazioni, {1} pronte per il contest.	{0} ریکارڈنگز، {1} مقابلے کے لیے تیار۔
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	فائل {0}/{1}: {2}  (پہلی بار شناخت لوڈ ہوتی ہے، چند سیکنڈ)
+Errore: {0}	خرابی: {0}
+Cancellare tutte le registrazioni caricate?	کیا تمام لوڈ شدہ ریکارڈنگز حذف کر دی جائیں؟
+Nessun risultato	کوئی نتیجہ نہیں
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	RUN فریکوئنسی 144.000 اور 146.000 MHz کے درمیان ہونی چاہیے۔
+Controlla nominativo e locator (6 caratteri).	کال سائن اور لوکیٹر دیکھیں (6 حروف)۔
+Caricamento voci e database…	آوازیں اور ڈیٹابیس لوڈ ہو رہے ہیں…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	خرابی: {0} (اسے VHFContestTrainer.exe سے چلائیں)
+SEZIONE ARI	ARI سیکشن
+PROVINCIA	صوبہ
+DATABASE · scrivi un pezzo di nominativo o un locatore	ڈیٹابیس · کال سائن کا حصہ یا لوکیٹر لکھیں
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / کال / لاگ   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter CW میں متن · F12 500 Hz فلٹر · Esc سے TX بند)
+LOG INTERNO	اندرونی لاگ
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	{0} کا انتظار (UDP 12060)… لاگر میں F1/CQ دبائیں
+READY — premi Invio o F1 per chiamare CQ	تیار — CQ پکارنے کے لیے Enter یا F1 دبائیں
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	مقابلہ ختم — QSO: {0} · درست: {1} · پوائنٹس: {2} · غلطیاں: {3}% · شرح: {4}/گھنٹہ
+FILTRO 500	فلٹر 500
+NIL: nessuna stazione {0}	NIL: اسٹیشن {0} موجود نہیں
+NON COPIATO: {0}	موصول نہیں ہوا: {0}
+QSO {0} ERRATO: {1}	QSO {0} غلط: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: اب اس نے آپ کو سن لیا  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} نے آپ کو نہیں سنا: {1}۔ دہرائیں (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} دہرانے کو کہہ رہا ہے: {1}۔ صرف وہی بھیجنے کے لیے F2 یا Enter (خالی سطر) دبائیں
+✓ A LOG	✓ لاگ میں
+nessun nominativo con {0}	{0} والا کوئی کال سائن نہیں
+a log: {0}	لاگ میں: {0}
+nessuna stazione nel database	ڈیٹابیس میں کوئی اسٹیشن نہیں
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX منقطع: {0} نے صرف کچھ حصہ سنا۔ دہرائیں (F2)
+TX INTERROTTA	TX منقطع
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	{0} کے ساتھ ٹکراؤ: وہ ابھی نشر کر رہا تھا اور آپ کو نہیں سنا۔ اس کے ختم ہونے کا انتظار کریں، پھر دہرائیں (F2)
+Finisci il QSO prima di cambiare banda	بینڈ بدلنے سے پہلے QSO مکمل کریں
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — سیریل نمبر {1}۔ CQ پکاریں (F1) یا بینڈ پر تلاش کریں
+  — corretto: {0}	  — درست: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	رفتار: {0}
+Velocità spelling: {0}	ہجے کی رفتار: {0}
+Collegato al ponte UDP — in ascolto di {0}	UDP پل سے منسلک — {0} کو سن رہا ہے
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	UDP پل تک رسائی نہیں: پروگرام VHFContestTrainer.exe سے چلائیں
+Microfono: {0}	مائیکروفون: {0}
+AUDIO OFF — clic qui	آڈیو بند — یہاں کلک کریں
+(scheda scelta non collegata)	(منتخب کارڈ منسلک نہیں)
+Uscita	آؤٹ پٹ
+Microfono	مائیکروفون
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	یہ براؤزر آؤٹ پٹ منتخب کرنے نہیں دیتا: Chrome یا Edge استعمال کریں
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	مائیک منتخب ہو گیا: صوتی ان پٹ کے اگلے آغاز سے لاگو ہوگا (آف لائن/Vosk)۔
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	کوئی آڈیو ان پٹ نہیں ملا: مائیک کے بغیر (ریڈیو کا USB کوڈیک بھی چلے گا) Edge اور Chrome کارڈز کے نام نہیں دکھاتے۔ کوئی ان پٹ لگائیں یا فعال کریں اور دوبارہ کوشش کریں۔
+Il microfono è occupato da un altro programma: chiudilo e riprova.	مائیک کوئی اور پروگرام استعمال کر رہا ہے: اسے بند کریں اور دوبارہ کوشش کریں۔
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	مائیک کی اجازت نہیں ملی۔ Edge میں: اوپر تالے (یا کیمرے) کا نشان ← مائیکروفون ← اجازت دیں۔ Windows میں: ترتیبات › رازداری › مائیکروفون ← "ڈیسک ٹاپ ایپس کو مائیکروفون تک رسائی دیں"۔ پھر دوبارہ کوشش کریں۔
+{0} schede audio trovate.	{0} ساؤنڈ کارڈ ملے۔
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	کسی کارڈ کا نام نہیں: کارڈ لگائیں اور دوبارہ کوشش کریں۔
+Uscita non disponibile: {0}	آؤٹ پٹ دستیاب نہیں: {0}
+Prova audio…	آڈیو ٹیسٹ…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	آڈیو کی حالت: {0} · {1} Hz · سطح {2} dBFS۔ ابھی ایک بیپ آئے گی۔
+BEEP bloccato: {0}	بیپ روک دی گئی: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	صرف بیپ سنائی دیتی ہے؟ آڈیو موڈ = موافق رکھیں۔ کچھ سنائی نہیں دیتا؟ آڈیو آؤٹ پٹ میں دوسرا آلہ منتخب کریں (پہلے ساؤنڈ کارڈز کی فہرست دبائیں) اور دوبارہ کوشش کریں۔
+Errore audio: {0}	آڈیو کی خرابی: {0}
+lib/vosk.js mancante	lib/vosk.js موجود نہیں
+carico il riconoscimento offline ({0})…	آف لائن شناخت لوڈ ہو رہی ہے ({0})…
+riconoscimento offline pronto ({0} parole)	آف لائن شناخت تیار ({0} الفاظ)
+riconoscimento del browser non disponibile: usa Edge o Chrome	براؤزر کی آواز کی شناخت دستیاب نہیں: Edge یا Chrome استعمال کریں
+riconoscimento…	شناخت جاری…
+il PROGRESSIVO	سیریل نمبر
+il LOCATORE	لوکیٹر
+la PROVINCIA	صوبہ
+la SEZIONE ARI	ARI سیکشن
+MOLTO LENTO	بہت آہستہ
+LENTO	آہستہ
+NORMALE	عام
+VELOCE	تیز
+MOLTO VELOCE	بہت تیز
+MISTO	ملا جلا
+hai interrotto la trasmissione	آپ نے نشریات روک دیں
+hai trasmesso sopra di lui	آپ نے اس کے اوپر نشر کیا
+(nessuna)	(کوئی نہیں)
+SEZ	سیکشن
+ripeti	دہرائیں
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — اسٹیشن ڈیٹابیس کی جانچ
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	آپ کے مقابلوں کے لاگ: ان سے اصلی کال سائن اور لوکیٹر لے کر ڈیٹابیس درست کیا جاتا ہے
+Cerca nominativo o locatore	کال سائن یا لوکیٹر تلاش کریں
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	کال سائن اور لوکیٹر جانچتا ہے: شکل، غیر موجود اطالوی سابقے، سابقے کے ملک سے دور لوکیٹر، ایک ہی کال سائن کے کئی لوکیٹر۔ CSV وہی IARU روبوٹ والی ہے (ہر سطر میں <code>"CALL";"LOCATOR"</code>)۔ <b>ٹرینر میں استعمال کریں</b> صاف شدہ نسخہ اس براؤزر میں محفوظ کرتا ہے: مقابلہ شامل ڈیٹابیس کے بجائے اسی کو استعمال کرے گا۔
+🗂 Verifica database stazioni	🗂 اسٹیشن ڈیٹابیس کی جانچ
+Database incluso	شامل ڈیٹابیس
+📂 Apri CSV…	📂 CSV کھولیں…
+📥 Correggi con ADIF / EDI…	📥 ADIF / EDI سے درست کریں…
+⬇ CSV pulito	⬇ صاف CSV
+⬇ CSV errori	⬇ غلطیوں کی CSV
+Usa nel trainer	ٹرینر میں استعمال کریں
+RIGA	سطر
+NOMINATIVO	کال سائن
+LOCATORE	لوکیٹر
+PROBLEMA	مسئلہ
+CORREZIONE PROPOSTA	تجویز کردہ درستی
+nel database a {0}	ڈیٹابیس میں {0} پر
+nel database a {0} (anche il locatore ha un carattere sbagliato)	ڈیٹابیس میں {0} پر (لوکیٹر کا بھی ایک حرف غلط ہے)
+esiste, ma a {0} km	موجود ہے، مگر {0} km دور
+non presente nel database	ڈیٹابیس میں نہیں
+uguale alla riga {0}	سطر {0} جیسی
+formato del nominativo	کال سائن کی شکل
+manca il nominativo	کال سائن نہیں ہے
+formato del locatore (6 caratteri, es. JN70CN)	لوکیٹر کی شکل (6 حروف، مثلاً JN70CN)
+manca il locatore	لوکیٹر نہیں ہے
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	اٹلی میں موجود نہیں (IK9/IZ9، IT صرف 9، IS صرف 0، IN اور IV صرف 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	علاقے کے دو ہندسے: عام اطالوی کال سائن میں ایک ہوتا ہے (مثلاً I22NNZ: حرف W ہندسے 2 کے نیچے ہے، یعنی IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	سابقہ موجود نہیں (UK کے نئے آپریٹر 2E0 2W0 2M0 2I0 2D0 2J0 2U0 ہیں؛ E0 مختص نہیں)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 کے بعد ہندسہ: غالباً DO جس میں حرف O صفر لکھا گیا
+{0}: atteso {1}	{0}: متوقع {1}
+{0} locatori, distanti fino a {1} km	{0} لوکیٹر، فاصلہ {1} km تک
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} ڈیٹابیس میں اسی لوکیٹر میں {1} بار ہے ({2})، {3} صرف ایک بار
+da confermare	تصدیق باقی ہے
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} اور IK{0} ایک ہی لائسنس ہیں: {1} ({2} بار) اور {3} ({4} بار) دونوں موجود نہیں ہو سکتے
+stesso numero di presenze: scegli tu	اندراجات برابر ہیں: آپ منتخب کریں
+nell'elenco delle correzioni confermate	تصدیق شدہ درستیوں کی فہرست میں
+{0} — {1} stazioni pulite	{0} — {1} صاف اسٹیشن
+database incluso ({0} stazioni)	شامل ڈیٹابیس ({0} اسٹیشن)
+database corretto con {0} log	{0} لاگ سے درست کیا گیا ڈیٹابیس
+righe · {0} buone	سطریں · {0} درست
+{0} segnalazioni (prime 1000)	{0} نشاندہیاں (پہلے 1000)
+{0} segnalazioni	{0} نشاندہیاں
+tenuto com'è (scelta tua)	جوں کا توں رکھا (آپ کا انتخاب)
+annulla	واپس کریں
+sicura	یقینی
+possibile	ممکن
+Sì, è questo	جی ہاں، یہی ہے
+No, il nominativo è giusto	نہیں، کال سائن درست ہے
+Nel trainer ora è attivo: {0}	ٹرینر میں اب فعال: {0}
+torna al database incluso	شامل ڈیٹابیس پر واپس
+Nel trainer ora è attivo il database incluso.	ٹرینر میں اب شامل ڈیٹابیس فعال ہے۔
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	فائلوں میں کوئی درست QSO نہیں ملا (کال سائن اور 6 حروف کا لوکیٹر درکار ہے)۔
+Dai tuoi log	آپ کے لاگ سے
+{0} QSO, {1} stazioni	{0} QSO، {1} اسٹیشن
+{0} nuove	{0} نئے
+{0} locatori corretti	{0} لوکیٹر درست کیے
+{0} confermate	{0} تصدیق شدہ
+Correzioni:	درستیاں:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	اگلے مقابلوں میں استعمال کے لیے <b>ٹرینر میں استعمال کریں</b> دبائیں۔
+Spazio del browser esaurito: database troppo grande.	براؤزر کی جگہ ختم: ڈیٹابیس بہت بڑا ہے۔
+Fatto: il prossimo contest userà {0} stazioni.	ہو گیا: اگلا مقابلہ {0} اسٹیشن استعمال کرے گا۔
+Nominativo non valido	غلط کال سائن
+Locatore non valido	غلط لوکیٹر
+Prefisso italiano inesistente	غیر موجود اطالوی سابقہ
+Locatore lontano dal paese	ملک سے دور لوکیٹر
+Forse un altro nominativo scritto male	شاید کوئی اور کال سائن غلط لکھا گیا
+Stesso nominativo, locatori lontani	ایک کال سائن، دور دور کے لوکیٹر
+Righe doppie (uguali)	دہری سطریں (ایک جیسی)
+confermata da te	آپ کی تصدیق شدہ
+correzione confermata (elenco del trainer)	تصدیق شدہ درستی (ٹرینر کی فہرست)
+Finestra chiusa: il programma si chiude.	ونڈو بند ہو گئی: پروگرام بند ہو رہا ہے۔
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	UDP پل پورٹ {0} پر سن رہا ہے (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	باہر نکلنے کے لیے یہ ونڈو بند کریں۔
+CW Skimmer: modello DeepCW caricato	CW Skimmer: DeepCW ماڈل لوڈ ہو گیا
+Pacchetto UDP non XML ignorato: {0}	غیر XML UDP پیکٹ نظر انداز: {0}
+Porta UDP {0} non disponibile: {1}	UDP پورٹ {0} دستیاب نہیں: {1}
+Apri {0} nel browser.	براؤزر میں {0} کھولیں۔
