@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Stationsdatabase controleren (roepletters en locators)
+Guida	Handleiding
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Elke band: punten in km. Totaal = 144 + som(band × coëfficiënt)
+vuoto = non socio	leeg = geen lid
+Livello audio in uscita — clic per riattivare l'audio	Audioniveau uitgang — klik om het geluid weer in te schakelen
+F12: filtro CW stretto 500 Hz sul pitch	F12: smal CW-filter van 500 Hz op de toonhoogte
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Antenne: Ctrl+← → ±10°, Ctrl+Shift ±45°, klik of muiswiel op het kompas
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Je uitzendingen gebruiken je opgenomen stem (MIJN STEM in de instellingen)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Van band wisselen (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Muiswiel: 20 Hz · Shift+muiswiel: 500 Hz · Ctrl+muiswiel: 5 kHz
+Velocità spelling (tasti + / −)	Spelsnelheid (toetsen + / −)
+Zoom ±25 kHz	Zoom ±25 kHz
+Torna alla frequenza di RUN	Terug naar de RUN-frequentie
+Clic: sintonizza · rotella: VFO	Klik: afstemmen · muiswiel: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: tekst gedecodeerd uit het geluid dat je hoort
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / roepen / loggen   (F1 CQ · F5 herhalen · F6 NR? · F7 LOC? · Esc stopt TX / wist)
+F6: chiedi di ripetere solo il progressivo	F6: alleen het volgnummer laten herhalen
+F7: chiedi di ripetere solo il locatore	F7: alleen de locator laten herhalen
+CONTEST SETUP	CONTESTINSTELLINGEN
+CONFIGURE	INSTELLINGEN
+REGISTRAZIONI	OPNAMEN
+LEADERBOARD	RANGLIJST
+HELP	HULP
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 november (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Contest Lazio (RS + NR + LOC + PROV · km × zonefactor)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	Contest van de ARI-secties (RS + NR + LOC + SEZ · km × aantal secties)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, zonder volgnummer · km + vakkenbonus)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Algemene Italiaanse contest (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Multiband 144 MHz – 24 GHz (RS + NR + LOC · km per band, totaal × coëff.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	COËFFICIËNTEN TOTAAL (alleen vanaf 432; 144 = 1)
+MY PROV	MIJN PROVINCIE
+MY SEZ ARI	MIJN ARI-SECTIE
+SPELLING SPEED	SPELSNELHEID
+Molto lento	Zeer langzaam
+Lento	Langzaam
+Normale	Normaal
+Veloce	Snel
+Molto veloce	Zeer snel
+Misto (ogni stazione diversa)	Gemengd (elk station anders)
+MY VOICE (TX)	MIJN STEM (TX)
+Sintetica (automatica)	Synthetisch (automatisch)
+La mia voce registrata (IC8TEM)	Mijn opgenomen stem (IC8TEM)
+VOICE STYLE	SPREEKSTIJL
+Cantilena (operatori anziani)	Zangerig (oudere operators)
+Misto	Gemengd
+Speller neutro	Neutraal spellen
+DURATION	DUUR
+Interno	Intern
+MIC LANG	MICROFOONTAAL
+MIC ENGINE	SPRAAKHERKENNING
+Offline (Vosk, senza internet)	Offline (Vosk, zonder internet)
+Online (Edge/Chrome)	Online (Edge/Chrome)
+NOISE	RUIS
+Basso	Laag
+Alto	Hoog
+BAND ACTIVITY (S&P)	BANDACTIVITEIT (S&P)
+Nessuna (solo RUN)	Geen (alleen RUN)
+5 stazioni in CQ	5 stations roepen CQ
+10 stazioni in CQ	10 stations roepen CQ
+20 stazioni in CQ	20 stations roepen CQ
+RUN FREQ (MHz)	RUN-FREQUENTIE (MHz)
+RISPOSTE IN CW (QSO MISTI)	ANTWOORDEN IN CW (GEMENGDE QSO'S)
+Nessuna	Geen
+Qualcuna	Enkele
+Spesso	Vaak
+QRM IN RUN	QRM TIJDENS RUN
+Nessuno	Geen
+Leggero (1 stazione)	Licht (1 station)
+Forte (2–3 stazioni)	Sterk (2–3 stations)
+RUMORI INTERMITTENTI	WISSELENDE STORINGEN
+Ogni tanto	Af en toe
+MY CW SPEED (WPM)	MIJN CW-SNELHEID (WPM)
+CW SPEED STAZIONI	CW-SNELHEID STATIONS
+Lento (12–20 WPM)	Langzaam (12–20 WPM)
+Normale (16–28 WPM)	Normaal (16–28 WPM)
+Veloce (22–32 WPM)	Snel (22–32 WPM)
+Molto veloce (28–40 WPM)	Zeer snel (28–40 WPM)
+English Only	Alleen Engels
+Pileup Mode	Pileup-modus
+TX Monitor (ascolta la mia trasmissione)	TX-monitor (mijn eigen uitzending horen)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (decodeert wie je in CW roept)
+Antenna direttiva (puntala con Ctrl+← →)	Richtantenne (draaien met Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Databasehulp (roepletters ↔ locator, al in het log)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Spraakinvoer (praat in de microfoon: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	AUDIO-UITGANG
+Predefinita di sistema	Systeemstandaard
+MICROFONO (Voice Input)	MICROFOON (Spraakinvoer)
+Predefinito di sistema	Systeemstandaard
+MODALITÀ AUDIO	AUDIOMODUS
+Standard (16 kHz)	Standaard (16 kHz)
+Compatibile (frequenza della scheda)	Compatibel (frequentie van de geluidskaart)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 GELUIDSKAARTEN TONEN (uitgangen en microfoons met naam: de browser vraagt toestemming voor de microfoon)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 AUDIOTEST: ruis + stem, daarna een PIEP
+START SIMULATION	SIMULATIE STARTEN
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Laad de WAV-bestanden van QSO-opnamen van N1MM (ook andere programma's). De offline herkenning vindt de roepletters en de plek waar ze worden uitgesproken: in de contest roepen die echte stemmen je samen met de synthetische. Staan de roepletters in de bestandsnaam (zoals bij N1MM), dan worden die gebruikt. Controleer de kolom CALL en verbeter die zo nodig. De bestanden blijven alleen op deze computer.
+LINGUA DELLE REGISTRAZIONI	TAAL VAN DE OPNAMEN
+USO NEL CONTEST	GEBRUIK IN DE CONTEST
+Non usare	Niet gebruiken
+1 chiamata su 5	1 oproep op 5
+Metà delle chiamate	De helft van de oproepen
+Solo le mie registrazioni	Alleen mijn opnamen
+📂 CARICA FILE WAV	📂 WAV-BESTANDEN LADEN
+SENTITO	GEHOORD
+SEC	SEC
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 ALLE OPNAMEN WISSEN
+DATA	DATUM
+PUNTI	PUNTEN
+ERR	FOUT
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   GEEN QSO
+FILTRO 2.7k	FILTER 2.7k
+🎙 TX: la mia voce	🎙 TX: mijn stem
+VEL	SNELH
+CW SKIMMER · in ascolto	CW SKIMMER · luistert
+▣ CALLSIGN	▣ ROEPLETTERS
+▢ RCVD SERIAL	▢ ONTV. NUMMER
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) VOLGEND NR
+🏆 LIVE STATS	🏆 LIVE STATISTIEK
+TOTAL POINTS	TOTAAL PUNTEN
+VALID QSOS	GELDIGE QSO'S
+ERRORS	FOUTEN
+RATE/H	QSO/U
+AVG QRB	GEM. QRB
+SEZIONI (MOLT.)	SECTIES (MULT.)
+PUNTI PER BANDA	PUNTEN PER BAND
+BEST DX	BESTE DX
+READY	GEREED
+F5: REPEAT	F5: HERHALEN
+ESC: STOP TX	ESC: STOP TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: TEKST IN CW
+F12: FILTRO CW	F12: CW-FILTER
+↑↓ / ROTELLA: VFO	↑↓ / MUISWIEL: VFO
++ / −: VEL	+ / −: SNELH
+CTRL+↑↓: BANDA	CTRL+↑↓: BAND
+? HELP	? HULP
+Archivio non disponibile: {0}	Archief niet beschikbaar: {0}
+Ascolta il pezzo usato	Gebruikt fragment beluisteren
+Elimina	Verwijderen
+Nessuna registrazione.	Geen opnamen.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	{0} opnamen, {1} klaar voor de contest (vul CALL in waar het rood is).
+{0} registrazioni, {1} pronte per il contest.	{0} opnamen, {1} klaar voor de contest.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Bestand {0}/{1}: {2}  (de eerste keer wordt de herkenning geladen, enkele seconden)
+Errore: {0}	Fout: {0}
+Cancellare tutte le registrazioni caricate?	Alle geladen opnamen wissen?
+Nessun risultato	Geen resultaten
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	De RUN-FREQUENTIE moet tussen 144.000 en 146.000 MHz liggen.
+Controlla nominativo e locator (6 caratteri).	Controleer roepletters en locator (6 tekens).
+Caricamento voci e database…	Stemmen en database laden…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Fout: {0} (start het met VHFContestTrainer.exe)
+SEZIONE ARI	ARI-SECTIE
+PROVINCIA	PROVINCIE
+DATABASE · scrivi un pezzo di nominativo o un locatore	DATABASE · typ een deel van roepletters of een locator
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / roepen / loggen   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter tekst in CW · F12 filter 500 Hz · Esc stopt TX)
+LOG INTERNO	INTERN LOG
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Wachten op {0} (UDP 12060)… druk op F1/CQ in de logger
+READY — premi Invio o F1 per chiamare CQ	GEREED — druk op Enter of F1 om CQ te roepen
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	EINDE CONTEST — QSO: {0} · geldig: {1} · punten: {2} · fouten: {3}% · tempo: {4}/u
+FILTRO 500	FILTER 500
+NIL: nessuna stazione {0}	NIL: geen station {0}
+NON COPIATO: {0}	NIET GENOMEN: {0}
+QSO {0} ERRATO: {1}	QSO {0} FOUT: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: nu heeft hij je genomen  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} HEEFT JE NIET GENOMEN: {1}. Herhaal (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} vraagt om herhaling van {1}: druk op F2 of Enter (lege regel) om alleen dat te sturen
+✓ A LOG	✓ IN LOG
+nessun nominativo con {0}	geen roepletters met {0}
+a log: {0}	in het log: {0}
+nessuna stazione nel database	geen station in de database
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX AFGEBROKEN: {0} hoorde maar een deel. Herhaal (F2)
+TX INTERROTTA	TX AFGEBROKEN
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	DUBBEL met {0}: hij zond nog uit en heeft je niet gehoord. Wacht tot hij klaar is en herhaal dan (F2)
+Finisci il QSO prima di cambiare banda	Maak het QSO af voordat je van band wisselt
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — volgnummer {1}. Roep CQ (F1) of zoek op de band
+  — corretto: {0}	  — juist: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	SNELH: {0}
+Velocità spelling: {0}	Spelsnelheid: {0}
+Collegato al ponte UDP — in ascolto di {0}	Verbonden met de UDP-brug — luistert naar {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	UDP-brug niet bereikbaar: start het programma met VHFContestTrainer.exe
+Microfono: {0}	Microfoon: {0}
+AUDIO OFF — clic qui	AUDIO UIT — klik hier
+(scheda scelta non collegata)	(gekozen kaart niet aangesloten)
+Uscita	Uitgang
+Microfono	Microfoon
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	In deze browser kun je de uitgang niet kiezen: gebruik Chrome of Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Microfoon gekozen: geldt vanaf de volgende start van de spraakinvoer (offline/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Geen audio-ingang gevonden: zonder microfoon (de USB-codec van de radio telt ook) tonen Edge en Chrome de namen van de geluidskaarten niet. Sluit een ingang aan of schakel er een in en probeer opnieuw.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	De microfoon is in gebruik door een ander programma: sluit dat en probeer opnieuw.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Toestemming voor de microfoon geweigerd. In Edge: slotpictogram (of camera) bovenaan → Microfoon → Toestaan. In Windows: Instellingen › Privacy › Microfoon → "Bureaublad-apps toegang geven tot je microfoon". Probeer daarna opnieuw.
+{0} schede audio trovate.	{0} geluidskaarten gevonden.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Geen kaart met een naam: sluit de kaart aan en probeer opnieuw.
+Uscita non disponibile: {0}	Uitgang niet beschikbaar: {0}
+Prova audio…	Audiotest…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Audiostatus: {0} · {1} Hz · niveau {2} dBFS. Zo volgt een PIEP.
+BEEP bloccato: {0}	PIEP geblokkeerd: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Hoor je alleen de PIEP? Zet AUDIOMODUS = Compatibel. Hoor je niets? Kies een ander apparaat bij AUDIO-UITGANG (druk eerst op GELUIDSKAARTEN TONEN) en probeer opnieuw.
+Errore audio: {0}	Audiofout: {0}
+lib/vosk.js mancante	lib/vosk.js ontbreekt
+carico il riconoscimento offline ({0})…	offline herkenning laden ({0})…
+riconoscimento offline pronto ({0} parole)	offline herkenning gereed ({0} woorden)
+riconoscimento del browser non disponibile: usa Edge o Chrome	spraakherkenning van de browser niet beschikbaar: gebruik Edge of Chrome
+riconoscimento…	herkenning…
+il PROGRESSIVO	het VOLGNUMMER
+il LOCATORE	de LOCATOR
+la PROVINCIA	de PROVINCIE
+la SEZIONE ARI	de ARI-SECTIE
+MOLTO LENTO	ZEER LANGZAAM
+LENTO	LANGZAAM
+NORMALE	NORMAAL
+VELOCE	SNEL
+MOLTO VELOCE	ZEER SNEL
+MISTO	GEMENGD
+hai interrotto la trasmissione	je hebt de uitzending afgebroken
+hai trasmesso sopra di lui	je hebt over hem heen gezonden
+(nessuna)	(geen)
+SEZ	SEC
+ripeti	herhaal
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Controle stationsdatabase
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Je contestlogs: daaruit komen echte roepletters en locators om de database te verbeteren
+Cerca nominativo o locatore	Zoek roepletters of locator
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Controleert roepletters en locators: formaat, niet-bestaande Italiaanse prefixen, locator ver van het land van de prefix, zelfde roepletters met meerdere locators. De CSV is die van de IARU-robot (<code>"CALL";"LOCATOR"</code> per regel). <b>Gebruiken in de trainer</b> bewaart de opgeschoonde versie in deze browser: de contest gebruikt die in plaats van de ingebouwde database.
+🗂 Verifica database stazioni	🗂 Controle stationsdatabase
+Database incluso	Ingebouwde database
+📂 Apri CSV…	📂 CSV openen…
+📥 Correggi con ADIF / EDI…	📥 Verbeteren met ADIF / EDI…
+⬇ CSV pulito	⬇ Schone CSV
+⬇ CSV errori	⬇ CSV met fouten
+Usa nel trainer	Gebruiken in de trainer
+RIGA	REGEL
+NOMINATIVO	ROEPLETTERS
+LOCATORE	LOCATOR
+PROBLEMA	PROBLEEM
+CORREZIONE PROPOSTA	VOORGESTELDE CORRECTIE
+nel database a {0}	in de database op {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	in de database op {0} (ook de locator heeft een fout teken)
+esiste, ma a {0} km	bestaat, maar op {0} km
+non presente nel database	niet in de database
+uguale alla riga {0}	gelijk aan regel {0}
+formato del nominativo	formaat van de roepletters
+manca il nominativo	roepletters ontbreken
+formato del locatore (6 caratteri, es. JN70CN)	formaat van de locator (6 tekens, bijv. JN70CN)
+manca il locatore	locator ontbreekt
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	bestaat niet in Italië (IK9/IZ9, IT alleen 9, IS alleen 0, IN en IV alleen 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	twee gebiedscijfers: gewone Italiaanse roepletters hebben er één (bijv. I22NNZ: de W zit onder de 2, dus IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	prefix bestaat niet (Britse novicen zijn 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 is niet toegewezen)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 gevolgd door een cijfer: waarschijnlijk DO met de O als nul geschreven
+{0}: atteso {1}	{0}: verwacht {1}
+{0} locatori, distanti fino a {1} km	{0} locators, tot {1} km uit elkaar
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} staat {1} keer in de database in dezelfde locator ({2}), {3} maar één keer
+da confermare	te bevestigen
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} en IK{0} zijn dezelfde licentie: {1} ({2} keer) en {3} ({4} keer) kunnen niet allebei bestaan
+stesso numero di presenze: scegli tu	even vaak aanwezig: kies zelf
+nell'elenco delle correzioni confermate	in de lijst met bevestigde correcties
+{0} — {1} stazioni pulite	{0} — {1} schone stations
+database incluso ({0} stazioni)	ingebouwde database ({0} stations)
+database corretto con {0} log	database verbeterd met {0} logs
+righe · {0} buone	regels · {0} goed
+{0} segnalazioni (prime 1000)	{0} meldingen (eerste 1000)
+{0} segnalazioni	{0} meldingen
+tenuto com'è (scelta tua)	zo gelaten (jouw keuze)
+annulla	ongedaan maken
+sicura	zeker
+possibile	mogelijk
+Sì, è questo	Ja, dit is het
+No, il nominativo è giusto	Nee, de roepletters kloppen
+Nel trainer ora è attivo: {0}	Nu actief in de trainer: {0}
+torna al database incluso	terug naar de ingebouwde database
+Nel trainer ora è attivo il database incluso.	In de trainer is nu de ingebouwde database actief.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	Geen geldig QSO in de bestanden (roepletters en een locator van 6 tekens zijn nodig).
+Dai tuoi log	Uit je logs
+{0} QSO, {1} stazioni	{0} QSO's, {1} stations
+{0} nuove	{0} nieuw
+{0} locatori corretti	{0} locators verbeterd
+{0} confermate	{0} bevestigd
+Correzioni:	Correcties:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Druk op <b>Gebruiken in de trainer</b> om hem in de volgende contesten te gebruiken.
+Spazio del browser esaurito: database troppo grande.	Browseropslag vol: database te groot.
+Fatto: il prossimo contest userà {0} stazioni.	Klaar: de volgende contest gebruikt {0} stations.
+Nominativo non valido	Ongeldige roepletters
+Locatore non valido	Ongeldige locator
+Prefisso italiano inesistente	Niet-bestaande Italiaanse prefix
+Locatore lontano dal paese	Locator ver van het land
+Forse un altro nominativo scritto male	Misschien andere, verkeerd getypte roepletters
+Stesso nominativo, locatori lontani	Zelfde roepletters, verre locators
+Righe doppie (uguali)	Dubbele regels (gelijk)
+confermata da te	door jou bevestigd
+correzione confermata (elenco del trainer)	bevestigde correctie (lijst van de trainer)
+Finestra chiusa: il programma si chiude.	Venster gesloten: het programma stopt.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	UDP-brug luistert op poort {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Sluit dit venster om te stoppen.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: DeepCW-model geladen
+Pacchetto UDP non XML ignorato: {0}	UDP-pakket zonder XML genegeerd: {0}
+Porta UDP {0} non disponibile: {1}	UDP-poort {0} niet beschikbaar: {1}
+Apri {0} nel browser.	Open {0} in de browser.

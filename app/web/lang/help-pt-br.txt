@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	Simulador de treino para concursos VHF em fonia, semelhante ao Morse Runner mas com vozes. As estações respondem ao seu CQ, também em pileup, chamam CQ na banda para o S&amp;P e passam a troca do concurso escolhido. O som é o de um receptor SSB: banda 300–2800 Hz, compressão, ruído, estática, QSB e AGC.
+Avvio	Início
+Il setup	A configuração
+Contest disponibili	Concursos disponíveis
+Tastiera e log	Teclado e log
+Pileup, waterfall e S&amp;P	Pileup, cascata e S&amp;P
+Doppio	Duplo
+QSO misti SSB/CW	QSO mistos SSB/CW
+QRM in RUN	QRM em RUN
+Multibanda	Multibanda
+Propagazione	Propagação
+Voci e lingue	Vozes e idiomas
+Sezioni ARI	Seções ARI
+Le mie registrazioni	Minhas gravações
+Voice Input (microfono)	Entrada de voz (microfone)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	Problemas de áudio
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	Duplo clique em <code>VHFContestTrainer.exe</code>. É um arquivo único: contém páginas, vozes e reconhecimento de voz, e funciona sem internet. Abre uma janela do Edge ou do Chrome. Para sair feche a janela: o programa fecha sozinho depois de alguns minutos, ou feche logo a janela preta.
+CAMPO	CAMPO
+A COSA SERVE	PARA QUE SERVE
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	O seu indicativo e o seu locator. As distâncias e os pontos partem daqui.
+Il regolamento: scambio e punteggio (vedi sotto).	O regulamento: troca e pontuação (ver abaixo).
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	A sua província (vazia: deduzida do locator) e a sua seção ARI (vazia: não é sócio e não passa a seção).
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	Velocidade de soletração das estações, de muito lento a muito rápido. "Misto" dá a cada estação um ritmo diferente.
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	Cantado (operadores idosos, 85 % das estações), misto ou soletração neutra.
+Durata della sessione in minuti.	Duração da sessão em minutos.
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	Log interno, ou N1MM Logger+ / QARTest por UDP.
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	Idioma e motor do reconhecimento de voz (Vosk offline ou online).
+Livello del rumore di banda.	Nível do ruído de banda.
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	Quantas estações chamam CQ na banda para o S&amp;P (0 = só RUN).
+La tua frequenza di CQ iniziale.	A sua frequência inicial de CQ.
+Quante stazioni ti rispondono in telegrafia (QSO misti).	Quantas estações respondem a você em telegrafia (QSO mistos).
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	Estações que interferem: 7 vezes em 10 a 1 kHz acima ou abaixo, 3 vezes em 10 exatamente na sua frequência.
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	Concurso IARU R1 de novembro: só CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Também transmite em CW.
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	Peça para repetir só o número ou só o locator. Se for a estação a pedir a você: F2 ou Enter com a linha vazia envia só essa parte.
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	Decodifica ao vivo (modelo DeepCW) as estações que chamam você em CW: texto por baixo da cascata, indicativo ao lado do traço. Só na tela.
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	Interferências locais que vão e vêm: cerca elétrica, carro que passa, linha elétrica, portadora que desliza, splatter de uma estação próxima, fonte comutada.
+Tutti parlano inglese, anche gli italiani.	Todos falam inglês, também os italianos.
+Rispondono più stazioni insieme (fino a 6).	Respondem várias estações ao mesmo tempo (até 6).
+Senti la tua trasmissione, con una voce sintetica.	Ouve a sua transmissão, com uma voz sintética.
+Parli al microfono invece di usare la tastiera.	Você fala no microfone em vez de usar o teclado.
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	Placa de som de saída; "Compatível" se com alguns drivers não ouvir nada.
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"Minha voz gravada": as suas transmissões com as suas gravações (soletração em inglês); as palavras em falta com uma voz sintética.
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	O microfone usado pela entrada de voz (motor offline). Pressione LISTAR AS PLACAS DE SOM para ver os nomes; a lista se atualiza sozinha se você conectar uma placa USB. O motor online usa sempre o microfone padrão.
+PROFILO	PERFIL
+SCAMBIO	TROCA
+PUNTI	PONTOS
+RS + progressivo + locatore	RS + número + locator
+km troncati + 1	km truncados + 1
+Contest Lazio	Concurso Lazio
+RS + progressivo + locatore + provincia	RS + número + locator + província
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × coeficiente mais alto (Norte ×1, Centro ×2, Sul/Lazio ×4, estrangeiro ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + número + locator + código da seção (ex. C17)
+km × numero di sezioni (estero = 0)	km × número de seções (estrangeiro = 0)
+RS + locatore (senza progressivo)	RS + locator (sem número)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + bônus por cada nova quadrícula italiana
+Nazionale IT generico	Nacional italiano genérico
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	Multibanda 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + número (um por banda) + locator
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	1 pt/km em cada banda; geral = 144 + soma(banda × coeficiente), coeficientes só de 432 para cima
+Tutto si scrive in una sola riga, come in Tucnak.	Tudo é escrito numa única linha, como no Tucnak.
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	<kbd>Enter</kbd> com a linha vazia ou <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	Escreva o indicativo e pressione <kbd>Enter</kbd>: você passa a reportagem. <kbd>F2</kbd> repete.
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	Acrescente o que recebe, por exemplo <code>S51VC 59012 JN76XP</code> (com <code>NA</code> ou <code>C17</code> se necessário), e pressione <kbd>Enter</kbd>: o QSO vai para o log.
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	Parte de um indicativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Enter</kbd>: soletra essa parte e diz "QRZ?". Só repetem as estações que correspondem.
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> faz repetir, <kbd>F6</kbd> pede o número, <kbd>F7</kbd> o locator (ou província/seção). <kbd>Esc</kbd> para a sua transmissão (a estação só ouve uma parte e tem de repetir); se não estiver transmitindo, limpa a linha.
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> e <kbd>−</kbd> mudam a velocidade de soletração durante o concurso.
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	As linhas vermelhas do log são QSO errados: passe o mouse por cima para ver o erro e os dados certos.
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	A cascata mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). O VFO é o número verde; a linha amarela é a sua frequência de RUN.
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	<b>Roda</b> do mouse: 20 Hz por passo, com Shift 500 Hz, com Ctrl 5 kHz. Setas <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. No run a roda serve de RIT: quase todas as estações estão um pouco fora de sintonia (40–100 Hz, às vezes até 200 Hz). "Δ" mostra o desvio.
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	<b>Clique</b> num traço: sintoniza uma estação em CQ. Escreva o indicativo e <kbd>Enter</kbd> para chamá-la.
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> leva você de volta à frequência de CQ. Se chamar CQ em outro lugar, essa passa a ser a nova frequência de RUN.
+Doppio: non trasmettere sopra la stazione	Duplo: não transmitir por cima da estação
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	Se começar enquanto a estação ainda está soletrando, ela não ouve você: está transmitindo. Copia só a parte da sua mensagem que chega depois de ter terminado. Se perdeu o início, não copiou você: fica em silêncio ou, com mais frequência, pergunta "again?".
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	Espere que termine e repita a mensagem (<kbd>F2</kbd>). Se registrar sem ter sido copiado, o QSO está errado: "NÃO COPIADO". Em S&amp;P é igual. Se chamar por cima do CQ dela, não ouve você; se passar a reportagem por cima da dela, pede novamente e o QSO continua errado até você repetir.
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	Com RESPOSTAS EM CW algumas estações respondem a você em telegrafia, com tom entre 300 e 800 Hz e velocidade entre 16 e 28 WPM. Passam o RST ("5NN", "579"). Responde em fonia e passa <b>599</b> em vez de 59, como previsto para o QSO misto. No log a reportagem tem 3 dígitos.
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	Estações que não ouvem você chamam CQ e fazem QSO, 7 vezes em 10 a 1 kHz acima ou abaixo (você as ouve deslocadas no filtro), 3 vezes em 10 exatamente na sua frequência. Quem opera mesmo na sua frequência chega 10 dB mais baixo do que em HF. "Leve" é uma estação, "Forte" são 2–3.
+Contest multibanda	Concurso multibanda
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	Bandas 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Você muda de banda com <b>Ctrl+↑ / Ctrl+↓</b> ou com o menu ao lado do nome da banda (com o QSO terminado). Cada banda tem a sua numeração e pode refazer a mesma estação em outra banda. Quanto mais sobe em frequência, menos estações há e mais curto é o alcance: em 432 você chega um pouco menos longe do que em 144, em 24 GHz você só trabalha estações próximas. Pontos: km em cada banda; no geral as bandas de 432 para cima são multiplicadas pelo seu coeficiente (campo COEFICIENTES DO GERAL, por exemplo <code>432=2 1296=3</code>), 144 conta 1.
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	Até cerca de 350 km os sinais são fortes e quase cobrem o ruído.
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	Entre 500 e 1000 km são baixos, perto do ruído. O alcance normal chega a cerca de 1000 km.
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: quando passa um avião, durante 10–25 segundos o sinal sobe, com flutter rápido e um pequeno desvio Doppler. Acontece já a partir de 450–500 km e permite contactos até cerca de 1100 km.
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: para lá dos 1000 km, de vez em quando chega alguém durante alguns minutos de boa tropo, com um sinal estável que depois desce para o ruído.
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	Vozes masculinas em italiano, inglês, alemão, francês, espanhol, russo e ucraniano: Piper, Windows (Cosimo) e vozes neurais Edge, já incluídas. Cada estação tem também o seu timbre, por isso a mesma voz parece de pessoas diferentes.
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	Se o seu indicativo for italiano, ou o concurso for nacional, 95 % dos italianos respondem em italiano. A soletração alterna o ICAO com as palavras italianas em uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	Muitos italianos dizem o prefixo todo junto: "ikappa", "izeta", "itinove", "iessezero". Para IW, no máximo "ivudoppia".
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	Os estrangeiros falam na sua língua, em inglês, ou em inglês com o seu sotaque.
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	A sua voz segue a estação: em italiano com os italianos, em inglês com os estrangeiros. No CQ decide o concurso.
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	Cada seção ARI está colocada na sua cidade. Uma estação passa a seção mais próxima do seu locator, às vezes outra num raio de uma dezena de km (Torre del Greco: Portici, Castellammare, Pompei ou Napoli). As estações de seção (IQ…) transmitem da sua cidade. 10 % não são sócios da ARI e não passam a seção.
+Le mie registrazioni (WAV di N1MM)	Minhas gravações (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	Aba <b>GRAVAÇÕES</b> → <b>CARREGAR ARQUIVOS WAV</b>. Escolha os arquivos dos QSO gravados pelo N1MM (também servem outros programas).
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	O reconhecimento offline encontra o indicativo e o ponto em que é dito, e guarda só esse trecho. Se o indicativo estiver no nome do arquivo, como faz o N1MM, é esse que é usado.
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	Com ▶ ouve o trecho escolhido. Se o CALL estiver errado ou em falta (em vermelho), corrija.
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	USO NO CONCURSO escolhe quantas chamadas vêm das gravações, até "Só minhas gravações".
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	No concurso essas vozes reais chamam você; depois, a troca é feita pela voz sintética. Os arquivos ficam só neste computador.
+Voice Input (parli al microfono)	Entrada de voz (fale no microfone)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" inicia o CQ.
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	O indicativo seguido de "cinque nove…" ou "five nine…" passa a reportagem. "ripeti", "numero?", "locatore?" (em inglês "again", "number?", "locator?") pedem uma repetição. Com os dados na linha, "QSL grazie" registra no log.
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	Parte de um indicativo seguida de "QRZ?" é uma chamada parcial.
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	Use fones de ouvido. O motor offline (Vosk) funciona sem internet; na primeira vez demora alguns segundos a carregar.
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Marque Radio, Contacts e External Call Lookup, com destino <code>127.0.0.1:12060</code>.<br> QARTest: Options &gt; External Broadcast Data. Ative QSO, Call Lookup e Radio info, com IP 127.0.0.1 e porta 12060.
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	Na configuração escolha LOGGER = N1MM ou QARTest. As teclas de função do logger comandam o trainer, que avalia os QSO registrados.
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	Não ouve nada? Use <b>TESTE DE ÁUDIO</b> na configuração. Verifique o volume do Windows, o controle VOL e SAÍDA DE ÁUDIO. Se o indicador 🔊 se mexe mas não ouve nada, experimente MODO DE ÁUDIO = Compatível.
