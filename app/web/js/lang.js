@@ -29,11 +29,15 @@ const Lang = (() => {
   const fill = (s, a) => s.replace(/\{(\d+)\}/g, (m, i) => i < a.length ? a[i] : m);
   const it = (k, ...a) => fill(k, a);                       // sempre in italiano (testi salvati o esportati)
   const T = (k, ...a) => fill(map.get(k) ?? k, a);
-  function parse(txt, m) {
+  // arabo, ebraico, urdu: le parti in caratteri latini con numeri e unita' ("300–2800 Hz", "Ctrl+← →") si isolano, altrimenti si leggono al rovescio
+  const LTR = /<[^>]*>|[A-Za-z0-9±{](?:&amp;|&gt;|[A-Za-z0-9.+\-–−\/=×°%←→↑↓±'{} ])*[A-Za-z0-9°%←→↑↓}]/g;
+  const isolate = (s) => s.replace(LTR, (x) => x[0] !== '<' && (x.length > 3 && /[A-Za-z]/.test(x) || /[–←→]/.test(x)) ? '\u2066' + x + '\u2069' : x);
+  function parse(txt, m, rtl) {
     for (const l of txt.split(/\r?\n/)) {
       if (!l || l[0] === '#') continue;
       const p = l.indexOf('\t'); if (p < 1 || p === l.length - 1) continue;
-      m.set(l.slice(0, p).replace(/\\n/g, '\n'), l.slice(p + 1).replace(/\\n/g, '\n'));
+      const v = l.slice(p + 1).replace(/\\n/g, '\n');
+      m.set(l.slice(0, p).replace(/\\n/g, '\n'), rtl ? isolate(v) : v);
     }
   }
   // testi fissi della pagina: si ricorda l'italiano di ogni nodo prima che gli altri script lo cambino.
@@ -68,7 +72,7 @@ const Lang = (() => {
   async function load(c) {
     const my = ++seq, m = new Map();
     if (c !== 'it') for (const f of ['lang/' + c + '.txt', ...(document.body.dataset.help !== undefined ? ['lang/help-' + c + '.txt'] : [])])
-      try { const r = await fetch(f, { cache: 'no-cache' }); if (r.ok) parse(await r.text(), m); } catch (e) { console.warn('lingua', e); }
+      try { const r = await fetch(f, { cache: 'no-cache' }); if (r.ok) parse(await r.text(), m, RTL.includes(c)); } catch (e) { console.warn('lingua', e); }
     if (my !== seq) return;                                    // nel frattempo ne e' stata scelta un'altra
     code = c; map = m; apply();
   }

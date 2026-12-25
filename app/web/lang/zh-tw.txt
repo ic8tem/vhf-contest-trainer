@@ -1,4 +1,4 @@
-Verifica il database delle stazioni (nominativi e locatori)	檢查電臺資料庫（呼號和網格定位）
+Verifica il database delle stazioni (nominativi e locatori)	檢查電台資料庫（呼號和網格定位）
 Guida	指南
 Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	每個波段：以 km 計分。總分 = 144 + 求和(波段 × 係數)
 vuoto = non socio	空 = 非會員
@@ -36,7 +36,7 @@ Lento	慢
 Normale	正常
 Veloce	快
 Molto veloce	很快
-Misto (ogni stazione diversa)	混合（每個電臺不同）
+Misto (ogni stazione diversa)	混合（每個電台不同）
 MY VOICE (TX)	我的聲音 (TX)
 Sintetica (automatica)	合成（自動）
 La mia voce registrata (IC8TEM)	我錄製的聲音 (IC8TEM)
@@ -47,17 +47,17 @@ Speller neutro	平調拼讀
 DURATION	時長
 Interno	內建
 MIC LANG	麥克風語言
-MIC ENGINE	語音識別
+MIC ENGINE	語音辨識
 Offline (Vosk, senza internet)	離線（Vosk，無需網路）
 Online (Edge/Chrome)	線上（Edge/Chrome）
-NOISE	噪聲
+NOISE	雜訊
 Basso	低
 Alto	高
 BAND ACTIVITY (S&P)	波段活動 (S&P)
 Nessuna (solo RUN)	無（僅 RUN）
-5 stazioni in CQ	5 個電臺在呼叫 CQ
-10 stazioni in CQ	10 個電臺在呼叫 CQ
-20 stazioni in CQ	20 個電臺在呼叫 CQ
+5 stazioni in CQ	5 個電台在呼叫 CQ
+10 stazioni in CQ	10 個電台在呼叫 CQ
+20 stazioni in CQ	20 個電台在呼叫 CQ
 RUN FREQ (MHz)	RUN 頻率 (MHz)
 RISPOSTE IN CW (QSO MISTI)	CW 回答 (混合 QSO)
 Nessuna	無
@@ -65,12 +65,12 @@ Qualcuna	少量
 Spesso	經常
 QRM IN RUN	RUN 時的 QRM
 Nessuno	無
-Leggero (1 stazione)	輕（1 個電臺）
-Forte (2–3 stazioni)	強（2–3 個電臺）
-RUMORI INTERMITTENTI	間歇噪聲
+Leggero (1 stazione)	輕（1 個電台）
+Forte (2–3 stazioni)	強（2–3 個電台）
+RUMORI INTERMITTENTI	間歇雜訊
 Ogni tanto	偶爾
 MY CW SPEED (WPM)	我的 CW 速度 (WPM)
-CW SPEED STAZIONI	電臺的 CW 速度
+CW SPEED STAZIONI	電台的 CW 速度
 Lento (12–20 WPM)	慢 (12–20 WPM)
 Normale (16–28 WPM)	正常 (16–28 WPM)
 Veloce (22–32 WPM)	快 (22–32 WPM)
@@ -78,7 +78,7 @@ Molto veloce (28–40 WPM)	很快 (28–40 WPM)
 English Only	僅英語
 Pileup Mode	Pileup 模式
 TX Monitor (ascolta la mia trasmissione)	TX 監聽（聽自己的發射）
-CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer（解碼用 CW 呼叫您的電臺）
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer（解碼用 CW 呼叫您的電台）
 Antenna direttiva (puntala con Ctrl+← →)	定向天線（用 Ctrl+← → 轉動）
 Aiuto database (nominativo ↔ locatore, già a log)	資料庫幫助（呼號 ↔ 網格定位，已在日誌中）
 Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	語音輸入 (對麥克風講話："CQ contest IC8TEM QRZ?")
@@ -89,10 +89,10 @@ Predefinito di sistema	系統預設
 MODALITÀ AUDIO	音訊模式
 Standard (16 kHz)	標準 (16 kHz)
 Compatibile (frequenza della scheda)	相容 (音效卡頻率)
-🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 列出音效卡 (輸出和麥克風的名稱：瀏覽器會請求麥克風許可權)
-🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 音訊測試: 噪聲 + 語音，然後一聲提示音
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 列出音效卡 (輸出和麥克風的名稱：瀏覽器會請求麥克風權限)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 音訊測試: 雜訊 + 語音，然後一聲提示音
 START SIMULATION	開始模擬
-Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	載入 N1MM（或其他程式）錄製的 QSO 的 WAV 檔案。離線識別會找到呼號及其念出的位置：競賽中這些真實的聲音會與合成語音一起呼叫您。如果檔名中有呼號（N1MM 就是這樣），則使用它。請檢查 CALL 列，必要時更正。檔案只儲存在本機。
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	載入 N1MM（或其他程式）錄製的 QSO 的 WAV 檔案。離線辨識會找到呼號及其念出的位置：競賽中這些真實的聲音會與合成語音一起呼叫您。如果檔名中有呼號（N1MM 就是這樣），則使用它。請檢查 CALL 列，必要時更正。檔案只儲存在本機。
 LINGUA DELLE REGISTRAZIONI	錄音語言
 USO NEL CONTEST	在競賽中的使用
 Non usare	不使用
@@ -140,7 +140,7 @@ Elimina	刪除
 Nessuna registrazione.	沒有錄音。
 {0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	{0} 段錄音，{1} 段可用於競賽（請在紅色處填寫 CALL）。
 {0} registrazioni, {1} pronte per il contest.	{0} 段錄音，{1} 段可用於競賽。
-File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	檔案 {0}/{1}：{2}  （首次需要載入識別功能，幾秒鐘）
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	檔案 {0}/{1}：{2}  （首次需要載入辨識功能，幾秒鐘）
 Errore: {0}	錯誤：{0}
 Cancellare tutte le registrazioni caricate?	刪除所有已載入的錄音嗎？
 Nessun risultato	沒有結果
@@ -157,7 +157,7 @@ In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	正在等待 {0} (UDP 120
 READY — premi Invio o F1 per chiamare CQ	就緒 — 按 Enter 或 F1 呼叫 CQ
 FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	競賽結束 — QSO：{0} · 有效：{1} · 分數：{2} · 錯誤：{3}% · 速率：{4}/小時
 FILTRO 500	濾波器 500
-NIL: nessuna stazione {0}	NIL：沒有電臺 {0}
+NIL: nessuna stazione {0}	NIL：沒有電台 {0}
 NON COPIATO: {0}	未抄收：{0}
 QSO {0} ERRATO: {1}	QSO {0} 錯誤：{1}
 QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK：對方現在抄收到您了  +{1} pt
@@ -166,7 +166,7 @@ QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK：對方現在抄收到您了 
 ✓ A LOG	✓ 已在日誌中
 nessun nominativo con {0}	沒有包含 {0} 的呼號
 a log: {0}	日誌中：{0}
-nessuna stazione nel database	資料庫中沒有電臺
+nessuna stazione nel database	資料庫中沒有電台
 TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX 中斷：{0} 只聽到一部分。請重複 (F2)
 TX INTERROTTA	TX 中斷
 DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	與 {0} 同時發射：對方仍在發射，沒有聽到您。請等對方結束後再重複 (F2)
@@ -185,9 +185,9 @@ Uscita	輸出
 Microfono	麥克風
 Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	此瀏覽器不能選擇輸出：請使用 Chrome 或 Edge
 Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	已選擇麥克風：從下次啟動語音輸入時生效（離線/Vosk）。
-Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	未找到音訊輸入：沒有麥克風（電臺的 USB 編解碼器也可以）時，Edge 和 Chrome 不顯示音效卡名稱。請連線或啟用一個輸入後重試。
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	未找到音訊輸入：沒有麥克風（電台的 USB 編解碼器也可以）時，Edge 和 Chrome 不顯示音效卡名稱。請連線或啟用一個輸入後重試。
 Il microfono è occupato da un altro programma: chiudilo e riprova.	麥克風正被其他程式佔用：請關閉該程式後重試。
-Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	麥克風許可權被拒絕。在 Edge 中：頂部的鎖形（或攝像頭）圖示 → 麥克風 → 允許。在 Windows 中：設定 › 隱私 › 麥克風 → "允許桌面應用訪問你的麥克風"。然後重試。
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	麥克風權限被拒絕。在 Edge 中：頂部的鎖形（或攝影機）圖示 → 麥克風 → 允許。在 Windows 中：設定 › 隱私 › 麥克風 → "允許桌面應用訪問你的麥克風"。然後重試。
 {0} schede audio trovate.	找到 {0} 個音效卡。
 Nessuna scheda con nome: riprova dopo aver collegato la scheda.	沒有帶名稱的音效卡：請連線音效卡後重試。
 Uscita non disponibile: {0}	輸出不可用：{0}
@@ -197,10 +197,10 @@ BEEP bloccato: {0}	提示音被阻止：{0}
 Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	只聽到提示音？請將 音訊模式 設為 相容。什麼都聽不到？請在 音訊輸出 中選擇其他裝置（先按 列出音效卡）後重試。
 Errore audio: {0}	音訊錯誤：{0}
 lib/vosk.js mancante	缺少 lib/vosk.js
-carico il riconoscimento offline ({0})…	正在載入離線識別 ({0})…
-riconoscimento offline pronto ({0} parole)	離線識別已就緒（{0} 個詞）
-riconoscimento del browser non disponibile: usa Edge o Chrome	瀏覽器語音識別不可用：請使用 Edge 或 Chrome
-riconoscimento…	正在識別…
+carico il riconoscimento offline ({0})…	正在載入離線辨識 ({0})…
+riconoscimento offline pronto ({0} parole)	離線辨識已就緒（{0} 個詞）
+riconoscimento del browser non disponibile: usa Edge o Chrome	瀏覽器語音辨識不可用：請使用 Edge 或 Chrome
+riconoscimento…	正在辨識…
 il PROGRESSIVO	序號
 il LOCATORE	網格定位
 la PROVINCIA	省份
@@ -216,11 +216,11 @@ hai trasmesso sopra di lui	您在對方發射時發射了
 (nessuna)	（無）
 SEZ	分會
 ripeti	請重複
-VHF Contest Trainer — Verifica database	VHF Contest Trainer — 電臺資料庫檢查
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — 電台資料庫檢查
 I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	您的競賽日誌：從中提取真實的呼號和網格定位來更正資料庫
 Cerca nominativo o locatore	搜尋呼號或網格定位
 Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	檢查呼號和網格定位：格式、不存在的義大利字首、遠離字首所屬國家的網格定位、同一呼號有多個網格定位。CSV 為 IARU 機器人的格式（每行 <code>"CALL";"LOCATOR"</code>）。<b>在訓練器中使用</b> 會把清理後的版本儲存在此瀏覽器中：競賽將使用它代替自帶資料庫。
-🗂 Verifica database stazioni	🗂 電臺資料庫檢查
+🗂 Verifica database stazioni	🗂 電台資料庫檢查
 Database incluso	自帶資料庫
 📂 Apri CSV…	📂 開啟 CSV…
 📥 Correggi con ADIF / EDI…	📥 用 ADIF / EDI 更正…
@@ -252,8 +252,8 @@ da confermare	待確認
 I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} 和 IK{0} 是同一種執照：{1}（{2} 次）和 {3}（{4} 次）不能同時存在
 stesso numero di presenze: scegli tu	出現次數相同：請自行選擇
 nell'elenco delle correzioni confermate	在已確認更正的列表中
-{0} — {1} stazioni pulite	{0} — {1} 個清理後的電臺
-database incluso ({0} stazioni)	自帶資料庫（{0} 個電臺）
+{0} — {1} stazioni pulite	{0} — {1} 個清理後的電台
+database incluso ({0} stazioni)	自帶資料庫（{0} 個電台）
 database corretto con {0} log	用 {0} 份日誌更正的資料庫
 righe · {0} buone	行 · {0} 行正確
 {0} segnalazioni (prime 1000)	{0} 條提示 (前 1000 條)
@@ -269,14 +269,14 @@ torna al database incluso	恢復自帶資料庫
 Nel trainer ora è attivo il database incluso.	訓練器當前使用自帶資料庫。
 Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	檔案中沒有有效的 QSO（需要呼號和 6 位網格定位）。
 Dai tuoi log	來自您的日誌
-{0} QSO, {1} stazioni	{0} 個 QSO，{1} 個電臺
+{0} QSO, {1} stazioni	{0} 個 QSO，{1} 個電台
 {0} nuove	{0} 個新增
 {0} locatori corretti	{0} 個網格定位已更正
 {0} confermate	{0} 個已確認
 Correzioni:	更正：
 Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	按 <b>在訓練器中使用</b> 可在以後的競賽中使用。
 Spazio del browser esaurito: database troppo grande.	瀏覽器空間已滿：資料庫太大。
-Fatto: il prossimo contest userà {0} stazioni.	完成：下次競賽將使用 {0} 個電臺。
+Fatto: il prossimo contest userà {0} stazioni.	完成：下次競賽將使用 {0} 個電台。
 Nominativo non valido	無效呼號
 Locatore non valido	無效網格定位
 Prefisso italiano inesistente	不存在的義大利字首

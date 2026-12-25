@@ -27,6 +27,16 @@ tar.gz per Linux, zip con l'app per macOS (non firmata).
 `.github/workflows/altri-pacchetti.yml` aggiunge alla release: Linux ARM64, `.deb`, `.rpm` (Fedora, openSUSE), pacchetto Arch,
 `.txz` (Slackware), AppImage, exe per Windows ARM e a 32 bit. Parte con il tag `vX.Y.Z` e dal ramo `altri-pacchetti`.
 
+## Traduzioni
+L'italiano è la lingua di partenza: i testi italiani nelle pagine e in `T('...')` sono le chiavi. Le altre 37 lingue stanno in `app/web/lang`
+(`<codice>.txt` per l'interfaccia, `help-<codice>.txt` per la guida): UTF-8, una voce per riga, testo italiano, tabulazione, traduzione.
+Una voce mancante si vede in italiano. Dopo aver cambiato un testo:
+
+```
+node tools/controlla_lingue.js --chiavi    # riscrive gli elenchi delle chiavi e controlla tutte le lingue
+```
+Come le altre pagine, i file finiscono in `web.zip` e quindi nell'exe.
+
 ## Rigenerare le clip vocali
 `build/lexicon.js` contiene le parole da sintetizzare. Dopo una modifica (es. Quebec italiano "Chiubèc", "non socio")
 rigenera le clip con `node build/build_clips.js` sul PC dove sono installati Piper ed Edge TTS.

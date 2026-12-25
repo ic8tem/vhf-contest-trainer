@@ -14,6 +14,10 @@ Doppio clic su `VHFContestTrainer.exe`: è un file unico che contiene tutto (pag
 Se accanto all'exe c'è una cartella `web`, il trainer usa quella al posto di quella interna.
 Si apre una finestra di Edge o Chrome su http://127.0.0.1:8973. Chiudi la finestra nera per uscire.
 
+## Lingua del programma
+In alto a destra nel setup scegli la lingua fra 38 (la scelta vale anche per la guida, per la verifica del database e per la finestra nera, e resta salvata).
+Al primo avvio è quella del browser, se è fra le 38, altrimenti l'italiano. Le voci delle stazioni, i log e i file esportati non cambiano.
+
 ## Contest disponibili
 | Profilo | Scambio | Punti |
 |---|---|---|
