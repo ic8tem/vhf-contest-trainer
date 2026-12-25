@@ -24,6 +24,9 @@ A ogni push su `main` (o sul ramo di lavoro) GitHub Actions (`.github/workflows/
 e pubblica i file nella pre-release **anteprima-<ramo>**: installer Windows (Inno Setup, `installer/`), exe unico,
 tar.gz per Linux, zip con l'app per macOS (non firmata).
 
+`.github/workflows/altri-pacchetti.yml` aggiunge alla release: Linux ARM64, `.deb`, `.rpm` (Fedora, openSUSE), pacchetto Arch,
+`.txz` (Slackware), AppImage, exe per Windows ARM e a 32 bit. Parte con il tag `vX.Y.Z` e dal ramo `altri-pacchetti`.
+
 ## Rigenerare le clip vocali
 `build/lexicon.js` contiene le parole da sintetizzare. Dopo una modifica (es. Quebec italiano "Chiubèc", "non socio")
 rigenera le clip con `node build/build_clips.js` sul PC dove sono installati Piper ed Edge TTS.
