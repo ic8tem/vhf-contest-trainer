@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	Simulator latihan kontes VHF fone, mirip Morse Runner tetapi dengan suara. Stasiun menjawab CQ Anda, juga dalam pileup, memanggil CQ di band untuk S&amp;P, dan memberikan pertukaran kontes yang dipilih. Suaranya seperti penerima SSB: lebar 300–2800 Hz, kompresi, derau, kresek, QSB, dan AGC.
+Avvio	Memulai
+Il setup	Pengaturan
+Contest disponibili	Kontes yang tersedia
+Tastiera e log	Papan ketik dan log
+Pileup, waterfall e S&amp;P	Pileup, waterfall, dan S&amp;P
+Doppio	Tumpang tindih
+QSO misti SSB/CW	QSO campuran SSB/CW
+QRM in RUN	QRM saat RUN
+Multibanda	Multiband
+Propagazione	Propagasi
+Voci e lingue	Suara dan bahasa
+Sezioni ARI	Seksi ARI
+Le mie registrazioni	Rekaman saya
+Voice Input (microfono)	Input suara (mikrofon)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	Masalah audio
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	Klik ganda <code>VHFContestTrainer.exe</code>. Ini satu berkas berisi halaman, suara, dan pengenalan suara, dan bekerja tanpa internet. Jendela Edge atau Chrome akan terbuka. Untuk keluar tutup jendelanya: program berhenti sendiri setelah beberapa menit, atau langsung tutup jendela hitam.
+CAMPO	KOLOM
+A COSA SERVE	KEGUNAAN
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	Tanda panggilan dan lokator Anda. Jarak dan poin dihitung dari sini.
+Il regolamento: scambio e punteggio (vedi sotto).	Peraturan: pertukaran dan poin (lihat di bawah).
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	Provinsi Anda (kosong: diambil dari lokator) dan seksi ARI Anda (kosong: Anda bukan anggota dan tidak memberikan seksi).
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	Kecepatan mengeja stasiun, dari sangat lambat sampai sangat cepat. "Campuran" memberi tiap stasiun tempo sendiri.
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	Berirama (operator senior, 85% stasiun), campuran, atau ejaan datar.
+Durata della sessione in minuti.	Lama sesi dalam menit.
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	Log internal, atau N1MM Logger+ / QARTest lewat UDP.
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	Bahasa dan cara pengenalan suara (Vosk offline atau online).
+Livello del rumore di banda.	Tingkat derau band.
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	Berapa stasiun memanggil CQ di band untuk S&amp;P (0 = hanya RUN).
+La tua frequenza di CQ iniziale.	Frekuensi CQ awal Anda.
+Quante stazioni ti rispondono in telegrafia (QSO misti).	Berapa stasiun menjawab Anda dengan telegrafi (QSO campuran).
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	Stasiun pengganggu: 7 dari 10 kali 1 kHz di atas atau di bawah, 3 dari 10 kali tepat di frekuensi Anda.
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	Kontes IARU R1 bulan November: hanya CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Anda juga memancar dalam CW.
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	Minta ulang nomor urut saja atau lokator saja. Jika stasiun yang memintanya kepada Anda: F2 atau Enter di baris kosong mengirim bagian itu saja.
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	Menguraikan langsung (model DeepCW) stasiun yang memanggil Anda dalam CW: teks di bawah waterfall, tanda panggilan di samping jejak. Hanya di layar.
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	Gangguan lokal yang datang dan pergi: pagar listrik, mobil lewat, jaringan listrik, pembawa yang bergeser, splatter stasiun dekat, catu daya switching.
+Tutti parlano inglese, anche gli italiani.	Semua berbicara bahasa Inggris, termasuk orang Italia.
+Rispondono più stazioni insieme (fino a 6).	Beberapa stasiun menjawab bersamaan (hingga 6).
+Senti la tua trasmissione, con una voce sintetica.	Anda mendengar pancaran sendiri dengan suara sintetis.
+Parli al microfono invece di usare la tastiera.	Anda berbicara ke mikrofon, bukan mengetik.
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	Kartu suara keluaran; "Kompatibel" bila dengan driver tertentu tidak terdengar apa pun.
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"Rekaman suara saya": pancaran Anda dengan rekaman Anda (ejaan Inggris); kata yang tidak ada diucapkan suara sintetis.
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	Mikrofon untuk input suara (offline). Tekan TAMPILKAN KARTU SUARA untuk melihat namanya; daftar diperbarui sendiri bila Anda menghubungkan kartu USB. Pengenalan online selalu memakai mikrofon bawaan.
+PROFILO	KONTES
+SCAMBIO	PERTUKARAN
+PUNTI	POIN
+RS + progressivo + locatore	RS + nomor urut + lokator
+km troncati + 1	km dibulatkan ke bawah + 1
+Contest Lazio	Kontes Lazio
+RS + progressivo + locatore + provincia	RS + nomor urut + lokator + provinsi
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × koefisien tertinggi (Utara ×1, Tengah ×2, Selatan/Lazio ×4, luar negeri ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + nomor urut + lokator + kode seksi (mis. C17)
+km × numero di sezioni (estero = 0)	km × jumlah seksi (luar negeri = 0)
+RS + locatore (senza progressivo)	RS + lokator (tanpa nomor urut)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + bonus untuk tiap kotak Italia baru
+Nazionale IT generico	Nasional Italia umum
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	Multiband 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + nomor urut (satu per band) + lokator
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	1 pt/km di tiap band; total = 144 + jumlah(band × koefisien), koefisien hanya mulai 432 ke atas
+Tutto si scrive in una sola riga, come in Tucnak.	Semua diketik dalam satu baris, seperti di Tucnak.
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	<kbd>Enter</kbd> di baris kosong atau <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	Ketik tanda panggilan dan tekan <kbd>Enter</kbd>: Anda memberi laporan. <kbd>F2</kbd> mengulanginya.
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	Tambahkan yang Anda terima, misalnya <code>S51VC 59012 JN76XP</code> (dengan <code>NA</code> atau <code>C17</code> bila perlu), lalu tekan <kbd>Enter</kbd>: QSO masuk log.
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	Sebagian tanda panggilan (<code>IK4</code>, <code>S5?</code>) dan <kbd>Enter</kbd>: Anda mengeja bagian itu dan berkata "QRZ?". Hanya stasiun yang cocok yang mengulang.
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> meminta ulang, <kbd>F6</kbd> meminta nomor, <kbd>F7</kbd> lokator (atau provinsi/seksi). <kbd>Esc</kbd> menghentikan pancaran Anda (stasiun hanya mendengar sebagian dan Anda harus mengulang); bila tidak memancar, baris dibersihkan.
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> dan <kbd>−</kbd> mengubah kecepatan mengeja selama kontes.
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	Baris merah di log adalah QSO yang salah: arahkan tetikus ke atasnya untuk melihat kesalahan dan data yang benar.
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	Waterfall menampilkan 144.150–144.400 MHz (ZOOM: ±25 kHz). VFO adalah angka hijau; garis kuning adalah frekuensi RUN Anda.
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	<b>Roda</b> tetikus: 20 Hz per langkah, dengan Shift 500 Hz, dengan Ctrl 5 kHz. Panah <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Saat run roda bekerja sebagai RIT: hampir semua stasiun sedikit meleset (40–100 Hz, kadang sampai 200 Hz). "Δ" menampilkan selisihnya.
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	<b>Klik</b> pada jejak: Anda menyetel ke stasiun yang memanggil CQ. Ketik tanda panggilan dan <kbd>Enter</kbd> untuk memanggilnya.
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> membawa Anda kembali ke frekuensi CQ. Jika memanggil CQ di tempat lain, itu menjadi frekuensi RUN baru.
+Doppio: non trasmettere sopra la stazione	Tumpang tindih: jangan memancar menimpa stasiun
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	Jika Anda mulai saat stasiun masih mengeja, ia tidak mendengar Anda: ia sedang memancar. Ia hanya menyalin bagian pesan Anda yang datang setelah ia selesai. Jika awalnya terlewat, ia tidak menyalin Anda: ia diam atau, lebih sering, bertanya "again?".
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	Tunggu sampai selesai lalu ulangi pesannya (<kbd>F2</kbd>). Jika Anda mencatat tanpa tersalin, QSO salah: "TIDAK TERSALIN". Dalam S&amp;P sama saja. Jika Anda memanggil menimpa CQ-nya, ia tidak mendengar; jika Anda memberi laporan menimpa laporannya, ia memintanya lagi dan QSO tetap salah sampai Anda mengulanginya.
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	Dengan JAWABAN DALAM CW beberapa stasiun menjawab dengan telegrafi, nada antara 300 dan 800 Hz dan kecepatan antara 16 dan 28 WPM. Mereka memberi RST ("5NN", "579"). Anda menjawab dengan fone dan memberi <b>599</b>, bukan 59, sesuai ketentuan QSO campuran. Di log laporannya 3 angka.
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	Stasiun yang tidak mendengar Anda memanggil CQ dan membuat QSO, 7 dari 10 kali 1 kHz di atas atau di bawah (terdengar bergeser di filter), 3 dari 10 kali tepat di frekuensi Anda. Yang bekerja tepat di frekuensi Anda 10 dB lebih lemah daripada di HF. "Ringan" adalah satu stasiun, "Kuat" 2–3.
+Contest multibanda	Kontes multiband
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	Band 144, 432, 1296, 2320, 5760, 10368, dan 24048 MHz. Ganti band dengan <b>Ctrl+↑ / Ctrl+↓</b> atau menu di samping nama band (setelah QSO selesai). Tiap band punya nomor urut sendiri dan stasiun yang sama boleh dikerjakan lagi di band lain. Makin tinggi frekuensi, makin sedikit stasiun dan makin pendek jangkauan: di 432 sedikit lebih dekat daripada di 144, di 24 GHz hanya stasiun dekat. Poin: km di tiap band; dalam total, band mulai 432 dikalikan koefisiennya (kolom KOEFISIEN TOTAL, misalnya <code>432=2 1296=3</code>), 144 dihitung 1.
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	Sampai sekitar 350 km sinyal kuat dan hampir menutupi derau.
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	Antara 500 dan 1000 km sinyal lemah, dekat derau. Jangkauan normal sekitar 1000 km.
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: saat pesawat lewat, sinyal naik selama 10–25 detik, dengan kedutan cepat dan geseran Doppler kecil. Terjadi mulai 450–500 km dan memungkinkan kontak sampai sekitar 1100 km.
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: di atas 1000 km kadang ada yang masuk selama beberapa menit tropo yang baik, dengan sinyal stabil yang kemudian tenggelam dalam derau.
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	Suara pria dalam bahasa Italia, Inggris, Jerman, Prancis, Spanyol, Rusia, dan Ukraina: Piper, Windows (Cosimo), dan suara neural Edge, sudah termasuk. Tiap stasiun juga punya warna suara sendiri, sehingga suara yang sama terdengar seperti orang berbeda.
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	Jika tanda panggilan Anda Italia, atau kontesnya nasional Italia, 95% orang Italia menjawab dalam bahasa Italia. Ejaannya berselang-seling antara ICAO dan kata Italia yang lazim (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	Banyak orang Italia mengucapkan prefiks sebagai satu kata: "ikappa", "izeta", "itinove", "iessezero". Untuk IW paling jauh "ivudoppia".
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	Orang asing berbicara dalam bahasanya, bahasa Inggris, atau bahasa Inggris dengan logatnya.
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	Suara Anda mengikuti stasiun: bahasa Italia dengan orang Italia, bahasa Inggris dengan orang asing. Pada CQ kontes yang menentukan.
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	Tiap seksi ARI berada di kotanya sendiri. Stasiun memberikan seksi yang terdekat dengan lokatornya, kadang yang lain dalam radius sekitar sepuluh km (Torre del Greco: Portici, Castellammare, Pompei, atau Napoli). Stasiun seksi (IQ…) memancar dari kotanya. 10% bukan anggota ARI dan tidak memberikan seksi.
+Le mie registrazioni (WAV di N1MM)	Rekaman saya (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	Tab <b>REKAMAN</b> → <b>MUAT BERKAS WAV</b>. Pilih berkas QSO yang direkam N1MM (program lain juga bisa).
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	Pengenalan offline menemukan tanda panggilan dan bagian saat diucapkan, dan hanya menyimpan potongan itu. Jika tanda panggilan ada di nama berkas, seperti N1MM, itulah yang dipakai.
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	Dengan ▶ Anda mendengarkan potongan terpilih. Jika CALL salah atau kosong (merah), perbaiki.
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	PEMAKAIAN DALAM KONTES menentukan berapa panggilan berasal dari rekaman, sampai "Hanya rekaman saya".
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	Dalam kontes suara asli itu memanggil Anda; setelah itu pertukaran dilakukan suara sintetis. Berkas tetap hanya di komputer ini.
+Voice Input (parli al microfono)	Input suara (bicara ke mikrofon)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" memulai CQ.
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	Tanda panggilan diikuti "cinque nove…" atau "five nine…" memberi laporan. "ripeti", "numero?", "locatore?" (Inggris "again", "number?", "locator?") meminta ulang. Bila data ada di baris, "QSL grazie" mencatat QSO.
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	Sebagian tanda panggilan diikuti "QRZ?" adalah panggilan parsial.
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	Gunakan headphone. Pengenalan offline (Vosk) bekerja tanpa internet; pertama kali perlu beberapa detik untuk dimuat.
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Centang Radio, Contacts, dan External Call Lookup, dengan tujuan <code>127.0.0.1:12060</code>.<br> QARTest: Options &gt; External Broadcast Data. Aktifkan QSO, Call Lookup, dan Radio info, dengan IP 127.0.0.1 dan port 12060.
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	Di pengaturan pilih LOGGER = N1MM atau QARTest. Tombol fungsi program log mengendalikan trainer, yang menilai QSO tercatat.
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	Tidak mendengar apa pun? Gunakan <b>UJI AUDIO</b> di pengaturan. Periksa volume Windows, penggeser VOL, dan KELUARAN AUDIO. Jika penunjuk 🔊 bergerak tetapi tidak terdengar, coba MODE AUDIO = Kompatibel.

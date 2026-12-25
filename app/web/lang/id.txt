@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Periksa basis data stasiun (tanda panggilan dan lokator)
+Guida	Panduan
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Tiap band: poin dalam km. Total = 144 + jumlah(band × koefisien)
+vuoto = non socio	kosong = bukan anggota
+Livello audio in uscita — clic per riattivare l'audio	Tingkat audio keluaran — klik untuk mengaktifkan audio kembali
+F12: filtro CW stretto 500 Hz sul pitch	F12: filter CW sempit 500 Hz pada nada
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Antena: Ctrl+← → ±10°, Ctrl+Shift ±45°, klik atau roda pada kompas
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Pancaran Anda memakai rekaman suara Anda (SUARA SAYA di pengaturan)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Ganti band (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Roda: 20 Hz · Shift+roda: 500 Hz · Ctrl+roda: 5 kHz
+Velocità spelling (tasti + / −)	Kecepatan mengeja (tombol + / −)
+Zoom ±25 kHz	Zoom ±25 kHz
+Torna alla frequenza di RUN	Kembali ke frekuensi RUN
+Clic: sintonizza · rotella: VFO	Klik: setel · roda: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: teks yang diuraikan dari audio yang Anda dengar
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / panggil / catat   (F1 CQ · F5 ulangi · F6 NR? · F7 LOC? · Esc hentikan TX / bersihkan)
+F6: chiedi di ripetere solo il progressivo	F6: minta ulang nomor urut saja
+F7: chiedi di ripetere solo il locatore	F7: minta ulang lokator saja
+CONTEST SETUP	PENGATURAN KONTES
+CONFIGURE	PENGATURAN
+REGISTRAZIONI	REKAMAN
+LEADERBOARD	PERINGKAT
+HELP	BANTUAN
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 November (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Kontes Lazio (RS + NR + LOC + PROV · km × koef. zona)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	Kontes Seksi ARI (RS + NR + LOC + SEZ · km × jumlah seksi)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, tanpa nomor urut · km + bonus kotak)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Nasional Italia umum (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Multiband 144 MHz – 24 GHz (RS + NR + LOC · km per band, total × koef.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	KOEFISIEN TOTAL (hanya mulai 432 ke atas; 144 = 1)
+MY PROV	PROVINSI SAYA
+MY SEZ ARI	SEKSI ARI SAYA
+SPELLING SPEED	KECEPATAN MENGEJA
+Molto lento	Sangat lambat
+Lento	Lambat
+Normale	Normal
+Veloce	Cepat
+Molto veloce	Sangat cepat
+Misto (ogni stazione diversa)	Campuran (tiap stasiun berbeda)
+MY VOICE (TX)	SUARA SAYA (TX)
+Sintetica (automatica)	Sintetis (otomatis)
+La mia voce registrata (IC8TEM)	Rekaman suara saya (IC8TEM)
+VOICE STYLE	GAYA SUARA
+Cantilena (operatori anziani)	Berirama (operator senior)
+Misto	Campuran
+Speller neutro	Ejaan datar
+DURATION	DURASI
+Interno	Internal
+MIC LANG	BAHASA MIKROFON
+MIC ENGINE	PENGENALAN SUARA
+Offline (Vosk, senza internet)	Offline (Vosk, tanpa internet)
+Online (Edge/Chrome)	Online (Edge/Chrome)
+NOISE	DERAU
+Basso	Rendah
+Alto	Tinggi
+BAND ACTIVITY (S&P)	AKTIVITAS BAND (S&P)
+Nessuna (solo RUN)	Tidak ada (hanya RUN)
+5 stazioni in CQ	5 stasiun memanggil CQ
+10 stazioni in CQ	10 stasiun memanggil CQ
+20 stazioni in CQ	20 stasiun memanggil CQ
+RUN FREQ (MHz)	FREKUENSI RUN (MHz)
+RISPOSTE IN CW (QSO MISTI)	JAWABAN DALAM CW (QSO CAMPURAN)
+Nessuna	Tidak ada
+Qualcuna	Beberapa
+Spesso	Sering
+QRM IN RUN	QRM SAAT RUN
+Nessuno	Tidak ada
+Leggero (1 stazione)	Ringan (1 stasiun)
+Forte (2–3 stazioni)	Kuat (2–3 stasiun)
+RUMORI INTERMITTENTI	GANGGUAN SESEKALI
+Ogni tanto	Kadang-kadang
+MY CW SPEED (WPM)	KECEPATAN CW SAYA (WPM)
+CW SPEED STAZIONI	KECEPATAN CW STASIUN
+Lento (12–20 WPM)	Lambat (12–20 WPM)
+Normale (16–28 WPM)	Normal (16–28 WPM)
+Veloce (22–32 WPM)	Cepat (22–32 WPM)
+Molto veloce (28–40 WPM)	Sangat cepat (28–40 WPM)
+English Only	Hanya bahasa Inggris
+Pileup Mode	Mode pileup
+TX Monitor (ascolta la mia trasmissione)	Monitor TX (dengar pancaran sendiri)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (menguraikan siapa yang memanggil Anda dalam CW)
+Antenna direttiva (puntala con Ctrl+← →)	Antena terarah (putar dengan Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Bantuan basis data (tanda panggilan ↔ lokator, sudah di log)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Input suara (bicara ke mikrofon: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	KELUARAN AUDIO
+Predefinita di sistema	Bawaan sistem
+MICROFONO (Voice Input)	MIKROFON (Input suara)
+Predefinito di sistema	Bawaan sistem
+MODALITÀ AUDIO	MODE AUDIO
+Standard (16 kHz)	Standar (16 kHz)
+Compatibile (frequenza della scheda)	Kompatibel (frekuensi kartu suara)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 TAMPILKAN KARTU SUARA (keluaran dan mikrofon beserta namanya: peramban meminta izin mikrofon)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 UJI AUDIO: derau + suara, lalu BIP
+START SIMULATION	MULAI SIMULASI
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Muat berkas WAV rekaman QSO dari N1MM (juga program lain). Pengenalan offline menemukan tanda panggilan dan bagian saat diucapkan: dalam kontes suara asli itu memanggil Anda bersama suara sintetis. Jika tanda panggilan ada di nama berkas (seperti N1MM), itulah yang dipakai. Periksa kolom CALL dan perbaiki bila perlu. Berkas tetap hanya di komputer ini.
+LINGUA DELLE REGISTRAZIONI	BAHASA REKAMAN
+USO NEL CONTEST	PEMAKAIAN DALAM KONTES
+Non usare	Jangan dipakai
+1 chiamata su 5	1 dari 5 panggilan
+Metà delle chiamate	Separuh panggilan
+Solo le mie registrazioni	Hanya rekaman saya
+📂 CARICA FILE WAV	📂 MUAT BERKAS WAV
+SENTITO	TERDENGAR
+SEC	DTK
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 HAPUS SEMUA REKAMAN
+DATA	TANGGAL
+PUNTI	POIN
+ERR	SALAH
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   BELUM ADA QSO
+FILTRO 2.7k	FILTER 2.7k
+🎙 TX: la mia voce	🎙 TX: suara saya
+VEL	KEC
+CW SKIMMER · in ascolto	CW SKIMMER · mendengarkan
+▣ CALLSIGN	▣ TANDA PANGGILAN
+▢ RCVD SERIAL	▢ NOMOR DITERIMA
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) NR BERIKUTNYA
+🏆 LIVE STATS	🏆 STATISTIK LANGSUNG
+TOTAL POINTS	TOTAL POIN
+VALID QSOS	QSO SAH
+ERRORS	KESALAHAN
+RATE/H	QSO/JAM
+AVG QRB	QRB RATA2
+SEZIONI (MOLT.)	SEKSI (PENGALI)
+PUNTI PER BANDA	POIN PER BAND
+BEST DX	DX TERBAIK
+READY	SIAP
+F5: REPEAT	F5: ULANGI
+ESC: STOP TX	ESC: HENTIKAN TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: TEKS DALAM CW
+F12: FILTRO CW	F12: FILTER CW
+↑↓ / ROTELLA: VFO	↑↓ / RODA TETIKUS: VFO
++ / −: VEL	+ / −: KEC
+CTRL+↑↓: BANDA	CTRL+↑↓: BAND
+? HELP	? BANTUAN
+Archivio non disponibile: {0}	Arsip tidak tersedia: {0}
+Ascolta il pezzo usato	Dengarkan potongan yang dipakai
+Elimina	Hapus
+Nessuna registrazione.	Belum ada rekaman.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	{0} rekaman, {1} siap untuk kontes (isi CALL di tempat yang merah).
+{0} registrazioni, {1} pronte per il contest.	{0} rekaman, {1} siap untuk kontes.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Berkas {0}/{1}: {2}  (pertama kali memuat pengenalan, beberapa detik)
+Errore: {0}	Kesalahan: {0}
+Cancellare tutte le registrazioni caricate?	Hapus semua rekaman yang dimuat?
+Nessun risultato	Tidak ada hasil
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	FREKUENSI RUN harus antara 144.000 dan 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	Periksa tanda panggilan dan lokator (6 karakter).
+Caricamento voci e database…	Memuat suara dan basis data…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Kesalahan: {0} (jalankan dengan VHFContestTrainer.exe)
+SEZIONE ARI	SEKSI ARI
+PROVINCIA	PROVINSI
+DATABASE · scrivi un pezzo di nominativo o un locatore	BASIS DATA · ketik sebagian tanda panggilan atau lokator
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / panggil / catat   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter teks dalam CW · F12 filter 500 Hz · Esc hentikan TX)
+LOG INTERNO	LOG INTERNAL
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Menunggu {0} (UDP 12060)… tekan F1/CQ di program log
+READY — premi Invio o F1 per chiamare CQ	SIAP — tekan Enter atau F1 untuk memanggil CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	KONTES SELESAI — QSO: {0} · sah: {1} · poin: {2} · salah: {3}% · laju: {4}/jam
+FILTRO 500	FILTER 500
+NIL: nessuna stazione {0}	NIL: tidak ada stasiun {0}
+NON COPIATO: {0}	TIDAK TERSALIN: {0}
+QSO {0} ERRATO: {1}	QSO {0} SALAH: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: sekarang Anda tersalin  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} TIDAK MENYALIN ANDA: {1}. Ulangi (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} meminta Anda mengulang {1}: tekan F2 atau Enter (baris kosong) untuk mengirim itu saja
+✓ A LOG	✓ DI LOG
+nessun nominativo con {0}	tidak ada tanda panggilan dengan {0}
+a log: {0}	di log: {0}
+nessuna stazione nel database	tidak ada stasiun di basis data
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX TERPUTUS: {0} hanya mendengar sebagian. Ulangi (F2)
+TX INTERROTTA	TX TERPUTUS
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	TUMPANG TINDIH dengan {0}: ia masih memancar dan tidak mendengar Anda. Tunggu selesai, lalu ulangi (F2)
+Finisci il QSO prima di cambiare banda	Selesaikan QSO sebelum mengganti band
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — nomor urut {1}. Panggil CQ (F1) atau cari di band
+  — corretto: {0}	  — yang benar: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	KEC: {0}
+Velocità spelling: {0}	Kecepatan mengeja: {0}
+Collegato al ponte UDP — in ascolto di {0}	Terhubung ke jembatan UDP — mendengarkan {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	Jembatan UDP tidak terjangkau: jalankan program dengan VHFContestTrainer.exe
+Microfono: {0}	Mikrofon: {0}
+AUDIO OFF — clic qui	AUDIO MATI — klik di sini
+(scheda scelta non collegata)	(kartu yang dipilih tidak terhubung)
+Uscita	Keluaran
+Microfono	Mikrofon
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	Peramban ini tidak mengizinkan pemilihan keluaran: gunakan Chrome atau Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Mikrofon dipilih: berlaku mulai input suara berikutnya dijalankan (offline/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Masukan audio tidak ditemukan: tanpa mikrofon (codec USB radio juga bisa) Edge dan Chrome tidak menampilkan nama kartu. Hubungkan atau aktifkan masukan lalu coba lagi.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	Mikrofon sedang dipakai program lain: tutup program itu lalu coba lagi.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Izin mikrofon ditolak. Di Edge: ikon gembok (atau kamera) di atas → Mikrofon → Izinkan. Di Windows: Pengaturan › Privasi › Mikrofon → "Izinkan aplikasi desktop mengakses mikrofon". Lalu coba lagi.
+{0} schede audio trovate.	{0} kartu suara ditemukan.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Tidak ada kartu yang bernama: hubungkan kartu lalu coba lagi.
+Uscita non disponibile: {0}	Keluaran tidak tersedia: {0}
+Prova audio…	Uji audio…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Status audio: {0} · {1} Hz · tingkat {2} dBFS. Sebentar lagi BIP.
+BEEP bloccato: {0}	BIP diblokir: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Hanya mendengar BIP? Setel MODE AUDIO = Kompatibel. Tidak mendengar apa pun? Pilih perangkat lain di KELUARAN AUDIO (tekan dulu TAMPILKAN KARTU SUARA) lalu coba lagi.
+Errore audio: {0}	Kesalahan audio: {0}
+lib/vosk.js mancante	lib/vosk.js tidak ada
+carico il riconoscimento offline ({0})…	memuat pengenalan offline ({0})…
+riconoscimento offline pronto ({0} parole)	pengenalan offline siap ({0} kata)
+riconoscimento del browser non disponibile: usa Edge o Chrome	pengenalan suara peramban tidak tersedia: gunakan Edge atau Chrome
+riconoscimento…	mengenali…
+il PROGRESSIVO	NOMOR URUT
+il LOCATORE	LOKATOR
+la PROVINCIA	PROVINSI
+la SEZIONE ARI	SEKSI ARI
+MOLTO LENTO	SANGAT LAMBAT
+LENTO	LAMBAT
+NORMALE	NORMAL
+VELOCE	CEPAT
+MOLTO VELOCE	SANGAT CEPAT
+MISTO	CAMPURAN
+hai interrotto la trasmissione	Anda memutus pancaran
+hai trasmesso sopra di lui	Anda memancar menimpanya
+(nessuna)	(tidak ada)
+SEZ	SEK
+ripeti	ulangi
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Pemeriksaan basis data stasiun
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Log kontes Anda: tanda panggilan dan lokator asli diambil dari sana untuk memperbaiki basis data
+Cerca nominativo o locatore	Cari tanda panggilan atau lokator
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Memeriksa tanda panggilan dan lokator: format, prefiks Italia yang tidak ada, lokator jauh dari negara prefiks, tanda panggilan sama dengan beberapa lokator. CSV-nya dari robot IARU (<code>"CALL";"LOCATOR"</code> per baris). <b>Pakai di trainer</b> menyimpan versi bersih di peramban ini: kontes akan memakainya, bukan basis data bawaan.
+🗂 Verifica database stazioni	🗂 Pemeriksaan basis data stasiun
+Database incluso	Basis data bawaan
+📂 Apri CSV…	📂 Buka CSV…
+📥 Correggi con ADIF / EDI…	📥 Perbaiki dengan ADIF / EDI…
+⬇ CSV pulito	⬇ CSV bersih
+⬇ CSV errori	⬇ CSV kesalahan
+Usa nel trainer	Pakai di trainer
+RIGA	BARIS
+NOMINATIVO	TANDA PANGGILAN
+LOCATORE	LOKATOR
+PROBLEMA	MASALAH
+CORREZIONE PROPOSTA	USULAN PERBAIKAN
+nel database a {0}	di basis data pada {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	di basis data pada {0} (lokatornya juga salah satu karakter)
+esiste, ma a {0} km	ada, tetapi sejauh {0} km
+non presente nel database	tidak ada di basis data
+uguale alla riga {0}	sama dengan baris {0}
+formato del nominativo	format tanda panggilan
+manca il nominativo	tanda panggilan tidak ada
+formato del locatore (6 caratteri, es. JN70CN)	format lokator (6 karakter, mis. JN70CN)
+manca il locatore	lokator tidak ada
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	tidak ada di Italia (IK9/IZ9, IT hanya 9, IS hanya 0, IN dan IV hanya 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	dua angka wilayah: tanda panggilan Italia biasa hanya punya satu (mis. I22NNZ: W ada di bawah 2, jadi IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	prefiks tidak ada (pemula UK adalah 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 tidak dialokasikan)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 diikuti angka: mungkin DO dengan huruf O ditulis nol
+{0}: atteso {1}	{0}: seharusnya {1}
+{0} locatori, distanti fino a {1} km	{0} lokator, terpisah hingga {1} km
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} ada {1} kali di basis data pada lokator yang sama ({2}), {3} hanya sekali
+da confermare	perlu dikonfirmasi
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} dan IK{0} adalah lisensi yang sama: {1} ({2} kali) dan {3} ({4} kali) tidak mungkin ada keduanya
+stesso numero di presenze: scegli tu	jumlah kemunculan sama: pilih sendiri
+nell'elenco delle correzioni confermate	dalam daftar perbaikan yang dikonfirmasi
+{0} — {1} stazioni pulite	{0} — {1} stasiun bersih
+database incluso ({0} stazioni)	basis data bawaan ({0} stasiun)
+database corretto con {0} log	basis data diperbaiki dengan {0} log
+righe · {0} buone	baris · {0} baik
+{0} segnalazioni (prime 1000)	{0} catatan (1000 pertama)
+{0} segnalazioni	{0} catatan
+tenuto com'è (scelta tua)	dibiarkan apa adanya (pilihan Anda)
+annulla	batalkan
+sicura	pasti
+possibile	mungkin
+Sì, è questo	Ya, ini dia
+No, il nominativo è giusto	Tidak, tanda panggilannya benar
+Nel trainer ora è attivo: {0}	Kini aktif di trainer: {0}
+torna al database incluso	kembali ke basis data bawaan
+Nel trainer ora è attivo il database incluso.	Kini basis data bawaan aktif di trainer.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	Tidak ada QSO sah dalam berkas (perlu tanda panggilan dan lokator 6 karakter).
+Dai tuoi log	Dari log Anda
+{0} QSO, {1} stazioni	{0} QSO, {1} stasiun
+{0} nuove	{0} baru
+{0} locatori corretti	{0} lokator diperbaiki
+{0} confermate	{0} dikonfirmasi
+Correzioni:	Perbaikan:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Tekan <b>Pakai di trainer</b> untuk memakainya di kontes berikutnya.
+Spazio del browser esaurito: database troppo grande.	Ruang peramban habis: basis data terlalu besar.
+Fatto: il prossimo contest userà {0} stazioni.	Selesai: kontes berikutnya akan memakai {0} stasiun.
+Nominativo non valido	Tanda panggilan tidak sah
+Locatore non valido	Lokator tidak sah
+Prefisso italiano inesistente	Prefiks Italia yang tidak ada
+Locatore lontano dal paese	Lokator jauh dari negaranya
+Forse un altro nominativo scritto male	Mungkin tanda panggilan lain yang salah ketik
+Stesso nominativo, locatori lontani	Tanda panggilan sama, lokator berjauhan
+Righe doppie (uguali)	Baris ganda (sama)
+confermata da te	dikonfirmasi oleh Anda
+correzione confermata (elenco del trainer)	perbaikan terkonfirmasi (daftar trainer)
+Finestra chiusa: il programma si chiude.	Jendela ditutup: program berhenti.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	Jembatan UDP mendengarkan di port {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Tutup jendela ini untuk keluar.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: model DeepCW dimuat
+Pacchetto UDP non XML ignorato: {0}	Paket UDP bukan XML diabaikan: {0}
+Porta UDP {0} non disponibile: {1}	Port UDP {0} tidak tersedia: {1}
+Apri {0} nel browser.	Buka {0} di peramban Anda.

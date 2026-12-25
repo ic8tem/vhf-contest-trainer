@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Suriin ang database ng mga istasyon (mga callsign at locator)
+Guida	Gabay
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Bawat band: puntos sa km. Kabuuan = 144 + suma(band × coefficient)
+vuoto = non socio	blangko = hindi kasapi
+Livello audio in uscita — clic per riattivare l'audio	Lakas ng audio palabas — i-click para buksan muli ang audio
+F12: filtro CW stretto 500 Hz sul pitch	F12: makitid na CW filter na 500 Hz sa tono
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, click o gulong sa kompas
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Ginagamit ng iyong mga transmisyon ang naka-record mong boses (BOSES KO sa setup)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Palitan ang band (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Gulong: 20 Hz · Shift+gulong: 500 Hz · Ctrl+gulong: 5 kHz
+Velocità spelling (tasti + / −)	Bilis ng pagbaybay (mga key na + / −)
+Zoom ±25 kHz	Zoom ±25 kHz
+Torna alla frequenza di RUN	Bumalik sa RUN frequency
+Clic: sintonizza · rotella: VFO	Click: itono · gulong: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: tekstong na-decode mula sa audio na naririnig mo
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / tawag / log   (F1 CQ · F5 ulitin · F6 NR? · F7 LOC? · Esc hinto ang TX / linisin)
+F6: chiedi di ripetere solo il progressivo	F6: hilinging ulitin ang serial lamang
+F7: chiedi di ripetere solo il locatore	F7: hilinging ulitin ang locator lamang
+CONTEST SETUP	SETUP NG PALIGSAHAN
+CONFIGURE	MGA SETTING
+REGISTRAZIONI	MGA RECORDING
+LEADERBOARD	RANGGO
+HELP	TULONG
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 Nobyembre (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Paligsahan ng Lazio (RS + NR + LOC + PROV · km × coef. ng sona)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	Paligsahan ng mga Seksiyon ng ARI (RS + NR + LOC + SEZ · km × bilang ng seksiyon)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, walang serial · km + bonus sa parisukat)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Pangkalahatang pambansang Italyano (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Multiband 144 MHz – 24 GHz (RS + NR + LOC · km bawat band, kabuuan × coef.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	MGA COEFFICIENT NG KABUUAN (mula 432 pataas lamang; 144 = 1)
+MY PROV	LALAWIGAN KO
+MY SEZ ARI	SEKSIYON KO SA ARI
+SPELLING SPEED	BILIS NG PAGBAYBAY
+Molto lento	Napakabagal
+Lento	Mabagal
+Normale	Normal
+Veloce	Mabilis
+Molto veloce	Napakabilis
+Misto (ogni stazione diversa)	Halo (iba-iba bawat istasyon)
+MY VOICE (TX)	BOSES KO (TX)
+Sintetica (automatica)	Sintetiko (awtomatiko)
+La mia voce registrata (IC8TEM)	Naka-record kong boses (IC8TEM)
+VOICE STYLE	ESTILO NG BOSES
+Cantilena (operatori anziani)	Paawit (matatandang operator)
+Misto	Halo
+Speller neutro	Patag na pagbaybay
+DURATION	TAGAL
+Interno	Panloob
+MIC LANG	WIKA NG MIC
+MIC ENGINE	PAGKILALA NG BOSES
+Offline (Vosk, senza internet)	Offline (Vosk, walang internet)
+Online (Edge/Chrome)	Online (Edge/Chrome)
+NOISE	INGAY
+Basso	Mababa
+Alto	Mataas
+BAND ACTIVITY (S&P)	AKTIBIDAD SA BAND (S&P)
+Nessuna (solo RUN)	Wala (RUN lamang)
+5 stazioni in CQ	5 istasyong tumatawag ng CQ
+10 stazioni in CQ	10 istasyong tumatawag ng CQ
+20 stazioni in CQ	20 istasyong tumatawag ng CQ
+RUN FREQ (MHz)	RUN FREQUENCY (MHz)
+RISPOSTE IN CW (QSO MISTI)	MGA SAGOT SA CW (HALONG QSO)
+Nessuna	Wala
+Qualcuna	Ilan
+Spesso	Madalas
+QRM IN RUN	QRM HABANG RUN
+Nessuno	Wala
+Leggero (1 stazione)	Mahina (1 istasyon)
+Forte (2–3 stazioni)	Malakas (2–3 istasyon)
+RUMORI INTERMITTENTI	PATIGIL-TIGIL NA INGAY
+Ogni tanto	Paminsan-minsan
+MY CW SPEED (WPM)	BILIS KO SA CW (WPM)
+CW SPEED STAZIONI	BILIS NG CW NG MGA ISTASYON
+Lento (12–20 WPM)	Mabagal (12–20 WPM)
+Normale (16–28 WPM)	Normal (16–28 WPM)
+Veloce (22–32 WPM)	Mabilis (22–32 WPM)
+Molto veloce (28–40 WPM)	Napakabilis (28–40 WPM)
+English Only	Ingles lamang
+Pileup Mode	Pileup mode
+TX Monitor (ascolta la mia trasmissione)	TX monitor (naririnig ko ang sarili kong transmisyon)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (dine-decode ang tumatawag sa iyo sa CW)
+Antenna direttiva (puntala con Ctrl+← →)	Directional antenna (iikot gamit ang Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Tulong ng database (callsign ↔ locator, nasa log na)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Voice input (magsalita sa mikropono: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	LABASAN NG AUDIO
+Predefinita di sistema	Default ng system
+MICROFONO (Voice Input)	MIKROPONO (Voice input)
+Predefinito di sistema	Default ng system
+MODALITÀ AUDIO	MODE NG AUDIO
+Standard (16 kHz)	Standard (16 kHz)
+Compatibile (frequenza della scheda)	Compatible (frequency ng sound card)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 ILISTA ANG MGA SOUND CARD (mga labasan at mikropono na may pangalan: hihingi ang browser ng pahintulot sa mikropono)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 SUBOK NG AUDIO: ingay + boses, saka isang BEEP
+START SIMULATION	SIMULAN ANG SIMULASYON
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	I-load ang mga WAV file ng QSO na ni-record ng N1MM (pati ng ibang program). Hinahanap ng offline na pagkilala ang callsign at kung saan ito binigkas: sa paligsahan, tinatawag ka ng mga totoong boses na ito kasama ng mga sintetiko. Kung nasa pangalan ng file ang callsign (gaya ng ginagawa ng N1MM), iyon ang gagamitin. Suriin ang column na CALL at itama kung kailangan. Mananatili ang mga file sa computer na ito lamang.
+LINGUA DELLE REGISTRAZIONI	WIKA NG MGA RECORDING
+USO NEL CONTEST	PAGGAMIT SA PALIGSAHAN
+Non usare	Huwag gamitin
+1 chiamata su 5	1 sa bawat 5 tawag
+Metà delle chiamate	Kalahati ng mga tawag
+Solo le mie registrazioni	Mga recording ko lamang
+📂 CARICA FILE WAV	📂 MAG-LOAD NG MGA WAV FILE
+SENTITO	NARINIG
+SEC	SEG
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 BURAHIN ANG LAHAT NG RECORDING
+DATA	PETSA
+PUNTI	PUNTOS
+ERR	MALI
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   WALANG QSO
+FILTRO 2.7k	FILTER 2.7k
+🎙 TX: la mia voce	🎙 TX: boses ko
+VEL	BILIS
+CW SKIMMER · in ascolto	CW SKIMMER · nakikinig
+▣ CALLSIGN	▣ CALLSIGN
+▢ RCVD SERIAL	▢ NATANGGAP NA NR
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) SUSUNOD NA NR
+🏆 LIVE STATS	🏆 LIVE NA ESTADISTIKA
+TOTAL POINTS	KABUUANG PUNTOS
+VALID QSOS	TAMANG QSO
+ERRORS	MGA MALI
+RATE/H	QSO/ORAS
+AVG QRB	AVG. QRB
+SEZIONI (MOLT.)	MGA SEKSIYON (MULT.)
+PUNTI PER BANDA	PUNTOS BAWAT BAND
+BEST DX	PINAKAMALAYONG DX
+READY	HANDA
+F5: REPEAT	F5: ULITIN
+ESC: STOP TX	ESC: IHINTO ANG TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: TEKSTO SA CW
+F12: FILTRO CW	F12: CW FILTER
+↑↓ / ROTELLA: VFO	↑↓ / GULONG NG MOUSE: VFO
++ / −: VEL	+ / −: BILIS
+CTRL+↑↓: BANDA	CTRL+↑↓: BAND
+? HELP	? TULONG
+Archivio non disponibile: {0}	Hindi magamit ang archive: {0}
+Ascolta il pezzo usato	Pakinggan ang bahaging ginagamit
+Elimina	Burahin
+Nessuna registrazione.	Walang recording.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	{0} recording, {1} ang handa sa paligsahan (isulat ang CALL kung saan pula).
+{0} registrazioni, {1} pronte per il contest.	{0} recording, {1} ang handa sa paligsahan.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	File {0}/{1}: {2}  (sa unang beses, nilo-load ang pagkilala, ilang segundo)
+Errore: {0}	Error: {0}
+Cancellare tutte le registrazioni caricate?	Burahin ang lahat ng na-load na recording?
+Nessun risultato	Walang resulta
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	Dapat nasa pagitan ng 144.000 at 146.000 MHz ang RUN FREQUENCY.
+Controlla nominativo e locator (6 caratteri).	Suriin ang callsign at locator (6 na karakter).
+Caricamento voci e database…	Nilo-load ang mga boses at database…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Error: {0} (simulan ito gamit ang VHFContestTrainer.exe)
+SEZIONE ARI	SEKSIYON NG ARI
+PROVINCIA	LALAWIGAN
+DATABASE · scrivi un pezzo di nominativo o un locatore	DATABASE · mag-type ng bahagi ng callsign o ng locator
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / tawag / log   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter teksto sa CW · F12 filter na 500 Hz · Esc hinto ang TX)
+LOG INTERNO	PANLOOB NA LOG
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Hinihintay ang {0} (UDP 12060)… pindutin ang F1/CQ sa logger
+READY — premi Invio o F1 per chiamare CQ	HANDA — pindutin ang Enter o F1 para tumawag ng CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	TAPOS NA ANG PALIGSAHAN — QSO: {0} · tama: {1} · puntos: {2} · mali: {3}% · bilis: {4}/oras
+FILTRO 500	FILTER 500
+NIL: nessuna stazione {0}	NIL: walang istasyong {0}
+NON COPIATO: {0}	HINDI NAKOPYA: {0}
+QSO {0} ERRATO: {1}	MALI ANG QSO {0}: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: nakopya ka na niya  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	HINDI KA NAKOPYA NI {0}: {1}. Ulitin (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	Hinihiling ni {0} na ulitin mo {1}: pindutin ang F2 o Enter (blangkong linya) para iyon lamang ang ipadala
+✓ A LOG	✓ NASA LOG
+nessun nominativo con {0}	walang callsign na may {0}
+a log: {0}	nasa log: {0}
+nessuna stazione nel database	walang istasyon sa database
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	NAPUTOL ANG TX: bahagi lamang ang narinig ni {0}. Ulitin (F2)
+TX INTERROTTA	NAPUTOL ANG TX
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	NAGSABAY kayo ni {0}: nagta-transmit pa siya at hindi ka narinig. Hintayin siyang matapos, saka ulitin (F2)
+Finisci il QSO prima di cambiare banda	Tapusin ang QSO bago magpalit ng band
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — serial {1}. Tumawag ng CQ (F1) o maghanap sa band
+  — corretto: {0}	  — tama: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	BILIS: {0}
+Velocità spelling: {0}	Bilis ng pagbaybay: {0}
+Collegato al ponte UDP — in ascolto di {0}	Nakakonekta sa UDP bridge — nakikinig sa {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	Hindi maabot ang UDP bridge: simulan ang program gamit ang VHFContestTrainer.exe
+Microfono: {0}	Mikropono: {0}
+AUDIO OFF — clic qui	PATAY ANG AUDIO — mag-click dito
+(scheda scelta non collegata)	(hindi nakakonekta ang piniling card)
+Uscita	Labasan
+Microfono	Mikropono
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	Hindi pinapayagan ng browser na ito ang pagpili ng labasan: gamitin ang Chrome o Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Napili ang mikropono: magkakabisa sa susunod na simula ng voice input (offline/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Walang nakitang audio input: kung walang mikropono (puwede rin ang USB codec ng radyo), hindi ipinapakita ng Edge at Chrome ang pangalan ng mga card. Magkonekta o mag-enable ng input at subukan muli.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	Ginagamit ng ibang program ang mikropono: isara iyon at subukan muli.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Tinanggihan ang pahintulot sa mikropono. Sa Edge: icon ng kandado (o kamera) sa itaas → Mikropono → Payagan. Sa Windows: Settings › Privacy › Microphone → "Let desktop apps access your microphone". Saka subukan muli.
+{0} schede audio trovate.	{0} sound card ang nakita.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Walang card na may pangalan: ikonekta ang card at subukan muli.
+Uscita non disponibile: {0}	Hindi magamit ang labasan: {0}
+Prova audio…	Sinusubok ang audio…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Katayuan ng audio: {0} · {1} Hz · antas {2} dBFS. May BEEP na susunod.
+BEEP bloccato: {0}	Naharang ang BEEP: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	BEEP lamang ang naririnig mo? Itakda ang MODE NG AUDIO = Compatible. Wala kang naririnig? Pumili ng ibang device sa LABASAN NG AUDIO (pindutin muna ang ILISTA ANG MGA SOUND CARD) at subukan muli.
+Errore audio: {0}	Error sa audio: {0}
+lib/vosk.js mancante	nawawala ang lib/vosk.js
+carico il riconoscimento offline ({0})…	nilo-load ang offline na pagkilala ({0})…
+riconoscimento offline pronto ({0} parole)	handa na ang offline na pagkilala ({0} salita)
+riconoscimento del browser non disponibile: usa Edge o Chrome	hindi magamit ang pagkilala ng boses ng browser: gamitin ang Edge o Chrome
+riconoscimento…	kinikilala…
+il PROGRESSIVO	ang SERIAL
+il LOCATORE	ang LOCATOR
+la PROVINCIA	ang LALAWIGAN
+la SEZIONE ARI	ang SEKSIYON NG ARI
+MOLTO LENTO	NAPAKABAGAL
+LENTO	MABAGAL
+NORMALE	NORMAL
+VELOCE	MABILIS
+MOLTO VELOCE	NAPAKABILIS
+MISTO	HALO
+hai interrotto la trasmissione	pinutol mo ang transmisyon
+hai trasmesso sopra di lui	nag-transmit ka nang sabay sa kanya
+(nessuna)	(wala)
+SEZ	SEK
+ripeti	ulitin
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Pagsusuri ng database ng istasyon
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Ang iyong mga contest log: kinukuha rito ang mga totoong callsign at locator para itama ang database
+Cerca nominativo o locatore	Maghanap ng callsign o locator
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Sinusuri ang mga callsign at locator: format, mga Italyanong prefix na hindi umiiral, locator na malayo sa bansa ng prefix, iisang callsign na maraming locator. Ang CSV ay yaong sa IARU robot (<code>"CALL";"LOCATOR"</code> bawat linya). Sine-save ng <b>Gamitin sa trainer</b> ang malinis na bersiyon sa browser na ito: iyon ang gagamitin ng paligsahan sa halip na ang kasamang database.
+🗂 Verifica database stazioni	🗂 Pagsusuri ng database ng istasyon
+Database incluso	Kasamang database
+📂 Apri CSV…	📂 Buksan ang CSV…
+📥 Correggi con ADIF / EDI…	📥 Itama gamit ang ADIF / EDI…
+⬇ CSV pulito	⬇ Malinis na CSV
+⬇ CSV errori	⬇ CSV ng mga mali
+Usa nel trainer	Gamitin sa trainer
+RIGA	LINYA
+NOMINATIVO	CALLSIGN
+LOCATORE	LOCATOR
+PROBLEMA	PROBLEMA
+CORREZIONE PROPOSTA	MUNGKAHING PAGTATAMA
+nel database a {0}	nasa database sa {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	nasa database sa {0} (may isang maling karakter din ang locator)
+esiste, ma a {0} km	umiiral, ngunit nasa {0} km
+non presente nel database	wala sa database
+uguale alla riga {0}	kapareho ng linya {0}
+formato del nominativo	format ng callsign
+manca il nominativo	walang callsign
+formato del locatore (6 caratteri, es. JN70CN)	format ng locator (6 na karakter, hal. JN70CN)
+manca il locatore	walang locator
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	hindi umiiral sa Italya (IK9/IZ9, IT 9 lamang, IS 0 lamang, IN at IV 3 lamang)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	dalawang numero ng sona: isa lamang ang nasa karaniwang Italyanong callsign (hal. I22NNZ: nasa ilalim ng 2 ang W, kaya IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	hindi umiiral ang prefix (ang mga baguhan sa UK ay 2E0 2W0 2M0 2I0 2D0 2J0 2U0; hindi nakatalaga ang E0)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 na sinusundan ng numero: malamang DO na isinulat na zero ang titik O
+{0}: atteso {1}	{0}: inaasahan ang {1}
+{0} locatori, distanti fino a {1} km	{0} locator, hanggang {1} km ang agwat
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{1} beses nasa database ang {0} sa iisang locator ({2}), isang beses lamang ang {3}
+da confermare	kukumpirmahin pa
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	Iisang lisensiya ang I{0} at IK{0}: hindi maaaring parehong umiral ang {1} ({2} beses) at {3} ({4} beses)
+stesso numero di presenze: scegli tu	pareho ang bilang: ikaw ang pumili
+nell'elenco delle correzioni confermate	nasa listahan ng mga kumpirmadong pagtatama
+{0} — {1} stazioni pulite	{0} — {1} malinis na istasyon
+database incluso ({0} stazioni)	kasamang database ({0} istasyon)
+database corretto con {0} log	database na itinama gamit ang {0} log
+righe · {0} buone	linya · {0} mabuti
+{0} segnalazioni (prime 1000)	{0} paalala (unang 1000)
+{0} segnalazioni	{0} paalala
+tenuto com'è (scelta tua)	iniwan nang ganoon (pinili mo)
+annulla	i-undo
+sicura	tiyak
+possibile	posible
+Sì, è questo	Oo, ito nga
+No, il nominativo è giusto	Hindi, tama ang callsign
+Nel trainer ora è attivo: {0}	Aktibo ngayon sa trainer: {0}
+torna al database incluso	bumalik sa kasamang database
+Nel trainer ora è attivo il database incluso.	Aktibo ngayon sa trainer ang kasamang database.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	Walang tamang QSO sa mga file (kailangan ang callsign at locator na 6 na karakter).
+Dai tuoi log	Mula sa iyong mga log
+{0} QSO, {1} stazioni	{0} QSO, {1} istasyon
+{0} nuove	{0} bago
+{0} locatori corretti	{0} locator ang itinama
+{0} confermate	{0} kumpirmado
+Correzioni:	Mga pagtatama:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Pindutin ang <b>Gamitin sa trainer</b> para gamitin ito sa mga susunod na paligsahan.
+Spazio del browser esaurito: database troppo grande.	Puno na ang espasyo ng browser: masyadong malaki ang database.
+Fatto: il prossimo contest userà {0} stazioni.	Tapos na: gagamit ang susunod na paligsahan ng {0} istasyon.
+Nominativo non valido	Maling callsign
+Locatore non valido	Maling locator
+Prefisso italiano inesistente	Italyanong prefix na hindi umiiral
+Locatore lontano dal paese	Locator na malayo sa bansa
+Forse un altro nominativo scritto male	Baka ibang callsign na mali ang pagkakasulat
+Stesso nominativo, locatori lontani	Iisang callsign, magkakalayong locator
+Righe doppie (uguali)	Dobleng linya (magkapareho)
+confermata da te	kinumpirma mo
+correzione confermata (elenco del trainer)	kumpirmadong pagtatama (listahan ng trainer)
+Finestra chiusa: il programma si chiude.	Naisara ang window: magsasara ang program.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	Nakikinig ang UDP bridge sa port {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Isara ang window na ito para lumabas.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: na-load ang DeepCW model
+Pacchetto UDP non XML ignorato: {0}	Hindi pinansin ang UDP packet na hindi XML: {0}
+Porta UDP {0} non disponibile: {1}	Hindi magamit ang UDP port {0}: {1}
+Apri {0} nel browser.	Buksan ang {0} sa iyong browser.
