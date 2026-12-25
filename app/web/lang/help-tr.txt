@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	Fonide VHF yarışmaları için, Morse Runner'a benzeyen ama sesli bir eğitim simülatörü. İstasyonlar CQ'nuza, pileup'ta da yanıt verir, S&amp;P için bantta CQ çağırır ve seçilen yarışmanın değişimini verir. Ses bir SSB alıcısındaki gibidir: 300–2800 Hz bant, sıkıştırma, gürültü, çıtırtılar, QSB ve AGC.
+Avvio	Başlatma
+Il setup	Ayarlar
+Contest disponibili	Mevcut yarışmalar
+Tastiera e log	Klavye ve log
+Pileup, waterfall e S&amp;P	Pileup, şelale ve S&amp;P
+Doppio	Çakışma
+QSO misti SSB/CW	Karma QSO SSB/CW
+QRM in RUN	RUN sırasında QRM
+Multibanda	Çok bantlı
+Propagazione	Yayılım
+Voci e lingue	Sesler ve diller
+Sezioni ARI	ARI şubeleri
+Le mie registrazioni	Kayıtlarım
+Voice Input (microfono)	Sesli giriş (mikrofon)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	Ses sorunları
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	<code>VHFContestTrainer.exe</code> dosyasına çift tıklayın. Sayfaları, sesleri ve konuşma tanımayı içeren tek bir dosyadır ve internetsiz çalışır. Bir Edge veya Chrome penceresi açılır. Çıkmak için pencereyi kapatın: program birkaç dakika sonra kendiliğinden kapanır ya da siyah pencereyi hemen kapatın.
+CAMPO	ALAN
+A COSA SERVE	NE İŞE YARAR
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	Çağrı işaretiniz ve lokatörünüz. Uzaklıklar ve puanlar buradan hesaplanır.
+Il regolamento: scambio e punteggio (vedi sotto).	Kurallar: değişim ve puanlama (aşağıya bakın).
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	İliniz (boş: lokatörden bulunur) ve ARI şubeniz (boş: üye değilsiniz ve şube vermezsiniz).
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	İstasyonların heceleme hızı, çok yavaştan çok hızlıya. "Karışık" her istasyona kendi temposunu verir.
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	Ezgili (yaşlı operatörler, istasyonların %85'i), karışık veya düz heceleme.
+Durata della sessione in minuti.	Çalışmanın dakika cinsinden süresi.
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	Dahili log ya da UDP üzerinden N1MM Logger+ / QARTest.
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	Konuşma tanımanın dili ve yöntemi (çevrimdışı Vosk veya çevrimiçi).
+Livello del rumore di banda.	Bant gürültüsünün düzeyi.
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	S&amp;P için bantta kaç istasyonun CQ çağırdığı (0 = yalnızca RUN).
+La tua frequenza di CQ iniziale.	Başlangıç CQ frekansınız.
+Quante stazioni ti rispondono in telegrafia (QSO misti).	Kaç istasyonun size telgrafla yanıt verdiği (karma QSO).
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	Karıştıran istasyonlar: 10 seferden 7'sinde 1 kHz yukarıda veya aşağıda, 3'ünde tam sizin frekansınızda.
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	IARU R1 Kasım yarışması: yalnızca CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Siz de CW ile yayın yaparsınız.
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	Yalnızca seri numarasının veya yalnızca lokatörün tekrarını isteyin. İstasyon sizden isterse: boş satırda F2 veya Enter yalnızca o kısmı gönderir.
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	Sizi CW ile çağıran istasyonları canlı çözer (DeepCW modeli): metin şelalenin altında, çağrı işareti izin yanında. Yalnızca ekranda.
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	Gelip giden yerel parazitler: elektrikli çit, geçen araba, elektrik hattı, kayan taşıyıcı, yakın bir istasyonun splatter'ı, anahtarlamalı güç kaynağı.
+Tutti parlano inglese, anche gli italiani.	Herkes İngilizce konuşur, İtalyanlar da.
+Rispondono più stazioni insieme (fino a 6).	Aynı anda birkaç istasyon yanıt verir (en çok 6).
+Senti la tua trasmissione, con una voce sintetica.	Kendi yayınınızı yapay bir sesle duyarsınız.
+Parli al microfono invece di usare la tastiera.	Klavye yerine mikrofona konuşursunuz.
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	Çıkış ses kartı; bazı sürücülerle bir şey duymazsanız "Uyumlu".
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"Kaydedilmiş sesim": yayınlarınız kendi kayıtlarınızla (İngilizce heceleme); eksik sözcükler yapay sesle.
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	Sesli girişin mikrofonu (çevrimdışı). Adları görmek için SES KARTLARINI LİSTELE düğmesine basın; USB kart takınca liste kendiliğinden yenilenir. Çevrimiçi tanıma her zaman varsayılan mikrofonu kullanır.
+PROFILO	YARIŞMA
+SCAMBIO	DEĞİŞİM
+PUNTI	PUAN
+RS + progressivo + locatore	RS + seri no + lokatör
+km troncati + 1	tam km + 1
+Contest Lazio	Lazio Yarışması
+RS + progressivo + locatore + provincia	RS + seri no + lokatör + il
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × en yüksek katsayı (Kuzey ×1, Orta ×2, Güney/Lazio ×4, yurt dışı ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + seri no + lokatör + şube kodu (örn. C17)
+km × numero di sezioni (estero = 0)	km × şube sayısı (yurt dışı = 0)
+RS + locatore (senza progressivo)	RS + lokatör (seri no yok)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + her yeni İtalyan karesi için bonus
+Nazionale IT generico	Genel İtalyan ulusal
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	Çok bantlı 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + seri no (bant başına ayrı) + lokatör
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	her bantta 1 pt/km; genel = 144 + toplam(bant × katsayı), katsayılar yalnızca 432 ve üstünde
+Tutto si scrive in una sola riga, come in Tucnak.	Her şey Tucnak'ta olduğu gibi tek bir satıra yazılır.
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	Boş satırda <kbd>Enter</kbd> veya <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	Çağrı işaretini yazıp <kbd>Enter</kbd> tuşuna basın: raporu verirsiniz. <kbd>F2</kbd> tekrarlar.
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	Aldıklarınızı ekleyin, örneğin <code>S51VC 59012 JN76XP</code> (gerekirse <code>NA</code> veya <code>C17</code> ile) ve <kbd>Enter</kbd> tuşuna basın: QSO loga geçer.
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	Çağrı işaretinin bir parçası (<code>IK4</code>, <code>S5?</code>) ve <kbd>Enter</kbd>: o parçayı heceler ve "QRZ?" dersiniz. Yalnızca uyan istasyonlar tekrarlar.
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> tekrar ister, <kbd>F6</kbd> numarayı, <kbd>F7</kbd> lokatörü (veya il/şube) sorar. <kbd>Esc</kbd> yayınınızı durdurur (istasyon yalnızca bir kısmını duyar, tekrarlamanız gerekir); yayında değilseniz satırı temizler.
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> ve <kbd>−</kbd> yarışma sırasında heceleme hızını değiştirir.
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	Logdaki kırmızı satırlar hatalı QSO'lardır: hatayı ve doğru verileri görmek için fareyi üzerlerine getirin.
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	Şelale 144.150–144.400 MHz aralığını gösterir (ZOOM: ±25 kHz). VFO yeşil sayıdır; sarı çizgi RUN frekansınızdır.
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	Fare <b>tekerleği</b>: adım başına 20 Hz, Shift ile 500 Hz, Ctrl ile 5 kHz. Oklar <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. RUN sırasında tekerlek RIT gibi çalışır: neredeyse tüm istasyonlar biraz kayıktır (40–100 Hz, bazen 200 Hz'e kadar). "Δ" farkı gösterir.
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	Bir ize <b>tıklama</b>: CQ çağıran bir istasyona ayarlanırsınız. Çağırmak için çağrı işaretini yazıp <kbd>Enter</kbd> tuşuna basın.
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> sizi CQ frekansına geri götürür. Başka yerde CQ çağırırsanız orası yeni RUN frekansı olur.
+Doppio: non trasmettere sopra la stazione	Çakışma: istasyonun üzerine yayın yapmayın
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	İstasyon hâlâ hecelerken başlarsanız sizi duymaz: yayındadır. Mesajınızın yalnızca o bitirdikten sonra gelen kısmını alır. Başını kaçırdıysa sizi almamıştır: sessiz kalır ya da daha sık olarak "again?" diye sorar.
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	Bitirmesini bekleyin ve mesajı tekrarlayın (<kbd>F2</kbd>). Alınmadan loga geçirirseniz QSO hatalıdır: "ALINMADI". S&amp;P'de de aynısı geçerlidir. CQ'sunun üzerine çağırırsanız sizi duymaz; raporunuzu onunkinin üzerine verirseniz yeniden ister ve siz tekrarlayana kadar QSO hatalı kalır.
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	CW YANITLAR açıkken bazı istasyonlar 300–800 Hz arası tonla ve 16–28 WPM hızla telgrafla yanıt verir. RST verirler ("5NN", "579"). Siz fonide yanıt verir ve karma QSO'da öngörüldüğü gibi 59 yerine <b>599</b> verirsiniz. Logda rapor 3 hanelidir.
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	Sizi duymayan istasyonlar CQ çağırır ve QSO yapar, 10 seferden 7'sinde 1 kHz yukarıda veya aşağıda (filtrede kaymış duyarsınız), 3'ünde tam sizin frekansınızda. Tam sizin frekansınızda çalışan, HF'e göre 10 dB daha zayıf gelir. "Hafif" bir istasyon, "Güçlü" 2–3 istasyondur.
+Contest multibanda	Çok bantlı yarışma
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	Bantlar 144, 432, 1296, 2320, 5760, 10368 ve 24048 MHz. Bandı <b>Ctrl+↑ / Ctrl+↓</b> ile veya bant adının yanındaki menüyle değiştirirsiniz (QSO bitince). Her bandın kendi numaralandırması vardır ve aynı istasyonla başka bantta yeniden çalışabilirsiniz. Frekans yükseldikçe istasyon azalır ve menzil kısalır: 432'de 144'e göre biraz daha az uzağa ulaşırsınız, 24 GHz'de yalnızca yakın istasyonlar. Puan: her bantta km; genelde 432 ve üstü bantlar kendi katsayılarıyla çarpılır (GENEL KATSAYILAR alanı, örneğin <code>432=2 1296=3</code>), 144 ise 1 sayılır.
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	Yaklaşık 350 km'ye kadar sinyaller güçlüdür ve gürültüyü neredeyse örter.
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	500 ile 1000 km arasında zayıftır, gürültüye yakındır. Olağan menzil yaklaşık 1000 km'dir.
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: bir uçak geçerken sinyal 10–25 saniye yükselir, hızlı titreşim ve küçük bir Doppler kayması olur. 450–500 km'den itibaren görülür ve yaklaşık 1100 km'ye kadar bağlantı sağlar.
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: 1000 km'nin ötesinde ara sıra iyi bir tropo ile birkaç dakikalığına biri gelir; sinyali kararlıdır, sonra gürültüye gömülür.
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	İtalyanca, İngilizce, Almanca, Fransızca, İspanyolca, Rusça ve Ukraynaca erkek sesleri: Piper, Windows (Cosimo) ve Edge sinirsel sesleri, hepsi dahil. Her istasyonun kendi tınısı da vardır, böylece aynı ses farklı kişiler gibi duyulur.
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	Çağrı işaretiniz İtalyan ise veya yarışma İtalyan ulusal yarışmasıysa İtalyanların %95'i İtalyanca yanıt verir. Hecelemede ICAO ile kullanılan İtalyanca sözcükler değişir (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	Birçok İtalyan öneki tek sözcük olarak söyler: "ikappa", "izeta", "itinove", "iessezero". IW için en fazla "ivudoppia".
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	Yabancılar kendi dillerinde, İngilizce ya da kendi aksanlarıyla İngilizce konuşur.
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	Sesiniz istasyona uyar: İtalyanlarla İtalyanca, yabancılarla İngilizce. CQ'da yarışma belirler.
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	Her ARI şubesi kendi kentinde yer alır. Bir istasyon lokatörüne en yakın şubeyi, bazen on km kadar çevredeki başka birini verir (Torre del Greco: Portici, Castellammare, Pompei veya Napoli). Şube istasyonları (IQ…) kendi kentlerinden yayın yapar. %10'u ARI üyesi değildir ve şube vermez.
+Le mie registrazioni (WAV di N1MM)	Kayıtlarım (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	<b>KAYITLAR</b> sekmesi → <b>WAV DOSYALARI YÜKLE</b>. N1MM ile kaydedilen QSO dosyalarını seçin (başka programlar da olur).
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	Çevrimdışı tanıma çağrı işaretini ve söylendiği yeri bulur, yalnızca o parçayı tutar. Çağrı işareti N1MM'de olduğu gibi dosya adındaysa o kullanılır.
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	▶ ile seçilen parçayı dinlersiniz. CALL yanlışsa veya yoksa (kırmızı) düzeltin.
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	YARIŞMADA KULLANIM, "Yalnızca kayıtlarım" seçeneğine kadar kaç çağrının kayıtlardan geleceğini belirler.
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	Yarışmada sizi bu gerçek sesler çağırır; sonra değişimi yapay ses yapar. Dosyalar yalnızca bu bilgisayarda kalır.
+Voice Input (parli al microfono)	Sesli giriş (mikrofona konuşun)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" CQ'yu başlatır.
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	Çağrı işareti ve ardından "cinque nove…" veya "five nine…" raporu verir. "ripeti", "numero?", "locatore?" (İngilizce "again", "number?", "locator?") tekrar ister. Veriler satırdayken "QSL grazie" QSO'yu loga geçirir.
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	Çağrı işaretinin bir parçası ve ardından "QRZ?" kısmi çağrıdır.
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	Kulaklık kullanın. Çevrimdışı tanıma (Vosk) internetsiz çalışır; ilk seferde yüklenmesi birkaç saniye sürer.
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Radio, Contacts ve External Call Lookup kutularını işaretleyin, hedef <code>127.0.0.1:12060</code>.<br> QARTest: Options &gt; External Broadcast Data. QSO, Call Lookup ve Radio info'yu etkinleştirin, IP 127.0.0.1 ve port 12060.
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	Ayarlarda LOGGER = N1MM veya QARTest seçin. Log programının işlev tuşları eğiticiyi yönetir; eğitici kaydedilen QSO'ları değerlendirir.
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	Hiçbir şey duymuyor musunuz? Ayarlarda <b>SES TESTİ</b> düğmesini kullanın. Windows ses düzeyini, VOL kaydırıcısını ve SES ÇIKIŞI alanını kontrol edin. 🔊 göstergesi hareket ediyor ama duymuyorsanız SES MODU = Uyumlu deneyin.
