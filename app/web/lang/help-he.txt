@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	סימולטור אימון לתחרויות VHF בדיבור, דומה ל-Morse Runner אבל עם קולות. התחנות עונות ל-CQ שלך, גם ב-pileup, קוראות CQ בתחום לצורך S&amp;P ומוסרות את חילופי הנתונים של התחרות שנבחרה. הצליל הוא של מקלט SSB: רוחב 300–2800 Hz, דחיסה, רעש, פצפוצים, QSB ו-AGC.
+Avvio	הפעלה
+Il setup	ההגדרות
+Contest disponibili	תחרויות זמינות
+Tastiera e log	מקלדת ויומן
+Pileup, waterfall e S&amp;P	Pileup, מפל ו-S&amp;P
+Doppio	שידור כפול
+QSO misti SSB/CW	קשרים מעורבים SSB/CW
+QRM in RUN	הפרעות QRM בזמן RUN
+Multibanda	רב-תחומי
+Propagazione	התפשטות
+Voci e lingue	קולות ושפות
+Sezioni ARI	סניפי ARI
+Le mie registrazioni	ההקלטות שלי
+Voice Input (microfono)	קלט קולי (מיקרופון)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	בעיות שמע
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	לחץ פעמיים על <code>VHFContestTrainer.exe</code>. זהו קובץ יחיד המכיל דפים, קולות וזיהוי דיבור, ופועל ללא אינטרנט. נפתח חלון של Edge או Chrome. כדי לצאת סגור את החלון: התוכנה נסגרת מעצמה אחרי כמה דקות, או סגור מיד את החלון השחור.
+CAMPO	שדה
+A COSA SERVE	למה הוא משמש
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	אות הקריאה והלוקטור שלך. מכאן מחושבים המרחקים והנקודות.
+Il regolamento: scambio e punteggio (vedi sotto).	התקנון: חילופי נתונים וניקוד (ראה למטה).
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	המחוז שלך (ריק: נגזר מהלוקטור) וסניף ARI שלך (ריק: אינך חבר ואינך מוסר סניף).
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	מהירות האיות של התחנות, מאיטי מאוד ועד מהיר מאוד. "מעורב" נותן לכל תחנה קצב משלה.
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	מתנגן (מפעילים ותיקים, 85% מהתחנות), מעורב או איות ניטרלי.
+Durata della sessione in minuti.	משך האימון בדקות.
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	יומן פנימי, או N1MM Logger+ / QARTest דרך UDP.
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	השפה והשיטה של זיהוי הדיבור (Vosk לא מקוון או מקוון).
+Livello del rumore di banda.	עוצמת רעש התחום.
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	כמה תחנות קוראות CQ בתחום עבור S&amp;P (0 = רק RUN).
+La tua frequenza di CQ iniziale.	תדר ה-CQ ההתחלתי שלך.
+Quante stazioni ti rispondono in telegrafia (QSO misti).	כמה תחנות עונות לך בטלגרפיה (קשרים מעורבים).
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	תחנות מפריעות: 7 פעמים מתוך 10 במרחק 1 kHz למעלה או למטה, 3 פעמים מתוך 10 בדיוק על התדר שלך.
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	תחרות IARU R1 של נובמבר: רק CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. גם אתה משדר ב-CW.
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	בקש לחזור רק על המספר הסידורי או רק על הלוקטור. אם התחנה מבקשת זאת ממך: F2 או Enter בשורה ריקה שולח רק את החלק הזה.
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	מפענח בזמן אמת (מודל DeepCW) את התחנות שקוראות לך ב-CW: טקסט מתחת למפל, אות קריאה ליד העקבה. רק על המסך.
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	הפרעות מקומיות שבאות והולכות: גדר חשמלית, מכונית חולפת, קו חשמל, גל נושא זולג, splatter מתחנה קרובה, ספק כוח ממותג.
+Tutti parlano inglese, anche gli italiani.	כולם מדברים אנגלית, גם האיטלקים.
+Rispondono più stazioni insieme (fino a 6).	כמה תחנות עונות יחד (עד 6).
+Senti la tua trasmissione, con una voce sintetica.	אתה שומע את השידור שלך בקול סינתטי.
+Parli al microfono invece di usare la tastiera.	אתה מדבר למיקרופון במקום להשתמש במקלדת.
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	כרטיס הקול ליציאה; "תואם" אם עם מנהלי התקנים מסוימים אינך שומע דבר.
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"הקול המוקלט שלי": השידורים שלך עם ההקלטות שלך (איות באנגלית); מילים חסרות בקול סינתטי.
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	המיקרופון של הקלט הקולי (לא מקוון). לחץ הצג כרטיסי קול כדי לראות את השמות; הרשימה מתעדכנת מעצמה כשמחברים כרטיס USB. הזיהוי המקוון משתמש תמיד במיקרופון ברירת המחדל.
+PROFILO	תחרות
+SCAMBIO	חילופי נתונים
+PUNTI	נקודות
+RS + progressivo + locatore	RS + מספר סידורי + לוקטור
+km troncati + 1	ק"מ שלמים + 1
+Contest Lazio	תחרות Lazio
+RS + progressivo + locatore + provincia	RS + מספר סידורי + לוקטור + מחוז
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	ק"מ × המקדם הגבוה ביותר (צפון ×1, מרכז ×2, דרום/Lazio ×4, חו"ל ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + מספר סידורי + לוקטור + קוד סניף (למשל C17)
+km × numero di sezioni (estero = 0)	ק"מ × מספר הסניפים (חו"ל = 0)
+RS + locatore (senza progressivo)	RS + לוקטור (ללא מספר סידורי)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + בונוס לכל ריבוע איטלקי חדש
+Nazionale IT generico	לאומית איטלקית כללית
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	רב-תחומי 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + מספר סידורי (נפרד לכל תחום) + לוקטור
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	1 pt/km בכל תחום; כללי = 144 + סכום(תחום × מקדם), מקדמים רק מ-432 ומעלה
+Tutto si scrive in una sola riga, come in Tucnak.	הכול נכתב בשורה אחת, כמו ב-Tucnak.
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	<kbd>Enter</kbd> בשורה ריקה או <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	כתוב את אות הקריאה ולחץ <kbd>Enter</kbd>: אתה מוסר את הדיווח. <kbd>F2</kbd> חוזר עליו.
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	הוסף את מה שאתה קולט, למשל <code>S51VC 59012 JN76XP</code> (עם <code>NA</code> או <code>C17</code> במידת הצורך), ולחץ <kbd>Enter</kbd>: הקשר נרשם ביומן.
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	חלק מאות קריאה (<code>IK4</code>, <code>S5?</code>) ו-<kbd>Enter</kbd>: אתה מאיית את החלק ואומר "QRZ?". רק התחנות המתאימות חוזרות.
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> מבקש חזרה, <kbd>F6</kbd> את המספר, <kbd>F7</kbd> את הלוקטור (או מחוז/סניף). <kbd>Esc</kbd> עוצר את השידור שלך (התחנה שומעת רק חלק ועליך לחזור); אם אינך משדר, הוא מנקה את השורה.
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> ו-<kbd>−</kbd> משנים את מהירות האיות בזמן התחרות.
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	השורות האדומות ביומן הן קשרים שגויים: העבר מעליהן את העכבר כדי לראות את השגיאה ואת הנתונים הנכונים.
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	המפל מציג 144.150–144.400 MHz (ZOOM: ±25 kHz). ה-VFO הוא המספר הירוק; הקו הצהוב הוא תדר RUN שלך.
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	<b>גלגל</b> העכבר: 20 Hz לצעד, עם Shift 500 Hz, עם Ctrl 5 kHz. חצים <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. בזמן run הגלגל פועל כ-RIT: כמעט כל התחנות סוטות מעט מהתדר (40–100 Hz, לפעמים עד 200 Hz). "Δ" מציג את הסטייה.
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	<b>לחיצה</b> על עקבה: אתה מתכוונן לתחנה שקוראת CQ. כתוב את אות הקריאה ו-<kbd>Enter</kbd> כדי לקרוא לה.
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> מחזיר אותך לתדר ה-CQ. אם תקרא CQ במקום אחר, הוא יהפוך לתדר RUN החדש.
+Doppio: non trasmettere sopra la stazione	שידור כפול: אל תשדר על התחנה
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	אם תתחיל כשהתחנה עדיין מאייתת, היא לא שומעת אותך: היא משדרת. היא קולטת רק את החלק מההודעה שמגיע אחרי שסיימה. אם החמיצה את ההתחלה, היא לא קלטה אותך: היא שותקת או, לעיתים קרובות יותר, שואלת "again?".
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	חכה שתסיים וחזור על ההודעה (<kbd>F2</kbd>). אם תרשום בלי שנקלטת, הקשר שגוי: "לא נקלט". כך גם ב-S&amp;P. אם תקרא על ה-CQ שלה, היא לא שומעת אותך; אם תמסור את הדיווח על הדיווח שלה, היא תבקש אותו שוב והקשר יישאר שגוי עד שתחזור עליו.
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	עם תשובות ב-CW חלק מהתחנות עונות בטלגרפיה, בצליל בין 300 ל-800 Hz ובמהירות בין 16 ל-28 WPM. הן מוסרות RST ("5NN", "579"). אתה עונה בדיבור ומוסר <b>599</b> במקום 59, כנהוג בקשר מעורב. ביומן הדיווח בן 3 ספרות.
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	תחנות שאינן שומעות אותך קוראות CQ ומקיימות קשרים, 7 פעמים מתוך 10 במרחק 1 kHz למעלה או למטה (תשמע אותן מוסטות במסנן), 3 פעמים מתוך 10 בדיוק על התדר שלך. מי שפועל בדיוק על התדר שלך חלש ב-10 dB לעומת HF. "קלות" היא תחנה אחת, "חזקות" הן 2–3.
+Contest multibanda	תחרות רב-תחומית
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	תחומים 144, 432, 1296, 2320, 5760, 10368 ו-24048 MHz. מחליפים תחום עם <b>Ctrl+↑ / Ctrl+↓</b> או בתפריט שליד שם התחום (לאחר סיום הקשר). לכל תחום מספור משלו, ואפשר לעבוד שוב עם אותה תחנה בתחום אחר. ככל שהתדר עולה יש פחות תחנות והטווח קצר יותר: ב-432 מגיעים מעט פחות רחוק מאשר ב-144, וב-24 GHz רק לתחנות קרובות. נקודות: ק"מ בכל תחום; בניקוד הכללי התחומים מ-432 ומעלה מוכפלים במקדם שלהם (השדה מקדמים כלליים, למשל <code>432=2 1296=3</code>), 144 נחשב 1.
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	עד כ-350 ק"מ האותות חזקים וכמעט מכסים את הרעש.
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	בין 500 ל-1000 ק"מ הם חלשים, קרובים לרעש. הטווח הרגיל מגיע לכ-1000 ק"מ.
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: כשעובר מטוס, האות מתחזק למשך 10–25 שניות, עם רפרוף מהיר והיסט דופלר קטן. זה קורה כבר מ-450–500 ק"מ ומאפשר קשרים עד כ-1100 ק"מ.
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: מעבר ל-1000 ק"מ מגיע מדי פעם מישהו לכמה דקות של tropo טוב, באות יציב ששוקע אחר כך ברעש.
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	קולות גבריים באיטלקית, אנגלית, גרמנית, צרפתית, ספרדית, רוסית ואוקראינית: Piper, Windows (Cosimo) וקולות נוירוניים של Edge, כולם כלולים. לכל תחנה יש גם גוון משלה, ולכן אותו קול נשמע כמו אנשים שונים.
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	אם אות הקריאה שלך איטלקי, או שהתחרות לאומית איטלקית, 95% מהאיטלקים עונים באיטלקית. האיות מחליף בין ICAO לבין המילים האיטלקיות הנהוגות (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	איטלקים רבים אומרים את הקידומת כמילה אחת: "ikappa", "izeta", "itinove", "iessezero". ב-IW לכל היותר "ivudoppia".
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	הזרים מדברים בשפתם, באנגלית, או באנגלית במבטא שלהם.
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	הקול שלך מתאים את עצמו לתחנה: איטלקית עם איטלקים, אנגלית עם זרים. ב-CQ התחרות קובעת.
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	כל סניף ARI ממוקם בעירו. תחנה מוסרת את הסניף הקרוב ביותר ללוקטור שלה, ולפעמים אחר ברדיוס של כעשרה ק"מ (Torre del Greco: Portici, Castellammare, Pompei או Napoli). תחנות הסניפים (IQ…) משדרות מעירן. 10% אינם חברי ARI ואינם מוסרים סניף.
+Le mie registrazioni (WAV di N1MM)	ההקלטות שלי (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	הלשונית <b>הקלטות</b> ← <b>טען קובצי WAV</b>. בחר את קובצי הקשרים שהוקלטו ב-N1MM (גם תוכנות אחרות מתאימות).
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	הזיהוי הלא מקוון מוצא את אות הקריאה ואת המקום שבו הוא נאמר, ושומר רק את הקטע הזה. אם אות הקריאה נמצא בשם הקובץ, כמו ב-N1MM, הוא שישמש.
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	עם ▶ אתה מאזין לקטע שנבחר. אם CALL שגוי או חסר (באדום), תקן אותו.
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	שימוש בתחרות קובע כמה קריאות מגיעות מההקלטות, עד "רק ההקלטות שלי".
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	בתחרות הקולות האמיתיים האלה קוראים לך; אחר כך הקול הסינתטי מבצע את חילופי הנתונים. הקבצים נשארים רק במחשב הזה.
+Voice Input (parli al microfono)	קלט קולי (דבר למיקרופון)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" מפעיל CQ.
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	אות הקריאה ואחריו "cinque nove…" או "five nine…" מוסר את הדיווח. "ripeti", "numero?", "locatore?" (באנגלית "again", "number?", "locator?") מבקשים חזרה. כשהנתונים בשורה, "QSL grazie" רושם את הקשר ביומן.
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	חלק מאות קריאה ואחריו "QRZ?" הוא קריאה חלקית.
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	השתמש באוזניות. הזיהוי הלא מקוון (Vosk) פועל ללא אינטרנט; בפעם הראשונה הטעינה אורכת כמה שניות.
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data. סמן Radio, Contacts ו-External Call Lookup, עם היעד <code>127.0.0.1:12060</code>.<br> QARTest: Options &gt; External Broadcast Data. הפעל QSO, Call Lookup ו-Radio info, עם IP 127.0.0.1 ופורט 12060.
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	בהגדרות בחר LOGGER = N1MM או QARTest. מקשי הפונקציה של תוכנת היומן מפעילים את המאמן, שמעריך את הקשרים שנרשמו.
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	לא שומע כלום? השתמש ב<b>בדיקת שמע</b> בהגדרות. בדוק את עוצמת הקול ב-Windows, את המחוון VOL ואת יציאת שמע. אם המחוון 🔊 זז אבל אינך שומע, נסה מצב שמע = תואם.

@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	فحص قاعدة بيانات المحطات (رموز النداء والمحددات)
+Guida	الدليل
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	كل نطاق: النقاط بالكيلومتر. المجموع = 144 + مجموع(النطاق × المعامل)
+vuoto = non socio	فارغ = لست عضوًا
+Livello audio in uscita — clic per riattivare l'audio	مستوى الصوت الخارج — انقر لإعادة تشغيل الصوت
+F12: filtro CW stretto 500 Hz sul pitch	F12: مرشح CW ضيق 500 Hz على النغمة
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	الهوائي: Ctrl+← → ±10°، Ctrl+Shift ±45°، نقرة أو عجلة على البوصلة
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	يستخدم إرسالك صوتك المسجل (صوتي في الإعدادات)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	تغيير النطاق (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	العجلة: 20 Hz · Shift+العجلة: 500 Hz · Ctrl+العجلة: 5 kHz
+Velocità spelling (tasti + / −)	سرعة التهجئة (المفتاحان + / −)
+Zoom ±25 kHz	تكبير ±25 kHz
+Torna alla frequenza di RUN	العودة إلى تردد RUN
+Clic: sintonizza · rotella: VFO	نقرة: ضبط · العجلة: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: نص مفكوك من الصوت الذي تسمعه
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / نداء / تسجيل   (F1 CQ · F5 تكرار · F6 NR? · F7 LOC? · Esc يوقف TX / مسح)
+F6: chiedi di ripetere solo il progressivo	F6: اطلب تكرار الرقم التسلسلي فقط
+F7: chiedi di ripetere solo il locatore	F7: اطلب تكرار المحدد فقط
+CONTEST SETUP	إعدادات المسابقة
+CONFIGURE	الإعدادات
+REGISTRAZIONI	التسجيلات
+LEADERBOARD	الترتيب
+HELP	مساعدة
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 نوفمبر (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	مسابقة Lazio (RS + NR + LOC + PROV · km × معامل المنطقة)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	مسابقة أقسام ARI (RS + NR + LOC + SEZ · km × عدد الأقسام)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, بلا رقم تسلسلي · كم + مكافأة المربعات)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	وطنية إيطالية عامة (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	متعدد النطاقات 144 MHz – 24 GHz (RS + NR + LOC · كم لكل نطاق، الإجمالي × المعامل)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	معاملات الإجمالي (من 432 فما فوق فقط؛ 144 = 1)
+MY PROV	مقاطعتي
+MY SEZ ARI	قسمي في ARI
+SPELLING SPEED	سرعة التهجئة
+Molto lento	بطيء جدًا
+Lento	بطيء
+Normale	عادي
+Veloce	سريع
+Molto veloce	سريع جدًا
+Misto (ogni stazione diversa)	مختلط (كل محطة مختلفة)
+MY VOICE (TX)	صوتي (TX)
+Sintetica (automatica)	اصطناعي (تلقائي)
+La mia voce registrata (IC8TEM)	صوتي المسجل (IC8TEM)
+VOICE STYLE	أسلوب الصوت
+Cantilena (operatori anziani)	منغّم (مشغّلون كبار السن)
+Misto	مختلط
+Speller neutro	تهجئة محايدة
+DURATION	المدة
+Interno	داخلي
+MIC LANG	لغة الميكروفون
+MIC ENGINE	التعرف على الكلام
+Offline (Vosk, senza internet)	دون اتصال (Vosk، بلا إنترنت)
+Online (Edge/Chrome)	عبر الإنترنت (Edge/Chrome)
+NOISE	الضوضاء
+Basso	منخفض
+Alto	مرتفع
+BAND ACTIVITY (S&P)	نشاط النطاق (S&P)
+Nessuna (solo RUN)	لا شيء (RUN فقط)
+5 stazioni in CQ	5 محطات تنادي CQ
+10 stazioni in CQ	10 محطات تنادي CQ
+20 stazioni in CQ	20 محطة تنادي CQ
+RUN FREQ (MHz)	تردد RUN (MHz)
+RISPOSTE IN CW (QSO MISTI)	ردود بـ CW (اتصالات مختلطة)
+Nessuna	لا شيء
+Qualcuna	بعضها
+Spesso	كثيرًا
+QRM IN RUN	تشويش QRM أثناء RUN
+Nessuno	لا شيء
+Leggero (1 stazione)	خفيف (محطة 1)
+Forte (2–3 stazioni)	قوي (2–3 محطات)
+RUMORI INTERMITTENTI	ضوضاء متقطعة
+Ogni tanto	أحيانًا
+MY CW SPEED (WPM)	سرعتي في CW (WPM)
+CW SPEED STAZIONI	سرعة CW للمحطات
+Lento (12–20 WPM)	بطيء (12–20 WPM)
+Normale (16–28 WPM)	عادي (16–28 WPM)
+Veloce (22–32 WPM)	سريع (22–32 WPM)
+Molto veloce (28–40 WPM)	سريع جدًا (28–40 WPM)
+English Only	الإنجليزية فقط
+Pileup Mode	وضع Pileup
+TX Monitor (ascolta la mia trasmissione)	مراقبة TX (أسمع إرسالي)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (يفك رموز من يناديك بـ CW)
+Antenna direttiva (puntala con Ctrl+← →)	هوائي اتجاهي (وجّهه بـ Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	مساعدة قاعدة البيانات (رمز النداء ↔ المحدد، مسجل سابقًا)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	الإدخال الصوتي (تحدث في الميكروفون: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	مخرج الصوت
+Predefinita di sistema	الافتراضي في النظام
+MICROFONO (Voice Input)	الميكروفون (الإدخال الصوتي)
+Predefinito di sistema	الافتراضي في النظام
+MODALITÀ AUDIO	وضع الصوت
+Standard (16 kHz)	قياسي (16 kHz)
+Compatibile (frequenza della scheda)	متوافق (تردد بطاقة الصوت)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 عرض بطاقات الصوت (المخارج والميكروفونات بأسمائها: يطلب المتصفح إذن الميكروفون)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 اختبار الصوت: ضوضاء + كلام، ثم صفارة
+START SIMULATION	بدء المحاكاة
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	حمّل ملفات WAV لاتصالات سجّلها N1MM (أو برامج أخرى). يعثر التعرف دون اتصال على رمز النداء وموضع نطقه: في المسابقة تناديك هذه الأصوات الحقيقية مع الأصوات الاصطناعية. إذا كان رمز النداء في اسم الملف (كما يفعل N1MM) فهو المستخدم. راجع العمود CALL وصححه عند الحاجة. تبقى الملفات على هذا الحاسوب فقط.
+LINGUA DELLE REGISTRAZIONI	لغة التسجيلات
+USO NEL CONTEST	الاستخدام في المسابقة
+Non usare	عدم الاستخدام
+1 chiamata su 5	نداء واحد من 5
+Metà delle chiamate	نصف النداءات
+Solo le mie registrazioni	تسجيلاتي فقط
+📂 CARICA FILE WAV	📂 تحميل ملفات WAV
+SENTITO	المسموع
+SEC	ث
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 حذف كل التسجيلات
+DATA	التاريخ
+PUNTI	النقاط
+ERR	خطأ
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   لا توجد اتصالات
+FILTRO 2.7k	مرشح 2.7k
+🎙 TX: la mia voce	🎙 TX: صوتي
+VEL	سرعة
+CW SKIMMER · in ascolto	CW SKIMMER · يستمع
+▣ CALLSIGN	▣ رمز النداء
+▢ RCVD SERIAL	▢ الرقم المستلم
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) الرقم التالي
+🏆 LIVE STATS	🏆 إحصاءات مباشرة
+TOTAL POINTS	مجموع النقاط
+VALID QSOS	اتصالات صحيحة
+ERRORS	الأخطاء
+RATE/H	اتصال/ساعة
+AVG QRB	متوسط QRB
+SEZIONI (MOLT.)	الأقسام (مضاعف)
+PUNTI PER BANDA	النقاط لكل نطاق
+BEST DX	أفضل DX
+READY	جاهز
+F5: REPEAT	F5: تكرار
+ESC: STOP TX	ESC: إيقاف TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: نص بـ CW
+F12: FILTRO CW	F12: مرشح CW
+↑↓ / ROTELLA: VFO	↑↓ / عجلة الفأرة: VFO
++ / −: VEL	+ / −: سرعة
+CTRL+↑↓: BANDA	CTRL+↑↓: النطاق
+? HELP	? مساعدة
+Archivio non disponibile: {0}	الأرشيف غير متاح: {0}
+Ascolta il pezzo usato	استمع إلى المقطع المستخدم
+Elimina	حذف
+Nessuna registrazione.	لا توجد تسجيلات.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	التسجيلات: {0}، الجاهزة للمسابقة: {1} (اكتب CALL حيث اللون الأحمر).
+{0} registrazioni, {1} pronte per il contest.	التسجيلات: {0}، الجاهزة للمسابقة: {1}.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	الملف {0}/{1}: {2}  (في المرة الأولى يُحمَّل التعرف، بضع ثوانٍ)
+Errore: {0}	خطأ: {0}
+Cancellare tutte le registrazioni caricate?	هل تريد حذف كل التسجيلات المحملة؟
+Nessun risultato	لا نتائج
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	يجب أن يكون تردد RUN بين 144.000 و146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	تحقق من رمز النداء والمحدد (6 أحرف).
+Caricamento voci e database…	جارٍ تحميل الأصوات وقاعدة البيانات…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	خطأ: {0} (شغّله بواسطة VHFContestTrainer.exe)
+SEZIONE ARI	قسم ARI
+PROVINCIA	المقاطعة
+DATABASE · scrivi un pezzo di nominativo o un locatore	قاعدة البيانات · اكتب جزءًا من رمز نداء أو محددًا
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / نداء / تسجيل   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter نص بـ CW · F12 مرشح 500 Hz · Esc يوقف TX)
+LOG INTERNO	سجل داخلي
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	بانتظار {0} (UDP 12060)… اضغط F1/CQ في برنامج السجل
+READY — premi Invio o F1 per chiamare CQ	جاهز — اضغط Enter أو F1 لنداء CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	نهاية المسابقة — QSO: {0} · صحيحة: {1} · النقاط: {2} · الأخطاء: {3}% · المعدل: {4}/ساعة
+FILTRO 500	مرشح 500
+NIL: nessuna stazione {0}	NIL: لا توجد محطة {0}
+NON COPIATO: {0}	لم يُستلم: {0}
+QSO {0} ERRATO: {1}	الاتصال {0} خاطئ: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	الاتصال {0} OK: استلمك الآن  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} لم يستلمك: {1}. كرر (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} يطلب تكرار {1}: اضغط F2 أو Enter (سطر فارغ) لإرسال ذلك فقط
+✓ A LOG	✓ في السجل
+nessun nominativo con {0}	لا رمز نداء يحتوي {0}
+a log: {0}	في السجل: {0}
+nessuna stazione nel database	لا توجد محطة في قاعدة البيانات
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	انقطع TX: سمع {0} جزءًا فقط. كرر (F2)
+TX INTERROTTA	انقطع TX
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	تداخل مع {0}: كان لا يزال يرسل ولم يسمعك. انتظر حتى ينتهي ثم كرر (F2)
+Finisci il QSO prima di cambiare banda	أنهِ الاتصال قبل تغيير النطاق
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — الرقم التسلسلي {1}. نادِ CQ (F1) أو ابحث في النطاق
+  — corretto: {0}	  — الصحيح: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	سرعة: {0}
+Velocità spelling: {0}	سرعة التهجئة: {0}
+Collegato al ponte UDP — in ascolto di {0}	متصل بجسر UDP — يستمع إلى {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	تعذر الوصول إلى جسر UDP: شغّل البرنامج بواسطة VHFContestTrainer.exe
+Microfono: {0}	الميكروفون: {0}
+AUDIO OFF — clic qui	الصوت متوقف — انقر هنا
+(scheda scelta non collegata)	(البطاقة المختارة غير متصلة)
+Uscita	مخرج
+Microfono	الميكروفون
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	لا يسمح هذا المتصفح باختيار المخرج: استخدم Chrome أو Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	تم اختيار الميكروفون: يسري من التشغيل القادم للإدخال الصوتي (دون اتصال/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	لم يُعثر على مدخل صوت: بلا ميكروفون (يصلح أيضًا مرماز USB في الجهاز اللاسلكي) لا يعرض Edge وChrome أسماء البطاقات. وصّل مدخلًا أو فعّله ثم حاول مجددًا.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	الميكروفون مشغول ببرنامج آخر: أغلقه وحاول مجددًا.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	رُفض إذن الميكروفون. في Edge: أيقونة القفل (أو الكاميرا) في الأعلى ← الميكروفون ← السماح. في Windows: الإعدادات › الخصوصية › الميكروفون ← "السماح لتطبيقات سطح المكتب بالوصول إلى الميكروفون". ثم حاول مجددًا.
+{0} schede audio trovate.	بطاقات الصوت التي عُثر عليها: {0}.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	لا توجد بطاقة لها اسم: وصّل البطاقة وحاول مجددًا.
+Uscita non disponibile: {0}	المخرج غير متاح: {0}
+Prova audio…	اختبار الصوت…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	حالة الصوت: {0} · {1} Hz · المستوى {2} dBFS. ستسمع صفارة بعد قليل.
+BEEP bloccato: {0}	الصفارة محجوبة: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	تسمع الصفارة فقط؟ اجعل وضع الصوت = متوافق. لا تسمع شيئًا؟ اختر جهازًا آخر في مخرج الصوت (اضغط أولًا عرض بطاقات الصوت) وحاول مجددًا.
+Errore audio: {0}	خطأ في الصوت: {0}
+lib/vosk.js mancante	الملف lib/vosk.js مفقود
+carico il riconoscimento offline ({0})…	جارٍ تحميل التعرف دون اتصال ({0})…
+riconoscimento offline pronto ({0} parole)	التعرف دون اتصال جاهز (الكلمات: {0})
+riconoscimento del browser non disponibile: usa Edge o Chrome	التعرف على الكلام في المتصفح غير متاح: استخدم Edge أو Chrome
+riconoscimento…	جارٍ التعرف…
+il PROGRESSIVO	الرقم التسلسلي
+il LOCATORE	المحدد
+la PROVINCIA	المقاطعة
+la SEZIONE ARI	قسم ARI
+MOLTO LENTO	بطيء جدًا
+LENTO	بطيء
+NORMALE	عادي
+VELOCE	سريع
+MOLTO VELOCE	سريع جدًا
+MISTO	مختلط
+hai interrotto la trasmissione	قطعت الإرسال
+hai trasmesso sopra di lui	أرسلت فوق إرساله
+(nessuna)	(لا شيء)
+SEZ	قسم
+ripeti	كرر
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — فحص قاعدة بيانات المحطات
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	سجلات مسابقاتك: تؤخذ منها رموز النداء والمحددات الحقيقية لتصحيح قاعدة البيانات
+Cerca nominativo o locatore	ابحث عن رمز نداء أو محدد
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	يفحص رموز النداء والمحددات: الصيغة، والبادئات الإيطالية غير الموجودة، والمحدد البعيد عن بلد البادئة، ورمز النداء نفسه بعدة محددات. ملف CSV هو ملف روبوت IARU (<code>"CALL";"LOCATOR"</code> في كل سطر). يحفظ <b>استخدام في المدرب</b> النسخة النظيفة في هذا المتصفح: ستستخدمها المسابقة بدل قاعدة البيانات المضمنة.
+🗂 Verifica database stazioni	🗂 فحص قاعدة بيانات المحطات
+Database incluso	القاعدة المضمنة
+📂 Apri CSV…	📂 فتح CSV…
+📥 Correggi con ADIF / EDI…	📥 تصحيح بواسطة ADIF / EDI…
+⬇ CSV pulito	⬇ CSV نظيف
+⬇ CSV errori	⬇ CSV الأخطاء
+Usa nel trainer	استخدام في المدرب
+RIGA	السطر
+NOMINATIVO	رمز النداء
+LOCATORE	المحدد
+PROBLEMA	المشكلة
+CORREZIONE PROPOSTA	التصحيح المقترح
+nel database a {0}	في القاعدة عند {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	في القاعدة عند {0} (في المحدد أيضًا حرف خاطئ)
+esiste, ma a {0} km	موجود، لكن على بعد {0} كم
+non presente nel database	غير موجود في القاعدة
+uguale alla riga {0}	مطابق للسطر {0}
+formato del nominativo	صيغة رمز النداء
+manca il nominativo	رمز النداء ناقص
+formato del locatore (6 caratteri, es. JN70CN)	صيغة المحدد (6 أحرف، مثل JN70CN)
+manca il locatore	المحدد ناقص
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	غير موجود في إيطاليا (IK9/IZ9، وIT مع 9 فقط، وIS مع 0 فقط، وIN وIV مع 3 فقط)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	رقمان للمنطقة: رمز النداء الإيطالي العادي له رقم واحد (مثل I22NNZ: الحرف W تحت 2، إذن IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	بادئة غير موجودة (المبتدئون في UK هم 2E0 2W0 2M0 2I0 2D0 2J0 2U0؛ وE0 غير مخصصة)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 يتبعها رقم: غالبًا DO كُتب فيها الحرف O صفرًا
+{0}: atteso {1}	{0}: المتوقع {1}
+{0} locatori, distanti fino a {1} km	المحددات: {0}، تباعدها حتى {1} كم
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} موجود في القاعدة {1} مرات في المحدد نفسه ({2})، و{3} مرة واحدة فقط
+da confermare	بحاجة إلى تأكيد
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} وIK{0} الرخصة نفسها: {1} ({2} مرات) و{3} ({4} مرات) لا يمكن أن يوجدا معًا
+stesso numero di presenze: scegli tu	عدد المرات متساوٍ: اختر أنت
+nell'elenco delle correzioni confermate	في قائمة التصحيحات المؤكدة
+{0} — {1} stazioni pulite	{0} — محطات نظيفة: {1}
+database incluso ({0} stazioni)	القاعدة المضمنة (المحطات: {0})
+database corretto con {0} log	قاعدة مصححة بالسجلات ({0})
+righe · {0} buone	أسطر · الصحيحة: {0}
+{0} segnalazioni (prime 1000)	الملاحظات: {0} (أول 1000)
+{0} segnalazioni	الملاحظات: {0}
+tenuto com'è (scelta tua)	تُرك كما هو (اختيارك)
+annulla	تراجع
+sicura	مؤكد
+possibile	محتمل
+Sì, è questo	نعم، هذا هو
+No, il nominativo è giusto	لا، رمز النداء صحيح
+Nel trainer ora è attivo: {0}	النشط الآن في المدرب: {0}
+torna al database incluso	العودة إلى القاعدة المضمنة
+Nel trainer ora è attivo il database incluso.	القاعدة المضمنة هي النشطة الآن في المدرب.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	لا توجد اتصالات صحيحة في الملفات (يلزم رمز نداء ومحدد من 6 أحرف).
+Dai tuoi log	من سجلاتك
+{0} QSO, {1} stazioni	الاتصالات: {0}، المحطات: {1}
+{0} nuove	جديدة: {0}
+{0} locatori corretti	محددات مصححة: {0}
+{0} confermate	مؤكدة: {0}
+Correzioni:	التصحيحات:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	اضغط <b>استخدام في المدرب</b> لاستخدامها في المسابقات القادمة.
+Spazio del browser esaurito: database troppo grande.	امتلأت مساحة المتصفح: قاعدة البيانات كبيرة جدًا.
+Fatto: il prossimo contest userà {0} stazioni.	تم: عدد محطات المسابقة القادمة: {0}.
+Nominativo non valido	رمز نداء غير صالح
+Locatore non valido	محدد غير صالح
+Prefisso italiano inesistente	بادئة إيطالية غير موجودة
+Locatore lontano dal paese	محدد بعيد عن البلد
+Forse un altro nominativo scritto male	ربما رمز نداء آخر كُتب خطأ
+Stesso nominativo, locatori lontani	رمز نداء واحد ومحددات متباعدة
+Righe doppie (uguali)	أسطر مكررة (متطابقة)
+confermata da te	أكدته أنت
+correzione confermata (elenco del trainer)	تصحيح مؤكد (قائمة المدرب)
+Finestra chiusa: il programma si chiude.	أُغلقت النافذة: سيُغلق البرنامج.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	جسر UDP يستمع على المنفذ {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	أغلق هذه النافذة للخروج.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: حُمّل نموذج DeepCW
+Pacchetto UDP non XML ignorato: {0}	تُجوهلت حزمة UDP ليست XML: {0}
+Porta UDP {0} non disponibile: {1}	منفذ UDP {0} غير متاح: {1}
+Apri {0} nel browser.	افتح {0} في المتصفح.

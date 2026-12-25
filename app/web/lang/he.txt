@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	בדיקת מאגר התחנות (אותות קריאה ולוקטורים)
+Guida	מדריך
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	כל תחום: נקודות בק"מ. סך הכול = 144 + סכום(תחום × מקדם)
+vuoto = non socio	ריק = לא חבר
+Livello audio in uscita — clic per riattivare l'audio	עוצמת השמע ביציאה — לחץ כדי להפעיל שוב את השמע
+F12: filtro CW stretto 500 Hz sul pitch	F12: מסנן CW צר של 500 Hz על הצליל
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	אנטנה: Ctrl+← → ±10°, Ctrl+Shift ±45°, לחיצה או גלגל על המצפן
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	השידורים שלך משתמשים בקולך המוקלט (הקול שלי בהגדרות)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	החלפת תחום (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	גלגל: 20 Hz · Shift+גלגל: 500 Hz · Ctrl+גלגל: 5 kHz
+Velocità spelling (tasti + / −)	מהירות איות (מקשים + / −)
+Zoom ±25 kHz	זום ±25 kHz
+Torna alla frequenza di RUN	חזרה לתדר RUN
+Clic: sintonizza · rotella: VFO	לחיצה: כוונון · גלגל: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: טקסט שפוענח מהשמע שאתה שומע
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / קריאה / רישום   (F1 CQ · F5 חזרה · F6 NR? · F7 LOC? · Esc עוצר TX / ניקוי)
+F6: chiedi di ripetere solo il progressivo	F6: בקש לחזור רק על המספר הסידורי
+F7: chiedi di ripetere solo il locatore	F7: בקש לחזור רק על הלוקטור
+CONTEST SETUP	הגדרות התחרות
+CONFIGURE	הגדרות
+REGISTRAZIONI	הקלטות
+LEADERBOARD	טבלת דירוג
+HELP	עזרה
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 נובמבר (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	תחרות Lazio (RS + NR + LOC + PROV · km × מקדם אזור)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	תחרות סניפי ARI (RS + NR + LOC + SEZ · km × מספר הסניפים)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, ללא מספר סידורי · ק"מ + בונוס ריבועים)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	לאומית איטלקית כללית (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	רב-תחומי 144 MHz – 24 GHz (RS + NR + LOC · ק"מ לכל תחום, כללי × מקדם)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	מקדמים כלליים (רק מ-432 ומעלה; 144 = 1)
+MY PROV	המחוז שלי
+MY SEZ ARI	סניף ARI שלי
+SPELLING SPEED	מהירות איות
+Molto lento	איטי מאוד
+Lento	איטי
+Normale	רגיל
+Veloce	מהיר
+Molto veloce	מהיר מאוד
+Misto (ogni stazione diversa)	מעורב (כל תחנה אחרת)
+MY VOICE (TX)	הקול שלי (TX)
+Sintetica (automatica)	סינתטי (אוטומטי)
+La mia voce registrata (IC8TEM)	הקול המוקלט שלי (IC8TEM)
+VOICE STYLE	סגנון הקול
+Cantilena (operatori anziani)	מתנגן (מפעילים ותיקים)
+Misto	מעורב
+Speller neutro	איות ניטרלי
+DURATION	משך
+Interno	פנימי
+MIC LANG	שפת המיקרופון
+MIC ENGINE	זיהוי דיבור
+Offline (Vosk, senza internet)	לא מקוון (Vosk, ללא אינטרנט)
+Online (Edge/Chrome)	מקוון (Edge/Chrome)
+NOISE	רעש
+Basso	נמוך
+Alto	גבוה
+BAND ACTIVITY (S&P)	פעילות בתחום (S&P)
+Nessuna (solo RUN)	אין (רק RUN)
+5 stazioni in CQ	5 תחנות קוראות CQ
+10 stazioni in CQ	10 תחנות קוראות CQ
+20 stazioni in CQ	20 תחנות קוראות CQ
+RUN FREQ (MHz)	תדר RUN (MHz)
+RISPOSTE IN CW (QSO MISTI)	תשובות ב-CW (קשרים מעורבים)
+Nessuna	אין
+Qualcuna	כמה
+Spesso	לעיתים קרובות
+QRM IN RUN	הפרעות QRM בזמן RUN
+Nessuno	אין
+Leggero (1 stazione)	קלות (תחנה 1)
+Forte (2–3 stazioni)	חזקות (2–3 תחנות)
+RUMORI INTERMITTENTI	רעשים לסירוגין
+Ogni tanto	מדי פעם
+MY CW SPEED (WPM)	מהירות ה-CW שלי (WPM)
+CW SPEED STAZIONI	מהירות ה-CW של התחנות
+Lento (12–20 WPM)	איטי (12–20 WPM)
+Normale (16–28 WPM)	רגיל (16–28 WPM)
+Veloce (22–32 WPM)	מהיר (22–32 WPM)
+Molto veloce (28–40 WPM)	מהיר מאוד (28–40 WPM)
+English Only	אנגלית בלבד
+Pileup Mode	מצב Pileup
+TX Monitor (ascolta la mia trasmissione)	ניטור TX (אני שומע את השידור שלי)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (מפענח מי קורא לך ב-CW)
+Antenna direttiva (puntala con Ctrl+← →)	אנטנה כיוונית (סובב עם Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	עזרה מהמאגר (אות קריאה ↔ לוקטור, כבר ביומן)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	קלט קולי (דבר למיקרופון: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	יציאת שמע
+Predefinita di sistema	ברירת המחדל של המערכת
+MICROFONO (Voice Input)	מיקרופון (קלט קולי)
+Predefinito di sistema	ברירת המחדל של המערכת
+MODALITÀ AUDIO	מצב שמע
+Standard (16 kHz)	רגיל (16 kHz)
+Compatibile (frequenza della scheda)	תואם (תדר כרטיס הקול)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 הצג כרטיסי קול (יציאות ומיקרופונים בשמם: הדפדפן מבקש הרשאה למיקרופון)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 בדיקת שמע: רעש + קול, ואז צפצוף
+START SIMULATION	התחל סימולציה
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	טען קובצי WAV של קשרים שהוקלטו ב-N1MM (או בתוכנות אחרות). הזיהוי הלא מקוון מוצא את אות הקריאה ואת המקום שבו הוא נאמר: בתחרות הקולות האמיתיים האלה קוראים לך יחד עם הסינתטיים. אם אות הקריאה נמצא בשם הקובץ (כפי ש-N1MM עושה), הוא שישמש. בדוק את העמודה CALL ותקן במידת הצורך. הקבצים נשארים רק במחשב הזה.
+LINGUA DELLE REGISTRAZIONI	שפת ההקלטות
+USO NEL CONTEST	שימוש בתחרות
+Non usare	לא להשתמש
+1 chiamata su 5	קריאה אחת מתוך 5
+Metà delle chiamate	מחצית הקריאות
+Solo le mie registrazioni	רק ההקלטות שלי
+📂 CARICA FILE WAV	📂 טען קובצי WAV
+SENTITO	נשמע
+SEC	שנ׳
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 מחק את כל ההקלטות
+DATA	תאריך
+PUNTI	נקודות
+ERR	שגיאות
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   אין קשרים
+FILTRO 2.7k	מסנן 2.7k
+🎙 TX: la mia voce	🎙 TX: הקול שלי
+VEL	מהיר׳
+CW SKIMMER · in ascolto	CW SKIMMER · מאזין
+▣ CALLSIGN	▣ אות קריאה
+▢ RCVD SERIAL	▢ מספר שהתקבל
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) המספר הבא
+🏆 LIVE STATS	🏆 נתונים בזמן אמת
+TOTAL POINTS	סך הנקודות
+VALID QSOS	קשרים תקפים
+ERRORS	שגיאות
+RATE/H	קשרים/שעה
+AVG QRB	QRB ממוצע
+SEZIONI (MOLT.)	סניפים (מכפיל)
+PUNTI PER BANDA	נקודות לפי תחום
+BEST DX	ה-DX הטוב ביותר
+READY	מוכן
+F5: REPEAT	F5: חזרה
+ESC: STOP TX	ESC: עצור TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: טקסט ב-CW
+F12: FILTRO CW	F12: מסנן CW
+↑↓ / ROTELLA: VFO	↑↓ / גלגל העכבר: VFO
++ / −: VEL	+ / −: מהיר׳
+CTRL+↑↓: BANDA	CTRL+↑↓: תחום
+? HELP	? עזרה
+Archivio non disponibile: {0}	הארכיון אינו זמין: {0}
+Ascolta il pezzo usato	האזן לקטע שבשימוש
+Elimina	מחק
+Nessuna registrazione.	אין הקלטות.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	{0} הקלטות, {1} מוכנות לתחרות (כתוב את CALL היכן שאדום).
+{0} registrazioni, {1} pronte per il contest.	{0} הקלטות, {1} מוכנות לתחרות.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	קובץ {0}/{1}: {2}  (בפעם הראשונה נטען הזיהוי, כמה שניות)
+Errore: {0}	שגיאה: {0}
+Cancellare tutte le registrazioni caricate?	למחוק את כל ההקלטות שנטענו?
+Nessun risultato	אין תוצאות
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	תדר RUN חייב להיות בין 144.000 ל-146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	בדוק את אות הקריאה והלוקטור (6 תווים).
+Caricamento voci e database…	טוען קולות ומאגר…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	שגיאה: {0} (הפעל אותו באמצעות VHFContestTrainer.exe)
+SEZIONE ARI	סניף ARI
+PROVINCIA	מחוז
+DATABASE · scrivi un pezzo di nominativo o un locatore	מאגר · כתוב חלק מאות קריאה או לוקטור
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / קריאה / רישום   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter טקסט ב-CW · F12 מסנן 500 Hz · Esc עוצר TX)
+LOG INTERNO	יומן פנימי
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	ממתין ל-{0} (UDP 12060)… לחץ F1/CQ בתוכנת היומן
+READY — premi Invio o F1 per chiamare CQ	מוכן — לחץ Enter או F1 כדי לקרוא CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	סוף התחרות — QSO: {0} · תקפים: {1} · נקודות: {2} · שגיאות: {3}% · קצב: {4}/שעה
+FILTRO 500	מסנן 500
+NIL: nessuna stazione {0}	NIL: אין תחנה {0}
+NON COPIATO: {0}	לא נקלט: {0}
+QSO {0} ERRATO: {1}	קשר {0} שגוי: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	קשר {0} OK: עכשיו הוא קלט אותך  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} לא קלט אותך: {1}. חזור (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} מבקש לחזור על {1}: לחץ F2 או Enter (שורה ריקה) כדי לשלוח רק את זה
+✓ A LOG	✓ ביומן
+nessun nominativo con {0}	אין אות קריאה עם {0}
+a log: {0}	ביומן: {0}
+nessuna stazione nel database	אין תחנה במאגר
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	ה-TX נקטע: {0} שמע רק חלק. חזור (F2)
+TX INTERROTTA	ה-TX נקטע
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	שידור כפול עם {0}: הוא עדיין שידר ולא שמע אותך. חכה שיסיים ואז חזור (F2)
+Finisci il QSO prima di cambiare banda	סיים את הקשר לפני החלפת תחום
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — מספר סידורי {1}. קרא CQ (F1) או חפש בתחום
+  — corretto: {0}	  — נכון: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	מהיר׳: {0}
+Velocità spelling: {0}	מהירות איות: {0}
+Collegato al ponte UDP — in ascolto di {0}	מחובר לגשר UDP — מאזין ל-{0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	גשר UDP אינו נגיש: הפעל את התוכנה באמצעות VHFContestTrainer.exe
+Microfono: {0}	מיקרופון: {0}
+AUDIO OFF — clic qui	השמע כבוי — לחץ כאן
+(scheda scelta non collegata)	(הכרטיס שנבחר אינו מחובר)
+Uscita	יציאה
+Microfono	מיקרופון
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	הדפדפן הזה אינו מאפשר לבחור יציאה: השתמש ב-Chrome או ב-Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	המיקרופון נבחר: תקף מההפעלה הבאה של הקלט הקולי (לא מקוון/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	לא נמצאה כניסת שמע: ללא מיקרופון (גם ה-codec של USB במכשיר הקשר מתאים) Edge ו-Chrome אינם מציגים את שמות הכרטיסים. חבר או הפעל כניסה ונסה שוב.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	תוכנה אחרת משתמשת במיקרופון: סגור אותה ונסה שוב.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	ההרשאה למיקרופון נדחתה. ב-Edge: סמל המנעול (או המצלמה) למעלה ← מיקרופון ← אפשר. ב-Windows: הגדרות › פרטיות › מיקרופון ← "אפשר ליישומי שולחן עבודה לגשת למיקרופון". אחר כך נסה שוב.
+{0} schede audio trovate.	נמצאו {0} כרטיסי קול.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	אין כרטיס עם שם: חבר את הכרטיס ונסה שוב.
+Uscita non disponibile: {0}	היציאה אינה זמינה: {0}
+Prova audio…	בדיקת שמע…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	מצב השמע: {0} · {1} Hz · עוצמה {2} dBFS. עוד מעט צפצוף.
+BEEP bloccato: {0}	הצפצוף נחסם: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	שומע רק את הצפצוף? קבע מצב שמע = תואם. לא שומע כלום? בחר התקן אחר ביציאת שמע (לחץ קודם על הצג כרטיסי קול) ונסה שוב.
+Errore audio: {0}	שגיאת שמע: {0}
+lib/vosk.js mancante	חסר lib/vosk.js
+carico il riconoscimento offline ({0})…	טוען זיהוי לא מקוון ({0})…
+riconoscimento offline pronto ({0} parole)	הזיהוי הלא מקוון מוכן ({0} מילים)
+riconoscimento del browser non disponibile: usa Edge o Chrome	זיהוי הדיבור של הדפדפן אינו זמין: השתמש ב-Edge או ב-Chrome
+riconoscimento…	מזהה…
+il PROGRESSIVO	המספר הסידורי
+il LOCATORE	הלוקטור
+la PROVINCIA	המחוז
+la SEZIONE ARI	סניף ARI
+MOLTO LENTO	איטי מאוד
+LENTO	איטי
+NORMALE	רגיל
+VELOCE	מהיר
+MOLTO VELOCE	מהיר מאוד
+MISTO	מעורב
+hai interrotto la trasmissione	קטעת את השידור
+hai trasmesso sopra di lui	שידרת עליו
+(nessuna)	(אין)
+SEZ	סניף
+ripeti	חזור
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — בדיקת מאגר התחנות
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	יומני התחרויות שלך: מהם נלקחים אותות קריאה ולוקטורים אמיתיים והמאגר מתוקן
+Cerca nominativo o locatore	חפש אות קריאה או לוקטור
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	בודק אותות קריאה ולוקטורים: מבנה, קידומות איטלקיות שאינן קיימות, לוקטור רחוק ממדינת הקידומת, אותו אות קריאה עם כמה לוקטורים. ה-CSV הוא של הרובוט של IARU (<code>"CALL";"LOCATOR"</code> בכל שורה). <b>השתמש במאמן</b> שומר את הגרסה הנקייה בדפדפן הזה: התחרות תשתמש בה במקום במאגר המובנה.
+🗂 Verifica database stazioni	🗂 בדיקת מאגר התחנות
+Database incluso	מאגר מובנה
+📂 Apri CSV…	📂 פתח CSV…
+📥 Correggi con ADIF / EDI…	📥 תקן לפי ADIF / EDI…
+⬇ CSV pulito	⬇ CSV נקי
+⬇ CSV errori	⬇ CSV שגיאות
+Usa nel trainer	השתמש במאמן
+RIGA	שורה
+NOMINATIVO	אות קריאה
+LOCATORE	לוקטור
+PROBLEMA	בעיה
+CORREZIONE PROPOSTA	תיקון מוצע
+nel database a {0}	במאגר ב-{0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	במאגר ב-{0} (גם בלוקטור יש תו שגוי)
+esiste, ma a {0} km	קיים, אבל במרחק {0} ק"מ
+non presente nel database	אינו במאגר
+uguale alla riga {0}	זהה לשורה {0}
+formato del nominativo	מבנה אות הקריאה
+manca il nominativo	חסר אות קריאה
+formato del locatore (6 caratteri, es. JN70CN)	מבנה הלוקטור (6 תווים, למשל JN70CN)
+manca il locatore	חסר לוקטור
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	אינו קיים באיטליה (IK9/IZ9, IT רק 9, IS רק 0, IN ו-IV רק 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	שתי ספרות אזור: באות קריאה איטלקי רגיל יש אחת (למשל I22NNZ: האות W נמצאת מתחת ל-2, ולכן IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	קידומת שאינה קיימת (מתחילים ב-UK הם 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 אינה מוקצית)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 ואחריו ספרה: כנראה DO שבו האות O נכתבה כאפס
+{0}: atteso {1}	{0}: צפוי {1}
+{0} locatori, distanti fino a {1} km	{0} לוקטורים, במרחק עד {1} ק"מ
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} מופיע במאגר {1} פעמים באותו לוקטור ({2}), {3} רק פעם אחת
+da confermare	ממתין לאישור
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} ו-IK{0} הם אותו רישיון: {1} ({2} פעמים) ו-{3} ({4} פעמים) אינם יכולים להתקיים יחד
+stesso numero di presenze: scegli tu	מספר הופעות זהה: בחר בעצמך
+nell'elenco delle correzioni confermate	ברשימת התיקונים המאושרים
+{0} — {1} stazioni pulite	{0} — {1} תחנות נקיות
+database incluso ({0} stazioni)	מאגר מובנה ({0} תחנות)
+database corretto con {0} log	מאגר שתוקן לפי {0} יומנים
+righe · {0} buone	שורות · {0} תקינות
+{0} segnalazioni (prime 1000)	{0} הערות (1000 הראשונים)
+{0} segnalazioni	{0} הערות
+tenuto com'è (scelta tua)	הושאר כפי שהוא (בחירתך)
+annulla	בטל
+sicura	ודאי
+possibile	אפשרי
+Sì, è questo	כן, זה הוא
+No, il nominativo è giusto	לא, אות הקריאה נכון
+Nel trainer ora è attivo: {0}	פעיל כעת במאמן: {0}
+torna al database incluso	חזרה למאגר המובנה
+Nel trainer ora è attivo il database incluso.	המאגר המובנה פעיל כעת במאמן.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	לא נמצאו קשרים תקפים בקבצים (נדרשים אות קריאה ולוקטור בן 6 תווים).
+Dai tuoi log	מהיומנים שלך
+{0} QSO, {1} stazioni	{0} קשרים, {1} תחנות
+{0} nuove	{0} חדשות
+{0} locatori corretti	{0} לוקטורים תוקנו
+{0} confermate	{0} אושרו
+Correzioni:	תיקונים:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	לחץ <b>השתמש במאמן</b> כדי להשתמש בו בתחרויות הבאות.
+Spazio del browser esaurito: database troppo grande.	נגמר המקום בדפדפן: המאגר גדול מדי.
+Fatto: il prossimo contest userà {0} stazioni.	בוצע: התחרות הבאה תשתמש ב-{0} תחנות.
+Nominativo non valido	אות קריאה לא תקין
+Locatore non valido	לוקטור לא תקין
+Prefisso italiano inesistente	קידומת איטלקית שאינה קיימת
+Locatore lontano dal paese	לוקטור רחוק מהמדינה
+Forse un altro nominativo scritto male	אולי אות קריאה אחר שנכתב בטעות
+Stesso nominativo, locatori lontani	אותו אות קריאה, לוקטורים רחוקים
+Righe doppie (uguali)	שורות כפולות (זהות)
+confermata da te	אושר על ידך
+correzione confermata (elenco del trainer)	תיקון מאושר (רשימת המאמן)
+Finestra chiusa: il programma si chiude.	החלון נסגר: התוכנה נסגרת.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	גשר UDP מאזין בפורט {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	סגור את החלון הזה כדי לצאת.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: מודל DeepCW נטען
+Pacchetto UDP non XML ignorato: {0}	התעלמות מחבילת UDP שאינה XML: {0}
+Porta UDP {0} non disponibile: {1}	פורט UDP {0} אינו זמין: {1}
+Apri {0} nel browser.	פתח את {0} בדפדפן.
