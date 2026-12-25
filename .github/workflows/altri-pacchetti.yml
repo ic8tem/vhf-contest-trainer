@@ -1,0 +1,82 @@
+# Altri pacchetti (25/12/2026, chiesti dall'autore): Linux ARM64, .deb, .rpm, Arch, Slackware, AppImage, Windows ARM e 32 bit.
+# Si aggiungono alla release della versione del progetto; i file di build.yml non si toccano.
+# Parte con il tag vX.Y.Z e dal ramo altri-pacchetti; dal ramo prova-pacchetti compila e prova senza pubblicare.
+name: altri-pacchetti
+on:
+  push:
+    branches: [ altri-pacchetti, prova-pacchetti ]
+    tags: [ 'v*' ]
+  workflow_dispatch:
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+  PUBBLICA: ${{ (github.ref == 'refs/heads/altri-pacchetti' || startsWith(github.ref, 'refs/tags/v')) && 'si' || 'no' }}
+jobs:
+  pacchetti:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, rid: linux-x64, deb: amd64 }
+          - { os: ubuntu-24.04-arm, rid: linux-arm64, deb: arm64 }
+          - { os: windows-11-arm, rid: win-arm64 }
+          - { os: windows-latest, rid: win-x86 }
+    runs-on: ${{ matrix.os }}
+    defaults: { run: { shell: bash } }
+    env: { RID: "${{ matrix.rid }}" }
+    steps:
+      - name: Checkout (repository SHA-256, non supportato da actions/checkout)
+        run: |
+          git init -q --object-format=sha256 .
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch -q --depth 1 origin "$GITHUB_REF"
+          git checkout -q FETCH_HEAD
+          V=$(sed -n 's/.*<Version>\(.*\)<\/Version>.*/\1/p' app/host/VHFContestTrainer.csproj)
+          [ "$GITHUB_REF_TYPE" = tag ] && V="${GITHUB_REF_NAME#v}"
+          echo "VERSION=$V" >> "$GITHUB_ENV"
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: 8.0.x }
+      - name: Compila
+        run: |
+          cd app/web
+          if [ "$RUNNER_OS" = "Windows" ]; then 7z a -tzip -bd ../host/web.zip . > /dev/null; else zip -r -q ../host/web.zip .; fi
+          cd ../..; dotnet publish app/host -c Release -r "$RID" -o "pub" -p:Version="$VERSION"; mkdir -p dist
+      - name: Prova (pagina e decodificatore CW)
+        run: |
+          cat > prova.sh <<'P'
+          "$@" --no-browser --port 8990 > avvio.log 2>&1 & 
+          for i in $(seq 30); do curl -fs -o /dev/null http://127.0.0.1:8990/ && break; sleep 2; done
+          curl -fs http://127.0.0.1:8990/ | grep -qi '<html' || { cat avvio.log; echo "::error::pagina non servita"; exit 1; }
+          head -c 2400 /dev/zero > z.bin
+          C=$(curl -s -o esito.bin -w '%{http_code}' -H 'X-Frames: 200' -H 'X-Bins: 3' --data-binary @z.bin http://127.0.0.1:8990/cwdecode)
+          [ "$C" = 200 ] && [ -s esito.bin ] || { cat avvio.log; echo "::error::decodificatore CW: $C"; exit 1; }
+          echo "prova riuscita: $*"
+          P
+          if [ "$RUNNER_OS" = Windows ]; then bash prova.sh pub/VHFContestTrainer.exe; taskkill //F //IM VHFContestTrainer.exe
+          else chmod +x pub/VHFContestTrainer; bash prova.sh pub/VHFContestTrainer; pkill VHFContestTrai; fi
+      - name: Windows
+        if: runner.os == 'Windows'
+        run: cp pub/VHFContestTrainer.exe "dist/VHFContestTrainer-$VERSION-$RID.exe"
+      - name: Linux
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq rpm > /dev/null
+          bash installer/linux/make-deb.sh ${{ matrix.deb }} "$VERSION" pub/VHFContestTrainer dist
+          bash installer/linux/altri-pacchetti.sh ${{ matrix.deb }} "$VERSION" "dist/vhf-contest-trainer_${VERSION}_${{ matrix.deb }}.deb" dist
+          if [ "$RID" = linux-arm64 ]; then
+            P=VHFContestTrainer-$VERSION-$RID; mkdir -p "$P"
+            cp pub/VHFContestTrainer installer/vhf-contest-trainer.desktop app/LEGGIMI.md app/web/models/DEEPCW_LICENSE.txt "$P/"; tar -czf "dist/$P.tar.gz" "$P"
+          fi
+      - name: Prova dei pacchetti installati
+        if: runner.os == 'Linux'
+        run: |
+          chmod +x dist/*.AppImage; export APPIMAGE_EXTRACT_AND_RUN=1
+          bash prova.sh dist/*.AppImage; pkill VHFContestTrai; sleep 2
+          sudo apt-get install -y -qq ./dist/*.deb > /dev/null; bash prova.sh vhf-contest-trainer; pkill VHFContestTrai
+          docker run --rm -v $PWD:/d fedora:latest bash -c 'dnf install -y -q /d/dist/*.rpm > /dev/null && cd /tmp && bash /d/prova.sh vhf-contest-trainer'
+      - name: Pacchetti nella release
+        if: env.PUBBLICA == 'si'
+        run: |
+          for i in $(seq 40); do gh release view "v$VERSION" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1 && break; sleep 30; done
+          gh release upload "v$VERSION" dist/* --repo "$GITHUB_REPOSITORY" --clobber
