@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Athuga stöðvagagnagrunninn (kallmerki og reiti)
+Guida	Leiðbeiningar
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Hvert band: stig í km. Samtals = 144 + summa(band × stuðull)
+vuoto = non socio	autt = ekki félagi
+Livello audio in uscita — clic per riattivare l'audio	Hljóðstyrkur út — smelltu til að kveikja aftur á hljóðinu
+F12: filtro CW stretto 500 Hz sul pitch	F12: þröng 500 Hz CW-sía á tónhæðinni
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Loftnet: Ctrl+← → ±10°, Ctrl+Shift ±45°, smellur eða músarhjól á áttavitanum
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Sendingar þínar nota upptöku af rödd þinni (RÖDDIN MÍN í stillingum)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Skipta um band (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Músarhjól: 20 Hz · Shift+hjól: 500 Hz · Ctrl+hjól: 5 kHz
+Velocità spelling (tasti + / −)	Stöfunarhraði (lyklar + / −)
+Zoom ±25 kHz	Zoom ±25 kHz
+Torna alla frequenza di RUN	Aftur á RUN-tíðnina
+Clic: sintonizza · rotella: VFO	Smellur: stilla á · músarhjól: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: texti afkóðaður úr hljóðinu sem þú heyrir
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / kalla / skrá   (F1 CQ · F5 endurtaka · F6 NR? · F7 LOC? · Esc stöðvar TX / hreinsar)
+F6: chiedi di ripetere solo il progressivo	F6: biðja aðeins um raðnúmerið aftur
+F7: chiedi di ripetere solo il locatore	F7: biðja aðeins um reitinn aftur
+CONTEST SETUP	STILLINGAR KEPPNI
+CONFIGURE	STILLINGAR
+REGISTRAZIONI	UPPTÖKUR
+LEADERBOARD	STIGATAFLA
+HELP	HJÁLP
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 nóvember (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Lazio-keppnin (RS + NR + LOC + PROV · km × svæðisstuðull)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	Keppni ARI-deildanna (RS + NR + LOC + SEZ · km × fjöldi deilda)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, án raðnúmers · km + reitabónus)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Almenn ítölsk keppni (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Fjölband 144 MHz – 24 GHz (RS + NR + LOC · km á bandi, heild × stuðull)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	HEILDARSTUÐLAR (aðeins frá 432 og upp úr; 144 = 1)
+MY PROV	HÉRAÐIÐ MITT
+MY SEZ ARI	ARI-DEILDIN MÍN
+SPELLING SPEED	STÖFUNARHRAÐI
+Molto lento	Mjög hægt
+Lento	Hægt
+Normale	Venjulegt
+Veloce	Hratt
+Molto veloce	Mjög hratt
+Misto (ogni stazione diversa)	Blandað (hver stöð ólík)
+MY VOICE (TX)	RÖDDIN MÍN (TX)
+Sintetica (automatica)	Gervirödd (sjálfvirkt)
+La mia voce registrata (IC8TEM)	Upptaka af röddinni minni (IC8TEM)
+VOICE STYLE	RADDSTÍLL
+Cantilena (operatori anziani)	Syngjandi (eldri menn)
+Misto	Blandað
+Speller neutro	Hlutlaus stöfun
+DURATION	LENGD
+Interno	Innri
+MIC LANG	TUNGUMÁL HLJÓÐNEMA
+MIC ENGINE	TALGREINING
+Offline (Vosk, senza internet)	Án nets (Vosk, án internets)
+Online (Edge/Chrome)	Á netinu (Edge/Chrome)
+NOISE	SUÐ
+Basso	Lágt
+Alto	Hátt
+BAND ACTIVITY (S&P)	VIRKNI Á BANDI (S&P)
+Nessuna (solo RUN)	Engin (aðeins RUN)
+5 stazioni in CQ	5 stöðvar kalla CQ
+10 stazioni in CQ	10 stöðvar kalla CQ
+20 stazioni in CQ	20 stöðvar kalla CQ
+RUN FREQ (MHz)	RUN-TÍÐNI (MHz)
+RISPOSTE IN CW (QSO MISTI)	SVÖR Í CW (BLÖNDUÐ QSO)
+Nessuna	Engin
+Qualcuna	Nokkur
+Spesso	Oft
+QRM IN RUN	QRM Í RUN
+Nessuno	Ekkert
+Leggero (1 stazione)	Vægt (1 stöð)
+Forte (2–3 stazioni)	Sterkt (2–3 stöðvar)
+RUMORI INTERMITTENTI	TÍMABUNDNAR TRUFLANIR
+Ogni tanto	Öðru hverju
+MY CW SPEED (WPM)	CW-HRAÐINN MINN (WPM)
+CW SPEED STAZIONI	CW-HRAÐI STÖÐVA
+Lento (12–20 WPM)	Hægt (12–20 WPM)
+Normale (16–28 WPM)	Venjulegt (16–28 WPM)
+Veloce (22–32 WPM)	Hratt (22–32 WPM)
+Molto veloce (28–40 WPM)	Mjög hratt (28–40 WPM)
+English Only	Aðeins enska
+Pileup Mode	Pileup-hamur
+TX Monitor (ascolta la mia trasmissione)	TX-hlustun (heyri eigin sendingu)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (afkóðar þá sem kalla á þig í CW)
+Antenna direttiva (puntala con Ctrl+← →)	Stefnuvirkt loftnet (snúið með Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Gagnagrunnshjálp (kallmerki ↔ reitur, þegar í loggnum)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Raddinnsláttur (talaðu í hljóðnemann: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	HLJÓÐÚTGANGUR
+Predefinita di sistema	Sjálfgefið í kerfinu
+MICROFONO (Voice Input)	HLJÓÐNEMI (Raddinnsláttur)
+Predefinito di sistema	Sjálfgefið í kerfinu
+MODALITÀ AUDIO	HLJÓÐHAMUR
+Standard (16 kHz)	Staðlaður (16 kHz)
+Compatibile (frequenza della scheda)	Samhæfður (tíðni hljóðkortsins)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 SÝNA HLJÓÐKORTIN (útgangar og hljóðnemar með nafni: vafrinn biður um leyfi fyrir hljóðnemann)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 HLJÓÐPRÓFUN: suð + rödd, síðan PÍP
+START SIMULATION	HEFJA HERMUN
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Hladdu inn WAV-skrám með QSO-upptökum úr N1MM (líka öðrum forritum). Talgreiningin án nets finnur kallmerkið og hvar það er sagt: í keppninni kalla þessar raunverulegu raddir á þig ásamt gerviröddunum. Ef kallmerkið er í skráarnafninu (eins og hjá N1MM) er það notað. Athugaðu dálkinn CALL og lagfærðu ef þarf. Skrárnar verða aðeins á þessari tölvu.
+LINGUA DELLE REGISTRAZIONI	TUNGUMÁL UPPTAKNANNA
+USO NEL CONTEST	NOTKUN Í KEPPNINNI
+Non usare	Ekki nota
+1 chiamata su 5	1 kall af hverjum 5
+Metà delle chiamate	Helmingur kallanna
+Solo le mie registrazioni	Aðeins mínar upptökur
+📂 CARICA FILE WAV	📂 HLAÐA INN WAV-SKRÁM
+SENTITO	HEYRT
+SEC	SEK
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 EYÐA ÖLLUM UPPTÖKUM
+DATA	DAGS.
+PUNTI	STIG
+ERR	VILL
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   EKKERT QSO
+FILTRO 2.7k	SÍA 2.7k
+🎙 TX: la mia voce	🎙 TX: röddin mín
+VEL	HRAÐI
+CW SKIMMER · in ascolto	CW SKIMMER · hlustar
+▣ CALLSIGN	▣ KALLMERKI
+▢ RCVD SERIAL	▢ MÓTTEKIÐ NR
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) NÆSTA NR
+🏆 LIVE STATS	🏆 TÖLFRÆÐI Í BEINNI
+TOTAL POINTS	HEILDARSTIG
+VALID QSOS	GILD QSO
+ERRORS	VILLUR
+RATE/H	QSO/KLST
+AVG QRB	MEÐAL-QRB
+SEZIONI (MOLT.)	DEILDIR (MARGF.)
+PUNTI PER BANDA	STIG Á BAND
+BEST DX	BESTA DX
+READY	TILBÚIÐ
+F5: REPEAT	F5: ENDURTAKA
+ESC: STOP TX	ESC: STÖÐVA TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: TEXTI Í CW
+F12: FILTRO CW	F12: CW-SÍA
+↑↓ / ROTELLA: VFO	↑↓ / MÚSARHJÓL: VFO
++ / −: VEL	+ / −: HRAÐI
+CTRL+↑↓: BANDA	CTRL+↑↓: BAND
+? HELP	? HJÁLP
+Archivio non disponibile: {0}	Safnið er ekki tiltækt: {0}
+Ascolta il pezzo usato	Hlusta á bútinn sem er notaður
+Elimina	Eyða
+Nessuna registrazione.	Engar upptökur.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	Upptökur: {0}, tilbúnar fyrir keppnina: {1} (skrifaðu CALL þar sem er rautt).
+{0} registrazioni, {1} pronte per il contest.	Upptökur: {0}, tilbúnar fyrir keppnina: {1}.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Skrá {0}/{1}: {2}  (í fyrsta skipti er talgreiningunni hlaðið inn, nokkrar sekúndur)
+Errore: {0}	Villa: {0}
+Cancellare tutte le registrazioni caricate?	Eyða öllum innhlöðnum upptökum?
+Nessun risultato	Engar niðurstöður
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	RUN-TÍÐNI verður að vera á milli 144.000 og 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	Athugaðu kallmerki og reit (6 stafir).
+Caricamento voci e database…	Hleð inn röddum og gagnagrunni…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Villa: {0} (ræstu það með VHFContestTrainer.exe)
+SEZIONE ARI	ARI-DEILD
+PROVINCIA	HÉRAÐ
+DATABASE · scrivi un pezzo di nominativo o un locatore	GAGNAGRUNNUR · skrifaðu hluta af kallmerki eða reit
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / kalla / skrá   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter texti í CW · F12 500 Hz sía · Esc stöðvar TX)
+LOG INTERNO	INNRI LOGGUR
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Bíð eftir {0} (UDP 12060)… ýttu á F1/CQ í loggforritinu
+READY — premi Invio o F1 per chiamare CQ	TILBÚIÐ — ýttu á Enter eða F1 til að kalla CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	KEPPNI LOKIÐ — QSO: {0} · gild: {1} · stig: {2} · villur: {3}% · hraði: {4}/klst
+FILTRO 500	SÍA 500
+NIL: nessuna stazione {0}	NIL: engin stöð {0}
+NON COPIATO: {0}	EKKI MÓTTEKIÐ: {0}
+QSO {0} ERRATO: {1}	QSO {0} RANGT: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: nú náði hann þér  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} NÁÐI ÞÉR EKKI: {1}. Endurtaktu (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} biður þig að endurtaka {1}: ýttu á F2 eða Enter (auð lína) til að senda aðeins það
+✓ A LOG	✓ Í LOGGNUM
+nessun nominativo con {0}	ekkert kallmerki með {0}
+a log: {0}	í loggnum: {0}
+nessuna stazione nel database	engin stöð í gagnagrunninum
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX ROFIN: {0} heyrði aðeins hluta. Endurtaktu (F2)
+TX INTERROTTA	TX ROFIN
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	SAMSENDING með {0}: hann var enn að senda og heyrði ekki í þér. Bíddu þar til hann er búinn og endurtaktu svo (F2)
+Finisci il QSO prima di cambiare banda	Ljúktu við QSO-ið áður en þú skiptir um band
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — raðnúmer {1}. Kallaðu CQ (F1) eða leitaðu á bandinu
+  — corretto: {0}	  — rétt: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	HRAÐI: {0}
+Velocità spelling: {0}	Stöfunarhraði: {0}
+Collegato al ponte UDP — in ascolto di {0}	Tengt við UDP-brúna — hlusta á {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	Næ ekki sambandi við UDP-brúna: ræstu forritið með VHFContestTrainer.exe
+Microfono: {0}	Hljóðnemi: {0}
+AUDIO OFF — clic qui	HLJÓÐ AF — smelltu hér
+(scheda scelta non collegata)	(valið kort er ekki tengt)
+Uscita	Útgangur
+Microfono	Hljóðnemi
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	Þessi vafri leyfir ekki val á útgangi: notaðu Chrome eða Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Hljóðnemi valinn: gildir frá næstu ræsingu raddinnsláttar (án nets/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Enginn hljóðinngangur fannst: án hljóðnema (USB-kóðari talstöðvarinnar dugar líka) sýna Edge og Chrome ekki nöfn hljóðkortanna. Tengdu eða virkjaðu inngang og reyndu aftur.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	Annað forrit er að nota hljóðnemann: lokaðu því og reyndu aftur.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Leyfi fyrir hljóðnema hafnað. Í Edge: lástákn (eða myndavél) efst → Hljóðnemi → Leyfa. Í Windows: Stillingar › Persónuvernd › Hljóðnemi → "Leyfa skjáborðsforritum að nota hljóðnemann". Reyndu síðan aftur.
+{0} schede audio trovate.	Hljóðkort fundin: {0}.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Ekkert kort með nafni: tengdu kortið og reyndu aftur.
+Uscita non disponibile: {0}	Útgangur ekki tiltækur: {0}
+Prova audio…	Hljóðprófun…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Hljóðstaða: {0} · {1} Hz · styrkur {2} dBFS. PÍP kemur rétt strax.
+BEEP bloccato: {0}	PÍP lokað: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Heyrirðu aðeins PÍPIÐ? Settu HLJÓÐHAMUR = Samhæfður. Heyrirðu ekkert? Veldu annað tæki í HLJÓÐÚTGANGUR (ýttu fyrst á SÝNA HLJÓÐKORTIN) og reyndu aftur.
+Errore audio: {0}	Hljóðvilla: {0}
+lib/vosk.js mancante	lib/vosk.js vantar
+carico il riconoscimento offline ({0})…	hleð inn talgreiningu án nets ({0})…
+riconoscimento offline pronto ({0} parole)	talgreining án nets tilbúin (orð: {0})
+riconoscimento del browser non disponibile: usa Edge o Chrome	talgreining vafrans er ekki tiltæk: notaðu Edge eða Chrome
+riconoscimento…	talgreining…
+il PROGRESSIVO	RAÐNÚMERIÐ
+il LOCATORE	REITINN
+la PROVINCIA	HÉRAÐIÐ
+la SEZIONE ARI	ARI-DEILDINA
+MOLTO LENTO	MJÖG HÆGT
+LENTO	HÆGT
+NORMALE	VENJULEGT
+VELOCE	HRATT
+MOLTO VELOCE	MJÖG HRATT
+MISTO	BLANDAÐ
+hai interrotto la trasmissione	þú rofðir sendinguna
+hai trasmesso sopra di lui	þú sendir ofan í hann
+(nessuna)	(engin)
+SEZ	DEI
+ripeti	endurtaktu
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Athugun á stöðvagagnagrunni
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Keppnisloggarnir þínir: úr þeim fást rétt kallmerki og reitir til að leiðrétta gagnagrunninn
+Cerca nominativo o locatore	Leita að kallmerki eða reit
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Athugar kallmerki og reiti: snið, ítölsk forskeyti sem eru ekki til, reit langt frá landi forskeytisins, sama kallmerki með fleiri en einn reit. CSV-skráin er sú frá IARU-þjarkanum (<code>"CALL";"LOCATOR"</code> í hverri línu). <b>Nota í þjálfaranum</b> vistar hreinsuðu útgáfuna í þessum vafra: keppnin notar hana í stað innbyggða gagnagrunnsins.
+🗂 Verifica database stazioni	🗂 Athugun á stöðvagagnagrunni
+Database incluso	Innbyggður gagnagrunnur
+📂 Apri CSV…	📂 Opna CSV…
+📥 Correggi con ADIF / EDI…	📥 Leiðrétta með ADIF / EDI…
+⬇ CSV pulito	⬇ Hreinsuð CSV
+⬇ CSV errori	⬇ CSV með villum
+Usa nel trainer	Nota í þjálfaranum
+RIGA	LÍNA
+NOMINATIVO	KALLMERKI
+LOCATORE	REITUR
+PROBLEMA	VANDAMÁL
+CORREZIONE PROPOSTA	TILLAGA AÐ LEIÐRÉTTINGU
+nel database a {0}	í gagnagrunninum í {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	í gagnagrunninum í {0} (einn stafur í reitnum er líka rangur)
+esiste, ma a {0} km	er til, en í {0} km fjarlægð
+non presente nel database	ekki í gagnagrunninum
+uguale alla riga {0}	eins og lína {0}
+formato del nominativo	snið kallmerkis
+manca il nominativo	kallmerki vantar
+formato del locatore (6 caratteri, es. JN70CN)	snið reits (6 stafir, t.d. JN70CN)
+manca il locatore	reit vantar
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	er ekki til á Ítalíu (IK9/IZ9, IT aðeins 9, IS aðeins 0, IN og IV aðeins 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	tveir svæðisstafir: venjulegt ítalskt kallmerki hefur einn (t.d. I22NNZ: W er undir 2, svo IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	forskeyti er ekki til (breskir nýliðar eru 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 er ekki úthlutað)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 og svo tölustafur: líklega DO með bókstafnum O skrifuðum sem núll
+{0}: atteso {1}	{0}: búist við {1}
+{0} locatori, distanti fino a {1} km	reitir: {0}, allt að {1} km á milli
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} er {1} sinnum í gagnagrunninum í sama reit ({2}), {3} aðeins einu sinni
+da confermare	óstaðfest
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} og IK{0} eru sama leyfið: {1} ({2} sinnum) og {3} ({4} sinnum) geta ekki bæði verið til
+stesso numero di presenze: scegli tu	jafnoft skráð: þú velur
+nell'elenco delle correzioni confermate	á lista yfir staðfestar leiðréttingar
+{0} — {1} stazioni pulite	{0} — hreinsaðar stöðvar: {1}
+database incluso ({0} stazioni)	innbyggður gagnagrunnur (stöðvar: {0})
+database corretto con {0} log	gagnagrunnur leiðréttur með loggum ({0})
+righe · {0} buone	línur · góðar: {0}
+{0} segnalazioni (prime 1000)	ábendingar: {0} (fyrstu 1000)
+{0} segnalazioni	ábendingar: {0}
+tenuto com'è (scelta tua)	látið óbreytt (þitt val)
+annulla	afturkalla
+sicura	örugg
+possibile	möguleg
+Sì, è questo	Já, þetta er rétt
+No, il nominativo è giusto	Nei, kallmerkið er rétt
+Nel trainer ora è attivo: {0}	Nú virkt í þjálfaranum: {0}
+torna al database incluso	aftur í innbyggða gagnagrunninn
+Nel trainer ora è attivo il database incluso.	Innbyggði gagnagrunnurinn er nú virkur í þjálfaranum.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	Ekkert gilt QSO fannst í skránum (kallmerki og 6 stafa reit þarf).
+Dai tuoi log	Úr loggunum þínum
+{0} QSO, {1} stazioni	QSO: {0}, stöðvar: {1}
+{0} nuove	nýjar: {0}
+{0} locatori corretti	leiðréttir reitir: {0}
+{0} confermate	staðfestar: {0}
+Correzioni:	Leiðréttingar:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Ýttu á <b>Nota í þjálfaranum</b> til að nota hann í næstu keppnum.
+Spazio del browser esaurito: database troppo grande.	Geymslupláss vafrans er fullt: gagnagrunnurinn er of stór.
+Fatto: il prossimo contest userà {0} stazioni.	Búið: stöðvar í næstu keppni: {0}.
+Nominativo non valido	Ógilt kallmerki
+Locatore non valido	Ógildur reitur
+Prefisso italiano inesistente	Ítalskt forskeyti sem er ekki til
+Locatore lontano dal paese	Reitur langt frá landinu
+Forse un altro nominativo scritto male	Kannski annað kallmerki, rangt skrifað
+Stesso nominativo, locatori lontani	Sama kallmerki, fjarlægir reitir
+Righe doppie (uguali)	Tvíteknar línur (eins)
+confermata da te	staðfest af þér
+correzione confermata (elenco del trainer)	staðfest leiðrétting (listi þjálfarans)
+Finestra chiusa: il programma si chiude.	Glugganum var lokað: forritið hættir.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	UDP-brúin hlustar á tengi {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Lokaðu þessum glugga til að hætta.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: DeepCW-líkani hlaðið inn
+Pacchetto UDP non XML ignorato: {0}	UDP-pakki sem er ekki XML hunsaður: {0}
+Porta UDP {0} non disponibile: {1}	UDP-tengi {0} ekki tiltækt: {1}
+Apri {0} nel browser.	Opnaðu {0} í vafranum.

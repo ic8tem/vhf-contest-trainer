@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	VHF-foonivõistluste treeningsimulaator, sarnane Morse Runneriga, kuid häältega. Jaamad vastavad sinu CQ-le, ka pileup'is, kutsuvad ribal S&amp;P jaoks CQ ja annavad valitud võistluse vahetusinfo. Heli on nagu SSB-vastuvõtjast: riba 300–2800 Hz, kompressioon, müra, praksud, QSB ja AGC.
+Avvio	Käivitamine
+Il setup	Seaded
+Contest disponibili	Saadaolevad võistlused
+Tastiera e log	Klaviatuur ja logi
+Pileup, waterfall e S&amp;P	Pileup, kosk ja S&amp;P
+Doppio	Kattuv saade
+QSO misti SSB/CW	Segasided SSB/CW
+QRM in RUN	QRM RUN-i ajal
+Multibanda	Mitu riba
+Propagazione	Levi
+Voci e lingue	Hääled ja keeled
+Sezioni ARI	ARI sektsioonid
+Le mie registrazioni	Minu salvestused
+Voice Input (microfono)	Häälsisestus (mikrofon)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	Heliprobleemid
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	Topeltklõpsa failil <code>VHFContestTrainer.exe</code>. See on üks fail, milles on lehed, hääled ja kõnetuvastus, ning see töötab internetita. Avaneb Edge'i või Chrome'i aken. Väljumiseks sulge aken: programm sulgub mõne minuti pärast ise, või sulge kohe must aken.
+CAMPO	VÄLI
+A COSA SERVE	MILLEKS SEE ON
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	Sinu kutsung ja lokaator. Siit arvutatakse kaugused ja punktid.
+Il regolamento: scambio e punteggio (vedi sotto).	Reeglid: vahetusinfo ja punktid (vt allpool).
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	Sinu provints (tühi: tuletatakse lokaatorist) ja sinu ARI sektsioon (tühi: sa pole liige ega anna sektsiooni).
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	Jaamade tähthäälduse kiirus, väga aeglasest väga kiireni. "Segamini" annab igale jaamale oma tempo.
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	Laulev (vanemad operaatorid, 85 % jaamadest), segamini või neutraalne hääldus.
+Durata della sessione in minuti.	Seansi kestus minutites.
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	Sisemine logi või N1MM Logger+ / QARTest UDP kaudu.
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	Kõnetuvastuse keel ja viis (Vosk võrguta või võrgus).
+Livello del rumore di banda.	Riba müra tase.
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	Mitu jaama kutsub ribal CQ S&amp;P jaoks (0 = ainult RUN).
+La tua frequenza di CQ iniziale.	Sinu algne CQ-sagedus.
+Quante stazioni ti rispondono in telegrafia (QSO misti).	Mitu jaama vastab sulle telegraafis (segasided).
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	Segavad jaamad: 7 korral 10-st 1 kHz kõrgemal või madalamal, 3 korral 10-st täpselt sinu sagedusel.
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	IARU R1 novembrivõistlus: ainult CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Ka sina saadad CW-s.
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	Palu korrata ainult järjekorranumbrit või ainult lokaatorit. Kui jaam küsib seda sinult: F2 või Enter tühjal real saadab ainult selle osa.
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	Dekodeerib jooksvalt (DeepCW mudel) jaamad, mis sind CW-s kutsuvad: tekst kose all, kutsung jälje kõrval. Ainult ekraanil.
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	Kohalikud häired, mis tulevad ja lähevad: elektrikarjus, mööduv auto, elektriliin, libisev kandevsagedus, lähedase jaama splatter, impulsstoiteplokk.
+Tutti parlano inglese, anche gli italiani.	Kõik räägivad inglise keelt, ka itaallased.
+Rispondono più stazioni insieme (fino a 6).	Korraga vastab mitu jaama (kuni 6).
+Senti la tua trasmissione, con una voce sintetica.	Kuuled oma saadet sünteetilise häälega.
+Parli al microfono invece di usare la tastiera.	Räägid klaviatuuri kasutamise asemel mikrofoni.
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	Väljundi helikaart; "Ühilduv", kui mõne draiveriga midagi kuulda pole.
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"Minu salvestatud hääl": sinu saated sinu salvestustega (ingliskeelne tähthääldus); puuduvad sõnad ütleb sünteetiline hääl.
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	Häälsisestuse mikrofon (võrguta). Nimede nägemiseks vajuta NÄITA HELIKAARTE; loend uueneb ise, kui ühendad USB-kaardi. Võrgus tuvastus kasutab alati vaikemikrofoni.
+PROFILO	VÕISTLUS
+SCAMBIO	VAHETUSINFO
+PUNTI	PUNKTID
+RS + progressivo + locatore	RS + järjekorranumber + lokaator
+km troncati + 1	km täisosa + 1
+Contest Lazio	Lazio võistlus
+RS + progressivo + locatore + provincia	RS + järjekorranumber + lokaator + provints
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × suurim koefitsient (põhi ×1, kesk ×2, lõuna/Lazio ×4, välismaa ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + järjekorranumber + lokaator + sektsiooni kood (nt C17)
+km × numero di sezioni (estero = 0)	km × sektsioonide arv (välismaa = 0)
+RS + locatore (senza progressivo)	RS + lokaator (järjekorranumbrita)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + boonus iga uue Itaalia ruudu eest
+Nazionale IT generico	Üldine Itaalia võistlus
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	Mitu riba 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + järjekorranumber (üks riba kohta) + lokaator
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	1 pt/km igal ribal; kokku = 144 + summa(riba × koefitsient), koefitsiendid ainult alates 432
+Tutto si scrive in una sola riga, come in Tucnak.	Kõik kirjutatakse ühele reale, nagu Tucnakis.
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	<kbd>Enter</kbd> tühjal real või <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	Kirjuta kutsung ja vajuta <kbd>Enter</kbd>: annad raporti. <kbd>F2</kbd> kordab seda.
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	Lisa see, mida vastu võtad, näiteks <code>S51VC 59012 JN76XP</code> (vajadusel koos <code>NA</code> või <code>C17</code>), ja vajuta <kbd>Enter</kbd>: side läheb logisse.
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	Osa kutsungist (<code>IK4</code>, <code>S5?</code>) ja <kbd>Enter</kbd>: hääldad selle osa ja ütled "QRZ?". Kordavad ainult sobivad jaamad.
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> palub korrata, <kbd>F6</kbd> küsib numbrit, <kbd>F7</kbd> lokaatorit (või provintsi/sektsiooni). <kbd>Esc</kbd> peatab sinu saate (jaam kuuleb ainult osa ja pead kordama); kui sa ei saada, tühjendab rea.
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> ja <kbd>−</kbd> muudavad võistluse ajal tähthäälduse kiirust.
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	Punased read logis on vigased sided: vii hiir nende kohale, et näha viga ja õigeid andmeid.
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	Kosk näitab 144.150–144.400 MHz (ZOOM: ±25 kHz). VFO on roheline arv; kollane joon on sinu RUN-sagedus.
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	<b>Hiireratas</b>: 20 Hz sammuga, Shiftiga 500 Hz, Ctrl-iga 5 kHz. Nooled <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. RUN-i ajal töötab ratas nagu RIT: peaaegu kõik jaamad on veidi häälest väljas (40–100 Hz, vahel kuni 200 Hz). "Δ" näitab erinevust.
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	<b>Klõps</b> jäljel: häälestad CQ-d kutsuvale jaamale. Kirjuta kutsung ja <kbd>Enter</kbd>, et teda kutsuda.
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> viib sind tagasi CQ-sagedusele. Kui kutsud CQ mujal, saab sellest uus RUN-sagedus.
+Doppio: non trasmettere sopra la stazione	Kattuv saade: ära saada jaama peale
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	Kui alustad siis, kui jaam alles hääldab, ei kuule ta sind: ta saadab. Ta võtab vastu ainult selle osa sinu teatest, mis tuleb pärast tema lõpetamist. Kui algus läks kaduma, ei võtnud ta sind vastu: ta vaikib või, sagedamini, küsib "again?".
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	Oota, kuni ta lõpetab, ja korda teadet (<kbd>F2</kbd>). Kui logid ilma, et sind oleks vastu võetud, on side vigane: "VASTU VÕTMATA". S&amp;P-s kehtib sama. Kui kutsud tema CQ peale, ei kuule ta sind; kui annad raporti tema oma peale, küsib ta uuesti ja side jääb vigaseks, kuni sa seda kordad.
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	Seadega VASTUSED CW-S vastavad mõned jaamad telegraafis, tooniga 300–800 Hz ja kiirusega 16–28 WPM. Nad annavad RST ("5NN", "579"). Sina vastad foonis ja annad 59 asemel <b>599</b>, nagu segasides ette nähtud. Logis on raport kolmekohaline.
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	Jaamad, mis sind ei kuula, kutsuvad CQ ja peavad sidet, 7 korral 10-st 1 kHz kõrgemal või madalamal (kuuled neid filtris nihkes), 3 korral 10-st täpselt sinu sagedusel. Kes töötab täpselt sinu sagedusel, on 10 dB nõrgem kui HF-is. "Nõrk" on üks jaam, "Tugev" on 2–3.
+Contest multibanda	Mitme riba võistlus
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	Ribad 144, 432, 1296, 2320, 5760, 10368 ja 24048 MHz. Riba vahetad klahvidega <b>Ctrl+↑ / Ctrl+↓</b> või menüüst riba nime kõrval (kui side on lõpetatud). Igal ribal on oma järjekorranumbrid ja sama jaama võib teisel ribal uuesti teha. Mida kõrgem sagedus, seda vähem jaamu ja lühem ulatus: 432 peal ulatud veidi vähem kaugele kui 144 peal, 24 GHz peal teed ainult lähedasi jaamu. Punktid: km igal ribal; koguarvestuses korrutatakse ribad alates 432 oma koefitsiendiga (väli KOGUARVESTUSE KOEFITSIENDID, näiteks <code>432=2 1296=3</code>), 144 loeb 1.
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	Kuni umbes 350 km on signaalid tugevad ja katavad peaaegu müra.
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	500 ja 1000 km vahel on need nõrgad, müra lähedal. Tavaline ulatus on umbes 1000 km.
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: kui lennuk möödub, tõuseb signaal 10–25 sekundiks, kiire värelemise ja väikese Doppleri nihkega. Seda juhtub juba alates 450–500 km ja see võimaldab sidesid kuni umbes 1100 km.
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: üle 1000 km jõuab aeg-ajalt keegi kohale mõneks minutiks hea tropo ajal, stabiilse signaaliga, mis siis mürasse kaob.
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	Meeshääled itaalia, inglise, saksa, prantsuse, hispaania, vene ja ukraina keeles: Piper, Windows (Cosimo) ja Edge'i närvivõrgu hääled, juba kaasas. Igal jaamal on ka oma tämber, nii et sama hääl kõlab nagu eri inimesed.
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	Kui sinu kutsung on Itaalia oma või võistlus on Itaalia riiklik, vastab 95 % itaallastest itaalia keeles. Tähthäälduses vahelduvad ICAO ja kasutusel olevad itaalia sõnad (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	Paljud itaallased ütlevad prefiksi ühe sõnana: "ikappa", "izeta", "itinove", "iessezero". IW puhul kõige rohkem "ivudoppia".
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	Välismaalased räägivad oma keeles, inglise keeles või inglise keeles oma aktsendiga.
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	Sinu hääl järgib jaama: itaallastega itaalia keeles, välismaalastega inglise keeles. CQ puhul otsustab võistlus.
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	Iga ARI sektsioon asub oma linnas. Jaam annab oma lokaatorile lähima sektsiooni, vahel mõne teise umbes kümne km raadiuses (Torre del Greco: Portici, Castellammare, Pompei või Napoli). Sektsioonijaamad (IQ…) saadavad oma linnast. 10 % pole ARI liikmed ega anna sektsiooni.
+Le mie registrazioni (WAV di N1MM)	Minu salvestused (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	Vahekaart <b>SALVESTUSED</b> → <b>LAADI WAV-FAILID</b>. Vali N1MM-i salvestatud sidede failid (sobivad ka muud programmid).
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	Võrguta tuvastus leiab kutsungi ja koha, kus see öeldakse, ning jätab alles ainult selle lõigu. Kui kutsung on failinimes, nagu N1MM teeb, kasutatakse seda.
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	▶ abil kuulad valitud lõiku. Kui CALL on vale või puudub (punane), paranda see.
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	KASUTUS VÕISTLUSEL määrab, mitu kutset tuleb salvestustest, kuni valikuni "Ainult minu salvestused".
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	Võistlusel kutsuvad sind need päris hääled; edasi teeb vahetuse sünteetiline hääl. Failid jäävad ainult sellesse arvutisse.
+Voice Input (parli al microfono)	Häälsisestus (räägi mikrofoni)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" käivitab CQ.
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	Kutsung, millele järgneb "cinque nove…" või "five nine…", annab raporti. "ripeti", "numero?", "locatore?" (inglise keeles "again", "number?", "locator?") paluvad korrata. Kui andmed on real, logib "QSL grazie" side.
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	Osa kutsungist, millele järgneb "QRZ?", on osaline kutse.
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	Kasuta kõrvaklappe. Võrguta tuvastus (Vosk) töötab internetita; esimesel korral kulub laadimiseks mõni sekund.
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Märgi Radio, Contacts ja External Call Lookup, sihtkohaga <code>127.0.0.1:12060</code>.<br> QARTest: Options &gt; External Broadcast Data. Lülita sisse QSO, Call Lookup ja Radio info, IP 127.0.0.1 ja port 12060.
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	Vali seadetes LOGGER = N1MM või QARTest. Logiprogrammi funktsiooniklahvid juhivad treenerit, mis hindab logitud sidesid.
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	Kas ei kuule midagi? Kasuta seadetes <b>HELITEST</b>. Kontrolli Windowsi helitugevust, liugurit VOL ja välja HELIVÄLJUND. Kui näidik 🔊 liigub, aga midagi pole kuulda, proovi HELIREŽIIM = Ühilduv.

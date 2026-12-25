@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Kontrolli jaamade andmebaasi (kutsungid ja lokaatorid)
+Guida	Juhend
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Iga riba: punktid km-des. Kokku = 144 + summa(riba × koefitsient)
+vuoto = non socio	tühi = pole liige
+Livello audio in uscita — clic per riattivare l'audio	Väljundi helitase — klõpsa heli taastamiseks
+F12: filtro CW stretto 500 Hz sul pitch	F12: kitsas 500 Hz CW-filter toonil
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Antenn: Ctrl+← → ±10°, Ctrl+Shift ±45°, klõps või hiireratas kompassil
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Sinu saated kasutavad sinu salvestatud häält (MINU HÄÄL seadetes)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Ribavahetus (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Hiireratas: 20 Hz · Shift+ratas: 500 Hz · Ctrl+ratas: 5 kHz
+Velocità spelling (tasti + / −)	Tähthäälduse kiirus (klahvid + / −)
+Zoom ±25 kHz	Suurendus ±25 kHz
+Torna alla frequenza di RUN	Tagasi RUN-sagedusele
+Clic: sintonizza · rotella: VFO	Klõps: häälesta · hiireratas: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: tekst, mis on dekodeeritud kuuldavast helist
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / kutsu / logi   (F1 CQ · F5 korda · F6 NR? · F7 LOC? · Esc peatab TX-i / tühjendab)
+F6: chiedi di ripetere solo il progressivo	F6: palu korrata ainult järjekorranumbrit
+F7: chiedi di ripetere solo il locatore	F7: palu korrata ainult lokaatorit
+CONTEST SETUP	VÕISTLUSE SEADED
+CONFIGURE	SEADED
+REGISTRAZIONI	SALVESTUSED
+LEADERBOARD	EDETABEL
+HELP	ABI
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 november (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Lazio võistlus (RS + NR + LOC + PROV · km × tsooni koef.)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	ARI sektsioonide võistlus (RS + NR + LOC + SEZ · km × sektsioonide arv)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, järjekorranumbrita · km + ruutude boonus)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Üldine Itaalia võistlus (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Mitu riba 144 MHz – 24 GHz (RS + NR + LOC · km riba kohta, kokku × koef.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	KOGUARVESTUSE KOEFITSIENDID (ainult alates 432; 144 = 1)
+MY PROV	MINU PROVINTS
+MY SEZ ARI	MINU ARI SEKTSIOON
+SPELLING SPEED	TÄHTHÄÄLDUSE KIIRUS
+Molto lento	Väga aeglane
+Lento	Aeglane
+Normale	Tavaline
+Veloce	Kiire
+Molto veloce	Väga kiire
+Misto (ogni stazione diversa)	Segamini (iga jaam erinev)
+MY VOICE (TX)	MINU HÄÄL (TX)
+Sintetica (automatica)	Sünteetiline (automaatne)
+La mia voce registrata (IC8TEM)	Minu salvestatud hääl (IC8TEM)
+VOICE STYLE	HÄÄLE STIIL
+Cantilena (operatori anziani)	Laulev (vanemad operaatorid)
+Misto	Segamini
+Speller neutro	Neutraalne hääldus
+DURATION	KESTUS
+Interno	Sisemine
+MIC LANG	MIKROFONI KEEL
+MIC ENGINE	KÕNETUVASTUS
+Offline (Vosk, senza internet)	Võrguta (Vosk, internetita)
+Online (Edge/Chrome)	Võrgus (Edge/Chrome)
+NOISE	MÜRA
+Basso	Madal
+Alto	Kõrge
+BAND ACTIVITY (S&P)	RIBA AKTIIVSUS (S&P)
+Nessuna (solo RUN)	Puudub (ainult RUN)
+5 stazioni in CQ	5 jaama kutsuvad CQ
+10 stazioni in CQ	10 jaama kutsuvad CQ
+20 stazioni in CQ	20 jaama kutsuvad CQ
+RUN FREQ (MHz)	RUN-SAGEDUS (MHz)
+RISPOSTE IN CW (QSO MISTI)	VASTUSED CW-S (SEGASIDED)
+Nessuna	Pole
+Qualcuna	Mõni
+Spesso	Sageli
+QRM IN RUN	QRM RUN-I AJAL
+Nessuno	Pole
+Leggero (1 stazione)	Nõrk (1 jaam)
+Forte (2–3 stazioni)	Tugev (2–3 jaama)
+RUMORI INTERMITTENTI	VAHELDUVAD HÄIRED
+Ogni tanto	Aeg-ajalt
+MY CW SPEED (WPM)	MINU CW KIIRUS (WPM)
+CW SPEED STAZIONI	JAAMADE CW KIIRUS
+Lento (12–20 WPM)	Aeglane (12–20 WPM)
+Normale (16–28 WPM)	Tavaline (16–28 WPM)
+Veloce (22–32 WPM)	Kiire (22–32 WPM)
+Molto veloce (28–40 WPM)	Väga kiire (28–40 WPM)
+English Only	Ainult inglise keel
+Pileup Mode	Pileup-režiim
+TX Monitor (ascolta la mia trasmissione)	TX-monitor (kuulen oma saadet)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (dekodeerib, kes sind CW-s kutsub)
+Antenna direttiva (puntala con Ctrl+← →)	Suundantenn (pööra Ctrl+← → abil)
+Aiuto database (nominativo ↔ locatore, già a log)	Andmebaasi abi (kutsung ↔ lokaator, juba logis)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Häälsisestus (räägi mikrofoni: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	HELIVÄLJUND
+Predefinita di sistema	Süsteemi vaikeseade
+MICROFONO (Voice Input)	MIKROFON (Häälsisestus)
+Predefinito di sistema	Süsteemi vaikeseade
+MODALITÀ AUDIO	HELIREŽIIM
+Standard (16 kHz)	Standardne (16 kHz)
+Compatibile (frequenza della scheda)	Ühilduv (helikaardi sagedus)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 NÄITA HELIKAARTE (väljundid ja mikrofonid nimega: brauser küsib mikrofoni luba)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 HELITEST: müra + hääl, siis PIIKS
+START SIMULATION	KÄIVITA SIMULATSIOON
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Laadi N1MM-i (või muu programmi) salvestatud sidede WAV-failid. Võrguta tuvastus leiab kutsungi ja koha, kus see öeldakse: võistlusel kutsuvad need päris hääled sind koos sünteetilistega. Kui kutsung on failinimes (nagu N1MM teeb), kasutatakse seda. Kontrolli veergu CALL ja paranda vajadusel. Failid jäävad ainult sellesse arvutisse.
+LINGUA DELLE REGISTRAZIONI	SALVESTUSTE KEEL
+USO NEL CONTEST	KASUTUS VÕISTLUSEL
+Non usare	Ära kasuta
+1 chiamata su 5	1 kutse 5-st
+Metà delle chiamate	Pooled kutsetest
+Solo le mie registrazioni	Ainult minu salvestused
+📂 CARICA FILE WAV	📂 LAADI WAV-FAILID
+SENTITO	KUULDUD
+SEC	SEK
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 KUSTUTA KÕIK SALVESTUSED
+DATA	KUUPÄEV
+PUNTI	PUNKTID
+ERR	VIGA
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   SIDESID POLE
+FILTRO 2.7k	FILTER 2.7k
+🎙 TX: la mia voce	🎙 TX: minu hääl
+VEL	KIIRUS
+CW SKIMMER · in ascolto	CW SKIMMER · kuulab
+▣ CALLSIGN	▣ KUTSUNG
+▢ RCVD SERIAL	▢ VASTU VÕETUD NR
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) JÄRGMINE NR
+🏆 LIVE STATS	🏆 STATISTIKA
+TOTAL POINTS	PUNKTE KOKKU
+VALID QSOS	KEHTIVAD SIDED
+ERRORS	VEAD
+RATE/H	QSO/H
+AVG QRB	KESKM. QRB
+SEZIONI (MOLT.)	SEKTSIOONID (KORD.)
+PUNTI PER BANDA	PUNKTID RIBADE KAUPA
+BEST DX	PARIM DX
+READY	VALMIS
+F5: REPEAT	F5: KORDA
+ESC: STOP TX	ESC: PEATA TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: TEKST CW-S
+F12: FILTRO CW	F12: CW-FILTER
+↑↓ / ROTELLA: VFO	↑↓ / HIIRERATAS: VFO
++ / −: VEL	+ / −: KIIRUS
+CTRL+↑↓: BANDA	CTRL+↑↓: RIBA
+? HELP	? ABI
+Archivio non disponibile: {0}	Arhiiv pole saadaval: {0}
+Ascolta il pezzo usato	Kuula kasutatavat lõiku
+Elimina	Kustuta
+Nessuna registrazione.	Salvestusi pole.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	Salvestusi: {0}, võistluseks valmis: {1} (kirjuta CALL sinna, kus on punane).
+{0} registrazioni, {1} pronte per il contest.	Salvestusi: {0}, võistluseks valmis: {1}.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Fail {0}/{1}: {2}  (esimesel korral laaditakse tuvastus, mõni sekund)
+Errore: {0}	Viga: {0}
+Cancellare tutte le registrazioni caricate?	Kas kustutada kõik laaditud salvestused?
+Nessun risultato	Tulemusi pole
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	RUN-SAGEDUS peab olema vahemikus 144.000 kuni 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	Kontrolli kutsungit ja lokaatorit (6 märki).
+Caricamento voci e database…	Häälte ja andmebaasi laadimine…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Viga: {0} (käivita VHFContestTrainer.exe kaudu)
+SEZIONE ARI	ARI SEKTSIOON
+PROVINCIA	PROVINTS
+DATABASE · scrivi un pezzo di nominativo o un locatore	ANDMEBAAS · kirjuta osa kutsungist või lokaator
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / kutsu / logi   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter tekst CW-s · F12 500 Hz filter · Esc peatab TX-i)
+LOG INTERNO	SISEMINE LOGI
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Ootan: {0} (UDP 12060)… vajuta logiprogrammis F1/CQ
+READY — premi Invio o F1 per chiamare CQ	VALMIS — CQ kutsumiseks vajuta Enter või F1
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	VÕISTLUSE LÕPP — QSO: {0} · kehtivaid: {1} · punkte: {2} · vigu: {3}% · tempo: {4}/h
+FILTRO 500	FILTER 500
+NIL: nessuna stazione {0}	NIL: jaama {0} pole
+NON COPIATO: {0}	VASTU VÕTMATA: {0}
+QSO {0} ERRATO: {1}	QSO {0} VALE: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: nüüd võttis ta sind vastu  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} EI VÕTNUD SIND VASTU: {1}. Korda (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} palub korrata: {1}. Vajuta F2 või Enter (tühi rida), et saata ainult see
+✓ A LOG	✓ LOGIS
+nessun nominativo con {0}	pole kutsungit, milles on {0}
+a log: {0}	logis: {0}
+nessuna stazione nel database	andmebaasis pole jaama
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX KATKESTATUD: {0} kuulis ainult osa. Korda (F2)
+TX INTERROTTA	TX KATKESTATUD
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	KATTUV SAADE: {0} alles saatis ega kuulnud sind. Oota, kuni ta lõpetab, siis korda (F2)
+Finisci il QSO prima di cambiare banda	Lõpeta side enne riba vahetamist
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — järjekorranumber {1}. Kutsu CQ (F1) või otsi ribalt
+  — corretto: {0}	  — õige: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	KIIRUS: {0}
+Velocità spelling: {0}	Tähthäälduse kiirus: {0}
+Collegato al ponte UDP — in ascolto di {0}	Ühendatud UDP-sillaga — kuulan: {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	UDP-sild pole kättesaadav: käivita programm VHFContestTrainer.exe kaudu
+Microfono: {0}	Mikrofon: {0}
+AUDIO OFF — clic qui	HELI VÄLJAS — klõpsa siin
+(scheda scelta non collegata)	(valitud kaart pole ühendatud)
+Uscita	Väljund
+Microfono	Mikrofon
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	See brauser ei luba väljundit valida: kasuta Chrome'i või Edge'i
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Mikrofon valitud: kehtib häälsisestuse järgmisest käivitamisest (võrguta/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Helisisendit ei leitud: ilma mikrofonita (sobib ka raadiojaama USB-koodek) ei näita Edge ja Chrome helikaartide nimesid. Ühenda või luba sisend ja proovi uuesti.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	Mikrofoni kasutab teine programm: sulge see ja proovi uuesti.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Mikrofoni luba keelatud. Edge'is: tabaluku (või kaamera) ikoon üleval → Mikrofon → Luba. Windowsis: Sätted › Privaatsus › Mikrofon → "Luba töölauarakendustel mikrofoni kasutada". Seejärel proovi uuesti.
+{0} schede audio trovate.	Leitud helikaarte: {0}.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Ühelgi kaardil pole nime: ühenda kaart ja proovi uuesti.
+Uscita non disponibile: {0}	Väljund pole saadaval: {0}
+Prova audio…	Helitest…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Heli olek: {0} · {1} Hz · tase {2} dBFS. Kohe tuleb PIIKS.
+BEEP bloccato: {0}	PIIKS blokeeritud: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Kas kuuled ainult PIIKSU? Pane HELIREŽIIM = Ühilduv. Kas ei kuule midagi? Vali väljal HELIVÄLJUND teine seade (enne vajuta NÄITA HELIKAARTE) ja proovi uuesti.
+Errore audio: {0}	Heliviga: {0}
+lib/vosk.js mancante	lib/vosk.js puudub
+carico il riconoscimento offline ({0})…	laadin võrguta tuvastust ({0})…
+riconoscimento offline pronto ({0} parole)	võrguta tuvastus valmis ({0} sõna)
+riconoscimento del browser non disponibile: usa Edge o Chrome	brauseri kõnetuvastus pole saadaval: kasuta Edge'i või Chrome'i
+riconoscimento…	tuvastamine…
+il PROGRESSIVO	JÄRJEKORRANUMBER
+il LOCATORE	LOKAATOR
+la PROVINCIA	PROVINTS
+la SEZIONE ARI	ARI SEKTSIOON
+MOLTO LENTO	VÄGA AEGLANE
+LENTO	AEGLANE
+NORMALE	TAVALINE
+VELOCE	KIIRE
+MOLTO VELOCE	VÄGA KIIRE
+MISTO	SEGAMINI
+hai interrotto la trasmissione	katkestasid saate
+hai trasmesso sopra di lui	saatsid tema peale
+(nessuna)	(puudub)
+SEZ	SEK
+ripeti	korda
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Jaamade andmebaasi kontroll
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Sinu võistluslogid: neist võetakse tegelikud kutsungid ja lokaatorid ning parandatakse andmebaas
+Cerca nominativo o locatore	Otsi kutsungit või lokaatorit
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Kontrollib kutsungeid ja lokaatoreid: kuju, olematud Itaalia prefiksid, prefiksi riigist kaugel olev lokaator, sama kutsung mitme lokaatoriga. CSV on IARU roboti oma (<code>"CALL";"LOCATOR"</code> igal real). <b>Kasuta treeneris</b> salvestab puhastatud versiooni sellesse brauserisse: võistlus kasutab seda kaasasoleva andmebaasi asemel.
+🗂 Verifica database stazioni	🗂 Jaamade andmebaasi kontroll
+Database incluso	Kaasasolev andmebaas
+📂 Apri CSV…	📂 Ava CSV…
+📥 Correggi con ADIF / EDI…	📥 Paranda ADIF / EDI abil…
+⬇ CSV pulito	⬇ Puhas CSV
+⬇ CSV errori	⬇ Vigade CSV
+Usa nel trainer	Kasuta treeneris
+RIGA	RIDA
+NOMINATIVO	KUTSUNG
+LOCATORE	LOKAATOR
+PROBLEMA	PROBLEEM
+CORREZIONE PROPOSTA	PAKUTUD PARANDUS
+nel database a {0}	andmebaasis asukohas {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	andmebaasis asukohas {0} (ka lokaatoris on üks vale märk)
+esiste, ma a {0} km	on olemas, kuid {0} km kaugusel
+non presente nel database	andmebaasis puudub
+uguale alla riga {0}	sama mis rida {0}
+formato del nominativo	kutsungi kuju
+manca il nominativo	kutsung puudub
+formato del locatore (6 caratteri, es. JN70CN)	lokaatori kuju (6 märki, nt JN70CN)
+manca il locatore	lokaator puudub
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	Itaalias pole olemas (IK9/IZ9, IT ainult 9, IS ainult 0, IN ja IV ainult 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	kaks piirkonnanumbrit: tavalisel Itaalia kutsungil on üks (nt I22NNZ: W on 2 all, seega IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	prefiksit pole olemas (Briti algajad on 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 pole määratud)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0, millele järgneb number: tõenäoliselt DO, kus O-täht on kirjutatud nullina
+{0}: atteso {1}	{0}: oodatud {1}
+{0} locatori, distanti fino a {1} km	lokaatoreid {0}, kaugus kuni {1} km
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} on andmebaasis samas lokaatoris {1} korda ({2}), {3} ainult üks kord
+da confermare	kinnitamata
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} ja IK{0} on sama litsents: {1} ({2} korda) ja {3} ({4} korda) ei saa mõlemad olemas olla
+stesso numero di presenze: scegli tu	võrdne esinemiste arv: vali ise
+nell'elenco delle correzioni confermate	kinnitatud paranduste loendis
+{0} — {1} stazioni pulite	{0} — puhastatud jaamu: {1}
+database incluso ({0} stazioni)	kaasasolev andmebaas (jaamu: {0})
+database corretto con {0} log	logidega parandatud andmebaas ({0})
+righe · {0} buone	rida · häid: {0}
+{0} segnalazioni (prime 1000)	märkusi: {0} (esimesed 1000)
+{0} segnalazioni	märkusi: {0}
+tenuto com'è (scelta tua)	jäetud muutmata (sinu valik)
+annulla	võta tagasi
+sicura	kindel
+possibile	võimalik
+Sì, è questo	Jah, see ta on
+No, il nominativo è giusto	Ei, kutsung on õige
+Nel trainer ora è attivo: {0}	Treeneris on nüüd aktiivne: {0}
+torna al database incluso	tagasi kaasasoleva andmebaasi juurde
+Nel trainer ora è attivo il database incluso.	Treeneris on nüüd aktiivne kaasasolev andmebaas.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	Failides pole ühtegi kehtivat sidet (vaja on kutsungit ja 6-märgilist lokaatorit).
+Dai tuoi log	Sinu logidest
+{0} QSO, {1} stazioni	sidesid: {0}, jaamu: {1}
+{0} nuove	uusi: {0}
+{0} locatori corretti	parandatud lokaatoreid: {0}
+{0} confermate	kinnitatud: {0}
+Correzioni:	Parandused:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Järgmistel võistlustel kasutamiseks vajuta <b>Kasuta treeneris</b>.
+Spazio del browser esaurito: database troppo grande.	Brauseri salvestusruum on täis: andmebaas on liiga suur.
+Fatto: il prossimo contest userà {0} stazioni.	Valmis: järgmisel võistlusel kasutatakse jaamu: {0}.
+Nominativo non valido	Vigane kutsung
+Locatore non valido	Vigane lokaator
+Prefisso italiano inesistente	Olematu Itaalia prefiks
+Locatore lontano dal paese	Lokaator riigist kaugel
+Forse un altro nominativo scritto male	Võib-olla valesti kirjutatud teine kutsung
+Stesso nominativo, locatori lontani	Sama kutsung, kauged lokaatorid
+Righe doppie (uguali)	Topeltread (samad)
+confermata da te	sinu kinnitatud
+correzione confermata (elenco del trainer)	kinnitatud parandus (treeneri loend)
+Finestra chiusa: il programma si chiude.	Aken on suletud: programm lõpetab töö.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	UDP-sild kuulab pordil {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Väljumiseks sulge see aken.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: DeepCW mudel laaditud
+Pacchetto UDP non XML ignorato: {0}	Mitte-XML UDP-paketti eirati: {0}
+Porta UDP {0} non disponibile: {1}	UDP-port {0} pole saadaval: {1}
+Apri {0} nel browser.	Ava {0} brauseris.
