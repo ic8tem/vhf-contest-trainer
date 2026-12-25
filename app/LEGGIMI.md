@@ -1,7 +1,7 @@
 # VHF Contest Trainer (SSB)
 
 Simulatore di allenamento per contest VHF in fonia: stazioni che rispondono al tuo CQ in pileup,
-voci maschili sintetizzate (EN, DE, RU, UK, FR, ES, IT) con suono da ricevitore SSB.
+voci maschili sintetizzate (EN, DE, RU, UK, FR, ES, SL, IT) con suono da ricevitore SSB.
 Il suono ha i bassi tagliati e la banda passante 300–2800 Hz, con compressione del processore di
 modulazione. Ci sono anche rumore di banda, scariche, QSB e AGC: i segnali forti, entro circa
 350 km, quasi coprono il rumore; tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.
@@ -79,7 +79,7 @@ Lo spelling italiano alterna le parole italiane in uso (Ancona, Bologna, Como, E
 Molti italiani dicono il prefisso tutto attaccato: "ikappa", "izeta", oppure con la cifra "itinove", "iessezero", "ikappadue".
 Per IW al massimo "ivudoppia" (poi la cifra a parte). Altri usano l'ICAO ("India Kilo"). Ogni operatore ha la sua abitudine.
 IK9 e IZ9 non esistono; IT si usa solo con il 9, IS solo con lo 0, IN e IV solo con il 3: i nominativi sbagliati sono tolti dal database.
-Tedeschi, francesi, spagnoli, russi e ucraini parlano a caso nella loro lingua, in inglese o in inglese con accento.
+Tedeschi, francesi, spagnoli, russi, ucraini e sloveni parlano a caso nella loro lingua, in inglese o in inglese con accento.
 
 La tua voce segue la stazione che stai collegando: in italiano con gli italiani, in inglese (con accento italiano) con gli stranieri.
 In CQ decide il contest: italiano nei contest nazionali, inglese nello IARU. Anche nei contest italiani ogni tanto chiama una stazione estera.
