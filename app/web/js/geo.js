@@ -34,6 +34,7 @@ const Geo = (() => {
     if (/^O[NOPST]/.test(c)) return Math.random() < 0.4 ? 'fr' : 'en';
     if (/^(E[A-H]|A[M-O])/.test(c)) return 'es';
     if (/^(I|T7)/.test(c)) return 'it';
+    if (/^S5/.test(c)) return 'sl';
     return 'en';
   }
   const slavic = (c) => /^(OK|OL|OM|SP|SQ|SO|SN|SR|3Z|HF|S5|9A|YU|YT|E7|Z3|LZ|YO|YP|YR)/.test(c);

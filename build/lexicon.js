@@ -54,6 +54,15 @@ const lex = {
     P_TNX: 'gracias, setenta y tres', P_TU: 'gracias', P_AGAIN: 'otra vez', P_GOODLUCK: 'suerte',
     P_CORR: 'corrección', P_MYCALL: 'mi indicativo', P_QRZ: 'QRZ?', P_PSE: 'por favor', P_YES: 'sí', P_CQ: 'Ce Cu concurso',
   },
+  // Slovenian stations: Slovenian numbers/phrases; letters spelled with ICAO words read by the Slovenian voice
+  sl: {
+    ...L(['Alfa', 'Bravo', 'Čarli', 'Delta', 'Eko', 'Fokstrot', 'Golf', 'Hotel', 'Indija', 'Džuliet', 'Kilo', 'Lima', 'Majk', 'November', 'Oskar', 'Papa', 'Kvebek', 'Rómeo', 'Siera', 'Tango', 'Juniform', 'Viktor', 'Viski', 'Eks rej', 'Jenki', 'Zulu']),
+    ...D(['Nič', 'Ena', 'Dva', 'Tri', 'Štiri', 'Pet', 'Šest', 'Sedem', 'Osem', 'Devet']),
+    P_SLASH: 'poševnica', P_PORT: 'prenosno', P_THISIS: 'tukaj', P_59: 'pet devet', P_57: 'pet sedem', P_55: 'pet pet',
+    P_YOUARE: 'za vas', P_NUMBER: 'številka', P_LOCATOR: 'lokator', P_QSL: 'ku es el, sprejeto', P_ROGER: 'sprejeto',
+    P_TNX: 'hvala, triinsedemdeset', P_TU: 'hvala', P_AGAIN: 'ponovite', P_GOODLUCK: 'srečno',
+    P_CORR: 'popravek', P_MYCALL: 'moj klicni znak', P_QRZ: 'ku er zet?', P_PSE: 'prosim', P_YES: 'da', P_CQ: 'ce ku kontest',
+  },
   // Italian: city table; in practice Italian operators mix it letter by letter with ICAO
   it: {
     ...L(['Ancona', 'Bologna', 'Como', 'Domodossola', 'Empoli', 'Firenze', 'Genova', 'Hotel', 'Italia', 'Juventus', 'Kappa', 'Livorno', 'Milano', 'Napoli', 'Otranto', 'Palermo', 'Queen', 'Roma', 'Savona', 'Torino', 'Udine', 'Venezia', 'Washington', 'Xilofono', 'Yacht', 'Zara']),
@@ -99,6 +108,9 @@ ACC.ru[0][13] = 'Новембер';
 ACC.uk = [lex.uk && Object.keys(lex.uk).filter(k => k.startsWith('L_')).map(k => lex.uk[k]),
   ['Зіроу', 'Уан', 'Ту', 'Трі', 'Фоур', 'Файв', 'Сікс', 'Севен', 'Ейт', 'Найнер'],
   { P_SLASH: 'Строук', P_PORT: 'Портабл', P_THISIS: 'Зіс із', P_59: 'Файв Найн', P_57: 'Файв Севен', P_55: 'Файв Файв', P_YOUARE: 'Ю ар', P_NUMBER: 'Намбер', P_LOCATOR: 'Локейтор', P_QSL: 'Кью Ес Ел', P_ROGER: 'Роджер', P_TNX: 'Сенк ю, севенті трі', P_TU: 'Сенкс', P_AGAIN: 'Егейн', P_GOODLUCK: 'Гуд лак', P_CORR: 'Корекшн', P_MYCALL: 'Май кол із', P_QRZ: 'Кью Ар Зед', P_PSE: 'Пліз', P_YES: 'Єс', P_CQ: 'Сі Кью контест' }];
+ACC.sl = [Object.keys(lex.sl).filter(k => k.startsWith('L_')).map(k => lex.sl[k]),
+  ['Zirou', 'Van', 'Tu', 'Tri', 'For', 'Fajv', 'Siks', 'Seven', 'Ejt', 'Najner'],
+  { P_SLASH: 'Strouk', P_PORT: 'Portabel', P_THISIS: 'Dis is', P_59: 'Fajv Najn', P_57: 'Fajv Seven', P_55: 'Fajv Fajv', P_YOUARE: 'Ju ar', P_NUMBER: 'Namber', P_LOCATOR: 'Lokejtor', P_QSL: 'Kju Es El', P_ROGER: 'Rodžer', P_TNX: 'Tenk ju, seventi tri', P_TU: 'Tenks', P_AGAIN: 'Egejn', P_GOODLUCK: 'Gud lak', P_CORR: 'Korekšen', P_MYCALL: 'Maj kol is', P_QRZ: 'Kju Ar Zed', P_PSE: 'Pliz', P_YES: 'Jes', P_CQ: 'Si Kju kontest' }];
 const lexAcc = Object.fromEntries(Object.entries(ACC).map(([k, [l, d, p]]) => [k, { ...L(l), ...D(d), ...p }]));
 
 // Voices: id, language, model file, piper speaker id, pitch factor for extra variety
@@ -123,6 +135,8 @@ const voices = [
   { id: 'es_davefx', lang: 'es', model: 'es_ES-davefx-medium' },
   { id: 'es_carlfm', lang: 'es', model: 'es_ES-carlfm-x_low' },
   { id: 'es_ald', lang: 'es', model: 'es_MX-ald-medium' },
+  // not in the repository until its licence is settled (see README, "Voce slovena"); without it S5 stations use the other voices
+  { id: 'sl_artur', lang: 'sl', model: 'sl_SI-artur-medium' },
   // Edge neural voices (more natural; generated once at build time, then fully offline)
   { id: 'it_diego', lang: 'it', engine: 'edge', model: 'it-IT-DiegoNeural', locale: 'it-IT' },
   { id: 'it_giuseppe', lang: 'it', engine: 'edge', model: 'it-IT-GiuseppeMultilingualNeural', locale: 'it-IT' },

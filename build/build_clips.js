@@ -6,7 +6,7 @@ const D = require('../dsp');
 const { lex, lexAcc, voices, speeds } = require('./lexicon');
 
 const ROOT = path.resolve(__dirname, '..');
-const PIPER = path.join(ROOT, 'tools/piper/piper.exe');
+const PIPER = process.env.PIPER || path.join(ROOT, 'tools/piper/piper.exe');   // PIPER=build/piper_linux.py on Linux
 const VOICES = path.join(ROOT, 'tools/voices');
 const TMP = path.join(ROOT, 'build/tmp');
 const OUT = path.join(ROOT, 'app/web/voices');

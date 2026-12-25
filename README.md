@@ -42,5 +42,16 @@ Come le altre pagine, i file finiscono in `web.zip` e quindi nell'exe.
 rigenera le clip con `node build/build_clips.js` sul PC dove sono installati Piper ed Edge TTS.
 Finché le clip non sono rigenerate, le voci italiane dicono "Queen" per la Q e "N S" al posto di "non socio".
 
+### Voce slovena (stazioni S5)
+Il programma è pronto (`sl` in `build/lexicon.js`, scelta della voce in `js/geo.js` e `js/sim.js`), ma la voce **non è inclusa**:
+le fonti indicano licenze diverse. Il modello Piper `sl_SI-artur-medium` dichiara CC BY 4.0, la scheda del suo insieme di dati
+(`ppisljar/artur_studio_tts`) CC BY 3.0, il corpus d'origine ARTUR 1.0 (CLARIN.SI, hdl.handle.net/11356/1776) CC BY-SA 4.0.
+Senza la voce le stazioni S5 parlano inglese come prima. Quando la licenza è chiarita, su Linux:
+
+```
+pip install piper-tts==1.3.0        # e il modello .onnx con il suo .onnx.json in tools/voices
+PIPER=$PWD/build/piper_linux.py node build/build_clips.js sl_artur
+```
+
 ## Componenti di terze parti
 - CW Skimmer: modello DeepCW (https://github.com/e04/deepcw-engine), licenza MIT, vedi `app/web/models/DEEPCW_LICENSE.txt`.

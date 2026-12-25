@@ -133,7 +133,8 @@ const Sim = (() => {
   }
   function makeStation(call, loc) {
     const d = Geo.qrb(cfg.myGrid, loc) * band.k;          // on the higher bands the same path behaves like a longer one on 144
-    const native = Geo.langOf(call);
+    let native = Geo.langOf(call);
+    if (native === 'sl' && !Audio.voicesFor('sl').length) native = 'en';      // no Slovenian voice in this build: English with a Slavic accent, as before
     let lang = 'en', voiceLang = 'en', mode = 'en';
     if (native === 'it' && !cfg.englishOnly && (national() || isItalian(cfg.myCall))) { voiceLang = 'it'; lang = 'it'; mode = R() < 0.95 ? 'native' : 'acc'; }
     else if (native !== 'en') {
