@@ -73,7 +73,7 @@ jobs:
         run: |
           chmod +x dist/*.AppImage; export APPIMAGE_EXTRACT_AND_RUN=1
           bash prova.sh dist/*.AppImage; pkill VHFContestTrai; sleep 2
-          sudo apt-get install -y -qq ./dist/*.deb > /dev/null; bash prova.sh vhf-contest-trainer; pkill VHFContestTrai
+          sudo apt-get install -y -qq ./dist/*.deb > /dev/null; bash prova.sh vhf-contest-trainer; pkill 'VHFContestTrai|vhf-contest-tra'
           docker run --rm -v $PWD:/d fedora:latest bash -c 'dnf install -y -q /d/dist/*.rpm > /dev/null && cd /tmp && bash /d/prova.sh vhf-contest-trainer'
       - name: Pacchetti nella release
         if: env.PUBBLICA == 'si'
