@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	Тренажер для УКХ-змагань телефоном, схожий на Morse Runner, але з голосами. Станції відповідають на ваш CQ, зокрема в пайлапі, дають CQ на діапазоні для S&amp;P і передають обмін вибраних змагань. Звук як у приймача SSB: смуга 300–2800 Hz, компресія, шум, тріски, QSB та AGC.
+Avvio	Запуск
+Il setup	Налаштування
+Contest disponibili	Доступні змагання
+Tastiera e log	Клавіатура та лог
+Pileup, waterfall e S&amp;P	Pileup, водоспад і S&amp;P
+Doppio	Накладання
+QSO misti SSB/CW	Змішані QSO SSB/CW
+QRM in RUN	QRM під час RUN
+Multibanda	Кілька діапазонів
+Propagazione	Поширення
+Voci e lingue	Голоси та мови
+Sezioni ARI	Секції ARI
+Le mie registrazioni	Мої записи
+Voice Input (microfono)	Голосове введення (мікрофон)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	Проблеми зі звуком
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	Двічі клацніть <code>VHFContestTrainer.exe</code>. Це один файл зі сторінками, голосами та розпізнаванням мовлення, він працює без інтернету. Відкривається вікно Edge або Chrome. Щоб вийти, закрийте вікно: за кілька хвилин програма закриється сама, або одразу закрийте чорне вікно.
+CAMPO	ПОЛЕ
+A COSA SERVE	ДЛЯ ЧОГО
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	Ваш позивний і ваш локатор. Звідси рахуються відстані та очки.
+Il regolamento: scambio e punteggio (vedi sotto).	Правила: обмін і очки (див. нижче).
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	Ваша провінція (порожньо: визначається за локатором) і ваша секція ARI (порожньо: ви не член і секції не передаєте).
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	Швидкість, з якою станції вимовляють по літерах, від дуже повільної до дуже швидкої. "Змішано" дає кожній станції свій темп.
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	Наспівно (літні оператори, 85 % станцій), змішано або нейтрально по літерах.
+Durata della sessione in minuti.	Тривалість заняття у хвилинах.
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	Вбудований лог або N1MM Logger+ / QARTest через UDP.
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	Мова та спосіб розпізнавання мовлення (Vosk офлайн або онлайн).
+Livello del rumore di banda.	Рівень шуму діапазону.
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	Скільки станцій дають CQ на діапазоні для S&amp;P (0 = лише RUN).
+La tua frequenza di CQ iniziale.	Ваша початкова частота CQ.
+Quante stazioni ti rispondono in telegrafia (QSO misti).	Скільки станцій відповідають вам телеграфом (змішані QSO).
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	Станції, що заважають: 7 разів із 10 на 1 kHz вище або нижче, 3 рази з 10 точно на вашій частоті.
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	Листопадові змагання IARU R1: лише CW, 144.025–144.150, RST + NR + LOC, 1 pt/км. Ви теж передаєте в CW.
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	Попросіть повторити лише номер або лише локатор. Якщо станція просить вас: F2 або Enter у порожньому рядку передає лише цю частину.
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	Декодує наживо (модель DeepCW) станції, які кличуть вас у CW: текст під водоспадом, позивний поруч зі слідом. Лише на екрані.
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	Місцеві завади, що з'являються і зникають: електропастух, машина, що проїжджає, лінія електропередачі, пливка несна, сплетер близької станції, імпульсний блок живлення.
+Tutti parlano inglese, anche gli italiani.	Усі говорять англійською, навіть італійці.
+Rispondono più stazioni insieme (fino a 6).	Відповідають кілька станцій одразу (до 6).
+Senti la tua trasmissione, con una voce sintetica.	Ви чуєте свою передачу синтетичним голосом.
+Parli al microfono invece di usare la tastiera.	Говорите в мікрофон замість клавіатури.
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	Звукова карта для виведення; "Сумісний", якщо з деякими драйверами нічого не чути.
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"Мій записаний голос": ваші передачі з вашими записами (по літерах англійською); відсутні слова вимовляє синтетичний голос.
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	Мікрофон для голосового введення (офлайн). Натисніть ПОКАЗАТИ ЗВУКОВІ КАРТИ, щоб побачити назви; список оновлюється сам, коли ви підключаєте USB-карту. Онлайн-розпізнавання завжди використовує типовий мікрофон.
+PROFILO	ЗМАГАННЯ
+SCAMBIO	ОБМІН
+PUNTI	ОЧКИ
+RS + progressivo + locatore	RS + порядковий номер + локатор
+km troncati + 1	цілі км + 1
+Contest Lazio	Змагання Lazio
+RS + progressivo + locatore + provincia	RS + порядковий номер + локатор + провінція
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	км × найбільший коефіцієнт (Північ ×1, Центр ×2, Південь/Lazio ×4, закордон ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + порядковий номер + локатор + код секції (напр. C17)
+km × numero di sezioni (estero = 0)	км × кількість секцій (закордон = 0)
+RS + locatore (senza progressivo)	RS + локатор (без номера)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/км + бонус за кожен новий італійський квадрат
+Nazionale IT generico	Загальні національні італійські
+1 pt/km	1 pt/км
+Multibanda 144 MHz – 24 GHz	Кілька діапазонів 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + порядковий номер (свій на кожному діапазоні) + локатор
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	1 pt/км на кожному діапазоні; разом = 144 + сума(діапазон × коефіцієнт), коефіцієнти лише від 432 і вище
+Tutto si scrive in una sola riga, come in Tucnak.	Усе вводиться в один рядок, як у Tucnak.
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	<kbd>Enter</kbd> у порожньому рядку або <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	Введіть позивний і натисніть <kbd>Enter</kbd>: ви передаєте рапорт. <kbd>F2</kbd> повторює його.
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	Додайте те, що прийняли, наприклад <code>S51VC 59012 JN76XP</code> (з <code>NA</code> або <code>C17</code>, якщо потрібно), і натисніть <kbd>Enter</kbd>: QSO потрапляє в лог.
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	Частина позивного (<code>IK4</code>, <code>S5?</code>) і <kbd>Enter</kbd>: ви вимовляєте її по літерах і кажете "QRZ?". Повторюють лише станції, що підходять.
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> просить повторити, <kbd>F6</kbd> — номер, <kbd>F7</kbd> — локатор (або провінцію/секцію). <kbd>Esc</kbd> зупиняє вашу передачу (станція чує лише частину, і треба повторити); якщо ви не передаєте, очищує рядок.
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> і <kbd>−</kbd> змінюють швидкість вимови по літерах під час змагань.
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	Червоні рядки логу — хибні QSO: наведіть мишу, щоб побачити помилку та правильні дані.
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	Водоспад показує 144.150–144.400 MHz (ZOOM: ±25 kHz). VFO — зелене число; жовта лінія — ваша частота RUN.
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	<b>Коліщатко</b> миші: 20 Hz за крок, із Shift 500 Hz, із Ctrl 5 kHz. Стрілки <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Під час RUN коліщатко працює як RIT: майже всі станції трохи розстроєні (40–100 Hz, інколи до 200 Hz). "Δ" показує відхилення.
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	<b>Клацання</b> на сліді: ви налаштовуєтеся на станцію, що дає CQ. Введіть позивний і <kbd>Enter</kbd>, щоб її викликати.
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> повертає на частоту CQ. Якщо дати CQ в іншому місці, ця частота стане новою частотою RUN.
+Doppio: non trasmettere sopra la stazione	Накладання: не передавайте поверх станції
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	Якщо ви почнете, поки станція ще вимовляє по літерах, вона вас не чує: вона передає. Вона приймає лише ту частину вашого повідомлення, що надходить після її закінчення. Якщо початок пропав, вона вас не прийняла: мовчить або, частіше, питає "again?".
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	Дочекайтеся, поки вона закінчить, і повторіть повідомлення (<kbd>F2</kbd>). Якщо записати в лог, не будучи прийнятим, QSO хибне: "НЕ ПРИЙНЯТО". Для S&amp;P те саме. Якщо ви кличете поверх її CQ, вона вас не чує; якщо передаєте рапорт поверх її рапорту, вона перепитає, і QSO лишиться хибним, поки ви не повторите.
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	З ВІДПОВІДІ В CW деякі станції відповідають телеграфом, тоном від 300 до 800 Hz і зі швидкістю від 16 до 28 WPM. Вони передають RST ("5NN", "579"). Ви відповідаєте голосом і даєте <b>599</b> замість 59, як належить для змішаних QSO. У лозі рапорт тризначний.
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	Станції, які вас не слухають, дають CQ і проводять QSO, 7 разів із 10 на 1 kHz вище або нижче (ви чуєте їх зміщеними у фільтрі), 3 рази з 10 точно на вашій частоті. Хто працює точно на вашій частоті, чутний на 10 dB слабше, ніж на КХ. "Слабкі" — одна станція, "Сильні" — 2–3.
+Contest multibanda	Змагання на кількох діапазонах
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	Діапазони 144, 432, 1296, 2320, 5760, 10368 і 24048 MHz. Діапазон змінюють клавішами <b>Ctrl+↑ / Ctrl+↓</b> або в меню поруч із назвою діапазону (після завершення QSO). На кожному діапазоні своя нумерація, і ту саму станцію можна зробити знову на іншому діапазоні. Що вища частота, то менше станцій і коротша дальність: на 432 трохи ближче, ніж на 144, на 24 GHz лише близькі станції. Очки: км на кожному діапазоні; у загальному заліку діапазони від 432 множаться на свій коефіцієнт (поле КОЕФІЦІЄНТИ ЗАГАЛЬНОГО ЗАЛІКУ, наприклад <code>432=2 1296=3</code>), 144 рахується за 1.
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	До приблизно 350 км сигнали сильні й майже перекривають шум.
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	Від 500 до 1000 км вони слабкі, близько до шуму. Звичайна дальність — близько 1000 км.
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: коли пролітає літак, сигнал на 10–25 секунд посилюється, зі швидким тремтінням і невеликим доплерівським зсувом. Це буває вже з 450–500 км і дає змогу проводити зв'язки приблизно до 1100 км.
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: далі 1000 км інколи хтось проходить на кілька хвилин доброго тропо, зі стабільним сигналом, який потім тоне в шумі.
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	Чоловічі голоси італійською, англійською, німецькою, французькою, іспанською, російською та українською: Piper, Windows (Cosimo) і нейронні голоси Edge, уже включені. Кожна станція має і свій тембр, тому той самий голос звучить як різні люди.
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	Якщо ваш позивний італійський або змагання національні італійські, 95 % італійців відповідають італійською. По літерах чергуються ICAO та вживані італійські слова (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	Багато італійців вимовляють префікс одним словом: "ikappa", "izeta", "itinove", "iessezero". Для IW щонайбільше "ivudoppia".
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	Іноземці говорять своєю мовою, англійською або англійською зі своїм акцентом.
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	Ваш голос підлаштовується під станцію: італійською з італійцями, англійською з іноземцями. Під час CQ вирішують змагання.
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	Кожна секція ARI розташована у своєму місті. Станція передає секцію, найближчу до її локатора, інколи іншу в радіусі близько десяти км (Torre del Greco: Portici, Castellammare, Pompei або Napoli). Станції секцій (IQ…) передають зі свого міста. 10 % не є членами ARI і секції не передають.
+Le mie registrazioni (WAV di N1MM)	Мої записи (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	Вкладка <b>ЗАПИСИ</b> → <b>ЗАВАНТАЖИТИ ФАЙЛИ WAV</b>. Виберіть файли QSO, записані N1MM (підійдуть і інші програми).
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	Офлайн-розпізнавання знаходить позивний і місце, де його вимовлено, і залишає лише цей фрагмент. Якщо позивний є в назві файлу, як робить N1MM, використовується він.
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	Кнопкою ▶ ви слухаєте вибраний фрагмент. Якщо CALL хибний або відсутній (червоний), виправте його.
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	ВИКОРИСТАННЯ У ЗМАГАННЯХ визначає, скільки викликів береться із записів, аж до "Лише мої записи".
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	У змаганнях вас кличуть ці справжні голоси; потім обмін веде синтетичний голос. Файли залишаються лише на цьому комп'ютері.
+Voice Input (parli al microfono)	Голосове введення (говоріть у мікрофон)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" запускає CQ.
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	Позивний і далі "cinque nove…" або "five nine…" передає рапорт. "ripeti", "numero?", "locatore?" (англійською "again", "number?", "locator?") просять повторити. Коли дані в рядку, "QSL grazie" записує QSO в лог.
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	Частина позивного і далі "QRZ?" — частковий виклик.
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	Користуйтеся навушниками. Офлайн-розпізнавання (Vosk) працює без інтернету; уперше завантаження триває кілька секунд.
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Позначте Radio, Contacts та External Call Lookup, адреса <code>127.0.0.1:12060</code>.<br> QARTest: Options &gt; External Broadcast Data. Увімкніть QSO, Call Lookup та Radio info, IP 127.0.0.1 і порт 12060.
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	У налаштуваннях виберіть LOGGER = N1MM або QARTest. Функційні клавіші логера керують тренажером, який оцінює записані QSO.
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	Нічого не чути? Скористайтеся <b>ПЕРЕВІРКА ЗВУКУ</b> у налаштуваннях. Перевірте гучність Windows, повзунок VOL і поле ВИХІД ЗВУКУ. Якщо індикатор 🔊 рухається, але нічого не чути, спробуйте РЕЖИМ ЗВУКУ = Сумісний.

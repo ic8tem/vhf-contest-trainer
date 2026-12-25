@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Перевірити базу станцій (позивні та локатори)
+Guida	Посібник
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Кожен діапазон: очки в км. Разом = 144 + сума(діапазон × коефіцієнт)
+vuoto = non socio	порожньо = не член
+Livello audio in uscita — clic per riattivare l'audio	Рівень звуку на виході — клацніть, щоб знову ввімкнути звук
+F12: filtro CW stretto 500 Hz sul pitch	F12: вузький фільтр CW 500 Hz на тоні
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Антена: Ctrl+← → ±10°, Ctrl+Shift ±45°, клацання або коліщатко на компасі
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Ваші передачі використовують ваш записаний голос (МІЙ ГОЛОС у налаштуваннях)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Зміна діапазону (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Коліщатко: 20 Hz · Shift+коліщатко: 500 Hz · Ctrl+коліщатко: 5 kHz
+Velocità spelling (tasti + / −)	Швидкість вимови по літерах (клавіші + / −)
+Zoom ±25 kHz	Масштаб ±25 kHz
+Torna alla frequenza di RUN	Повернутися на частоту RUN
+Clic: sintonizza · rotella: VFO	Клацання: налаштувати · коліщатко: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: текст, декодований зі звуку, який ви чуєте
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / виклик / у лог   (F1 CQ · F5 повтор · F6 NR? · F7 LOC? · Esc зупиняє TX / очищення)
+F6: chiedi di ripetere solo il progressivo	F6: попросити повторити лише номер
+F7: chiedi di ripetere solo il locatore	F7: попросити повторити лише локатор
+CONTEST SETUP	НАЛАШТУВАННЯ ЗМАГАНЬ
+CONFIGURE	НАЛАШТУВАННЯ
+REGISTRAZIONI	ЗАПИСИ
+LEADERBOARD	РЕЙТИНГ
+HELP	ДОВІДКА
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 листопад (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Змагання Lazio (RS + NR + LOC + PROV · km × коеф. зони)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	Змагання секцій ARI (RS + NR + LOC + SEZ · km × кількість секцій)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, без номера · км + бонус за квадрати)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Загальні національні італійські (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Кілька діапазонів 144 MHz – 24 GHz (RS + NR + LOC · км на діапазон, разом × коеф.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	КОЕФІЦІЄНТИ ЗАГАЛЬНОГО ЗАЛІКУ (лише від 432 і вище; 144 = 1)
+MY PROV	МОЯ ПРОВІНЦІЯ
+MY SEZ ARI	МОЯ СЕКЦІЯ ARI
+SPELLING SPEED	ШВИДКІСТЬ ПО ЛІТЕРАХ
+Molto lento	Дуже повільно
+Lento	Повільно
+Normale	Нормально
+Veloce	Швидко
+Molto veloce	Дуже швидко
+Misto (ogni stazione diversa)	Змішано (кожна станція по-своєму)
+MY VOICE (TX)	МІЙ ГОЛОС (TX)
+Sintetica (automatica)	Синтетичний (автоматично)
+La mia voce registrata (IC8TEM)	Мій записаний голос (IC8TEM)
+VOICE STYLE	МАНЕРА МОВЛЕННЯ
+Cantilena (operatori anziani)	Наспівно (літні оператори)
+Misto	Змішано
+Speller neutro	Нейтрально по літерах
+DURATION	ТРИВАЛІСТЬ
+Interno	Вбудований
+MIC LANG	МОВА МІКРОФОНА
+MIC ENGINE	РОЗПІЗНАВАННЯ МОВЛЕННЯ
+Offline (Vosk, senza internet)	Офлайн (Vosk, без інтернету)
+Online (Edge/Chrome)	Онлайн (Edge/Chrome)
+NOISE	ШУМ
+Basso	Низький
+Alto	Високий
+BAND ACTIVITY (S&P)	АКТИВНІСТЬ НА ДІАПАЗОНІ (S&P)
+Nessuna (solo RUN)	Немає (лише RUN)
+5 stazioni in CQ	5 станцій дають CQ
+10 stazioni in CQ	10 станцій дають CQ
+20 stazioni in CQ	20 станцій дають CQ
+RUN FREQ (MHz)	ЧАСТОТА RUN (MHz)
+RISPOSTE IN CW (QSO MISTI)	ВІДПОВІДІ В CW (ЗМІШАНІ QSO)
+Nessuna	Немає
+Qualcuna	Кілька
+Spesso	Часто
+QRM IN RUN	QRM ПІД ЧАС RUN
+Nessuno	Немає
+Leggero (1 stazione)	Слабкі (1 станція)
+Forte (2–3 stazioni)	Сильні (2–3 станції)
+RUMORI INTERMITTENTI	ПЕРЕРИВЧАСТІ ЗАВАДИ
+Ogni tanto	Інколи
+MY CW SPEED (WPM)	МОЯ ШВИДКІСТЬ CW (WPM)
+CW SPEED STAZIONI	ШВИДКІСТЬ CW СТАНЦІЙ
+Lento (12–20 WPM)	Повільно (12–20 WPM)
+Normale (16–28 WPM)	Нормально (16–28 WPM)
+Veloce (22–32 WPM)	Швидко (22–32 WPM)
+Molto veloce (28–40 WPM)	Дуже швидко (28–40 WPM)
+English Only	Лише англійська
+Pileup Mode	Режим pileup
+TX Monitor (ascolta la mia trasmissione)	Контроль TX (чую свою передачу)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (декодує, хто кличе вас у CW)
+Antenna direttiva (puntala con Ctrl+← →)	Спрямована антена (поворот Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Підказка з бази (позивний ↔ локатор, уже в лозі)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Голосове введення (говоріть у мікрофон: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	ВИХІД ЗВУКУ
+Predefinita di sistema	Типовий системний
+MICROFONO (Voice Input)	МІКРОФОН (Голосове введення)
+Predefinito di sistema	Типовий системний
+MODALITÀ AUDIO	РЕЖИМ ЗВУКУ
+Standard (16 kHz)	Стандартний (16 kHz)
+Compatibile (frequenza della scheda)	Сумісний (частота звукової карти)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 ПОКАЗАТИ ЗВУКОВІ КАРТИ (виходи та мікрофони з назвами: браузер запитає доступ до мікрофона)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 ПЕРЕВІРКА ЗВУКУ: шум + голос, потім СИГНАЛ
+START SIMULATION	ПОЧАТИ СИМУЛЯЦІЮ
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Завантажте WAV-файли із записами QSO з N1MM (або інших програм). Офлайн-розпізнавання знаходить позивний і місце, де його вимовлено: у змаганнях ці справжні голоси кличуть вас разом із синтетичними. Якщо позивний є в назві файлу (як робить N1MM), використовується він. Перевірте стовпець CALL і за потреби виправте. Файли залишаються лише на цьому комп'ютері.
+LINGUA DELLE REGISTRAZIONI	МОВА ЗАПИСІВ
+USO NEL CONTEST	ВИКОРИСТАННЯ У ЗМАГАННЯХ
+Non usare	Не використовувати
+1 chiamata su 5	1 виклик із 5
+Metà delle chiamate	Половина викликів
+Solo le mie registrazioni	Лише мої записи
+📂 CARICA FILE WAV	📂 ЗАВАНТАЖИТИ ФАЙЛИ WAV
+SENTITO	ПОЧУТО
+SEC	СЕК
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 ВИДАЛИТИ ВСІ ЗАПИСИ
+DATA	ДАТА
+PUNTI	ОЧКИ
+ERR	ПОМ
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   НЕМАЄ QSO
+FILTRO 2.7k	ФІЛЬТР 2.7k
+🎙 TX: la mia voce	🎙 TX: мій голос
+VEL	ШВИД
+CW SKIMMER · in ascolto	CW SKIMMER · слухає
+▣ CALLSIGN	▣ ПОЗИВНИЙ
+▢ RCVD SERIAL	▢ ПРИЙНЯТИЙ НОМЕР
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) НАСТУПНИЙ NR
+🏆 LIVE STATS	🏆 СТАТИСТИКА
+TOTAL POINTS	УСЬОГО ОЧОК
+VALID QSOS	ДІЙСНІ QSO
+ERRORS	ПОМИЛКИ
+RATE/H	QSO/ГОД
+AVG QRB	СЕРЕДН. QRB
+SEZIONI (MOLT.)	СЕКЦІЇ (МНОЖ.)
+PUNTI PER BANDA	ОЧКИ ПО ДІАПАЗОНАХ
+BEST DX	НАЙКРАЩИЙ DX
+READY	ГОТОВО
+F5: REPEAT	F5: ПОВТОР
+ESC: STOP TX	ESC: СТОП TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: ТЕКСТ У CW
+F12: FILTRO CW	F12: ФІЛЬТР CW
+↑↓ / ROTELLA: VFO	↑↓ / КОЛІЩАТКО МИШІ: VFO
++ / −: VEL	+ / −: ШВИД
+CTRL+↑↓: BANDA	CTRL+↑↓: ДІАПАЗОН
+? HELP	? ДОВІДКА
+Archivio non disponibile: {0}	Архів недоступний: {0}
+Ascolta il pezzo usato	Прослухати використаний фрагмент
+Elimina	Видалити
+Nessuna registrazione.	Немає записів.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	Записів: {0}, готово до змагань: {1} (впишіть CALL там, де червоне).
+{0} registrazioni, {1} pronte per il contest.	Записів: {0}, готово до змагань: {1}.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Файл {0}/{1}: {2}  (уперше завантажується розпізнавання, кілька секунд)
+Errore: {0}	Помилка: {0}
+Cancellare tutte le registrazioni caricate?	Видалити всі завантажені записи?
+Nessun risultato	Немає результатів
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	ЧАСТОТА RUN має бути від 144.000 до 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	Перевірте позивний і локатор (6 знаків).
+Caricamento voci e database…	Завантаження голосів і бази…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Помилка: {0} (запустіть через VHFContestTrainer.exe)
+SEZIONE ARI	СЕКЦІЯ ARI
+PROVINCIA	ПРОВІНЦІЯ
+DATABASE · scrivi un pezzo di nominativo o un locatore	БАЗА · введіть частину позивного або локатор
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / виклик / у лог   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter текст у CW · F12 фільтр 500 Гц · Esc зупиняє TX)
+LOG INTERNO	ВБУДОВАНИЙ ЛОГ
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Очікування {0} (UDP 12060)… натисніть F1/CQ у логері
+READY — premi Invio o F1 per chiamare CQ	ГОТОВО — натисніть Enter або F1, щоб дати CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	КІНЕЦЬ ЗМАГАНЬ — QSO: {0} · дійсних: {1} · очки: {2} · помилки: {3}% · темп: {4}/год
+FILTRO 500	ФІЛЬТР 500
+NIL: nessuna stazione {0}	NIL: немає станції {0}
+NON COPIATO: {0}	НЕ ПРИЙНЯТО: {0}
+QSO {0} ERRATO: {1}	QSO {0} ХИБНЕ: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: тепер він вас прийняв  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} ВАС НЕ ПРИЙНЯВ: {1}. Повторіть (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} просить повторити {1}: натисніть F2 або Enter (порожній рядок), щоб передати лише це
+✓ A LOG	✓ У ЛОЗІ
+nessun nominativo con {0}	немає позивних із {0}
+a log: {0}	у лозі: {0}
+nessuna stazione nel database	у базі немає станцій
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX ПЕРЕРВАНО: {0} почув лише частину. Повторіть (F2)
+TX INTERROTTA	TX ПЕРЕРВАНО
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	НАКЛАДАННЯ з {0}: він ще передавав і вас не чув. Дочекайтеся кінця й повторіть (F2)
+Finisci il QSO prima di cambiare banda	Завершіть QSO перед зміною діапазону
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — номер {1}. Дайте CQ (F1) або шукайте на діапазоні
+  — corretto: {0}	  — правильно: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	ШВИД: {0}
+Velocità spelling: {0}	Швидкість по літерах: {0}
+Collegato al ponte UDP — in ascolto di {0}	Підключено до моста UDP — слухаю {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	Міст UDP недоступний: запустіть програму через VHFContestTrainer.exe
+Microfono: {0}	Мікрофон: {0}
+AUDIO OFF — clic qui	ЗВУК ВИМК. — клацніть тут
+(scheda scelta non collegata)	(вибрану карту не підключено)
+Uscita	Вихід
+Microfono	Мікрофон
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	Цей браузер не дозволяє вибрати вихід: використовуйте Chrome або Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Мікрофон вибрано: діє з наступного запуску голосового введення (офлайн/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Вхід звуку не знайдено: без мікрофона (підійде й USB-кодек трансивера) Edge і Chrome не показують назв карт. Підключіть або ввімкніть вхід і спробуйте знову.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	Мікрофон зайнятий іншою програмою: закрийте її та спробуйте знову.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Доступ до мікрофона заборонено. В Edge: значок замка (або камери) вгорі → Мікрофон → Дозволити. У Windows: Параметри › Конфіденційність › Мікрофон → "Дозволити класичним програмам доступ до мікрофона". Потім спробуйте знову.
+{0} schede audio trovate.	Знайдено звукових карт: {0}.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Немає карт із назвою: підключіть карту та спробуйте знову.
+Uscita non disponibile: {0}	Вихід недоступний: {0}
+Prova audio…	Перевірка звуку…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Стан звуку: {0} · {1} Hz · рівень {2} dBFS. Зараз буде СИГНАЛ.
+BEEP bloccato: {0}	СИГНАЛ заблоковано: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Чути лише СИГНАЛ? Установіть РЕЖИМ ЗВУКУ = Сумісний. Нічого не чути? Виберіть інший пристрій у полі ВИХІД ЗВУКУ (спершу натисніть ПОКАЗАТИ ЗВУКОВІ КАРТИ) і спробуйте знову.
+Errore audio: {0}	Помилка звуку: {0}
+lib/vosk.js mancante	відсутній lib/vosk.js
+carico il riconoscimento offline ({0})…	завантаження офлайн-розпізнавання ({0})…
+riconoscimento offline pronto ({0} parole)	офлайн-розпізнавання готове (слів: {0})
+riconoscimento del browser non disponibile: usa Edge o Chrome	розпізнавання мовлення у браузері недоступне: використовуйте Edge або Chrome
+riconoscimento…	розпізнавання…
+il PROGRESSIVO	НОМЕР
+il LOCATORE	ЛОКАТОР
+la PROVINCIA	ПРОВІНЦІЮ
+la SEZIONE ARI	СЕКЦІЮ ARI
+MOLTO LENTO	ДУЖЕ ПОВІЛЬНО
+LENTO	ПОВІЛЬНО
+NORMALE	НОРМАЛЬНО
+VELOCE	ШВИДКО
+MOLTO VELOCE	ДУЖЕ ШВИДКО
+MISTO	ЗМІШАНО
+hai interrotto la trasmissione	ви перервали передачу
+hai trasmesso sopra di lui	ви передавали поверх нього
+(nessuna)	(немає)
+SEZ	СЕК
+ripeti	повторіть
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Перевірка бази станцій
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Ваші логи змагань: з них беруться справжні позивні та локатори, і база виправляється
+Cerca nominativo o locatore	Шукати позивний або локатор
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Перевіряє позивні та локатори: формат, неіснуючі італійські префікси, локатор далеко від країни префікса, один позивний із кількома локаторами. CSV — від робота IARU (<code>"CALL";"LOCATOR"</code> у кожному рядку). <b>Використати в тренажері</b> зберігає очищену версію в цьому браузері: змагання використовуватимуть її замість вбудованої бази.
+🗂 Verifica database stazioni	🗂 Перевірка бази станцій
+Database incluso	Вбудована база
+📂 Apri CSV…	📂 Відкрити CSV…
+📥 Correggi con ADIF / EDI…	📥 Виправити за ADIF / EDI…
+⬇ CSV pulito	⬇ Чистий CSV
+⬇ CSV errori	⬇ CSV із помилками
+Usa nel trainer	Використати в тренажері
+RIGA	РЯДОК
+NOMINATIVO	ПОЗИВНИЙ
+LOCATORE	ЛОКАТОР
+PROBLEMA	ПРОБЛЕМА
+CORREZIONE PROPOSTA	ЗАПРОПОНОВАНЕ ВИПРАВЛЕННЯ
+nel database a {0}	у базі в {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	у базі в {0} (у локаторі теж один хибний знак)
+esiste, ma a {0} km	існує, але за {0} км
+non presente nel database	немає в базі
+uguale alla riga {0}	збігається з рядком {0}
+formato del nominativo	формат позивного
+manca il nominativo	немає позивного
+formato del locatore (6 caratteri, es. JN70CN)	формат локатора (6 знаків, напр. JN70CN)
+manca il locatore	немає локатора
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	в Італії не існує (IK9/IZ9, IT лише 9, IS лише 0, IN та IV лише 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	дві цифри району: у звичайному італійському позивному одна (напр. I22NNZ: W розташована під 2, отже IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	префікс не існує (новачки UK: 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 не виділено)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 і далі цифра: імовірно, DO, де літеру O записано як нуль
+{0}: atteso {1}	{0}: очікувалося {1}
+{0} locatori, distanti fino a {1} km	локаторів: {0}, відстань до {1} км
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} є в базі {1} разів у тому ж локаторі ({2}), {3} лише один раз
+da confermare	потребує підтвердження
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} та IK{0} — та сама ліцензія: {1} (разів: {2}) і {3} (разів: {4}) не можуть існувати обидва
+stesso numero di presenze: scegli tu	однакова кількість записів: виберіть самі
+nell'elenco delle correzioni confermate	у списку підтверджених виправлень
+{0} — {1} stazioni pulite	{0} — чистих станцій: {1}
+database incluso ({0} stazioni)	вбудована база (станцій: {0})
+database corretto con {0} log	база, виправлена за логами ({0})
+righe · {0} buone	рядків · правильних: {0}
+{0} segnalazioni (prime 1000)	зауважень: {0} (перші 1000)
+{0} segnalazioni	зауважень: {0}
+tenuto com'è (scelta tua)	залишено як є (ваш вибір)
+annulla	скасувати
+sicura	точно
+possibile	можливо
+Sì, è questo	Так, це він
+No, il nominativo è giusto	Ні, позивний правильний
+Nel trainer ora è attivo: {0}	Зараз у тренажері активна: {0}
+torna al database incluso	повернутися до вбудованої бази
+Nel trainer ora è attivo il database incluso.	Зараз у тренажері активна вбудована база.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	У файлах немає дійсних QSO (потрібні позивний і 6-значний локатор).
+Dai tuoi log	З ваших логів
+{0} QSO, {1} stazioni	QSO: {0}, станцій: {1}
+{0} nuove	нових: {0}
+{0} locatori corretti	виправлено локаторів: {0}
+{0} confermate	підтверджено: {0}
+Correzioni:	Виправлення:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Натисніть <b>Використати в тренажері</b>, щоб використати її в наступних змаганнях.
+Spazio del browser esaurito: database troppo grande.	Місце у браузері вичерпано: база завелика.
+Fatto: il prossimo contest userà {0} stazioni.	Готово: станцій для наступних змагань: {0}.
+Nominativo non valido	Хибний позивний
+Locatore non valido	Хибний локатор
+Prefisso italiano inesistente	Неіснуючий італійський префікс
+Locatore lontano dal paese	Локатор далеко від країни
+Forse un altro nominativo scritto male	Можливо, інший позивний з одруком
+Stesso nominativo, locatori lontani	Один позивний, далекі локатори
+Righe doppie (uguali)	Повторювані рядки (однакові)
+confermata da te	підтверджено вами
+correzione confermata (elenco del trainer)	підтверджене виправлення (список тренажера)
+Finestra chiusa: il programma si chiude.	Вікно закрито: програма завершує роботу.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	Міст UDP слухає порт {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Закрийте це вікно, щоб вийти.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: модель DeepCW завантажено
+Pacchetto UDP non XML ignorato: {0}	Пакет UDP не у форматі XML пропущено: {0}
+Porta UDP {0} non disponibile: {1}	Порт UDP {0} недоступний: {1}
+Apri {0} nel browser.	Відкрийте {0} у браузері.
