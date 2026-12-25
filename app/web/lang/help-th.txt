@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	โปรแกรมจำลองฝึกแข่งขัน VHF แบบเสียงพูด คล้าย Morse Runner แต่มีเสียงคน สถานีต่างๆ ตอบ CQ ของคุณแม้ใน pileup เรียก CQ บนแบนด์สำหรับ S&amp;P และให้ข้อมูลแลกเปลี่ยนของการแข่งขันที่เลือก เสียงเหมือนเครื่องรับ SSB: ช่วง 300–2800 Hz, การบีบอัด, เสียงซ่า, เสียงแตก, QSB และ AGC
+Avvio	เริ่มต้น
+Il setup	การตั้งค่า
+Contest disponibili	การแข่งขันที่มี
+Tastiera e log	แป้นพิมพ์และล็อก
+Pileup, waterfall e S&amp;P	Pileup, วอเตอร์ฟอลล์ และ S&amp;P
+Doppio	การส่งทับ
+QSO misti SSB/CW	QSO ผสม SSB/CW
+QRM in RUN	QRM ขณะ RUN
+Multibanda	หลายแบนด์
+Propagazione	การแพร่กระจายคลื่น
+Voci e lingue	เสียงและภาษา
+Sezioni ARI	สาขา ARI
+Le mie registrazioni	เสียงที่ฉันบันทึก
+Voice Input (microfono)	ป้อนด้วยเสียง (ไมโครโฟน)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	ปัญหาเสียง
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	ดับเบิลคลิก <code>VHFContestTrainer.exe</code> เป็นไฟล์เดียวที่รวมหน้าเว็บ เสียง และการรู้จำเสียงพูด ทำงานได้โดยไม่ต้องใช้อินเทอร์เน็ต หน้าต่าง Edge หรือ Chrome จะเปิดขึ้น หากต้องการออกให้ปิดหน้าต่าง: โปรแกรมจะปิดเองหลังจากไม่กี่นาที หรือปิดหน้าต่างสีดำทันที
+CAMPO	ช่อง
+A COSA SERVE	ใช้ทำอะไร
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	สัญญาณเรียกขานและโลเคเตอร์ของคุณ ระยะทางและคะแนนคำนวณจากจุดนี้
+Il regolamento: scambio e punteggio (vedi sotto).	กติกา: ข้อมูลแลกเปลี่ยนและคะแนน (ดูด้านล่าง)
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	จังหวัดของคุณ (ว่าง: หาจากโลเคเตอร์) และสาขา ARI ของคุณ (ว่าง: คุณไม่ใช่สมาชิกและไม่ส่งสาขา)
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	ความเร็วการสะกดของสถานี ตั้งแต่ช้ามากถึงเร็วมาก "ผสม" ให้แต่ละสถานีมีจังหวะของตัวเอง
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	มีทำนอง (นักวิทยุรุ่นเก่า, 85% ของสถานี), ผสม หรือสะกดเรียบ
+Durata della sessione in minuti.	ระยะเวลาฝึกเป็นนาที
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	ล็อกภายใน หรือ N1MM Logger+ / QARTest ผ่าน UDP
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	ภาษาและวิธีรู้จำเสียงพูด (Vosk ออฟไลน์หรือออนไลน์)
+Livello del rumore di banda.	ระดับเสียงซ่าของแบนด์
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	จำนวนสถานีที่เรียก CQ บนแบนด์สำหรับ S&amp;P (0 = RUN เท่านั้น)
+La tua frequenza di CQ iniziale.	ความถี่ CQ เริ่มต้นของคุณ
+Quante stazioni ti rispondono in telegrafia (QSO misti).	จำนวนสถานีที่ตอบคุณด้วยโทรเลข (QSO ผสม)
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	สถานีที่รบกวน: 7 ใน 10 ครั้งอยู่สูงหรือต่ำกว่า 1 kHz, 3 ใน 10 ครั้งอยู่ตรงความถี่ของคุณพอดี
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	การแข่งขัน IARU R1 เดือนพฤศจิกายน: CW เท่านั้น, 144.025–144.150, RST + NR + LOC, 1 pt/km คุณก็ส่งด้วย CW เช่นกัน
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	ขอให้ทวนเฉพาะเลขลำดับหรือเฉพาะโลเคเตอร์ หากสถานีเป็นฝ่ายขอจากคุณ: F2 หรือ Enter ในบรรทัดว่างจะส่งเฉพาะส่วนนั้น
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	ถอดรหัสสด (โมเดล DeepCW) สถานีที่เรียกคุณด้วย CW: ข้อความใต้วอเตอร์ฟอลล์ สัญญาณเรียกขานข้างรอยสัญญาณ แสดงบนจอเท่านั้น
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	เสียงรบกวนในพื้นที่ที่มาแล้วหายไป: รั้วไฟฟ้า, รถที่ผ่าน, สายไฟฟ้า, คลื่นพาห์ที่เลื่อน, splatter จากสถานีใกล้, แหล่งจ่ายไฟสวิตชิ่ง
+Tutti parlano inglese, anche gli italiani.	ทุกคนพูดภาษาอังกฤษ รวมทั้งชาวอิตาลี
+Rispondono più stazioni insieme (fino a 6).	หลายสถานีตอบพร้อมกัน (สูงสุด 6)
+Senti la tua trasmissione, con una voce sintetica.	คุณได้ยินการส่งของตัวเองด้วยเสียงสังเคราะห์
+Parli al microfono invece di usare la tastiera.	คุณพูดใส่ไมโครโฟนแทนการพิมพ์
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	การ์ดเสียงขาออก; ใช้ "เข้ากันได้" ถ้าไม่ได้ยินอะไรกับไดรเวอร์บางตัว
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"เสียงที่ฉันบันทึก": การส่งของคุณด้วยเสียงที่คุณบันทึก (สะกดแบบอังกฤษ); คำที่ขาดใช้เสียงสังเคราะห์
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	ไมโครโฟนสำหรับป้อนด้วยเสียง (ออฟไลน์) กด แสดงรายการการ์ดเสียง เพื่อดูชื่อ; รายการจะอัปเดตเองเมื่อเสียบการ์ด USB ระบบออนไลน์ใช้ไมโครโฟนเริ่มต้นเสมอ
+PROFILO	การแข่งขัน
+SCAMBIO	ข้อมูลแลกเปลี่ยน
+PUNTI	คะแนน
+RS + progressivo + locatore	RS + เลขลำดับ + โลเคเตอร์
+km troncati + 1	km ปัดเศษทิ้ง + 1
+Contest Lazio	การแข่งขัน Lazio
+RS + progressivo + locatore + provincia	RS + เลขลำดับ + โลเคเตอร์ + จังหวัด
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × ตัวคูณสูงสุด (เหนือ ×1, กลาง ×2, ใต้/Lazio ×4, ต่างประเทศ ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + เลขลำดับ + โลเคเตอร์ + รหัสสาขา (เช่น C17)
+km × numero di sezioni (estero = 0)	km × จำนวนสาขา (ต่างประเทศ = 0)
+RS + locatore (senza progressivo)	RS + โลเคเตอร์ (ไม่มีเลขลำดับ)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + โบนัสสำหรับช่องกริดอิตาลีใหม่ทุกช่อง
+Nazionale IT generico	ระดับชาติอิตาลีทั่วไป
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	หลายแบนด์ 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + เลขลำดับ (แยกตามแบนด์) + โลเคเตอร์
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	1 pt/km ในทุกแบนด์; รวม = 144 + ผลรวม(แบนด์ × ตัวคูณ), ตัวคูณใช้ตั้งแต่ 432 ขึ้นไปเท่านั้น
+Tutto si scrive in una sola riga, come in Tucnak.	พิมพ์ทุกอย่างในบรรทัดเดียว เหมือนใน Tucnak
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	<kbd>Enter</kbd> ในบรรทัดว่าง หรือ <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?")
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	พิมพ์สัญญาณเรียกขานแล้วกด <kbd>Enter</kbd>: คุณส่งรายงานให้เขา <kbd>F2</kbd> ส่งซ้ำ
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	เพิ่มสิ่งที่คุณรับได้ เช่น <code>S51VC 59012 JN76XP</code> (พร้อม <code>NA</code> หรือ <code>C17</code> หากจำเป็น) แล้วกด <kbd>Enter</kbd>: QSO จะเข้าล็อก
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	บางส่วนของสัญญาณเรียกขาน (<code>IK4</code>, <code>S5?</code>) และ <kbd>Enter</kbd>: คุณสะกดส่วนนั้นแล้วพูด "QRZ?" เฉพาะสถานีที่ตรงกันจะทวนซ้ำ
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> ขอให้ทวน, <kbd>F6</kbd> ขอเลขลำดับ, <kbd>F7</kbd> ขอโลเคเตอร์ (หรือจังหวัด/สาขา) <kbd>Esc</kbd> หยุดการส่งของคุณ (สถานีได้ยินเพียงบางส่วนและคุณต้องทวน); ถ้าไม่ได้ส่งอยู่จะล้างบรรทัด
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> และ <kbd>−</kbd> เปลี่ยนความเร็วการสะกดระหว่างแข่งขัน
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	บรรทัดสีแดงในล็อกคือ QSO ที่ผิด: เลื่อนเมาส์ไปเหนือบรรทัดเพื่อดูข้อผิดพลาดและข้อมูลที่ถูกต้อง
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	วอเตอร์ฟอลล์แสดง 144.150–144.400 MHz (ZOOM: ±25 kHz) VFO คือตัวเลขสีเขียว; เส้นสีเหลืองคือความถี่ RUN ของคุณ
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	<b>ลูกกลิ้ง</b>เมาส์: ขั้นละ 20 Hz, กับ Shift 500 Hz, กับ Ctrl 5 kHz ลูกศร <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz ขณะ run ลูกกลิ้งทำงานเป็น RIT: เกือบทุกสถานีเพี้ยนความถี่เล็กน้อย (40–100 Hz บางครั้งถึง 200 Hz) "Δ" แสดงค่าที่เพี้ยน
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	<b>คลิก</b>บนรอยสัญญาณ: จูนไปยังสถานีที่เรียก CQ พิมพ์สัญญาณเรียกขานและ <kbd>Enter</kbd> เพื่อเรียกเขา
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> พาคุณกลับไปความถี่ CQ ถ้าคุณเรียก CQ ที่อื่น ความถี่นั้นจะเป็นความถี่ RUN ใหม่
+Doppio: non trasmettere sopra la stazione	การส่งทับ: อย่าส่งทับสถานี
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	ถ้าคุณเริ่มขณะที่สถานียังสะกดอยู่ เขาไม่ได้ยินคุณเพราะกำลังส่ง เขารับได้เฉพาะส่วนของข้อความที่มาหลังจากเขาจบ ถ้าพลาดตอนต้น เขาก็รับคุณไม่ได้: เขาจะเงียบ หรือบ่อยกว่านั้นจะถาม "again?"
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	รอให้เขาจบแล้วทวนข้อความ (<kbd>F2</kbd>) ถ้าคุณลงล็อกโดยที่เขาไม่ได้รับ QSO จะผิด: "ไม่ได้รับ" ใน S&amp;P ก็เช่นกัน ถ้าคุณเรียกทับ CQ ของเขา เขาไม่ได้ยิน; ถ้าคุณส่งรายงานทับของเขา เขาจะขอใหม่ และ QSO จะผิดจนกว่าคุณจะทวน
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	เมื่อเปิด ตอบเป็น CW บางสถานีจะตอบด้วยโทรเลข โทน 300 ถึง 800 Hz ความเร็ว 16 ถึง 28 WPM เขาจะให้ RST ("5NN", "579") คุณตอบด้วยเสียงและให้ <b>599</b> แทน 59 ตามที่กำหนดสำหรับ QSO ผสม ในล็อกรายงานมี 3 หลัก
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	สถานีที่ไม่ได้ยินคุณจะเรียก CQ และทำ QSO, 7 ใน 10 ครั้งสูงหรือต่ำกว่า 1 kHz (คุณจะได้ยินเลื่อนไปในฟิลเตอร์), 3 ใน 10 ครั้งตรงความถี่ของคุณพอดี ผู้ที่อยู่ตรงความถี่ของคุณจะเบากว่าใน HF 10 dB "เบา" คือหนึ่งสถานี "แรง" คือ 2–3
+Contest multibanda	การแข่งขันหลายแบนด์
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	แบนด์ 144, 432, 1296, 2320, 5760, 10368 และ 24048 MHz เปลี่ยนแบนด์ด้วย <b>Ctrl+↑ / Ctrl+↓</b> หรือเมนูข้างชื่อแบนด์ (เมื่อจบ QSO) แต่ละแบนด์มีเลขลำดับของตัวเอง และทำสถานีเดิมซ้ำได้ในแบนด์อื่น ยิ่งความถี่สูง สถานียิ่งน้อยและระยะยิ่งสั้น: ที่ 432 ไปได้ใกล้กว่า 144 เล็กน้อย ที่ 24 GHz ได้เฉพาะสถานีใกล้ คะแนน: km ในทุกแบนด์; ในคะแนนรวม แบนด์ตั้งแต่ 432 ขึ้นไปคูณด้วยตัวคูณของมัน (ช่อง ตัวคูณคะแนนรวม เช่น <code>432=2 1296=3</code>), 144 นับเป็น 1
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	ภายในประมาณ 350 km สัญญาณแรงและเกือบกลบเสียงซ่า
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	ระหว่าง 500 ถึง 1000 km สัญญาณอ่อน ใกล้ระดับเสียงซ่า ระยะปกติประมาณ 1000 km
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: เมื่อมีเครื่องบินผ่าน สัญญาณจะแรงขึ้น 10–25 วินาที มีการกระพือเร็วและ Doppler เลื่อนเล็กน้อย เกิดได้ตั้งแต่ 450–500 km และติดต่อได้ไกลถึงประมาณ 1100 km
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: เกิน 1000 km นานๆ ครั้งจะมีใครบางคนมาในช่วงไม่กี่นาทีที่ tropo ดี ด้วยสัญญาณนิ่งที่ค่อยๆ จมลงในเสียงซ่า
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	เสียงผู้ชายภาษาอิตาลี อังกฤษ เยอรมัน ฝรั่งเศส สเปน รัสเซีย และยูเครน: Piper, Windows (Cosimo) และเสียงนิวรัลของ Edge รวมมาให้แล้ว แต่ละสถานียังมีน้ำเสียงของตัวเอง เสียงเดียวกันจึงฟังเหมือนคนละคน
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	ถ้าสัญญาณเรียกขานของคุณเป็นของอิตาลี หรือเป็นการแข่งขันระดับชาติอิตาลี ชาวอิตาลี 95% จะตอบเป็นภาษาอิตาลี การสะกดสลับระหว่าง ICAO กับคำอิตาลีที่ใช้กัน (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara)
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	ชาวอิตาลีหลายคนพูดคำนำหน้าเป็นคำเดียว: "ikappa", "izeta", "itinove", "iessezero" สำหรับ IW อย่างมากคือ "ivudoppia"
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	ชาวต่างชาติพูดภาษาของตน ภาษาอังกฤษ หรือภาษาอังกฤษสำเนียงของตน
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	เสียงของคุณปรับตามสถานี: ภาษาอิตาลีกับชาวอิตาลี ภาษาอังกฤษกับชาวต่างชาติ เมื่อเรียก CQ การแข่งขันเป็นตัวกำหนด
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	แต่ละสาขา ARI ตั้งอยู่ในเมืองของตน สถานีจะส่งสาขาที่ใกล้โลเคเตอร์ของตนที่สุด บางครั้งเป็นสาขาอื่นในรัศมีราวสิบ km (Torre del Greco: Portici, Castellammare, Pompei หรือ Napoli) สถานีของสาขา (IQ…) ส่งจากเมืองของตน 10% ไม่ใช่สมาชิก ARI และไม่ส่งสาขา
+Le mie registrazioni (WAV di N1MM)	เสียงที่ฉันบันทึก (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	แท็บ <b>บันทึกเสียง</b> → <b>โหลดไฟล์ WAV</b> เลือกไฟล์ QSO ที่ N1MM บันทึก (โปรแกรมอื่นก็ใช้ได้)
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	ระบบรู้จำออฟไลน์จะหาสัญญาณเรียกขานและตำแหน่งที่พูด แล้วเก็บเฉพาะช่วงนั้น ถ้าสัญญาณเรียกขานอยู่ในชื่อไฟล์เหมือน N1MM จะใช้ชื่อนั้น
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	กด ▶ เพื่อฟังช่วงที่เลือก ถ้า CALL ผิดหรือว่าง (สีแดง) ให้แก้ไข
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	การใช้ในการแข่งขัน กำหนดว่าจะมีการเรียกจากเสียงที่บันทึกมากเท่าใด จนถึง "เฉพาะเสียงที่ฉันบันทึก"
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	ในการแข่งขันเสียงจริงเหล่านี้จะเรียกคุณ; หลังจากนั้นเสียงสังเคราะห์จะแลกเปลี่ยนข้อมูล ไฟล์จะอยู่ในคอมพิวเตอร์เครื่องนี้เท่านั้น
+Voice Input (parli al microfono)	ป้อนด้วยเสียง (พูดใส่ไมโครโฟน)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" เริ่มเรียก CQ
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	สัญญาณเรียกขานตามด้วย "cinque nove…" หรือ "five nine…" จะส่งรายงาน "ripeti", "numero?", "locatore?" (ภาษาอังกฤษ "again", "number?", "locator?") ขอให้ทวน เมื่อข้อมูลอยู่ในบรรทัดแล้ว "QSL grazie" จะลงล็อก QSO
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	บางส่วนของสัญญาณเรียกขานตามด้วย "QRZ?" เป็นการเรียกบางส่วน
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	ใช้หูฟัง ระบบรู้จำออฟไลน์ (Vosk) ทำงานโดยไม่ใช้อินเทอร์เน็ต; ครั้งแรกใช้เวลาโหลดไม่กี่วินาที
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data เลือก Radio, Contacts และ External Call Lookup ปลายทาง <code>127.0.0.1:12060</code><br> QARTest: Options &gt; External Broadcast Data เปิดใช้ QSO, Call Lookup และ Radio info ด้วย IP 127.0.0.1 และพอร์ต 12060
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	ในการตั้งค่าเลือก LOGGER = N1MM หรือ QARTest ปุ่มฟังก์ชันของโปรแกรมล็อกจะควบคุมโปรแกรมฝึก ซึ่งจะประเมิน QSO ที่บันทึก
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	ไม่ได้ยินอะไรเลยใช่ไหม ใช้ <b>ทดสอบเสียง</b> ในการตั้งค่า ตรวจระดับเสียงของ Windows, แถบเลื่อน VOL และ เสียงออก ถ้าตัวชี้ 🔊 ขยับแต่ไม่ได้ยิน ลอง โหมดเสียง = เข้ากันได้

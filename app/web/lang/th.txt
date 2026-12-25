@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	ตรวจฐานข้อมูลสถานี (สัญญาณเรียกขานและโลเคเตอร์)
+Guida	คู่มือ
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	แต่ละแบนด์: คะแนนเป็น km รวม = 144 + ผลรวม(แบนด์ × ตัวคูณ)
+vuoto = non socio	ว่าง = ไม่ใช่สมาชิก
+Livello audio in uscita — clic per riattivare l'audio	ระดับเสียงขาออก — คลิกเพื่อเปิดเสียงอีกครั้ง
+F12: filtro CW stretto 500 Hz sul pitch	F12: ฟิลเตอร์ CW แคบ 500 Hz ที่โทนเสียง
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	สายอากาศ: Ctrl+← → ±10°, Ctrl+Shift ±45°, คลิกหรือลูกกลิ้งบนเข็มทิศ
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	การส่งของคุณใช้เสียงที่คุณบันทึกไว้ (เสียงของฉัน ในการตั้งค่า)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	เปลี่ยนแบนด์ (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	ลูกกลิ้ง: 20 Hz · Shift+ลูกกลิ้ง: 500 Hz · Ctrl+ลูกกลิ้ง: 5 kHz
+Velocità spelling (tasti + / −)	ความเร็วการสะกด (ปุ่ม + / −)
+Zoom ±25 kHz	ซูม ±25 kHz
+Torna alla frequenza di RUN	กลับไปความถี่ RUN
+Clic: sintonizza · rotella: VFO	คลิก: ปรับจูน · ลูกกลิ้ง: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: ข้อความที่ถอดจากเสียงที่คุณได้ยิน
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / เรียก / ลงล็อก   (F1 CQ · F5 ทวนซ้ำ · F6 NR? · F7 LOC? · Esc หยุด TX / ล้าง)
+F6: chiedi di ripetere solo il progressivo	F6: ขอให้ทวนเฉพาะเลขลำดับ
+F7: chiedi di ripetere solo il locatore	F7: ขอให้ทวนเฉพาะโลเคเตอร์
+CONTEST SETUP	ตั้งค่าการแข่งขัน
+CONFIGURE	ตั้งค่า
+REGISTRAZIONI	บันทึกเสียง
+LEADERBOARD	อันดับ
+HELP	วิธีใช้
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 พฤศจิกายน (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	การแข่งขัน Lazio (RS + NR + LOC + PROV · km × ตัวคูณโซน)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	การแข่งขันสาขา ARI (RS + NR + LOC + SEZ · km × จำนวนสาขา)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, ไม่มีเลขลำดับ · km + โบนัสช่องกริด)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	ระดับชาติอิตาลีทั่วไป (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	หลายแบนด์ 144 MHz – 24 GHz (RS + NR + LOC · km ต่อแบนด์, รวม × ตัวคูณ)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	ตัวคูณคะแนนรวม (ตั้งแต่ 432 ขึ้นไปเท่านั้น; 144 = 1)
+MY PROV	จังหวัดของฉัน
+MY SEZ ARI	สาขา ARI ของฉัน
+SPELLING SPEED	ความเร็วการสะกด
+Molto lento	ช้ามาก
+Lento	ช้า
+Normale	ปกติ
+Veloce	เร็ว
+Molto veloce	เร็วมาก
+Misto (ogni stazione diversa)	ผสม (แต่ละสถานีต่างกัน)
+MY VOICE (TX)	เสียงของฉัน (TX)
+Sintetica (automatica)	สังเคราะห์ (อัตโนมัติ)
+La mia voce registrata (IC8TEM)	เสียงที่ฉันบันทึก (IC8TEM)
+VOICE STYLE	ลักษณะเสียง
+Cantilena (operatori anziani)	มีทำนอง (นักวิทยุรุ่นเก่า)
+Misto	ผสม
+Speller neutro	สะกดเรียบ
+DURATION	ระยะเวลา
+Interno	ภายใน
+MIC LANG	ภาษาไมโครโฟน
+MIC ENGINE	การรู้จำเสียงพูด
+Offline (Vosk, senza internet)	ออฟไลน์ (Vosk, ไม่ใช้อินเทอร์เน็ต)
+Online (Edge/Chrome)	ออนไลน์ (Edge/Chrome)
+NOISE	สัญญาณรบกวน
+Basso	ต่ำ
+Alto	สูง
+BAND ACTIVITY (S&P)	กิจกรรมบนแบนด์ (S&P)
+Nessuna (solo RUN)	ไม่มี (RUN เท่านั้น)
+5 stazioni in CQ	5 สถานีเรียก CQ
+10 stazioni in CQ	10 สถานีเรียก CQ
+20 stazioni in CQ	20 สถานีเรียก CQ
+RUN FREQ (MHz)	ความถี่ RUN (MHz)
+RISPOSTE IN CW (QSO MISTI)	ตอบเป็น CW (QSO ผสม)
+Nessuna	ไม่มี
+Qualcuna	บางสถานี
+Spesso	บ่อย
+QRM IN RUN	QRM ขณะ RUN
+Nessuno	ไม่มี
+Leggero (1 stazione)	เบา (1 สถานี)
+Forte (2–3 stazioni)	แรง (2–3 สถานี)
+RUMORI INTERMITTENTI	เสียงรบกวนเป็นช่วง
+Ogni tanto	นานๆ ครั้ง
+MY CW SPEED (WPM)	ความเร็ว CW ของฉัน (WPM)
+CW SPEED STAZIONI	ความเร็ว CW ของสถานี
+Lento (12–20 WPM)	ช้า (12–20 WPM)
+Normale (16–28 WPM)	ปกติ (16–28 WPM)
+Veloce (22–32 WPM)	เร็ว (22–32 WPM)
+Molto veloce (28–40 WPM)	เร็วมาก (28–40 WPM)
+English Only	ภาษาอังกฤษเท่านั้น
+Pileup Mode	โหมด Pileup
+TX Monitor (ascolta la mia trasmissione)	มอนิเตอร์ TX (ฟังการส่งของตัวเอง)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (ถอดรหัสผู้ที่เรียกคุณด้วย CW)
+Antenna direttiva (puntala con Ctrl+← →)	สายอากาศทิศทาง (หมุนด้วย Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	ตัวช่วยฐานข้อมูล (สัญญาณเรียกขาน ↔ โลเคเตอร์, มีในล็อกแล้ว)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	ป้อนด้วยเสียง (พูดใส่ไมโครโฟน: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	เสียงออก
+Predefinita di sistema	ค่าเริ่มต้นของระบบ
+MICROFONO (Voice Input)	ไมโครโฟน (ป้อนด้วยเสียง)
+Predefinito di sistema	ค่าเริ่มต้นของระบบ
+MODALITÀ AUDIO	โหมดเสียง
+Standard (16 kHz)	มาตรฐาน (16 kHz)
+Compatibile (frequenza della scheda)	เข้ากันได้ (ความถี่ของการ์ดเสียง)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 แสดงรายการการ์ดเสียง (ช่องออกและไมโครโฟนพร้อมชื่อ: เบราว์เซอร์จะขออนุญาตใช้ไมโครโฟน)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 ทดสอบเสียง: เสียงซ่า + เสียงพูด แล้วตามด้วยเสียงบี๊บ
+START SIMULATION	เริ่มการจำลอง
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	โหลดไฟล์ WAV ของ QSO ที่บันทึกด้วย N1MM (หรือโปรแกรมอื่น) ระบบรู้จำแบบออฟไลน์จะหาสัญญาณเรียกขานและตำแหน่งที่พูด: ในการแข่งขันเสียงจริงเหล่านี้จะเรียกคุณพร้อมกับเสียงสังเคราะห์ ถ้าสัญญาณเรียกขานอยู่ในชื่อไฟล์ (เหมือนที่ N1MM ทำ) จะใช้ชื่อนั้น ตรวจคอลัมน์ CALL และแก้ไขหากจำเป็น ไฟล์จะอยู่ในคอมพิวเตอร์เครื่องนี้เท่านั้น
+LINGUA DELLE REGISTRAZIONI	ภาษาของเสียงที่บันทึก
+USO NEL CONTEST	การใช้ในการแข่งขัน
+Non usare	ไม่ใช้
+1 chiamata su 5	1 ใน 5 ของการเรียก
+Metà delle chiamate	ครึ่งหนึ่งของการเรียก
+Solo le mie registrazioni	เฉพาะเสียงที่ฉันบันทึก
+📂 CARICA FILE WAV	📂 โหลดไฟล์ WAV
+SENTITO	ที่ได้ยิน
+SEC	วิ
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 ลบเสียงที่บันทึกทั้งหมด
+DATA	วันที่
+PUNTI	คะแนน
+ERR	ผิด
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   ยังไม่มี QSO
+FILTRO 2.7k	ฟิลเตอร์ 2.7k
+🎙 TX: la mia voce	🎙 TX: เสียงของฉัน
+VEL	เร็ว
+CW SKIMMER · in ascolto	CW SKIMMER · กำลังฟัง
+▣ CALLSIGN	▣ สัญญาณเรียกขาน
+▢ RCVD SERIAL	▢ เลขที่รับได้
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) เลขถัดไป
+🏆 LIVE STATS	🏆 สถิติสด
+TOTAL POINTS	คะแนนรวม
+VALID QSOS	QSO ที่ถูกต้อง
+ERRORS	ข้อผิดพลาด
+RATE/H	QSO/ชม.
+AVG QRB	QRB เฉลี่ย
+SEZIONI (MOLT.)	สาขา (ตัวคูณ)
+PUNTI PER BANDA	คะแนนต่อแบนด์
+BEST DX	DX ดีที่สุด
+READY	พร้อม
+F5: REPEAT	F5: ทวนซ้ำ
+ESC: STOP TX	ESC: หยุด TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: ข้อความ CW
+F12: FILTRO CW	F12: ฟิลเตอร์ CW
+↑↓ / ROTELLA: VFO	↑↓ / ลูกกลิ้งเมาส์: VFO
++ / −: VEL	+ / −: เร็ว
+CTRL+↑↓: BANDA	CTRL+↑↓: แบนด์
+? HELP	? วิธีใช้
+Archivio non disponibile: {0}	คลังข้อมูลใช้ไม่ได้: {0}
+Ascolta il pezzo usato	ฟังช่วงที่ใช้
+Elimina	ลบ
+Nessuna registrazione.	ไม่มีเสียงที่บันทึก
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	เสียงที่บันทึก {0} รายการ พร้อมแข่ง {1} รายการ (ใส่ CALL ตรงที่เป็นสีแดง)
+{0} registrazioni, {1} pronte per il contest.	เสียงที่บันทึก {0} รายการ พร้อมแข่ง {1} รายการ
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	ไฟล์ {0}/{1}: {2}  (ครั้งแรกต้องโหลดระบบรู้จำ ใช้เวลาไม่กี่วินาที)
+Errore: {0}	ข้อผิดพลาด: {0}
+Cancellare tutte le registrazioni caricate?	ลบเสียงที่โหลดไว้ทั้งหมดหรือไม่
+Nessun risultato	ไม่มีผลลัพธ์
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	ความถี่ RUN ต้องอยู่ระหว่าง 144.000 ถึง 146.000 MHz
+Controlla nominativo e locator (6 caratteri).	ตรวจสัญญาณเรียกขานและโลเคเตอร์ (6 ตัวอักษร)
+Caricamento voci e database…	กำลังโหลดเสียงและฐานข้อมูล…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	ข้อผิดพลาด: {0} (เริ่มด้วย VHFContestTrainer.exe)
+SEZIONE ARI	สาขา ARI
+PROVINCIA	จังหวัด
+DATABASE · scrivi un pezzo di nominativo o un locatore	ฐานข้อมูล · พิมพ์บางส่วนของสัญญาณเรียกขานหรือโลเคเตอร์
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / เรียก / ลงล็อก   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter ข้อความ CW · F12 ฟิลเตอร์ 500 Hz · Esc หยุด TX)
+LOG INTERNO	ล็อกภายใน
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	กำลังรอ {0} (UDP 12060)… กด F1/CQ ในโปรแกรมล็อก
+READY — premi Invio o F1 per chiamare CQ	พร้อม — กด Enter หรือ F1 เพื่อเรียก CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	จบการแข่งขัน — QSO: {0} · ถูกต้อง: {1} · คะแนน: {2} · ผิด: {3}% · อัตรา: {4}/ชม.
+FILTRO 500	ฟิลเตอร์ 500
+NIL: nessuna stazione {0}	NIL: ไม่มีสถานี {0}
+NON COPIATO: {0}	ไม่ได้รับ: {0}
+QSO {0} ERRATO: {1}	QSO {0} ผิด: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: ตอนนี้เขารับคุณได้แล้ว  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} รับคุณไม่ได้: {1} ทวนซ้ำ (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} ขอให้ทวน {1}: กด F2 หรือ Enter (บรรทัดว่าง) เพื่อส่งเฉพาะส่วนนั้น
+✓ A LOG	✓ อยู่ในล็อก
+nessun nominativo con {0}	ไม่มีสัญญาณเรียกขานที่มี {0}
+a log: {0}	ในล็อก: {0}
+nessuna stazione nel database	ไม่มีสถานีในฐานข้อมูล
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX ถูกขัดจังหวะ: {0} ได้ยินเพียงบางส่วน ทวนซ้ำ (F2)
+TX INTERROTTA	TX ถูกขัดจังหวะ
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	ส่งทับกับ {0}: เขายังส่งอยู่จึงไม่ได้ยินคุณ รอให้เขาจบแล้วทวนซ้ำ (F2)
+Finisci il QSO prima di cambiare banda	จบ QSO ก่อนเปลี่ยนแบนด์
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — เลขลำดับ {1} เรียก CQ (F1) หรือค้นหาบนแบนด์
+  — corretto: {0}	  — ที่ถูกต้อง: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	เร็ว: {0}
+Velocità spelling: {0}	ความเร็วการสะกด: {0}
+Collegato al ponte UDP — in ascolto di {0}	เชื่อมต่อกับสะพาน UDP แล้ว — กำลังฟัง {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	เข้าถึงสะพาน UDP ไม่ได้: เริ่มโปรแกรมด้วย VHFContestTrainer.exe
+Microfono: {0}	ไมโครโฟน: {0}
+AUDIO OFF — clic qui	เสียงปิดอยู่ — คลิกที่นี่
+(scheda scelta non collegata)	(การ์ดที่เลือกไม่ได้เชื่อมต่อ)
+Uscita	ช่องออก
+Microfono	ไมโครโฟน
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	เบราว์เซอร์นี้เลือกช่องออกไม่ได้: ใช้ Chrome หรือ Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	เลือกไมโครโฟนแล้ว: มีผลเมื่อเริ่มป้อนด้วยเสียงครั้งถัดไป (ออฟไลน์/Vosk)
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	ไม่พบช่องเสียงเข้า: หากไม่มีไมโครโฟน (USB codec ของวิทยุก็ใช้ได้) Edge และ Chrome จะไม่แสดงชื่อการ์ด เชื่อมต่อหรือเปิดใช้ช่องเข้าแล้วลองใหม่
+Il microfono è occupato da un altro programma: chiudilo e riprova.	โปรแกรมอื่นกำลังใช้ไมโครโฟน: ปิดโปรแกรมนั้นแล้วลองใหม่
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	ไม่ได้รับอนุญาตให้ใช้ไมโครโฟน ใน Edge: ไอคอนแม่กุญแจ (หรือกล้อง) ด้านบน → ไมโครโฟน → อนุญาต ใน Windows: การตั้งค่า › ความเป็นส่วนตัว › ไมโครโฟน → "อนุญาตให้แอปเดสก์ท็อปเข้าถึงไมโครโฟน" แล้วลองใหม่
+{0} schede audio trovate.	พบการ์ดเสียง {0} รายการ
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	ไม่มีการ์ดที่มีชื่อ: เชื่อมต่อการ์ดแล้วลองใหม่
+Uscita non disponibile: {0}	ช่องออกใช้ไม่ได้: {0}
+Prova audio…	กำลังทดสอบเสียง…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	สถานะเสียง: {0} · {1} Hz · ระดับ {2} dBFS อีกสักครู่จะมีเสียงบี๊บ
+BEEP bloccato: {0}	เสียงบี๊บถูกบล็อก: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	ได้ยินแต่เสียงบี๊บใช่ไหม ตั้ง โหมดเสียง = เข้ากันได้ ไม่ได้ยินอะไรเลยใช่ไหม เลือกอุปกรณ์อื่นใน เสียงออก (กด แสดงรายการการ์ดเสียง ก่อน) แล้วลองใหม่
+Errore audio: {0}	ข้อผิดพลาดของเสียง: {0}
+lib/vosk.js mancante	ไม่มีไฟล์ lib/vosk.js
+carico il riconoscimento offline ({0})…	กำลังโหลดระบบรู้จำออฟไลน์ ({0})…
+riconoscimento offline pronto ({0} parole)	ระบบรู้จำออฟไลน์พร้อม ({0} คำ)
+riconoscimento del browser non disponibile: usa Edge o Chrome	ระบบรู้จำเสียงของเบราว์เซอร์ใช้ไม่ได้: ใช้ Edge หรือ Chrome
+riconoscimento…	กำลังรู้จำ…
+il PROGRESSIVO	เลขลำดับ
+il LOCATORE	โลเคเตอร์
+la PROVINCIA	จังหวัด
+la SEZIONE ARI	สาขา ARI
+MOLTO LENTO	ช้ามาก
+LENTO	ช้า
+NORMALE	ปกติ
+VELOCE	เร็ว
+MOLTO VELOCE	เร็วมาก
+MISTO	ผสม
+hai interrotto la trasmissione	คุณหยุดการส่งกลางคัน
+hai trasmesso sopra di lui	คุณส่งทับเขา
+(nessuna)	(ไม่มี)
+SEZ	สาขา
+ripeti	ทวนซ้ำ
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — ตรวจฐานข้อมูลสถานี
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	ล็อกการแข่งขันของคุณ: ใช้ดึงสัญญาณเรียกขานและโลเคเตอร์จริงมาแก้ฐานข้อมูล
+Cerca nominativo o locatore	ค้นหาสัญญาณเรียกขานหรือโลเคเตอร์
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	ตรวจสัญญาณเรียกขานและโลเคเตอร์: รูปแบบ, คำนำหน้าอิตาลีที่ไม่มีอยู่จริง, โลเคเตอร์ที่ไกลจากประเทศของคำนำหน้า, สัญญาณเรียกขานเดียวที่มีหลายโลเคเตอร์ ไฟล์ CSV เป็นแบบของโรบ็อต IARU (<code>"CALL";"LOCATOR"</code> ต่อบรรทัด) <b>ใช้ในโปรแกรมฝึก</b> จะบันทึกฉบับที่ล้างแล้วในเบราว์เซอร์นี้: การแข่งขันจะใช้ฉบับนั้นแทนฐานข้อมูลที่ให้มา
+🗂 Verifica database stazioni	🗂 ตรวจฐานข้อมูลสถานี
+Database incluso	ฐานข้อมูลที่ให้มา
+📂 Apri CSV…	📂 เปิด CSV…
+📥 Correggi con ADIF / EDI…	📥 แก้ไขด้วย ADIF / EDI…
+⬇ CSV pulito	⬇ CSV ที่ล้างแล้ว
+⬇ CSV errori	⬇ CSV ข้อผิดพลาด
+Usa nel trainer	ใช้ในโปรแกรมฝึก
+RIGA	บรรทัด
+NOMINATIVO	สัญญาณเรียกขาน
+LOCATORE	โลเคเตอร์
+PROBLEMA	ปัญหา
+CORREZIONE PROPOSTA	การแก้ไขที่เสนอ
+nel database a {0}	อยู่ในฐานข้อมูลที่ {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	อยู่ในฐานข้อมูลที่ {0} (โลเคเตอร์ก็ผิดหนึ่งตัวอักษร)
+esiste, ma a {0} km	มีอยู่ แต่ห่าง {0} km
+non presente nel database	ไม่มีในฐานข้อมูล
+uguale alla riga {0}	เหมือนบรรทัด {0}
+formato del nominativo	รูปแบบสัญญาณเรียกขาน
+manca il nominativo	ไม่มีสัญญาณเรียกขาน
+formato del locatore (6 caratteri, es. JN70CN)	รูปแบบโลเคเตอร์ (6 ตัวอักษร เช่น JN70CN)
+manca il locatore	ไม่มีโลเคเตอร์
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	ไม่มีในอิตาลี (IK9/IZ9, IT ใช้กับ 9 เท่านั้น, IS กับ 0 เท่านั้น, IN และ IV กับ 3 เท่านั้น)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	เลขเขตสองตัว: สัญญาณเรียกขานอิตาลีทั่วไปมีตัวเดียว (เช่น I22NNZ: W อยู่ใต้ 2 จึงเป็น IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	ไม่มีคำนำหน้านี้ (ผู้เริ่มต้นใน UK คือ 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 ไม่ได้จัดสรร)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 ตามด้วยตัวเลข: น่าจะเป็น DO ที่ตัว O ถูกพิมพ์เป็นศูนย์
+{0}: atteso {1}	{0}: ควรเป็น {1}
+{0} locatori, distanti fino a {1} km	{0} โลเคเตอร์ ห่างกันสูงสุด {1} km
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} มีในฐานข้อมูล {1} ครั้งในโลเคเตอร์เดียวกัน ({2}) ส่วน {3} มีเพียงครั้งเดียว
+da confermare	รอการยืนยัน
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} และ IK{0} เป็นใบอนุญาตเดียวกัน: {1} ({2} ครั้ง) และ {3} ({4} ครั้ง) มีพร้อมกันไม่ได้
+stesso numero di presenze: scegli tu	จำนวนครั้งเท่ากัน: คุณเลือกเอง
+nell'elenco delle correzioni confermate	อยู่ในรายการแก้ไขที่ยืนยันแล้ว
+{0} — {1} stazioni pulite	{0} — {1} สถานีที่ล้างแล้ว
+database incluso ({0} stazioni)	ฐานข้อมูลที่ให้มา ({0} สถานี)
+database corretto con {0} log	ฐานข้อมูลที่แก้ด้วย {0} ล็อก
+righe · {0} buone	บรรทัด · ดี {0}
+{0} segnalazioni (prime 1000)	{0} ข้อสังเกต (1000 รายการแรก)
+{0} segnalazioni	{0} ข้อสังเกต
+tenuto com'è (scelta tua)	คงไว้ตามเดิม (คุณเลือก)
+annulla	เลิกทำ
+sicura	แน่นอน
+possibile	อาจเป็นไปได้
+Sì, è questo	ใช่ อันนี้
+No, il nominativo è giusto	ไม่ สัญญาณเรียกขานถูกต้องแล้ว
+Nel trainer ora è attivo: {0}	ขณะนี้โปรแกรมฝึกใช้: {0}
+torna al database incluso	กลับไปฐานข้อมูลที่ให้มา
+Nel trainer ora è attivo il database incluso.	ขณะนี้โปรแกรมฝึกใช้ฐานข้อมูลที่ให้มา
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	ไม่พบ QSO ที่ถูกต้องในไฟล์ (ต้องมีสัญญาณเรียกขานและโลเคเตอร์ 6 ตัวอักษร)
+Dai tuoi log	จากล็อกของคุณ
+{0} QSO, {1} stazioni	{0} QSO, {1} สถานี
+{0} nuove	ใหม่ {0}
+{0} locatori corretti	แก้โลเคเตอร์ {0}
+{0} confermate	ยืนยัน {0}
+Correzioni:	การแก้ไข:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	กด <b>ใช้ในโปรแกรมฝึก</b> เพื่อใช้ในการแข่งขันครั้งต่อไป
+Spazio del browser esaurito: database troppo grande.	พื้นที่ของเบราว์เซอร์เต็ม: ฐานข้อมูลใหญ่เกินไป
+Fatto: il prossimo contest userà {0} stazioni.	เสร็จแล้ว: การแข่งขันครั้งต่อไปจะใช้ {0} สถานี
+Nominativo non valido	สัญญาณเรียกขานไม่ถูกต้อง
+Locatore non valido	โลเคเตอร์ไม่ถูกต้อง
+Prefisso italiano inesistente	คำนำหน้าอิตาลีที่ไม่มีอยู่จริง
+Locatore lontano dal paese	โลเคเตอร์ไกลจากประเทศ
+Forse un altro nominativo scritto male	อาจเป็นสัญญาณเรียกขานอื่นที่พิมพ์ผิด
+Stesso nominativo, locatori lontani	สัญญาณเรียกขานเดียว โลเคเตอร์ห่างกัน
+Righe doppie (uguali)	บรรทัดซ้ำ (เหมือนกัน)
+confermata da te	คุณยืนยันแล้ว
+correzione confermata (elenco del trainer)	การแก้ไขที่ยืนยันแล้ว (รายการของโปรแกรมฝึก)
+Finestra chiusa: il programma si chiude.	หน้าต่างถูกปิด: โปรแกรมกำลังปิด
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	สะพาน UDP กำลังฟังที่พอร์ต {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	ปิดหน้าต่างนี้เพื่อออก
+CW Skimmer: modello DeepCW caricato	CW Skimmer: โหลดโมเดล DeepCW แล้ว
+Pacchetto UDP non XML ignorato: {0}	ข้ามแพ็กเก็ต UDP ที่ไม่ใช่ XML: {0}
+Porta UDP {0} non disponibile: {1}	พอร์ต UDP {0} ใช้ไม่ได้: {1}
+Apri {0} nel browser.	เปิด {0} ในเบราว์เซอร์ของคุณ
