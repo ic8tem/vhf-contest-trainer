@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Check the station database (callsigns and locators)
+Guida	Guide
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Each band: points in km. Total = 144 + sum(band × coefficient)
+vuoto = non socio	empty = not a member
+Livello audio in uscita — clic per riattivare l'audio	Audio output level — click to turn the audio back on
+F12: filtro CW stretto 500 Hz sul pitch	F12: narrow 500 Hz CW filter on the pitch
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, click or wheel on the compass
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Your transmissions use your recorded voice (MY VOICE in the setup)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Change band (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Wheel: 20 Hz · Shift+wheel: 500 Hz · Ctrl+wheel: 5 kHz
+Velocità spelling (tasti + / −)	Spelling speed (+ / − keys)
+Zoom ±25 kHz	Zoom ±25 kHz
+Torna alla frequenza di RUN	Back to the RUN frequency
+Clic: sintonizza · rotella: VFO	Click: tune · wheel: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: text decoded from the audio you hear
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / call / log   (F1 CQ · F5 repeat · F6 NR? · F7 LOC? · Esc stops TX / clears)
+F6: chiedi di ripetere solo il progressivo	F6: ask to repeat the serial only
+F7: chiedi di ripetere solo il locatore	F7: ask to repeat the locator only
+CONTEST SETUP	CONTEST SETUP
+CONFIGURE	CONFIGURE
+REGISTRAZIONI	RECORDINGS
+LEADERBOARD	LEADERBOARD
+HELP	HELP
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 November (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Lazio contest (RS + NR + LOC + PROV · km × zone factor)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	ARI Sections contest (RS + NR + LOC + SEZ · km × no. of sections)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, no serial · km + square bonus)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Generic Italian national (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Multiband 144 MHz – 24 GHz (RS + NR + LOC · km per band, overall × coeff.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	OVERALL COEFFICIENTS (only from 432 up; 144 = 1)
+MY PROV	MY PROV
+MY SEZ ARI	MY ARI SECTION
+SPELLING SPEED	SPELLING SPEED
+Molto lento	Very slow
+Lento	Slow
+Normale	Normal
+Veloce	Fast
+Molto veloce	Very fast
+Misto (ogni stazione diversa)	Mixed (each station different)
+MY VOICE (TX)	MY VOICE (TX)
+Sintetica (automatica)	Synthetic (automatic)
+La mia voce registrata (IC8TEM)	My recorded voice (IC8TEM)
+VOICE STYLE	VOICE STYLE
+Cantilena (operatori anziani)	Sing-song (older operators)
+Misto	Mixed
+Speller neutro	Flat speller
+DURATION	DURATION
+Interno	Internal
+MIC LANG	MIC LANG
+MIC ENGINE	MIC ENGINE
+Offline (Vosk, senza internet)	Offline (Vosk, no internet)
+Online (Edge/Chrome)	Online (Edge/Chrome)
+NOISE	NOISE
+Basso	Low
+Alto	High
+BAND ACTIVITY (S&P)	BAND ACTIVITY (S&P)
+Nessuna (solo RUN)	None (RUN only)
+5 stazioni in CQ	5 stations calling CQ
+10 stazioni in CQ	10 stations calling CQ
+20 stazioni in CQ	20 stations calling CQ
+RUN FREQ (MHz)	RUN FREQ (MHz)
+RISPOSTE IN CW (QSO MISTI)	REPLIES IN CW (MIXED QSOS)
+Nessuna	None
+Qualcuna	A few
+Spesso	Often
+QRM IN RUN	QRM ON RUN
+Nessuno	None
+Leggero (1 stazione)	Light (1 station)
+Forte (2–3 stazioni)	Heavy (2–3 stations)
+RUMORI INTERMITTENTI	INTERMITTENT NOISES
+Ogni tanto	Now and then
+MY CW SPEED (WPM)	MY CW SPEED (WPM)
+CW SPEED STAZIONI	STATIONS' CW SPEED
+Lento (12–20 WPM)	Slow (12–20 WPM)
+Normale (16–28 WPM)	Normal (16–28 WPM)
+Veloce (22–32 WPM)	Fast (22–32 WPM)
+Molto veloce (28–40 WPM)	Very fast (28–40 WPM)
+English Only	English Only
+Pileup Mode	Pileup Mode
+TX Monitor (ascolta la mia trasmissione)	TX Monitor (hear my own transmission)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (decodes who calls you in CW)
+Antenna direttiva (puntala con Ctrl+← →)	Directional antenna (turn it with Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Database help (callsign ↔ locator, already in the log)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Voice Input (speak into the microphone: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	AUDIO OUTPUT
+Predefinita di sistema	System default
+MICROFONO (Voice Input)	MICROPHONE (Voice Input)
+Predefinito di sistema	System default
+MODALITÀ AUDIO	AUDIO MODE
+Standard (16 kHz)	Standard (16 kHz)
+Compatibile (frequenza della scheda)	Compatible (sound card rate)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 LIST THE SOUND CARDS (outputs and microphones by name: the browser asks for microphone permission)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 AUDIO TEST: noise + voice, then a BEEP
+START SIMULATION	START SIMULATION
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Load the WAV files of QSOs recorded by N1MM (other programs too). Offline recognition finds the callsign and where it is spoken: in the contest those real voices call you together with the synthetic ones. If the callsign is in the file name (as N1MM does) that one is used. Check the CALL column and fix it if needed. The files stay on this computer only.
+LINGUA DELLE REGISTRAZIONI	LANGUAGE OF THE RECORDINGS
+USO NEL CONTEST	USE IN THE CONTEST
+Non usare	Do not use
+1 chiamata su 5	1 call out of 5
+Metà delle chiamate	Half of the calls
+Solo le mie registrazioni	Only my recordings
+📂 CARICA FILE WAV	📂 LOAD WAV FILES
+SENTITO	HEARD
+SEC	SEC
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 DELETE ALL RECORDINGS
+DATA	DATE
+PUNTI	POINTS
+ERR	ERR
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   NO QSO
+FILTRO 2.7k	FILTER 2.7k
+🎙 TX: la mia voce	🎙 TX: my voice
+VEL	SPD
+CW SKIMMER · in ascolto	CW SKIMMER · listening
+▣ CALLSIGN	▣ CALLSIGN
+▢ RCVD SERIAL	▢ RCVD SERIAL
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) NEXT NR
+🏆 LIVE STATS	🏆 LIVE STATS
+TOTAL POINTS	TOTAL POINTS
+VALID QSOS	VALID QSOS
+ERRORS	ERRORS
+RATE/H	RATE/H
+AVG QRB	AVG QRB
+SEZIONI (MOLT.)	SECTIONS (MULT.)
+PUNTI PER BANDA	POINTS PER BAND
+BEST DX	BEST DX
+READY	READY
+F5: REPEAT	F5: REPEAT
+ESC: STOP TX	ESC: STOP TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: TEXT IN CW
+F12: FILTRO CW	F12: CW FILTER
+↑↓ / ROTELLA: VFO	↑↓ / WHEEL: VFO
++ / −: VEL	+ / −: SPD
+CTRL+↑↓: BANDA	CTRL+↑↓: BAND
+? HELP	? HELP
+Archivio non disponibile: {0}	Archive not available: {0}
+Ascolta il pezzo usato	Play the piece in use
+Elimina	Delete
+Nessuna registrazione.	No recordings.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	{0} recordings, {1} ready for the contest (type the CALL where it is red).
+{0} registrazioni, {1} pronte per il contest.	{0} recordings, {1} ready for the contest.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	File {0}/{1}: {2}  (the first time the recognition has to load, a few seconds)
+Errore: {0}	Error: {0}
+Cancellare tutte le registrazioni caricate?	Delete all the loaded recordings?
+Nessun risultato	No results
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	RUN FREQ must be between 144.000 and 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	Check callsign and locator (6 characters).
+Caricamento voci e database…	Loading voices and database…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Error: {0} (start it with VHFContestTrainer.exe)
+SEZIONE ARI	ARI SECTION
+PROVINCIA	PROVINCE
+DATABASE · scrivi un pezzo di nominativo o un locatore	DATABASE · type part of a callsign or a locator
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / call / log   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter text in CW · F12 500 Hz filter · Esc stops TX)
+LOG INTERNO	INTERNAL LOG
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Waiting for {0} (UDP 12060)… press F1/CQ in the logger
+READY — premi Invio o F1 per chiamare CQ	READY — press Enter or F1 to call CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	END OF CONTEST — QSO: {0} · valid: {1} · points: {2} · errors: {3}% · rate: {4}/h
+FILTRO 500	FILTER 500
+NIL: nessuna stazione {0}	NIL: no station {0}
+NON COPIATO: {0}	NOT COPIED: {0}
+QSO {0} ERRATO: {1}	QSO {0} WRONG: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: now they copied you  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} DID NOT COPY YOU: {1}. Repeat (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} asks you to repeat {1}: press F2 or Enter (empty line) to send only that
+✓ A LOG	✓ IN LOG
+nessun nominativo con {0}	no callsign with {0}
+a log: {0}	in the log: {0}
+nessuna stazione nel database	no station in the database
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX STOPPED: {0} heard only part of it. Repeat (F2)
+TX INTERROTTA	TX STOPPED
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	DOUBLING with {0}: still transmitting, they did not hear you. Wait until they finish, then repeat (F2)
+Finisci il QSO prima di cambiare banda	Finish the QSO before changing band
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — serial {1}. Call CQ (F1) or search the band
+  — corretto: {0}	  — correct: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	SPD: {0}
+Velocità spelling: {0}	Spelling speed: {0}
+Collegato al ponte UDP — in ascolto di {0}	Connected to the UDP bridge — listening to {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	UDP bridge not reachable: start the program with VHFContestTrainer.exe
+Microfono: {0}	Microphone: {0}
+AUDIO OFF — clic qui	AUDIO OFF — click here
+(scheda scelta non collegata)	(chosen device not connected)
+Uscita	Output
+Microfono	Microphone
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	This browser cannot choose the output: use Chrome or Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Microphone chosen: it applies from the next start of Voice Input (Offline/Vosk engine).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	No audio input found: without a microphone (the radio's USB codec counts too) Edge and Chrome do not show the names of the sound cards. Connect or enable an input and try again.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	The microphone is in use by another program: close it and try again.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Microphone permission denied. In Edge: padlock (or camera) icon at the top → Microphone → Allow. On Windows: Settings › Privacy › Microphone → "Let desktop apps access your microphone". Then try again.
+{0} schede audio trovate.	{0} sound cards found.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	No sound card with a name: connect the card and try again.
+Uscita non disponibile: {0}	Output not available: {0}
+Prova audio…	Audio test…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Audio state: {0} · {1} Hz · level {2} dBFS. A BEEP follows shortly.
+BEEP bloccato: {0}	BEEP blocked: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	You hear only the BEEP? Set AUDIO MODE = Compatible. You hear nothing? Choose another device in AUDIO OUTPUT (first press LIST THE SOUND CARDS) and try again.
+Errore audio: {0}	Audio error: {0}
+lib/vosk.js mancante	lib/vosk.js missing
+carico il riconoscimento offline ({0})…	loading the offline recognition ({0})…
+riconoscimento offline pronto ({0} parole)	offline recognition ready ({0} words)
+riconoscimento del browser non disponibile: usa Edge o Chrome	browser recognition not available: use Edge or Chrome
+riconoscimento…	recognition…
+il PROGRESSIVO	the SERIAL NUMBER
+il LOCATORE	the LOCATOR
+la PROVINCIA	the PROVINCE
+la SEZIONE ARI	the ARI SECTION
+MOLTO LENTO	VERY SLOW
+LENTO	SLOW
+NORMALE	NORMAL
+VELOCE	FAST
+MOLTO VELOCE	VERY FAST
+MISTO	MIXED
+hai interrotto la trasmissione	you stopped your transmission
+hai trasmesso sopra di lui	you transmitted over them
+(nessuna)	(none)
+SEZ	SEC
+ripeti	repeat
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Database check
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Your contest logs: real callsigns and locators are taken from them to correct the database
+Cerca nominativo o locatore	Search callsign or locator
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Checks callsigns and locators: format, Italian prefixes that do not exist, locator far from the country of the prefix, same callsign with several locators. The CSV is the one of the IARU robot (<code>"CALL";"LOCATOR"</code> per line). <b>Use in the trainer</b> saves the clean version in this browser: the contest will use it instead of the built-in database.
+🗂 Verifica database stazioni	🗂 Station database check
+Database incluso	Built-in database
+📂 Apri CSV…	📂 Open CSV…
+📥 Correggi con ADIF / EDI…	📥 Correct with ADIF / EDI…
+⬇ CSV pulito	⬇ Clean CSV
+⬇ CSV errori	⬇ Errors CSV
+Usa nel trainer	Use in the trainer
+RIGA	LINE
+NOMINATIVO	CALLSIGN
+LOCATORE	LOCATOR
+PROBLEMA	PROBLEM
+CORREZIONE PROPOSTA	PROPOSED CORRECTION
+nel database a {0}	in the database at {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	in the database at {0} (the locator has a wrong character too)
+esiste, ma a {0} km	exists, but {0} km away
+non presente nel database	not in the database
+uguale alla riga {0}	same as line {0}
+formato del nominativo	callsign format
+manca il nominativo	callsign missing
+formato del locatore (6 caratteri, es. JN70CN)	locator format (6 characters, e.g. JN70CN)
+manca il locatore	locator missing
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	does not exist in Italy (IK9/IZ9, IT only 9, IS only 0, IN and IV only 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	two area digits: an ordinary Italian callsign has one (e.g. I22NNZ: W sits below the 2, so IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	prefix does not exist (UK novices are 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 is not assigned)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 followed by a digit: probably DO with the letter O typed as zero
+{0}: atteso {1}	{0}: expected {1}
+{0} locatori, distanti fino a {1} km	{0} locators, up to {1} km apart
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} is in the database {1} times in the same locator ({2}), {3} only once
+da confermare	to be confirmed
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} and IK{0} are the same licence: {1} ({2} times) and {3} ({4} times) cannot both exist
+stesso numero di presenze: scegli tu	same number of entries: you choose
+nell'elenco delle correzioni confermate	in the list of confirmed corrections
+{0} — {1} stazioni pulite	{0} — {1} clean stations
+database incluso ({0} stazioni)	built-in database ({0} stations)
+database corretto con {0} log	database corrected with {0} logs
+righe · {0} buone	lines · {0} good
+{0} segnalazioni (prime 1000)	{0} reports (first 1000)
+{0} segnalazioni	{0} reports
+tenuto com'è (scelta tua)	kept as it is (your choice)
+annulla	undo
+sicura	sure
+possibile	possible
+Sì, è questo	Yes, this is the one
+No, il nominativo è giusto	No, the callsign is right
+Nel trainer ora è attivo: {0}	Now active in the trainer: {0}
+torna al database incluso	back to the built-in database
+Nel trainer ora è attivo il database incluso.	The built-in database is now active in the trainer.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	No valid QSO found in the files (a callsign and a 6-character locator are needed).
+Dai tuoi log	From your logs
+{0} QSO, {1} stazioni	{0} QSOs, {1} stations
+{0} nuove	{0} new
+{0} locatori corretti	{0} locators corrected
+{0} confermate	{0} confirmed
+Correzioni:	Corrections:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Press <b>Use in the trainer</b> to use it in the next contests.
+Spazio del browser esaurito: database troppo grande.	Browser storage is full: the database is too big.
+Fatto: il prossimo contest userà {0} stazioni.	Done: the next contest will use {0} stations.
+Nominativo non valido	Invalid callsign
+Locatore non valido	Invalid locator
+Prefisso italiano inesistente	Italian prefix that does not exist
+Locatore lontano dal paese	Locator far from the country
+Forse un altro nominativo scritto male	Perhaps another callsign mistyped
+Stesso nominativo, locatori lontani	Same callsign, distant locators
+Righe doppie (uguali)	Duplicate lines (identical)
+confermata da te	confirmed by you
+correzione confermata (elenco del trainer)	confirmed correction (trainer list)
+Finestra chiusa: il programma si chiude.	Window closed: the program is closing.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	UDP bridge listening on port {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Close this window to quit.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: DeepCW model loaded
+Pacchetto UDP non XML ignorato: {0}	UDP packet that is not XML ignored: {0}
+Porta UDP {0} non disponibile: {1}	UDP port {0} not available: {1}
+Apri {0} nel browser.	Open {0} in your browser.

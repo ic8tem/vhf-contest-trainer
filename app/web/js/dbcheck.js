@@ -20,6 +20,9 @@ const DbCheck = (() => {
     call: ['err', 'Nominativo non valido'], loc: ['err', 'Locatore non valido'], ita: ['err', 'Prefisso italiano inesistente'],
     far: ['warn', 'Locatore lontano dal paese'], clone: ['warn', 'Forse un altro nominativo scritto male'], multi: ['warn', 'Stesso nominativo, locatori lontani'], dup: ['ok', 'Righe doppie (uguali)'],
   };
+  // le spiegazioni sono { k: testo italiano con {0}, a: valori }: a schermo tradotte, nel CSV esportato in italiano come prima
+  const why = (k, ...a) => ({ k, a }), tr = (w) => T(w.k, ...w.a), ita = (w) => Lang.it(w.k, ...w.a);
+  const MINE = 'confermata da te', LISTED = 'correzione confermata (elenco del trainer)';
   let rows = [], issues = [], filter = null, srcName = '';
   const decided = (() => { try { return JSON.parse(localStorage.getItem('vcs_dbfix') || '{}'); } catch (e) { return {}; } })();   // my verdicts on the proposals
   function decide(key, v) { decided[key] = v; localStorage.setItem('vcs_dbfix', JSON.stringify(decided)); check(); render(); }
@@ -57,13 +60,13 @@ const DbCheck = (() => {
       if (LOC.test(r.loc)) for (const l of known.get(c)) { const k = km(ll2(l), ll2(r.loc)); if (k < d) { d = k; loc = l; } }   // its nearest locator
       return { c, d, loc };
     }).sort((a, b) => a.d - b.d);
-    if (hits.length && hits[0].d <= 60) return { call: hits[0].c, sure: true, why: `nel database a ${hits[0].loc}` };
+    if (hits.length && hits[0].d <= 60) return { call: hits[0].c, sure: true, why: why('nel database a {0}', hits[0].loc) };
     // its locator differs by one character only (JN35NU / JN34NU): the locator was mistyped too
     const ham = (a, b) => [...a].filter((ch, i) => ch !== b[i]).length;
     for (const h of hits) for (const l of known.get(h.c)) if (LOC.test(r.loc) && ham(l, r.loc) === 1)
-      return { call: h.c, sure: true, why: `nel database a ${l} (anche il locatore ha un carattere sbagliato)` };
-    if (hits.length) return { call: hits[0].c, sure: false, why: `esiste, ma a ${Math.round(hits[0].d)} km` };
-    return cs.length === 1 ? { call: cs[0], sure: false, why: 'non presente nel database' } : null;
+      return { call: h.c, sure: true, why: why('nel database a {0} (anche il locatore ha un carattere sbagliato)', l) };
+    if (hits.length) return { call: hits[0].c, sure: false, why: why('esiste, ma a {0} km', Math.round(hits[0].d)) };
+    return cs.length === 1 ? { call: cs[0], sure: false, why: why('non presente nel database') } : null;
   }
   function check() {
     known = new Map();
@@ -72,17 +75,17 @@ const DbCheck = (() => {
     issues = []; const seen = new Map(), locs = new Map();
     for (const r of rows) {
       const key = r.call + ';' + r.loc;
-      if (seen.has(key)) { issues.push({ ...r, k: 'dup', why: 'uguale alla riga ' + seen.get(key) }); continue; }
+      if (seen.has(key)) { issues.push({ ...r, k: 'dup', why: why('uguale alla riga {0}', seen.get(key)) }); continue; }
       seen.set(key, r.n);
-      if (!CALL.test(r.call) || /^0/.test(r.call)) { issues.push({ ...r, k: 'call', why: r.call ? 'formato del nominativo' : 'manca il nominativo' }); continue; }
-      if (!LOC.test(r.loc)) { issues.push({ ...r, k: 'loc', why: r.loc ? 'formato del locatore (6 caratteri, es. JN70CN)' : 'manca il locatore' }); continue; }
+      if (!CALL.test(r.call) || /^0/.test(r.call)) { issues.push({ ...r, k: 'call', why: r.call ? why('formato del nominativo') : why('manca il nominativo') }); continue; }
+      if (!LOC.test(r.loc)) { issues.push({ ...r, k: 'loc', why: r.loc ? why('formato del locatore (6 caratteri, es. JN70CN)') : why('manca il locatore') }); continue; }
       const base = r.call.split('/').find(x => /\d[A-Z]{1,4}$/.test(x) && x.length >= 3) || r.call;   // the home call in OE/DL1ABC or DL1ABC/P
-      if (ITA_BAD.test(base)) { issues.push({ ...r, k: 'ita', why: 'non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)' }); continue; }
-      if (/^(I|I[KZWUNSTV])\d\d/.test(base)) { issues.push({ ...r, k: 'ita', why: 'due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)' }); continue; }
-      if (/^(2[^EWMIDJU0-9]\d|E0)/.test(base)) { issues.push({ ...r, k: 'call', why: 'prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)' }); continue; }
-      if (/^D0\d/.test(base)) { issues.push({ ...r, k: 'call', why: 'D0 seguito da cifra: probabilmente DO con la O scritta come zero' }); continue; }
+      if (ITA_BAD.test(base)) { issues.push({ ...r, k: 'ita', why: why('non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)') }); continue; }
+      if (/^(I|I[KZWUNSTV])\d\d/.test(base)) { issues.push({ ...r, k: 'ita', why: why('due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)') }); continue; }
+      if (/^(2[^EWMIDJU0-9]\d|E0)/.test(base)) { issues.push({ ...r, k: 'call', why: why('prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)') }); continue; }
+      if (/^D0\d/.test(base)) { issues.push({ ...r, k: 'call', why: why('D0 seguito da cifra: probabilmente DO con la O scritta come zero') }); continue; }
       const f = FIELDS.find(([re]) => re.test(base));
-      if (f && !r.call.includes('/') && !f[1].includes(r.loc.slice(0, 2))) issues.push({ ...r, k: 'far', why: `${r.loc.slice(0, 2)}: atteso ${f[1].join(' / ')}` });
+      if (f && !r.call.includes('/') && !f[1].includes(r.loc.slice(0, 2))) issues.push({ ...r, k: 'far', why: why('{0}: atteso {1}', r.loc.slice(0, 2), f[1].join(' / ')) });
       if (!r.call.includes('/')) { if (!locs.has(base)) locs.set(base, new Set()); locs.get(base).add(r.loc); }   // portables move: not counted
     }
     // same call, locators far apart (> 100 km): one of them is probably wrong (nearby squares are normal)
@@ -90,7 +93,7 @@ const DbCheck = (() => {
     for (const [c, s] of locs) if (s.size >= 2) {
       const L = [...s], ll = L.map(ll2); let d = 0;
       for (let i = 0; i < ll.length; i++) for (let j = i + 1; j < ll.length; j++) d = Math.max(d, km(ll[i], ll[j]));
-      if (d > 100) issues.push({ n: first.get(c) || 0, call: c, loc: L.slice(0, 6).join(' ') + (L.length > 6 ? ' …' : ''), k: 'multi', why: `${L.length} locatori, distanti fino a ${Math.round(d)} km` });
+      if (d > 100) issues.push({ n: first.get(c) || 0, call: c, loc: L.slice(0, 6).join(' ') + (L.length > 6 ? ' …' : ''), k: 'multi', why: why('{0} locatori, distanti fino a {1} km', L.length, Math.round(d)) });
     }
     // a call seen once, one character away from a call seen more often in the same place (IZ3VTO / IZ3VTH in JN54PF): probably a typo
     const cnt = new Map(), locOf = new Map();
@@ -107,46 +110,52 @@ const DbCheck = (() => {
       if (best > 0.5) continue;                                          // same locator only: nearby different calls are normal
       const r = rows.find(x => x.call === a); if (!r || bad.has(r.n)) continue;
       flagged.add(a);
-      issues.push({ ...r, k: 'clone', why: `${b} è nel database ${cnt.get(b)} volte${best < 1 ? ' nello stesso locatore' : ` a ${Math.round(best)} km`} (${bl}), ${a} una volta sola`,
-        fix: { call: b, sure: false, why: 'da confermare' }, conf: cnt.get(b) });
+      issues.push({ ...r, k: 'clone', why: why('{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola', b, cnt.get(b), bl, a),
+        fix: { call: b, sure: false, why: why('da confermare') }, conf: cnt.get(b) });
     }
     // I0-I8 and IK0-IK8 are the same kind of licence: the same suffix in the same zone cannot belong to two people (I5EKX / IK5EKX)
     for (const a of cnt.keys()) { const x = /^I([0-8])([A-Z]{2,3})$/.exec(a); if (!x) continue; const b = 'IK' + x[1] + x[2]; if (!cnt.has(b)) continue;
       const [lo, hi] = cnt.get(a) < cnt.get(b) ? [a, b] : cnt.get(b) < cnt.get(a) ? [b, a] : [b, a];
       const r = rows.find(y => y.call === lo); if (!r || bad.has(r.n) || flagged.has(lo)) continue; flagged.add(lo);
-      issues.push({ ...r, k: 'clone', why: `I${x[1]} e IK${x[1]} sono la stessa licenza: ${lo} (${cnt.get(lo)} volte) e ${hi} (${cnt.get(hi)} volte) non possono esistere entrambi`,
-        fix: { call: hi, sure: false, why: cnt.get(lo) === cnt.get(hi) ? 'stesso numero di presenze: scegli tu' : 'da confermare' }, conf: cnt.get(hi) }); }
+      issues.push({ ...r, k: 'clone', why: why('I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi', x[1], lo, cnt.get(lo), hi, cnt.get(hi)),
+        fix: { call: hi, sure: false, why: cnt.get(lo) === cnt.get(hi) ? why('stesso numero di presenze: scegli tu') : why('da confermare') }, conf: cnt.get(hi) }); }
     for (const i of issues) if (i.k === 'call' || i.k === 'ita') i.fix = propose(i);
     const fixOf = (c) => typeof FIXED[c] === 'string' && !c.startsWith('_') ? FIXED[c] : null;
-    for (const i of issues) { const f = fixOf(i.call); if (f === i.call) { i.fix = null; i.rejected = true; } else if (f) i.fix = { call: f, sure: true, why: 'correzione confermata (elenco del trainer)' }; }
+    for (const i of issues) { const f = fixOf(i.call); if (f === i.call) { i.fix = null; i.rejected = true; } else if (f) i.fix = { call: f, sure: true, why: why(LISTED) }; }
     for (const r of rows) if (fixOf(r.call) && fixOf(r.call) !== r.call && !issues.some(i => i.n === r.n))
-      issues.push({ ...r, k: 'clone', why: 'nell\'elenco delle correzioni confermate', fix: { call: fixOf(r.call), sure: true, why: 'correzione confermata (elenco del trainer)' }, conf: 99 });
-    for (const i of issues) if (i.fix) { const v = decided[i.call + ';' + i.loc]; if (v === 'ok') { i.fix.sure = true; i.fix.why = 'confermata da te'; } if (v === 'no') { i.fix = null; i.rejected = true; } }
+      issues.push({ ...r, k: 'clone', why: why('nell\'elenco delle correzioni confermate'), fix: { call: fixOf(r.call), sure: true, why: why(LISTED) }, conf: 99 });
+    for (const i of issues) if (i.fix) { const v = decided[i.call + ';' + i.loc]; if (v === 'ok') { i.fix.sure = true; i.fix.why = why(MINE); } if (v === 'no') { i.fix = null; i.rejected = true; } }
     issues.sort((a, b) => a.n - b.n);
+  }
+  // il nome dell'origine e' salvato in italiano (come sempre): per lo schermo si traducono le forme conosciute
+  function srcTxt(s) {
+    let m = /^(.*) — (\d+) stazioni pulite$/.exec(s); if (m) return T('{0} — {1} stazioni pulite', srcTxt(m[1]), m[2]);
+    m = /^database incluso \((\d+) stazioni\)$/.exec(s); if (m) return T('database incluso ({0} stazioni)', m[1]);
+    m = /^database corretto con (\d+) log$/.exec(s); return m ? T('database corretto con {0} log', m[1]) : s;
   }
   function render() {
     const by = {}; for (const i of issues) by[i.k] = (by[i.k] || 0) + 1;
     const bad = new Set(issues.filter(i => KIND[i.k][0] === 'err' || i.k === 'dup').map(i => i.n));
-    $('cards').innerHTML = `<div class="card ${filter ? '' : 'on'}" data-k=""><b>${rows.length}</b><span>righe · ${rows.length - bad.size} buone</span></div>` +
-      Object.entries(KIND).map(([k, [cls, name]]) => `<div class="card ${cls} ${filter === k ? 'on' : ''}" data-k="${k}"><b>${by[k] || 0}</b><span>${name}</span></div>`).join('');
+    $('cards').innerHTML = `<div class="card ${filter ? '' : 'on'}" data-k=""><b>${rows.length}</b><span>${T('righe · {0} buone', rows.length - bad.size)}</span></div>` +
+      Object.entries(KIND).map(([k, [cls, name]]) => `<div class="card ${cls} ${filter === k ? 'on' : ''}" data-k="${k}"><b>${by[k] || 0}</b><span>${T(name)}</span></div>`).join('');
     document.querySelectorAll('.card').forEach(c => c.onclick = () => { filter = c.dataset.k || null; render(); });
     const q = $('q').value.trim().toUpperCase();
     const list = issues.filter(i => (!filter || i.k === filter) && (!q || i.call.includes(q) || i.loc.includes(q)));
     if (filter === 'clone') list.sort((a, b) => b.conf - a.conf || a.n - b.n);      // the most likely ones first
-    $('count').textContent = list.length + ' segnalazioni' + (list.length > 1000 ? ' (prime 1000)' : '');
+    $('count').textContent = list.length > 1000 ? T('{0} segnalazioni (prime 1000)', list.length) : T('{0} segnalazioni', list.length);
     const esc = (t) => String(t).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
     const fixTxt = (i) => { const f = i.fix, key = esc(i.call + ';' + i.loc);
-      if (i.rejected) return `<span class="muted">tenuto com'è (scelta tua)</span> <a href="#" data-undo="${key}" style="color:var(--cyan)">annulla</a>`;
+      if (i.rejected) return `<span class="muted">${T('tenuto com\'è (scelta tua)')}</span> <a href="#" data-undo="${key}" style="color:var(--cyan)">${T('annulla')}</a>`;
       if (!f) return '';
-      return `<span style="color:var(--${f.sure ? 'green' : 'amber'})">→ ${esc(f.call)}</span> <span class="muted">${f.sure ? 'sicura' : 'possibile'}: ${esc(f.why)}</span>` +
-        (f.why === 'confermata da te' ? ` <a href="#" data-undo="${key}" style="color:var(--cyan)">annulla</a>` : ` <button data-ok="${key}" title="Sì, è questo">✓</button> <button data-no="${key}" title="No, il nominativo è giusto">✗</button>`); };
-    $('rows').innerHTML = list.slice(0, 1000).map(i => `<tr><td class="muted">${i.n || ''}</td><td>${esc(i.call)}</td><td>${esc(i.loc)}</td><td style="color:var(--${KIND[i.k][0] === 'err' ? 'red' : KIND[i.k][0] === 'warn' ? 'amber' : 'dim'})">${KIND[i.k][1]} — ${esc(i.why)}</td><td>${fixTxt(i)}</td></tr>`).join('');
+      return `<span style="color:var(--${f.sure ? 'green' : 'amber'})">→ ${esc(f.call)}</span> <span class="muted">${f.sure ? T('sicura') : T('possibile')}: ${esc(tr(f.why))}</span>` +
+        (f.why.k === MINE ? ` <a href="#" data-undo="${key}" style="color:var(--cyan)">${T('annulla')}</a>` : ` <button data-ok="${key}" title="${T('Sì, è questo')}">✓</button> <button data-no="${key}" title="${T('No, il nominativo è giusto')}">✗</button>`); };
+    $('rows').innerHTML = list.slice(0, 1000).map(i => `<tr><td class="muted">${i.n || ''}</td><td>${esc(i.call)}</td><td>${esc(i.loc)}</td><td style="color:var(--${KIND[i.k][0] === 'err' ? 'red' : KIND[i.k][0] === 'warn' ? 'amber' : 'dim'})">${T(KIND[i.k][1])} — ${esc(tr(i.why))}</td><td>${fixTxt(i)}</td></tr>`).join('');
     $('rows').querySelectorAll('[data-ok]').forEach(b => b.onclick = () => decide(b.dataset.ok, 'ok'));
     $('rows').querySelectorAll('[data-no]').forEach(b => b.onclick = () => decide(b.dataset.no, 'no'));
     $('rows').querySelectorAll('[data-undo]').forEach(b => b.onclick = (e) => { e.preventDefault(); delete decided[b.dataset.undo]; localStorage.setItem('vcs_dbfix', JSON.stringify(decided)); check(); render(); });
-    $('src').textContent = srcName; for (const b of ['expClean', 'expErr', 'useInTrainer']) $(b).disabled = !rows.length;
+    $('src').textContent = srcTxt(srcName); for (const b of ['expClean', 'expErr', 'useInTrainer']) $(b).disabled = !rows.length;
     const act = localStorage.getItem(STORE + '_name');
-    $('active').innerHTML = act ? `<br>Nel trainer ora è attivo: <b>${esc(act)}</b> (<a href="#" id="reset" style="color:var(--cyan)">torna al database incluso</a>)` : '<br>Nel trainer ora è attivo il database incluso.';
+    $('active').innerHTML = act ? `<br>${T('Nel trainer ora è attivo: {0}', '<b>' + esc(srcTxt(act)) + '</b>')} (<a href="#" id="reset" style="color:var(--cyan)">${T('torna al database incluso')}</a>)` : '<br>' + T('Nel trainer ora è attivo il database incluso.');
     if ($('reset')) $('reset').onclick = (e) => { e.preventDefault(); localStorage.removeItem(STORE); localStorage.removeItem(STORE + '_name'); render(); };
   }
   function clean() {                    // one locator per call (the last), without errors and without 'far' entries; sure corrections kept
@@ -195,7 +204,7 @@ const DbCheck = (() => {
       n++; const m = seen.get(q.call) || {}; m[q.loc] = (m[q.loc] || 0) + 1; seen.set(q.call, m);
     }
     e.target.value = '';
-    if (!n) { $('merge').style.display = 'block'; $('merge').innerHTML = 'Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).'; return; }
+    if (!n) { $('merge').style.display = 'block'; $('merge').innerHTML = T('Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).'); return; }
     const base = new Map(await baseDb()); const added = [], fixed = [], same = [];
     for (const [call, m] of seen) {
       const loc = Object.entries(m).sort((a, b) => b[1] - a[1])[0][0];      // the locator I logged most often
@@ -207,10 +216,10 @@ const DbCheck = (() => {
     srcName = 'database corretto con ' + files.length + ' log'; filter = null; check(); render();
     const esc = (t) => String(t).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
     $('merge').style.display = 'block';
-    $('merge').innerHTML = `<b style="color:var(--cyan)">Dai tuoi log</b> (${files.map(f => esc(f.name)).join(', ')}): ${n} QSO, ${seen.size} stazioni —
-      <b style="color:var(--green)">${added.length} nuove</b>, <b style="color:var(--amber)">${fixed.length} locatori corretti</b>, ${same.length} confermate.
-      ${fixed.length ? '<br>Correzioni: ' + fixed.slice(0, 40).map(([c, o, l]) => `${esc(c)} ${o}→<b>${l}</b>`).join(' · ') + (fixed.length > 40 ? ' …' : '') : ''}
-      <br>Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.`;
+    $('merge').innerHTML = `<b style="color:var(--cyan)">${T('Dai tuoi log')}</b> (${files.map(f => esc(f.name)).join(', ')}): ${T('{0} QSO, {1} stazioni', n, seen.size)} —
+      <b style="color:var(--green)">${T('{0} nuove', added.length)}</b>, <b style="color:var(--amber)">${T('{0} locatori corretti', fixed.length)}</b>, ${T('{0} confermate', same.length)}.
+      ${fixed.length ? '<br>' + T('Correzioni:') + ' ' + fixed.slice(0, 40).map(([c, o, l]) => `${esc(c)} ${o}→<b>${l}</b>`).join(' · ') + (fixed.length > 40 ? ' …' : '') : ''}
+      <br>${T('Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.')}`;
   };
   $('useBuiltin').onclick = builtin;
   $('file').onchange = async (e) => {
@@ -219,13 +228,14 @@ const DbCheck = (() => {
   };
   $('q').oninput = render;
   $('expClean').onclick = () => download('stazioni_pulite.csv', clean().map(([c, l]) => `"${c}";"${l}"`).join('\r\n') + '\r\n');
-  $('expErr').onclick = () => download('stazioni_errori.csv', 'riga;nominativo;locatore;problema;proposta\r\n' + issues.map(i => [i.n, i.call, i.loc, KIND[i.k][1] + ' - ' + i.why, i.fix ? i.fix.call + (i.fix.sure ? ' (sicura)' : ' (possibile)') : ''].map(v => '"' + String(v).replace(/"/g, "'") + '"').join(';')).join('\r\n') + '\r\n');
+  $('expErr').onclick = () => download('stazioni_errori.csv', 'riga;nominativo;locatore;problema;proposta\r\n' + issues.map(i => [i.n, i.call, i.loc, KIND[i.k][1] + ' - ' + ita(i.why), i.fix ? i.fix.call + (i.fix.sure ? ' (sicura)' : ' (possibile)') : ''].map(v => '"' + String(v).replace(/"/g, "'") + '"').join(';')).join('\r\n') + '\r\n');
   $('useInTrainer').onclick = () => {
     const c = clean();
     try { localStorage.setItem(STORE, JSON.stringify(c)); localStorage.setItem(STORE + '_name', srcName + ' — ' + c.length + ' stazioni pulite'); }
-    catch (e) { alert('Spazio del browser esaurito: database troppo grande.'); return; }
-    render(); alert('Fatto: il prossimo contest userà ' + c.length + ' stazioni.');
+    catch (e) { alert(T('Spazio del browser esaurito: database troppo grande.')); return; }
+    render(); alert(T('Fatto: il prossimo contest userà {0} stazioni.', c.length));
   };
   builtin();
+  Lang.onChange(() => { if (rows.length) render(); });
   return { parseCsv, check: () => { check(); return issues; }, set rows(r) { rows = r; } };
 })();

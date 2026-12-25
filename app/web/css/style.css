@@ -6,8 +6,10 @@
 .center{display:flex;align-items:flex-start;justify-content:center;padding-top:80px;min-height:100%}
 .card{width:512px;background:var(--panel);border:1px solid #3a3a40;border-radius:14px;overflow:hidden}
 .card-head{background:#0b0b0d;padding:18px 20px 0;border-bottom:1px solid var(--line)}
-.title{font-weight:700;font-size:14px;letter-spacing:.3px}
-.tabs{display:flex;gap:22px;margin-top:12px}.tabs a{font-size:10px;font-weight:700;letter-spacing:1.4px;color:var(--dim);padding:6px 4px 9px;cursor:pointer;border-bottom:2px solid transparent}
+.title{font-weight:700;font-size:14px;letter-spacing:.3px;display:flex;align-items:center}.title .ic{flex:none}
+.uiLang{height:28px;padding:0 8px;font-size:12px;border-radius:6px;margin-inline-start:auto;max-width:190px}
+.rtl label,.rtl .toggle span,.rtl .hint,.rtl .mini,.rtl option,.rtl .dbhint,.rtl #status{unicode-bidi:plaintext}
+.tabs{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:12px}.tabs a{font-size:10px;font-weight:700;letter-spacing:1.4px;color:var(--dim);padding:6px 4px 9px;cursor:pointer;border-bottom:2px solid transparent}
 .tabs a.on{color:var(--cyan);border-color:var(--cyan)}
 .card-body{padding:22px 24px}
 .grid2 input,.grid2 select{width:100%;min-width:0}

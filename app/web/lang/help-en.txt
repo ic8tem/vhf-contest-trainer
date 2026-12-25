@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	A training simulator for VHF phone contests, like Morse Runner but with voices. Stations answer your CQ, also in a pileup, call CQ across the band for S&amp;P, and send the exchange of the contest you choose. The audio sounds like an SSB receiver: 300–2800 Hz passband, speech compression, band noise, static crashes, QSB and AGC.
+Avvio	Getting started
+Il setup	Setup
+Contest disponibili	Contests
+Tastiera e log	Keyboard and log
+Pileup, waterfall e S&amp;P	Pileup, waterfall and S&amp;P
+Doppio	Doubling
+QSO misti SSB/CW	Mixed SSB/CW QSOs
+QRM in RUN	QRM on your run
+Multibanda	Multiband
+Propagazione	Propagation
+Voci e lingue	Voices and languages
+Sezioni ARI	ARI sections
+Le mie registrazioni	My recordings
+Voice Input (microfono)	Voice input (microphone)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	Audio problems
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	Double-click <code>VHFContestTrainer.exe</code>. It is a single file with the pages, voices and speech recognition inside, and it works offline. An Edge or Chrome window opens. To quit, close the window: the program exits by itself after a few minutes, or close the black console window right away.
+CAMPO	FIELD
+A COSA SERVE	WHAT IT DOES
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	Your callsign and locator. Distances and points start from here.
+Il regolamento: scambio e punteggio (vedi sotto).	The rules: exchange and scoring (see below).
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	Your province (empty: derived from your locator) and your ARI section (empty: you are not a member and send no section).
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	How fast stations spell, from very slow to very fast. "Mixed" gives each station its own pace.
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	Sing-song older operators (85% of stations), mixed, or a flat speller.
+Durata della sessione in minuti.	Session length in minutes.
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	Internal log, or N1MM Logger+ / QARTest over UDP.
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	Language and engine for speech recognition (offline Vosk or online).
+Livello del rumore di banda.	Band noise level.
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	How many stations call CQ across the band for S&amp;P (0 = run only).
+La tua frequenza di CQ iniziale.	Your starting CQ frequency.
+Quante stazioni ti rispondono in telegrafia (QSO misti).	How many stations answer you in CW (mixed-mode QSOs).
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	Interfering stations: 7 times out of 10 1 kHz above or below, 3 times out of 10 right on your frequency.
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	IARU R1 November contest: CW only, 144.025–144.150, RST + NR + LOC, 1 pt/km. You transmit in CW too.
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	Ask for the serial only or the locator only. When a station asks you: F2 or Enter on an empty line sends only that part.
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	Decodes live (DeepCW model) the stations calling you in CW: text under the waterfall, call next to the trace. On screen only.
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	Local noise that comes and goes: electric fence, a passing car (ignition), power-line arcing, a drifting birdie, splatter from a strong nearby station, a switching power supply.
+Tutti parlano inglese, anche gli italiani.	Everybody speaks English, Italians included.
+Rispondono più stazioni insieme (fino a 6).	Several stations (up to 6) answer at once.
+Senti la tua trasmissione, con una voce sintetica.	Hear your own transmission with a synthetic voice.
+Parli al microfono invece di usare la tastiera.	Speak into the microphone instead of typing.
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	Output device; "Compatible" if some drivers stay silent.
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"My recorded voice": your transmissions use your own recordings (English spelling); missing words come from a synthetic voice.
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	Input used by Voice Input (Offline engine). Press LIST THE SOUND CARDS to see the names; the list refreshes when a USB codec is plugged in. The Online engine always uses the default microphone.
+PROFILO	PROFILE
+SCAMBIO	EXCHANGE
+PUNTI	POINTS
+RS + progressivo + locatore	RS + serial + locator
+km troncati + 1	truncated km + 1
+Contest Lazio	Lazio contest
+RS + progressivo + locatore + provincia	RS + serial + locator + province
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × highest zone factor (North ×1, Centre ×2, South/Lazio ×4, foreign ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + serial + locator + section code (e.g. C17)
+km × numero di sezioni (estero = 0)	km × number of sections (foreign = 0)
+RS + locatore (senza progressivo)	RS + locator (no serial)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + bonus for each new Italian square
+Nazionale IT generico	Generic Italian national
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	Multiband 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + serial (one per band) + locator
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	1 pt/km on each band; overall = 144 + sum(band × coefficient), coefficients only from 432 up
+Tutto si scrive in una sola riga, come in Tucnak.	Everything goes in one entry line, as in Tucnak.
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	<kbd>Enter</kbd> on an empty line or <kbd>F1</kbd>: CQ.
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	Type the callsign and press <kbd>Enter</kbd>: you send your report. <kbd>F2</kbd> sends it again.
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	Add what you received, e.g. <code>S51VC 59012 JN76XP</code> (plus <code>NA</code> or <code>C17</code> if needed), and press <kbd>Enter</kbd>: the QSO is logged.
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	Part of a callsign (<code>IK4</code>, <code>S5?</code>) and <kbd>Enter</kbd>: you spell the part and say "QRZ?". Only matching stations come back.
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> asks for a repeat, <kbd>F6</kbd> for the serial, <kbd>F7</kbd> for the locator (or province/section). <kbd>Esc</kbd> stops your transmission (the station hears only part of it and you must repeat); when you are not transmitting it clears the line.
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> and <kbd>−</kbd> change the spelling speed during the contest.
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	Red log rows are wrong QSOs: hover over them to see the error and the correct data.
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	The waterfall shows 144.150–144.400 MHz (ZOOM: ±25 kHz). The VFO is the green number; the yellow line is your run frequency.
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	Mouse <b>wheel</b>: 20 Hz per step, 500 Hz with Shift, 5 kHz with Ctrl. Arrows <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. On your run the wheel works as RIT: most stations are a little off frequency (40–100 Hz, sometimes up to 200 Hz). "Δ" shows the offset.
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	<b>Click</b> a trace to tune to a station calling CQ. Type its call and press <kbd>Enter</kbd> to call it.
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> takes you back to your CQ frequency. If you call CQ somewhere else, that becomes your new run frequency.
+Doppio: non trasmettere sopra la stazione	Doubling: don't transmit over the station
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	If you start while the station is still spelling, it cannot hear you: it is transmitting. It only copies the part of your message that comes after it stops. If it missed the start, it did not copy you: it stays silent or, more often, asks "again?".
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	Wait until it finishes and send your message again (<kbd>F2</kbd>). If you log without being copied, the QSO is wrong: "NOT COPIED". The same applies in S&amp;P: calling over its CQ goes unheard, and sending your report over its exchange makes it ask again; the QSO stays wrong until you repeat.
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	With REPLIES IN CW some stations answer you in CW, with a tone between 300 and 800 Hz at 16–28 WPM. They send an RST ("5NN", "579"). You answer on phone and give <b>599</b> instead of 59, as the rules allow for mixed-mode QSOs. The log keeps a 3-digit report.
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	Stations that are not listening to you call CQ and work others 1 kHz above or below (7 times out of 10, shifted in the filter), or right on your frequency (3 times out of 10). "Light" is one station, "Heavy" two or three.
+Contest multibanda	Multiband contest
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	Bands 144, 432, 1296, 2320, 5760, 10368 and 24048 MHz. Change band with <b>Ctrl+↑ / Ctrl+↓</b> or with the menu next to the band name (between QSOs). Each band has its own serial number and you can work the same station again on another band. The higher the band, the fewer the stations and the shorter the range: 432 reaches a bit less than 144, on 24 GHz you only work nearby stations. Points: km on each band; in the overall, bands from 432 up are multiplied by their coefficient (field OVERALL COEFFICIENTS, e.g. <code>432=2 1296=3</code>), 144 counts 1.
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	Within about 350 km signals are strong and nearly cover the noise.
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	Between 500 and 1000 km they are weak, close to the noise. Normal range is about 1000 km.
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: when a plane passes, the signal comes up for 10–25 seconds, with fast flutter and a small Doppler shift. It happens from 450–500 km on, and allows QSOs up to about 1100 km.
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: beyond 1000 km a station now and then comes through on a few minutes of good tropo, steady at first, then fading into the noise.
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	Male voices in Italian, English, German, French, Spanish, Russian and Ukrainian: Piper, Windows (Cosimo) and Edge neural voices, all built in. Each station also has its own timbre, so the same voice sounds like different people.
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	With an Italian callsign or a national contest, 95% of Italians answer in Italian. Their spelling mixes ICAO with Italian words (Ancona, Bologna, Como… Juventus, Napoli, Palermo, Queen, Roma, Washington, Zara).
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	Many Italians say the prefix as one word: "ikappa" (IK), "izeta" (IZ), "itinove" (IT9), "iessezero" (IS0).
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	Foreign stations speak their own language, English, or English with their accent.
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	Your own voice follows the station: Italian with Italians, English with foreigners. On CQ the contest decides.
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	Each ARI section sits in its own town. A station gives the section nearest to its locator, sometimes another one within about ten km (Torre del Greco: Portici, Castellammare, Pompei or Napoli). Section stations (IQ…) transmit from their town. 10% are not ARI members and give no section.
+Le mie registrazioni (WAV di N1MM)	My recordings (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	Open the <b>RECORDINGS</b> tab and click <b>LOAD WAV FILES</b>. Pick the QSO recordings from N1MM (other programs are fine too).
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	Offline recognition finds the callsign and where it is spoken, and keeps only that piece. If the callsign is in the file name, as N1MM does, it is used.
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	▶ plays the chosen piece. If the CALL is wrong or missing (red), fix it.
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	USE IN THE CONTEST sets how many calls come from your recordings, up to "Only my recordings".
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	In the contest these real voices call you; the exchange that follows uses a synthetic voice. Files never leave this computer.
+Voice Input (parli al microfono)	Voice input (microphone)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Eight Tango Echo Mike QRZ?" starts a CQ.
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	A callsign followed by "five nine…" sends your report. "again", "number?", "locator?" ask for a repeat. With the data in the line, "QSL thanks" logs the QSO.
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	Part of a callsign followed by "QRZ?" is a partial call.
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	Use headphones. The offline engine (Vosk) needs no internet; the first time it takes a few seconds to load.
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Tick Radio, Contacts and External Call Lookup, destination <code>127.0.0.1:12060</code>.<br> QARTest: Options &gt; External Broadcast Data. Enable QSO, Call Lookup and Radio info, IP 127.0.0.1, port 12060.
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	In the setup choose LOGGER = N1MM or QARTest. The logger's function keys drive the trainer, which scores the QSOs you log.
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	Nothing to hear? Use <b>AUDIO TEST</b> in the setup. Check the Windows volume, the VOL slider and AUDIO OUTPUT. If the 🔊 meter moves but you hear nothing, try AUDIO MODE = Compatible.

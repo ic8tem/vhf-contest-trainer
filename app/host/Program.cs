@@ -47,6 +47,48 @@ byte[]? ReadWeb(string path)
     return b;
 }
 
+// ---- lingua di questa finestra ----
+// le traduzioni sono quelle della pagina (lang/<codice>.txt, chiavi in italiano): all'avvio la lingua del sistema,
+// poi quella scelta nella pagina, che arriva con /ping?lang=xx
+try { Console.OutputEncoding = Encoding.UTF8; } catch { }
+var texts = new Dictionary<string, string>();
+string langCode = "";
+void SetLang(string? code)
+{
+    code = (code ?? "").ToLowerInvariant();
+    if (code == langCode || !System.Text.RegularExpressions.Regex.IsMatch(code, "^[a-z]{2}(-[a-z]{2})?$")) return;
+    var m = new Dictionary<string, string>();
+    if (code != "it")
+    {
+        var b = ReadWeb("/lang/" + code + ".txt");
+        if (b == null) return;                       // lingua sconosciuta: resta quella di prima
+        foreach (var l in Encoding.UTF8.GetString(b).Split('\n'))
+        {
+            int p = l.IndexOf('\t');
+            if (p > 0 && l[0] != '#') m[l[..p]] = l[(p + 1)..].TrimEnd('\r');
+        }
+    }
+    texts = m; langCode = code;
+}
+string T(string key, params object[] a) => string.Format(texts.GetValueOrDefault(key, key), a);
+string SystemLang()
+{
+    string n = "";
+    try
+    {
+        if (OperatingSystem.IsWindows()) { var sb = new StringBuilder(85); if (LCIDToLocaleName(GetUserDefaultUILanguage(), sb, sb.Capacity, 0) > 0) n = sb.ToString(); }
+        else foreach (var v in new[] { "LC_ALL", "LC_MESSAGES", "LANG" }) if (n == "") n = Environment.GetEnvironmentVariable(v) ?? "";
+    }
+    catch { }
+    n = n.ToLowerInvariant().Replace('_', '-').Split('.', '@')[0];
+    string two = n.Split('-')[0];
+    return n.StartsWith("pt-br") ? "pt-br" : two == "zh" && (n.Contains("tw") || n.Contains("hk") || n.Contains("mo") || n.Contains("hant")) ? "zh-tw"
+        : two is "no" or "nn" ? "nb" : two == "fil" ? "tl" : two;
+}
+[System.Runtime.InteropServices.DllImport("kernel32.dll")] static extern ushort GetUserDefaultUILanguage();
+[System.Runtime.InteropServices.DllImport("kernel32.dll", CharSet = System.Runtime.InteropServices.CharSet.Unicode)] static extern int LCIDToLocaleName(uint lcid, StringBuilder name, int size, uint flags);
+SetLang("it"); SetLang(SystemLang());
+
 // CW Skimmer: DeepCW model (web/models/deepcw_narrow.onnx), loaded on first use
 InferenceSession? cwModel = null;
 var cwLock = new object();
@@ -59,7 +101,7 @@ _ = Task.Run(async () =>
     while (true)
     {
         await Task.Delay(10000);
-        if (lastPing is DateTime t && DateTime.UtcNow - t > TimeSpan.FromMinutes(3)) { Console.WriteLine("Window closed: exiting."); Environment.Exit(0); }
+        if (lastPing is DateTime t && DateTime.UtcNow - t > TimeSpan.FromMinutes(3)) { Console.WriteLine(T("Finestra chiusa: il programma si chiude.")); Environment.Exit(0); }
     }
 });
 int clientId = 0;
@@ -73,13 +115,13 @@ for (int tries = 0; ; tries++)
 }
 string url = $"http://127.0.0.1:{port}/";
 Console.WriteLine($"VHF Contest Trainer  ->  {url}");
-Console.WriteLine($"UDP bridge listening on port {udpPort} (N1MM Logger+ / QARTest broadcasts)");
-Console.WriteLine("Close this window to quit.");
+Console.WriteLine(T("Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)", udpPort));
+Console.WriteLine(T("Chiudi questa finestra per uscire."));
 
 var mime = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
 {
     [".html"] = "text/html; charset=utf-8", [".js"] = "text/javascript; charset=utf-8", [".css"] = "text/css; charset=utf-8",
-    [".json"] = "application/json", [".bin"] = "application/octet-stream", [".svg"] = "image/svg+xml", [".png"] = "image/png", [".ico"] = "image/x-icon", [".wasm"] = "application/wasm",
+    [".json"] = "application/json", [".bin"] = "application/octet-stream", [".svg"] = "image/svg+xml", [".png"] = "image/png", [".ico"] = "image/x-icon", [".txt"] = "text/plain; charset=utf-8", [".wasm"] = "application/wasm",
 };
 
 _ = Task.Run(async () =>
@@ -106,7 +148,7 @@ void Handle(HttpListenerContext ctx)
             return; // keep open
         }
         if (path == "/cwdecode" && ctx.Request.HttpMethod == "POST") { CwDecode(ctx); return; }
-        if (path == "/ping") { lastPing = DateTime.UtcNow; res.StatusCode = 204; res.Close(); return; }
+        if (path == "/ping") { SetLang(ctx.Request.QueryString["lang"]); lastPing = DateTime.UtcNow; res.StatusCode = 204; res.Close(); return; }
         if (path == "/") path = "/index.html";
         var bytes = ReadWeb(path);
         if (bytes == null) { res.StatusCode = 404; res.Close(); return; }
@@ -137,7 +179,7 @@ void CwDecode(HttpListenerContext c)
             if (model == null) { res.StatusCode = 503; res.Close(); return; }
             var so = new SessionOptions { IntraOpNumThreads = 2 };
             cwModel = new InferenceSession(model, so);
-            Console.WriteLine("CW Skimmer: DeepCW model loaded");
+            Console.WriteLine(T("CW Skimmer: modello DeepCW caricato"));
         }
         var input = new DenseTensor<float>(data, new[] { 1, 1, frames, bins });
         using var outs = cwModel.Run(new[] { NamedOnnxValue.CreateFromTensor("spectrogram", input) });
@@ -186,10 +228,10 @@ _ = Task.Run(async () =>
                 Console.WriteLine($"UDP {x.Name.LocalName} {(f.TryGetValue("call", out var c) ? c : "")}");
                 Broadcast(json);
             }
-            catch (Exception ex) { Console.WriteLine("UDP non-XML packet ignored: " + ex.Message); }
+            catch (Exception ex) { Console.WriteLine(T("Pacchetto UDP non XML ignorato: {0}", ex.Message)); }
         }
     }
-    catch (Exception ex) { Console.WriteLine($"UDP port {udpPort} unavailable: {ex.Message}"); }
+    catch (Exception ex) { Console.WriteLine(T("Porta UDP {0} non disponibile: {1}", udpPort, ex.Message)); }
 });
 
 if (openBrowser)
@@ -208,7 +250,7 @@ if (openBrowser)
         if (br != null) Process.Start(br, $"--app={url} --autoplay-policy=no-user-gesture-required");
         else Process.Start(new ProcessStartInfo(url) { UseShellExecute = true });
     }
-    catch { Console.WriteLine("Open " + url + " in your browser."); }
+    catch { Console.WriteLine(T("Apri {0} nel browser.", url)); }
 }
 await Task.Delay(Timeout.Infinite);
 return 0;

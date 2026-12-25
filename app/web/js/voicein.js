@@ -76,7 +76,7 @@ const VoiceIn = (() => {
   }
 
   // ---------- offline engine (Vosk) ----------
-  const loadScript = (src) => new Promise((ok, ko) => { if (window.Vosk) return ok(); const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => ko(new Error('lib/vosk.js mancante')); document.head.appendChild(s); });
+  const loadScript = (src) => new Promise((ok, ko) => { if (window.Vosk) return ok(); const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = () => ko(new Error(T('lib/vosk.js mancante'))); document.head.appendChild(s); });
   async function voskWords(lang) {
     // keep only the words that exist in the model's lexicon (unknown grammar words make Vosk complain)
     const list = [...new Set(GRAMMAR[lang].split(/\s+/))];
@@ -117,7 +117,7 @@ const VoiceIn = (() => {
   }
   async function startVosk(myCall, lang, noMic = false) {
     const L = /^it/.test(lang) ? 'it' : 'en';
-    onState?.('loading', 'carico il riconoscimento offline (' + L.toUpperCase() + ')…');
+    onState?.('loading', T('carico il riconoscimento offline ({0})…', L.toUpperCase()));
     await ensureModel(L);
     const words = await voskWords(L);
     if (noMic) { vosk.rec = new vosk.model.KaldiRecognizer(16000, JSON.stringify(words.concat('[unk]'))); }   // test: audio comes from feed()
@@ -145,7 +145,7 @@ const VoiceIn = (() => {
     vosk.node.onaudioprocess = (e) => { if (on) try { vosk.rec.acceptWaveform(e.inputBuffer); } catch (err) {} };
     const mute = vosk.ctx.createGain(); mute.gain.value = 0;          // keep the processor running without echoing the mic
     src.connect(vosk.node); vosk.node.connect(mute); mute.connect(vosk.ctx.destination);
-    onState?.('ready', 'riconoscimento offline pronto (' + words.length + ' parole)');
+    onState?.('ready', T('riconoscimento offline pronto ({0} parole)', words.length));
   }
   function stopVosk() {
     try { vosk.node && vosk.node.disconnect(); } catch (e) {}
@@ -157,7 +157,7 @@ const VoiceIn = (() => {
 
   // ---------- online engine (browser) ----------
   function startWeb(myCall, lang) {
-    if (!SR) throw new Error('riconoscimento del browser non disponibile: usa Edge o Chrome');
+    if (!SR) throw new Error(T('riconoscimento del browser non disponibile: usa Edge o Chrome'));
     rec = new SR(); rec.lang = lang || 'en-US'; rec.continuous = true; rec.interimResults = true;
     rec.onspeechstart = () => onState?.('speaking');
     rec.onresult = (e) => {

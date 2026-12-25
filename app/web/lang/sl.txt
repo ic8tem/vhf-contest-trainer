@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Preveri bazo postaj (klicni znaki in lokatorji)
+Guida	Navodila
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Vsak pas: točke v km. Skupno = 144 + vsota(pas × koeficient)
+vuoto = non socio	prazno = nisem član
+Livello audio in uscita — clic per riattivare l'audio	Raven izhodnega zvoka — kliknite za ponovni vklop zvoka
+F12: filtro CW stretto 500 Hz sul pitch	F12: ozki filter CW 500 Hz na višini tona
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Antena: Ctrl+← → ±10°, Ctrl+Shift ±45°, klik ali kolesce na kompasu
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Vaše oddaje uporabljajo vaš posneti glas (MOJ GLAS v nastavitvah)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Menjava pasu (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Kolesce: 20 Hz · Shift+kolesce: 500 Hz · Ctrl+kolesce: 5 kHz
+Velocità spelling (tasti + / −)	Hitrost črkovanja (tipki + / −)
+Zoom ±25 kHz	Povečava ±25 kHz
+Torna alla frequenza di RUN	Nazaj na frekvenco RUN
+Clic: sintonizza · rotella: VFO	Klik: uglasi · kolesce: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: besedilo, dekodirano iz zvoka, ki ga slišite
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / kliči / v dnevnik   (F1 CQ · F5 ponovi · F6 NR? · F7 LOC? · Esc ustavi TX / počisti)
+F6: chiedi di ripetere solo il progressivo	F6: prosi za ponovitev samo zaporedne številke
+F7: chiedi di ripetere solo il locatore	F7: prosi za ponovitev samo lokatorja
+CONTEST SETUP	NASTAVITVE TEKMOVANJA
+CONFIGURE	NASTAVITVE
+REGISTRAZIONI	POSNETKI
+LEADERBOARD	LESTVICA
+HELP	POMOČ
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 november (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Tekmovanje Lazio (RS + NR + LOC + PROV · km × koef. območja)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	Tekmovanje sekcij ARI (RS + NR + LOC + SEZ · km × št. sekcij)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, brez zap. številke · km + bonus za kvadrate)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Splošno italijansko državno (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Več pasov 144 MHz – 24 GHz (RS + NR + LOC · km na pas, skupno × koef.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	KOEFICIENTI ZA SKUPNI REZULTAT (samo od 432 navzgor; 144 = 1)
+MY PROV	MOJA PROVINCA
+MY SEZ ARI	MOJA SEKCIJA ARI
+SPELLING SPEED	HITROST ČRKOVANJA
+Molto lento	Zelo počasi
+Lento	Počasi
+Normale	Normalno
+Veloce	Hitro
+Molto veloce	Zelo hitro
+Misto (ogni stazione diversa)	Mešano (vsaka postaja drugače)
+MY VOICE (TX)	MOJ GLAS (TX)
+Sintetica (automatica)	Sintetični (samodejno)
+La mia voce registrata (IC8TEM)	Moj posneti glas (IC8TEM)
+VOICE STYLE	SLOG GLASU
+Cantilena (operatori anziani)	Pojoče (starejši operaterji)
+Misto	Mešano
+Speller neutro	Nevtralno črkovanje
+DURATION	TRAJANJE
+Interno	Notranji
+MIC LANG	JEZIK MIKROFONA
+MIC ENGINE	PREPOZNAVA GOVORA
+Offline (Vosk, senza internet)	Brez povezave (Vosk, brez interneta)
+Online (Edge/Chrome)	Spletna (Edge/Chrome)
+NOISE	ŠUM
+Basso	Nizek
+Alto	Visok
+BAND ACTIVITY (S&P)	AKTIVNOST NA PASU (S&P)
+Nessuna (solo RUN)	Nobena (samo RUN)
+5 stazioni in CQ	5 postaj kliče CQ
+10 stazioni in CQ	10 postaj kliče CQ
+20 stazioni in CQ	20 postaj kliče CQ
+RUN FREQ (MHz)	FREKVENCA RUN (MHz)
+RISPOSTE IN CW (QSO MISTI)	ODGOVORI V CW (MEŠANE ZVEZE)
+Nessuna	Nič
+Qualcuna	Nekaj
+Spesso	Pogosto
+QRM IN RUN	QRM MED RUN
+Nessuno	Brez
+Leggero (1 stazione)	Šibek (1 postaja)
+Forte (2–3 stazioni)	Močan (2–3 postaje)
+RUMORI INTERMITTENTI	OBČASNE MOTNJE
+Ogni tanto	Občasno
+MY CW SPEED (WPM)	MOJA HITROST CW (WPM)
+CW SPEED STAZIONI	HITROST CW POSTAJ
+Lento (12–20 WPM)	Počasi (12–20 WPM)
+Normale (16–28 WPM)	Normalno (16–28 WPM)
+Veloce (22–32 WPM)	Hitro (22–32 WPM)
+Molto veloce (28–40 WPM)	Zelo hitro (28–40 WPM)
+English Only	Samo angleščina
+Pileup Mode	Pileup
+TX Monitor (ascolta la mia trasmissione)	Poslušanje TX (slišim svojo oddajo)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (dekodira, kdo vas kliče v CW)
+Antenna direttiva (puntala con Ctrl+← →)	Usmerjena antena (obračate jo s Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Pomoč iz baze (klicni znak ↔ lokator, že v dnevniku)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Glasovni vnos (govorite v mikrofon: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	IZHOD ZVOKA
+Predefinita di sistema	Privzeta sistemska naprava
+MICROFONO (Voice Input)	MIKROFON (Glasovni vnos)
+Predefinito di sistema	Privzeti sistemski mikrofon
+MODALITÀ AUDIO	NAČIN ZVOKA
+Standard (16 kHz)	Standardni (16 kHz)
+Compatibile (frequenza della scheda)	Združljivi (frekvenca zvočne kartice)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 PRIKAŽI ZVOČNE KARTICE (izhodi in mikrofoni z imeni: brskalnik vpraša za dovoljenje za mikrofon)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 PREIZKUS ZVOKA: šum + glas, nato PISK
+START SIMULATION	ZAČNI SIMULACIJO
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Naložite datoteke WAV s posnetki zvez iz N1MM (tudi iz drugih programov). Prepoznava brez povezave poišče klicni znak in mesto, kjer je izgovorjen: v tekmovanju vas ti pravi glasovi kličejo skupaj s sintetičnimi. Če je klicni znak v imenu datoteke (kot pri N1MM), se uporabi ta. Preverite stolpec CALL in ga po potrebi popravite. Datoteke ostanejo samo na tem računalniku.
+LINGUA DELLE REGISTRAZIONI	JEZIK POSNETKOV
+USO NEL CONTEST	UPORABA V TEKMOVANJU
+Non usare	Ne uporabi
+1 chiamata su 5	1 klic od 5
+Metà delle chiamate	Polovica klicev
+Solo le mie registrazioni	Samo moji posnetki
+📂 CARICA FILE WAV	📂 NALOŽI DATOTEKE WAV
+SENTITO	SLIŠANO
+SEC	SEK
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 IZBRIŠI VSE POSNETKE
+DATA	DATUM
+PUNTI	TOČKE
+ERR	NAP
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   NI ZVEZ
+FILTRO 2.7k	FILTER 2.7k
+🎙 TX: la mia voce	🎙 TX: moj glas
+VEL	HITR
+CW SKIMMER · in ascolto	CW SKIMMER · posluša
+▣ CALLSIGN	▣ KLICNI ZNAK
+▢ RCVD SERIAL	▢ PREJETA ŠTEVILKA
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) NASLEDNJA ŠT.
+🏆 LIVE STATS	🏆 STATISTIKA V ŽIVO
+TOTAL POINTS	SKUPAJ TOČK
+VALID QSOS	VELJAVNE ZVEZE
+ERRORS	NAPAKE
+RATE/H	ZVEZ/H
+AVG QRB	POVPR. QRB
+SEZIONI (MOLT.)	SEKCIJE (MNOŽ.)
+PUNTI PER BANDA	TOČKE PO PASOVIH
+BEST DX	NAJBOLJŠI DX
+READY	PRIPRAVLJEN
+F5: REPEAT	F5: PONOVI
+ESC: STOP TX	ESC: USTAVI TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: BESEDILO V CW
+F12: FILTRO CW	F12: FILTER CW
+↑↓ / ROTELLA: VFO	↑↓ / KOLESCE: VFO
++ / −: VEL	+ / −: HITR
+CTRL+↑↓: BANDA	CTRL+↑↓: PAS
+? HELP	? POMOČ
+Archivio non disponibile: {0}	Arhiv ni na voljo: {0}
+Ascolta il pezzo usato	Predvajaj uporabljeni odsek
+Elimina	Izbriši
+Nessuna registrazione.	Ni posnetkov.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	Posnetki: {0}, pripravljeni za tekmovanje: {1} (vpišite CALL, kjer je rdeče).
+{0} registrazioni, {1} pronte per il contest.	Posnetki: {0}, pripravljeni za tekmovanje: {1}.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Datoteka {0}/{1}: {2}  (prvič se naloži prepoznava, nekaj sekund)
+Errore: {0}	Napaka: {0}
+Cancellare tutte le registrazioni caricate?	Želite izbrisati vse naložene posnetke?
+Nessun risultato	Ni rezultatov
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	FREKVENCA RUN mora biti med 144.000 in 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	Preverite klicni znak in lokator (6 znakov).
+Caricamento voci e database…	Nalaganje glasov in baze…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Napaka: {0} (zaženite ga z VHFContestTrainer.exe)
+SEZIONE ARI	SEKCIJA ARI
+PROVINCIA	PROVINCA
+DATABASE · scrivi un pezzo di nominativo o un locatore	BAZA · vpišite del klicnega znaka ali lokator
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / kliči / v dnevnik   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter besedilo v CW · F12 filter 500 Hz · Esc ustavi TX)
+LOG INTERNO	NOTRANJI DNEVNIK
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Čakam na {0} (UDP 12060)… v dnevniku pritisnite F1/CQ
+READY — premi Invio o F1 per chiamare CQ	PRIPRAVLJEN — za klic CQ pritisnite Enter ali F1
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	KONEC TEKMOVANJA — QSO: {0} · veljavne: {1} · točke: {2} · napake: {3}% · tempo: {4}/h
+FILTRO 500	FILTER 500
+NIL: nessuna stazione {0}	NIL: ni postaje {0}
+NON COPIATO: {0}	NI SPREJETO: {0}
+QSO {0} ERRATO: {1}	QSO {0} NAPAČEN: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: zdaj vas je sprejel  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} VAS NI SPREJEL: {1}. Ponovite (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} prosi za ponovitev; ponovite {1}: pritisnite F2 ali Enter (prazna vrstica), da pošljete samo to
+✓ A LOG	✓ V DNEVNIKU
+nessun nominativo con {0}	ni klicnega znaka z {0}
+a log: {0}	v dnevniku: {0}
+nessuna stazione nel database	v bazi ni postaje
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX PREKINJEN: {0} je slišal samo del. Ponovite (F2)
+TX INTERROTTA	TX PREKINJEN
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	HKRATNA ODDAJA z {0}: še vedno je oddajal in vas ni slišal. Počakajte, da konča, nato ponovite (F2)
+Finisci il QSO prima di cambiare banda	Pred menjavo pasu končajte zvezo
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — zaporedna številka {1}. Kličite CQ (F1) ali iščite po pasu
+  — corretto: {0}	  — pravilno: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	HITR: {0}
+Velocità spelling: {0}	Hitrost črkovanja: {0}
+Collegato al ponte UDP — in ascolto di {0}	Povezano z mostom UDP — poslušam {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	Most UDP ni dosegljiv: zaženite program z VHFContestTrainer.exe
+Microfono: {0}	Mikrofon: {0}
+AUDIO OFF — clic qui	ZVOK IZKLOPLJEN — kliknite tukaj
+(scheda scelta non collegata)	(izbrana naprava ni priključena)
+Uscita	Izhod
+Microfono	Mikrofon
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	Ta brskalnik ne omogoča izbire izhoda: uporabite Chrome ali Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Mikrofon je izbran: velja od naslednjega zagona glasovnega vnosa (prepoznava brez povezave/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Ni najdenega zvočnega vhoda: brez mikrofona (velja tudi kodek USB v radijski postaji) Edge in Chrome ne prikažeta imen zvočnih kartic. Priključite ali omogočite vhod in poskusite znova.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	Mikrofon uporablja drug program: zaprite ga in poskusite znova.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Dovoljenje za mikrofon je zavrnjeno. V Edgeu: ikona ključavnice (ali kamere) zgoraj → Mikrofon → Dovoli. V sistemu Windows: Nastavitve › Zasebnost › Mikrofon → "Dovoli namiznim aplikacijam dostop do mikrofona". Nato poskusite znova.
+{0} schede audio trovate.	Najdene zvočne kartice: {0}.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Nobena kartica nima imena: priključite jo in poskusite znova.
+Uscita non disponibile: {0}	Izhod ni na voljo: {0}
+Prova audio…	Preizkus zvoka…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Stanje zvoka: {0} · {1} Hz · raven {2} dBFS. Kmalu sledi PISK.
+BEEP bloccato: {0}	PISK blokiran: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Slišite samo PISK? Nastavite NAČIN ZVOKA = Združljivi. Ne slišite ničesar? Izberite drugo napravo v polju IZHOD ZVOKA (prej pritisnite PRIKAŽI ZVOČNE KARTICE) in poskusite znova.
+Errore audio: {0}	Napaka zvoka: {0}
+lib/vosk.js mancante	manjka lib/vosk.js
+carico il riconoscimento offline ({0})…	nalagam prepoznavo brez povezave ({0})…
+riconoscimento offline pronto ({0} parole)	prepoznava brez povezave je pripravljena ({0} besed)
+riconoscimento del browser non disponibile: usa Edge o Chrome	prepoznava v brskalniku ni na voljo: uporabite Edge ali Chrome
+riconoscimento…	prepoznavanje…
+il PROGRESSIVO	ZAPOREDNO ŠTEVILKO
+il LOCATORE	LOKATOR
+la PROVINCIA	PROVINCO
+la SEZIONE ARI	SEKCIJO ARI
+MOLTO LENTO	ZELO POČASI
+LENTO	POČASI
+NORMALE	NORMALNO
+VELOCE	HITRO
+MOLTO VELOCE	ZELO HITRO
+MISTO	MEŠANO
+hai interrotto la trasmissione	prekinili ste oddajo
+hai trasmesso sopra di lui	oddajali ste čez njega
+(nessuna)	(nobena)
+SEZ	SEK
+ripeti	ponovite
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Preverjanje baze
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Vaši tekmovalni dnevniki: iz njih se vzamejo pravi klicni znaki in lokatorji in popravi baza
+Cerca nominativo o locatore	Išči klicni znak ali lokator
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Preveri klicne znake in lokatorje: obliko, neobstoječe italijanske predpone, lokator daleč od države predpone, isti klicni znak z več lokatorji. CSV je tisti od robota IARU (<code>"CALL";"LOCATOR"</code> v vsaki vrstici). <b>Uporabi v trenažerju</b> shrani prečiščeno različico v ta brskalnik: tekmovanje bo uporabljalo njo namesto priložene baze.
+🗂 Verifica database stazioni	🗂 Preverjanje baze postaj
+Database incluso	Priložena baza
+📂 Apri CSV…	📂 Odpri CSV…
+📥 Correggi con ADIF / EDI…	📥 Popravi z ADIF / EDI…
+⬇ CSV pulito	⬇ Prečiščen CSV
+⬇ CSV errori	⬇ CSV z napakami
+Usa nel trainer	Uporabi v trenažerju
+RIGA	VRSTICA
+NOMINATIVO	KLICNI ZNAK
+LOCATORE	LOKATOR
+PROBLEMA	TEŽAVA
+CORREZIONE PROPOSTA	PREDLAGANI POPRAVEK
+nel database a {0}	v bazi na {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	v bazi na {0} (tudi lokator ima en napačen znak)
+esiste, ma a {0} km	obstaja, a je oddaljen {0} km
+non presente nel database	ni v bazi
+uguale alla riga {0}	enako kot vrstica {0}
+formato del nominativo	oblika klicnega znaka
+manca il nominativo	manjka klicni znak
+formato del locatore (6 caratteri, es. JN70CN)	oblika lokatorja (6 znakov, npr. JN70CN)
+manca il locatore	manjka lokator
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	v Italiji ne obstaja (IK9/IZ9, IT samo 9, IS samo 0, IN in IV samo 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	dve številki območja: običajen italijanski klicni znak ima eno (npr. I22NNZ: W je pod 2, torej IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	predpona ne obstaja (britanski začetniki so 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 ni dodeljena)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0, ki mu sledi številka: verjetno DO s črko O, zapisano kot ničla
+{0}: atteso {1}	{0}: pričakovano {1}
+{0} locatori, distanti fino a {1} km	lokatorjev: {0}, oddaljeni do {1} km
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} je v bazi {1}-krat v istem lokatorju ({2}), {3} samo enkrat
+da confermare	treba potrditi
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} in IK{0} sta ista vrsta licence: {1} ({2}-krat) in {3} ({4}-krat) ne moreta obstajati oba
+stesso numero di presenze: scegli tu	enako število pojavitev: izberite sami
+nell'elenco delle correzioni confermate	na seznamu potrjenih popravkov
+{0} — {1} stazioni pulite	{0} — prečiščenih postaj: {1}
+database incluso ({0} stazioni)	priložena baza (postaj: {0})
+database corretto con {0} log	baza, popravljena z dnevniki ({0})
+righe · {0} buone	vrstic · dobrih: {0}
+{0} segnalazioni (prime 1000)	opozoril: {0} (prvih 1000)
+{0} segnalazioni	opozoril: {0}
+tenuto com'è (scelta tua)	ostane, kot je (vaša izbira)
+annulla	razveljavi
+sicura	zanesljivo
+possibile	mogoče
+Sì, è questo	Da, ta je pravi
+No, il nominativo è giusto	Ne, klicni znak je pravilen
+Nel trainer ora è attivo: {0}	V trenažerju je zdaj aktivna baza: {0}
+torna al database incluso	nazaj na priloženo bazo
+Nel trainer ora è attivo il database incluso.	V trenažerju je zdaj aktivna priložena baza.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	V datotekah ni veljavne zveze (potrebna sta klicni znak in lokator s 6 znaki).
+Dai tuoi log	Iz vaših dnevnikov
+{0} QSO, {1} stazioni	zvez: {0}, postaj: {1}
+{0} nuove	novih: {0}
+{0} locatori corretti	popravljenih lokatorjev: {0}
+{0} confermate	potrjenih: {0}
+Correzioni:	Popravki:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Za uporabo v naslednjih tekmovanjih pritisnite <b>Uporabi v trenažerju</b>.
+Spazio del browser esaurito: database troppo grande.	Prostor v brskalniku je poln: baza je prevelika.
+Fatto: il prossimo contest userà {0} stazioni.	Končano: naslednje tekmovanje bo uporabljalo toliko postaj: {0}.
+Nominativo non valido	Neveljaven klicni znak
+Locatore non valido	Neveljaven lokator
+Prefisso italiano inesistente	Neobstoječa italijanska predpona
+Locatore lontano dal paese	Lokator daleč od države
+Forse un altro nominativo scritto male	Morda napačno zapisan drug klicni znak
+Stesso nominativo, locatori lontani	Isti klicni znak, oddaljeni lokatorji
+Righe doppie (uguali)	Podvojene vrstice (enake)
+confermata da te	potrdili ste
+correzione confermata (elenco del trainer)	potrjen popravek (seznam trenažerja)
+Finestra chiusa: il programma si chiude.	Okno je zaprto: program se zapira.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	Most UDP posluša na vratih {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Za izhod zaprite to okno.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: model DeepCW naložen
+Pacchetto UDP non XML ignorato: {0}	Paket UDP, ki ni XML, je prezrt: {0}
+Porta UDP {0} non disponibile: {1}	Vrata UDP {0} niso na voljo: {1}
+Apri {0} nel browser.	V brskalniku odprite {0}.

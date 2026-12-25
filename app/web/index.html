@@ -12,8 +12,8 @@
 <section id="setup" class="center">
   <div class="card">
     <div class="card-head">
-      <div class="title"><svg viewBox="0 0 24 24" class="ic cyan"><path d="M12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7zm7.4-2.5.1-1-.1-1 2.1-1.6-2-3.5-2.5 1a7 7 0 0 0-1.7-1l-.4-2.6h-4l-.4 2.6a7 7 0 0 0-1.7 1l-2.5-1-2 3.5L4.6 11l-.1 1 .1 1-2.1 1.6 2 3.5 2.5-1a7 7 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7 7 0 0 0 1.7-1l2.5 1 2-3.5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>CONTEST SETUP</div>
-      <nav class="tabs"><a data-tab="cfg" class="on">CONFIGURE</a><a data-tab="rec">REGISTRAZIONI</a><a data-tab="lb">LEADERBOARD</a><a href="db.html" target="_blank" title="Verifica il database delle stazioni (nominativi e locatori)">DATABASE</a><a href="help.html" target="_blank" title="Guida in italiano e inglese">HELP</a><a href="https://github.com/ic8tem/vhf-contest-trainer" target="_blank" rel="noopener" title="https://github.com/ic8tem/vhf-contest-trainer">GITHUB</a><a href="https://ko-fi.com/ic8tem" target="_blank" rel="noopener" title="https://ko-fi.com/ic8tem">♥ KO-FI</a></nav>
+      <div class="title"><svg viewBox="0 0 24 24" class="ic cyan"><path d="M12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7zm7.4-2.5.1-1-.1-1 2.1-1.6-2-3.5-2.5 1a7 7 0 0 0-1.7-1l-.4-2.6h-4l-.4 2.6a7 7 0 0 0-1.7 1l-2.5-1-2 3.5L4.6 11l-.1 1 .1 1-2.1 1.6 2 3.5 2.5-1a7 7 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7 7 0 0 0 1.7-1l2.5 1 2-3.5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>CONTEST SETUP<select id="uiLang" class="uiLang" data-nolang title="Lingua"></select></div>
+      <nav class="tabs"><a data-tab="cfg" class="on">CONFIGURE</a><a data-tab="rec">REGISTRAZIONI</a><a data-tab="lb">LEADERBOARD</a><a href="db.html" target="_blank" title="Verifica il database delle stazioni (nominativi e locatori)">DATABASE</a><a href="help.html" target="_blank" title="Guida">HELP</a><a href="https://github.com/ic8tem/vhf-contest-trainer" target="_blank" rel="noopener" title="https://github.com/ic8tem/vhf-contest-trainer">GITHUB</a><a href="https://ko-fi.com/ic8tem" target="_blank" rel="noopener" title="https://ko-fi.com/ic8tem">♥ KO-FI</a></nav>
     </div>
     <div class="card-body" id="tab-cfg">
       <div class="grid2">
@@ -28,7 +28,7 @@
         <label class="ssbOnly">VOICE STYLE<select id="voiceStyle"><option value="lilt">Cantilena (operatori anziani)</option><option value="mixed">Misto</option><option value="flat">Speller neutro</option></select></label>
         <label>DURATION<select id="duration"><option>5</option><option>10</option><option selected>15</option><option>30</option><option>60</option></select></label>
         <label>LOGGER<select id="logger"><option value="internal">Interno</option><option value="n1mm">N1MM Logger+ (UDP)</option><option value="qartest">QARTest (UDP)</option></select></label>
-        <label class="ssbOnly">MIC LANG<select id="micLang"><option value="en-US">English</option><option value="it-IT">Italiano</option></select></label>
+        <label class="ssbOnly">MIC LANG<select id="micLang"><option value="en-US" data-nolang>English</option><option value="it-IT" data-nolang>Italiano</option></select></label>
         <label class="ssbOnly">MIC ENGINE<select id="micEngine"><option value="vosk">Offline (Vosk, senza internet)</option><option value="web">Online (Edge/Chrome)</option></select></label>
         <label>NOISE<select id="noise"><option value="0.6">Basso</option><option value="1" selected>Normale</option><option value="1.6">Alto</option></select></label>
         <label>BAND ACTIVITY (S&amp;P)<select id="activity"><option value="0">Nessuna (solo RUN)</option><option value="5">5 stazioni in CQ</option><option value="10" selected>10 stazioni in CQ</option><option value="20">20 stazioni in CQ</option></select></label>
@@ -60,7 +60,7 @@
     <div class="card-body hidden" id="tab-rec">
       <div class="hint" style="margin-bottom:8px">Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.</div>
       <div class="grid2">
-        <label>LINGUA DELLE REGISTRAZIONI<select id="recLang"><option value="it-IT">Italiano</option><option value="en-US">English</option></select></label>
+        <label>LINGUA DELLE REGISTRAZIONI<select id="recLang"><option value="it-IT" data-nolang>Italiano</option><option value="en-US" data-nolang>English</option></select></label>
         <label>USO NEL CONTEST<select id="recShare"><option value="0">Non usare</option><option value="0.2">1 chiamata su 5</option><option value="0.5" selected>Metà delle chiamate</option><option value="1">Solo le mie registrazioni</option></select></label>
       </div>
       <input type="file" id="recFiles" accept=".wav,.mp3,audio/*" multiple hidden>
@@ -132,6 +132,7 @@
 <script src="data/province.js"></script>
 <script src="data/sezioni.js"></script>
 <script src="data/sezioni_geo.js"></script>
+<script src="js/lang.js"></script>
 <script src="js/geo.js"></script>
 <script src="js/audio.js"></script>
 <script src="js/skimmer.js"></script>

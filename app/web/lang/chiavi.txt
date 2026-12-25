@@ -1,0 +1,296 @@
+# elenco delle chiavi, generato da tools/controlla_lingue.js --chiavi
+Verifica il database delle stazioni (nominativi e locatori)
+Guida
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)
+vuoto = non socio
+Livello audio in uscita — clic per riattivare l'audio
+F12: filtro CW stretto 500 Hz sul pitch
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)
+Cambio banda (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz
+Velocità spelling (tasti + / −)
+Zoom ±25 kHz
+Torna alla frequenza di RUN
+Clic: sintonizza · rotella: VFO
+CW Skimmer: testo decodificato dall'audio che senti
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)
+F6: chiedi di ripetere solo il progressivo
+F7: chiedi di ripetere solo il locatore
+CONTEST SETUP
+CONFIGURE
+REGISTRAZIONI
+LEADERBOARD
+HELP
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)
+MY PROV
+MY SEZ ARI
+SPELLING SPEED
+Molto lento
+Lento
+Normale
+Veloce
+Molto veloce
+Misto (ogni stazione diversa)
+MY VOICE (TX)
+Sintetica (automatica)
+La mia voce registrata (IC8TEM)
+VOICE STYLE
+Cantilena (operatori anziani)
+Misto
+Speller neutro
+DURATION
+Interno
+MIC LANG
+MIC ENGINE
+Offline (Vosk, senza internet)
+Online (Edge/Chrome)
+NOISE
+Basso
+Alto
+BAND ACTIVITY (S&P)
+Nessuna (solo RUN)
+5 stazioni in CQ
+10 stazioni in CQ
+20 stazioni in CQ
+RUN FREQ (MHz)
+RISPOSTE IN CW (QSO MISTI)
+Nessuna
+Qualcuna
+Spesso
+QRM IN RUN
+Nessuno
+Leggero (1 stazione)
+Forte (2–3 stazioni)
+RUMORI INTERMITTENTI
+Ogni tanto
+MY CW SPEED (WPM)
+CW SPEED STAZIONI
+Lento (12–20 WPM)
+Normale (16–28 WPM)
+Veloce (22–32 WPM)
+Molto veloce (28–40 WPM)
+English Only
+Pileup Mode
+TX Monitor (ascolta la mia trasmissione)
+CW Skimmer (decodifica chi ti chiama in CW)
+Antenna direttiva (puntala con Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO
+Predefinita di sistema
+MICROFONO (Voice Input)
+Predefinito di sistema
+MODALITÀ AUDIO
+Standard (16 kHz)
+Compatibile (frequenza della scheda)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP
+START SIMULATION
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.
+LINGUA DELLE REGISTRAZIONI
+USO NEL CONTEST
+Non usare
+1 chiamata su 5
+Metà delle chiamate
+Solo le mie registrazioni
+📂 CARICA FILE WAV
+SENTITO
+SEC
+🗑 CANCELLA TUTTE LE REGISTRAZIONI
+DATA
+PUNTI
+ERR
+PROV
+(( · )) NESSUN QSO
+FILTRO 2.7k
+🎙 TX: la mia voce
+VEL
+CW SKIMMER · in ascolto
+▣ CALLSIGN
+▢ RCVD SERIAL
+⌂ PROV
+(·) NEXT NR
+🏆 LIVE STATS
+TOTAL POINTS
+VALID QSOS
+ERRORS
+RATE/H
+AVG QRB
+SEZIONI (MOLT.)
+PUNTI PER BANDA
+BEST DX
+READY
+F5: REPEAT
+ESC: STOP TX
+CTRL+INVIO: TESTO IN CW
+F12: FILTRO CW
+↑↓ / ROTELLA: VFO
++ / −: VEL
+CTRL+↑↓: BANDA
+? HELP
+Archivio non disponibile: {0}
+Ascolta il pezzo usato
+Elimina
+Nessuna registrazione.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).
+{0} registrazioni, {1} pronte per il contest.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)
+Errore: {0}
+Cancellare tutte le registrazioni caricate?
+Nessun risultato
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).
+Caricamento voci e database…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)
+SEZIONE ARI
+PROVINCIA
+DATABASE · scrivi un pezzo di nominativo o un locatore
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)
+LOG INTERNO
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger
+READY — premi Invio o F1 per chiamare CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h
+FILTRO 500
+NIL: nessuna stazione {0}
+NON COPIATO: {0}
+QSO {0} ERRATO: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello
+✓ A LOG
+nessun nominativo con {0}
+a log: {0}
+nessuna stazione nel database
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)
+TX INTERROTTA
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)
+Finisci il QSO prima di cambiare banda
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda
+  — corretto: {0}
+{0} pt QSO
+VEL: {0}
+Velocità spelling: {0}
+Collegato al ponte UDP — in ascolto di {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe
+Microfono: {0}
+AUDIO OFF — clic qui
+(scheda scelta non collegata)
+Uscita
+Microfono
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.
+Il microfono è occupato da un altro programma: chiudilo e riprova.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.
+{0} schede audio trovate.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.
+Uscita non disponibile: {0}
+Prova audio…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.
+BEEP bloccato: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.
+Errore audio: {0}
+lib/vosk.js mancante
+carico il riconoscimento offline ({0})…
+riconoscimento offline pronto ({0} parole)
+riconoscimento del browser non disponibile: usa Edge o Chrome
+riconoscimento…
+il PROGRESSIVO
+il LOCATORE
+la PROVINCIA
+la SEZIONE ARI
+MOLTO LENTO
+LENTO
+NORMALE
+VELOCE
+MOLTO VELOCE
+MISTO
+hai interrotto la trasmissione
+hai trasmesso sopra di lui
+(nessuna)
+SEZ
+ripeti
+VHF Contest Trainer — Verifica database
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database
+Cerca nominativo o locatore
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.
+🗂 Verifica database stazioni
+Database incluso
+📂 Apri CSV…
+📥 Correggi con ADIF / EDI…
+⬇ CSV pulito
+⬇ CSV errori
+Usa nel trainer
+RIGA
+NOMINATIVO
+LOCATORE
+PROBLEMA
+CORREZIONE PROPOSTA
+nel database a {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)
+esiste, ma a {0} km
+non presente nel database
+uguale alla riga {0}
+formato del nominativo
+manca il nominativo
+formato del locatore (6 caratteri, es. JN70CN)
+manca il locatore
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero
+{0}: atteso {1}
+{0} locatori, distanti fino a {1} km
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola
+da confermare
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi
+stesso numero di presenze: scegli tu
+nell'elenco delle correzioni confermate
+{0} — {1} stazioni pulite
+database incluso ({0} stazioni)
+database corretto con {0} log
+righe · {0} buone
+{0} segnalazioni (prime 1000)
+{0} segnalazioni
+tenuto com'è (scelta tua)
+annulla
+sicura
+possibile
+Sì, è questo
+No, il nominativo è giusto
+Nel trainer ora è attivo: {0}
+torna al database incluso
+Nel trainer ora è attivo il database incluso.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).
+Dai tuoi log
+{0} QSO, {1} stazioni
+{0} nuove
+{0} locatori corretti
+{0} confermate
+Correzioni:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.
+Spazio del browser esaurito: database troppo grande.
+Fatto: il prossimo contest userà {0} stazioni.
+Nominativo non valido
+Locatore non valido
+Prefisso italiano inesistente
+Locatore lontano dal paese
+Forse un altro nominativo scritto male
+Stesso nominativo, locatori lontani
+Righe doppie (uguali)
+confermata da te
+correzione confermata (elenco del trainer)
+Finestra chiusa: il programma si chiude.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.
+CW Skimmer: modello DeepCW caricato
+Pacchetto UDP non XML ignorato: {0}
+Porta UDP {0} non disponibile: {1}
+Apri {0} nel browser.

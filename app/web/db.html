@@ -25,13 +25,14 @@ table{border-collapse:collapse;width:100%;font-size:13px;margin-top:8px}
 td,th{border-top:1px solid var(--line);padding:5px 8px;text-align:left;font-family:Consolas,monospace}
 th{color:var(--dim);font:600 11px "Segoe UI";letter-spacing:.8px;position:sticky;top:58px;background:var(--bg)}
 .muted{color:var(--dim)}
+select{background:var(--panel2);color:var(--txt);border:1px solid #38383d;border-radius:8px;padding:6px 8px}
 input[type=search]{background:var(--panel2);color:var(--txt);border:1px solid #38383d;border-radius:8px;padding:7px 10px;width:220px}
 .note{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;color:var(--dim);font-size:13px}
 </style>
 </head>
 <body>
 <header>
-  <h1>🗂 Verifica database stazioni</h1>
+  <h1>🗂 Verifica database stazioni</h1><select class="uiLang" data-nolang title="Lingua"></select>
   <span id="src" class="muted">—</span>
   <span class="sp"></span>
   <button id="useBuiltin">Database incluso</button>
@@ -42,15 +43,16 @@ input[type=search]{background:var(--panel2);color:var(--txt);border:1px solid #3
   <button id="useInTrainer" class="pri" disabled>Usa nel trainer</button>
 </header>
 <main>
-  <div class="note">Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso,
+  <div class="note" data-dir><span data-t>Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso,
     stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga).
-    <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.
+    <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.</span>
     <span id="active"></span></div>
-  <div id="merge" class="note" style="display:none;margin-top:10px"></div>
+  <div id="merge" class="note" data-dir style="display:none;margin-top:10px"></div>
   <div id="cards" class="cards"></div>
   <div style="display:flex;gap:10px;align-items:center"><input id="q" type="search" placeholder="Cerca nominativo o locatore"><span id="count" class="muted"></span></div>
   <table><thead><tr><th>RIGA</th><th>NOMINATIVO</th><th>LOCATORE</th><th>PROBLEMA</th><th>CORREZIONE PROPOSTA</th></tr></thead><tbody id="rows"></tbody></table>
 </main>
+<script src="js/lang.js"></script>
 <script src="js/dbcheck.js"></script>
 </body>
 </html>

@@ -76,7 +76,7 @@ const Recs = (() => {
     const x16 = await decode(file, 16000);
     const hint = callFromName(file.name, myCall);
     let utts = [];
-    try { onStep?.('riconoscimento…'); utts = await VoiceIn.recognizeClip(x16, lang, myCall); } catch (e) { console.warn('vosk', e); }
+    try { onStep?.(T('riconoscimento…')); utts = await VoiceIn.recognizeClip(x16, lang, myCall); } catch (e) { console.warn('vosk', e); }
     // the utterance with the callsign: the one closest to the file name, else the first with a call that is not mine
     for (const u of utts) u.call = await bestCall(u.call, myCall);
     const withCall = utts.filter(u => u.call && u.call !== myCall);

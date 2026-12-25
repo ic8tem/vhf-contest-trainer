@@ -27,13 +27,13 @@
   }
   let recPlayer = null;
   async function drawRecs() {
-    let list = []; try { list = await Recs.all(); } catch (e) { $('recMsg').textContent = 'Archivio non disponibile: ' + e.message; return; }
+    let list = []; try { list = await Recs.all(); } catch (e) { $('recMsg').textContent = T('Archivio non disponibile: {0}', e.message); return; }
     const esc = (t) => String(t || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-    $('recBody').innerHTML = list.map(r => `<tr data-id="${r.id}"><td><button class="mini rp" title="Ascolta il pezzo usato">▶</button></td><td title="${esc(r.name)}">${esc(r.name.length > 28 ? r.name.slice(0, 26) + '…' : r.name)}</td>` +
+    $('recBody').innerHTML = list.map(r => `<tr data-id="${r.id}"><td><button class="mini rp" title="${T('Ascolta il pezzo usato')}">▶</button></td><td title="${esc(r.name)}">${esc(r.name.length > 28 ? r.name.slice(0, 26) + '…' : r.name)}</td>` +
       `<td title="${esc(r.text)}">${esc(r.heard || (r.text ? '?' : '—'))}</td><td><input class="mono rc" value="${esc(r.call)}" spellcheck="false" style="width:100px${Recs.FULL.test(r.call || '') ? '' : ';border-color:#f55'}"></td>` +
-      `<td>${(r.dur || 0).toFixed(1)}</td><td><button class="mini rd" title="Elimina">✕</button></td></tr>`).join('');
+      `<td>${(r.dur || 0).toFixed(1)}</td><td><button class="mini rd" title="${T('Elimina')}">✕</button></td></tr>`).join('');
     const ok = list.filter(r => Recs.FULL.test(r.call || '')).length;
-    if (!$('recMsg').dataset.busy) $('recMsg').textContent = list.length ? `${list.length} registrazioni, ${ok} pronte per il contest${ok < list.length ? ' (scrivi il CALL dove è rosso)' : ''}.` : 'Nessuna registrazione.';
+    if (!$('recMsg').dataset.busy) $('recMsg').textContent = !list.length ? T('Nessuna registrazione.') : ok < list.length ? T('{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).', list.length, ok) : T('{0} registrazioni, {1} pronte per il contest.', list.length, ok);
     $('recBody').querySelectorAll('tr').forEach(tr => {
       const id = +tr.dataset.id, r = list.find(x => x.id === id);
       tr.querySelector('.rp').onclick = () => { try { recPlayer?.pause(); } catch (e) {} recPlayer = new window.Audio(wavUrl(r.pcm, 8000)); recPlayer.play(); };
@@ -49,14 +49,14 @@
     $('recAdd').disabled = true; $('recMsg').dataset.busy = '1';
     try {
       await Recs.addFiles(files, $('recLang').value, $('myCall').value.trim().toUpperCase(),
-        (i, n, name) => { $('recMsg').textContent = `File ${i}/${n}: ${name}  (la prima volta carico il riconoscimento, qualche secondo)`; });
-    } catch (e) { $('recMsg').textContent = 'Errore: ' + e.message; }
+        (i, n, name) => { $('recMsg').textContent = T('File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)', i, n, name); });
+    } catch (e) { $('recMsg').textContent = T('Errore: {0}', e.message); }
     delete $('recMsg').dataset.busy; $('recAdd').disabled = false; drawRecs();
   };
-  $('recClear').onclick = async () => { if (confirm('Cancellare tutte le registrazioni caricate?')) { await Recs.clear(); drawRecs(); } };
+  $('recClear').onclick = async () => { if (confirm(T('Cancellare tutte le registrazioni caricate?'))) { await Recs.clear(); drawRecs(); } };
   function drawLb() {
     const lb = JSON.parse(localStorage.getItem('vcs_lb') || '[]').sort((a, b) => b.pts - a.pts).slice(0, 20);
-    $('lbBody').innerHTML = lb.map((r, i) => `<tr><td>${i + 1}</td><td>${r.date}</td><td>${r.call}</td><td>${r.min}</td><td>${r.qso}</td><td>${r.pts}</td><td>${r.err}%</td></tr>`).join('') || '<tr><td colspan=7 class=dim>Nessun risultato</td></tr>';
+    $('lbBody').innerHTML = lb.map((r, i) => `<tr><td>${i + 1}</td><td>${r.date}</td><td>${r.call}</td><td>${r.min}</td><td>${r.qso}</td><td>${r.pts}</td><td>${r.err}%</td></tr>`).join('') || '<tr><td colspan=7 class=dim>' + T('Nessun risultato') + '</td></tr>';
   }
 
   const coefVis = () => $('coefBox').classList.toggle('hidden', $('contestType').value !== 'multi');
@@ -71,15 +71,15 @@
   $('start').onclick = async () => {
     const myCall = $('myCall').value.trim().toUpperCase(), myGrid = $('myGrid').value.trim().toUpperCase();
     const rf = parseFloat($('runFreq').value.replace(',', '.'));
-    if (!(rf >= 144.0 && rf <= 146.0)) { $('loadMsg').textContent = 'RUN FREQ deve essere tra 144.000 e 146.000 MHz.'; return; }
-    if (!/^[A-Z0-9\/]{3,}$/.test(myCall) || !Geo.validLoc(myGrid)) { $('loadMsg').textContent = 'Controlla nominativo e locator (6 caratteri).'; return; }
+    if (!(rf >= 144.0 && rf <= 146.0)) { $('loadMsg').textContent = T('RUN FREQ deve essere tra 144.000 e 146.000 MHz.'); return; }
+    if (!/^[A-Z0-9\/]{3,}$/.test(myCall) || !Geo.validLoc(myGrid)) { $('loadMsg').textContent = T('Controlla nominativo e locator (6 caratteri).'); return; }
     for (const k of ['myCall', 'myGrid', 'speed', 'duration', 'logger', 'noise', 'contestType', 'myProv', 'mySez', 'micLang', 'micEngine', 'activity', 'runFreq', 'voiceStyle', 'myVoice', 'myWpm', 'cwWpm', 'cwPitch', 'cwShare', 'qrm', 'bursts', 'recLang', 'recShare', 'coefs']) localStorage.setItem('vcs_' + k, $(k).value.toUpperCase ? $(k).value : '');
     for (const k of ['englishOnly', 'pileup', 'monitor', 'voiceIn', 'skimmer', 'beam', 'dbHelp']) localStorage.setItem('vcs_' + k, $(k).checked ? '1' : '0');
-    $('start').disabled = true; $('loadMsg').textContent = 'Caricamento voci e database…';
+    $('start').disabled = true; $('loadMsg').textContent = T('Caricamento voci e database…');
     try {
       if (!Audio.ctx) { await Audio.init(); await Sim.load(); }
       await Audio.ctx.resume(); Audio.stopAll();
-    } catch (e) { $('loadMsg').textContent = 'Errore: ' + e.message + ' (avvia tramite VHFContestTrainer.exe)'; $('start').disabled = false; return; }
+    } catch (e) { $('loadMsg').textContent = T('Errore: {0} (avvia tramite VHFContestTrainer.exe)', e.message); $('start').disabled = false; return; }
     const logger = $('logger').value;
     cfg = { myCall, myGrid, speed: $('speed').value, englishOnly: $('englishOnly').checked, pileup: $('pileup').checked,
       beam: $('beam').checked, az: +(localStorage.getItem('vcs_az') || 0), dbHelp: $('dbHelp').checked,
@@ -95,30 +95,30 @@
     if ($('myVoice').value === 'mine' && Audio.hasVoice('my_voice')) cfg.monitorVoice = 'my_voice';   // my recorded spelling (English); missing words from a synthetic voice
     $('txVoice').classList.toggle('hidden', cfg.monitorVoice !== 'my_voice' || !!cfg.external || cfg.contest === 'marconi');   // Marconi: I send CW
     const xk = cfg.contest === 'sezioni' ? 'SEZ' : (cfg.contest === 'lazio' || cfg.contest === 'ita') ? 'PROV' : '';   // same rule as Sim extraKind
-    $('thExtra').textContent = xk; $('thExtra').classList.toggle('hidden', !xk); $('fExtraBox').classList.toggle('hidden', !xk);
-    document.querySelector('.fields').classList.toggle('four', !!xk); $('fExtraLbl').textContent = '⌂ ' + (xk === 'SEZ' ? 'SEZIONE ARI' : 'PROVINCIA');
+    $('thExtra').textContent = T(xk); $('thExtra').classList.toggle('hidden', !xk); $('fExtraBox').classList.toggle('hidden', !xk);
+    document.querySelector('.fields').classList.toggle('four', !!xk); $('fExtraLbl').textContent = '⌂ ' + (xk === 'SEZ' ? T('SEZIONE ARI') : T('PROVINCIA'));
     $('multBox').classList.toggle('hidden', cfg.contest !== 'sezioni');
     const mb = cfg.contest === 'multi';
     $('bandSel').classList.toggle('hidden', !mb); $('thBand').classList.toggle('hidden', !mb); $('bandBox').classList.toggle('hidden', !mb); $('bandPtsBox').classList.toggle('hidden', !mb);
-    $('antBox').classList.toggle('hidden', !cfg.beam); $('dbHint').classList.toggle('hidden', !cfg.dbHelp); $('dbHint').textContent = 'DATABASE · scrivi un pezzo di nominativo o un locatore';
+    $('antBox').classList.toggle('hidden', !cfg.beam); $('dbHint').classList.toggle('hidden', !cfg.dbHelp); $('dbHint').textContent = T('DATABASE · scrivi un pezzo di nominativo o un locatore');
     const allCw = cfg.contest === 'marconi', anyCw = allCw || cfg.cwShare > 0, skimOn = $('skimmer').checked || allCw;   // Marconi: skimmer always on
     Skimmer.setEnabled(skimOn); Skimmer.setMyCall(myCall); $('skim').classList.toggle('hidden', !skimOn);
     $('cwFilt').classList.toggle('hidden', !anyCw); document.querySelectorAll('.cwKeys').forEach(e => e.classList.toggle('hidden', !anyCw));
-    cwFilter = false; Audio.setCwFilter(false); $('cwFilt').classList.remove('on'); $('cwFilt').textContent = 'FILTRO 2.7k';
-    $('entry').placeholder = allCw ? 'ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)'
-      : 'ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)'; $('skim').textContent = 'CW SKIMMER · in ascolto';
+    cwFilter = false; Audio.setCwFilter(false); $('cwFilt').classList.remove('on'); $('cwFilt').textContent = T('FILTRO 2.7k');
+    $('entry').placeholder = allCw ? T('ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)')
+      : T('ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)'); $('skim').textContent = T('CW SKIMMER · in ascolto');
     Audio.setNoise(+$('noise').value); Audio.setBursts(+$('bursts').value); Audio.setVolume(0.9 * +$('vol').value);
     Sim.setup(cfg, { onLog, onLogFix, onDouble, onAbort, onAsk, onAz, onTx, onHeard, onVfo, running: () => running });
     if (cfg.beam) drawAnt(Sim.az);
     showBand(); onVfo(Sim.vfo); showSpeed(); zoom = false; $('btnZoom').classList.remove('on'); wf.width = 0;
     $('hOp').textContent = myCall; $('hLoc').textContent = myGrid; $('hPile').classList.toggle('hidden', !cfg.pileup);
-    $('hLogger').textContent = logger === 'internal' ? 'LOG INTERNO' : logger.toUpperCase() + ' UDP';
+    $('hLogger').textContent = logger === 'internal' ? T('LOG INTERNO') : logger.toUpperCase() + ' UDP';
     $('logBody').innerHTML = ''; $('logEmpty').classList.remove('hidden'); updStats();
     $('setup').classList.add('hidden'); $('contest').classList.remove('hidden'); $('start').disabled = false; $('loadMsg').textContent = '';
     endAt = Date.now() + (+$('duration').value) * 60000; running = true; sentTo = null;
     if (logger !== 'internal') connectBridge(); else $('entry').focus();
     if (cfg.voice) startVoice();
-    setStatus(cfg.external ? 'In attesa di ' + logger.toUpperCase() + ' (UDP 12060)… premi F1/CQ nel logger' : 'READY — premi Invio o F1 per chiamare CQ');
+    setStatus(cfg.external ? T('In attesa di {0} (UDP 12060)… premi F1/CQ nel logger', logger.toUpperCase()) : T('READY — premi Invio o F1 per chiamare CQ'));
   };
   $('stop').onclick = () => finish();
   function finish() {
@@ -131,7 +131,8 @@
     VoiceIn.stop();
     Audio.stopAll(); Audio.ctx.suspend();                       // silence: nothing keeps playing after the contest
     $('contest').classList.add('hidden'); $('setup').classList.remove('hidden');
-    $('loadMsg').textContent = `FINE CONTEST — QSO: ${s.total} · validi: ${s.valid} · punti: ${s.points}${s.perBand ? ' (' + s.perBand.map(x => x.b + ': ' + x.pts + (x.coef !== 1 ? '×' + x.coef : '')).join(' + ') + ')' : ''} · errori: ${s.errPct}% · rate: ${s.rate}/h`;
+    $('loadMsg').textContent = T('FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h', s.total, s.valid,
+      s.points + (s.perBand ? ' (' + s.perBand.map(x => x.b + ': ' + x.pts + (x.coef !== 1 ? '×' + x.coef : '')).join(' + ') + ')' : ''), s.errPct, s.rate);
   }
 
   // ---------- clock ----------
@@ -200,7 +201,7 @@
   function toggleCwFilter() {
     if (!running) return;
     cwFilter = !cwFilter; Audio.setCwFilter(cwFilter, cfg.cwPitch || 600);
-    $('cwFilt').classList.toggle('on', cwFilter); $('cwFilt').textContent = cwFilter ? 'FILTRO 500' : 'FILTRO 2.7k';
+    $('cwFilt').classList.toggle('on', cwFilter); $('cwFilt').textContent = cwFilter ? T('FILTRO 500') : T('FILTRO 2.7k');
   }
   $('cwFilt').onclick = () => { toggleCwFilter(); $('entry').focus(); };
   function sendCwText() {
@@ -231,16 +232,24 @@
 
   // ---------- callbacks from Sim ----------
   function onTx(on) { $('txLamp').textContent = on ? 'TX' : 'RX'; $('txLamp').classList.toggle('tx', on); }
+  // gli errori del QSO restano in italiano dentro Sim (servono anche ai confronti): qui si traducono solo per lo schermo
+  const errTxt = (e) => {
+    let m = /^NIL: nessuna stazione (.*)$/.exec(e); if (m) return T('NIL: nessuna stazione {0}', m[1]);
+    m = /^NON COPIATO: (.*)$/.exec(e); if (m) return T('NON COPIATO: {0}', T(m[1]));
+    m = /^(SEZ|PROV) (.*)$/.exec(e); return m ? T(m[1]) + ' ' + T(m[2]) : e;
+  };
+  const errList = (q) => q.err.map(errTxt).join(', ');
   function onLog(q) {
     $('logEmpty').classList.add('hidden');
     const tr = document.createElement('tr'); q.tr = tr; logRow(q);
     $('logBody').prepend(tr); updStats();
-    setStatus(q.ok ? `QSO ${q.call} OK  +${q.pts} pt` : `QSO ${q.call} ERRATO: ${q.err.join(', ')}`);
+    setStatus(q.ok ? `QSO ${q.call} OK  +${q.pts} pt` : T('QSO {0} ERRATO: {1}', q.call, errList(q)));
   }
   // the station copied my report later (or not): update the row
-  function onLogFix(q) { if (q.tr) logRow(q); updStats(); setStatus(q.ok ? `QSO ${q.call} OK: ora ti ha copiato  +${q.pts} pt` : `${q.call} NON TI HA COPIATO: ${(q.err.find(x => /^NON COPIATO/.test(x)) || '').replace(/^NON COPIATO: /, '') || 'ripeti'}. Ripeti (F2)`); }
+  function onLogFix(q) { if (q.tr) logRow(q); updStats(); setStatus(q.ok ? T('QSO {0} OK: ora ti ha copiato  +{1} pt', q.call, q.pts)
+    : T('{0} NON TI HA COPIATO: {1}. Ripeti (F2)', q.call, T((q.err.find(x => /^NON COPIATO/.test(x)) || '').replace(/^NON COPIATO: /, '') || 'ripeti'))); }
   const ASK_NAME = { nr: 'il PROGRESSIVO', loc: 'il LOCATORE', prov: 'la PROVINCIA', sez: 'la SEZIONE ARI' };
-  function onAsk(st, k) { if (k) setStatus(`${st.call} chiede di ripetere ${ASK_NAME[k]}: premi F2 o Invio (riga vuota) per mandare solo quello`); }
+  function onAsk(st, k) { if (k) setStatus(T('{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello', st.call, T(ASK_NAME[k]))); }
   // ---------- antenna ----------
   function drawAnt(az) {
     const c = $('antDial'), g = c.getContext('2d'), r = 13;
@@ -260,44 +269,44 @@
   function dbHint(txt) {
     const st = Sim.stations || [], words = txt.toUpperCase().split(/\s+/).filter(Boolean), out = [];
     const worked = new Map(); for (const q of Sim.log) if (q.ok) worked.set(q.call, q.loc);
-    const tag = (c, l) => `${c} <span class="k">${l}</span>${worked.has(c) ? ' <span class="w">✓ A LOG</span>' : ''}`;
+    const tag = (c, l) => `${c} <span class="k">${l}</span>${worked.has(c) ? ' <span class="w">' + T('✓ A LOG') + '</span>' : ''}`;
     const loc = words.find(w => LOC4.test(w)), frag = words.find(w => w !== loc && /[A-Z]/.test(w) && /\d/.test(w) && w.length >= 2 && !LOC4.test(w));
     if (frag) {
       const f = frag.replace(/\?/g, ''), hits = st.filter(([c]) => c.includes(f)).sort((a, b) => (b[0].startsWith(f) - a[0].startsWith(f)) || a[0].length - b[0].length).slice(0, 8);
-      out.push(hits.length ? hits.map(([c, l]) => tag(c, l)).join(' · ') : `<span class="k">nessun nominativo con ${f}</span>`);
+      out.push(hits.length ? hits.map(([c, l]) => tag(c, l)).join(' · ') : `<span class="k">${T('nessun nominativo con {0}', f)}</span>`);
     }
     if (loc) {
       const hits = st.filter(([, l]) => loc.length === 6 ? l === loc : l.startsWith(loc)).slice(0, 8);
       const inLog = Sim.log.filter(q => q.ok && q.loc && (loc.length === 6 ? q.loc === loc : q.loc.startsWith(loc))).map(q => q.call);
       const brg = Geo.validLoc(cfg.myGrid) ? ` <span class="k">${Math.round(Geo.bearing(cfg.myGrid, loc.length === 6 ? loc : loc + 'LL'))}° ${Math.round(Geo.qrb(cfg.myGrid, loc.length === 6 ? loc : loc + 'LL'))} km</span>` : '';
-      out.push(`◎ ${loc}${brg}: ` + (inLog.length ? `<span class="w">a log: ${[...new Set(inLog)].join(' ')}</span> · ` : '') + (hits.length ? hits.map(([c]) => tag(c, '')).join(' ') : '<span class="k">nessuna stazione nel database</span>'));
+      out.push(`◎ ${loc}${brg}: ` + (inLog.length ? `<span class="w">${T('a log: {0}', [...new Set(inLog)].join(' '))}</span> · ` : '') + (hits.length ? hits.map(([c]) => tag(c, '')).join(' ') : '<span class="k">' + T('nessuna stazione nel database') + '</span>'));
     }
-    $('dbHint').innerHTML = out.length ? out.join('  │  ') : 'DATABASE · scrivi un pezzo di nominativo o un locatore';
+    $('dbHint').innerHTML = out.length ? out.join('  │  ') : T('DATABASE · scrivi un pezzo di nominativo o un locatore');
   }
-  function onAbort(st) { setStatus(st ? `TX INTERROTTA: ${st.call} ha sentito solo una parte. Ripeti (F2)` : 'TX INTERROTTA'); }
-  function onDouble(st) { setStatus(`DOPPIO con ${st.call}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)`); }
+  function onAbort(st) { setStatus(st ? T('TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)', st.call) : T('TX INTERROTTA')); }
+  function onDouble(st) { setStatus(T('DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)', st.call)); }
   // multiband: "432=2 1296=3 ..." -> { '432': 2, ... } (144 always counts 1)
   function parseCoef(s) { const o = {}; for (const m of (s || '').matchAll(/(\d{3,5})\s*[=:x×]\s*(\d+(?:[.,]\d+)?)/g)) o[m[1]] = parseFloat(m[2].replace(',', '.')); return o; }
   function showBand() {
-    const b = Sim.band; $('bandName').textContent = '∿ ' + (b.mhz >= 1000 ? (b.mhz / 1000).toLocaleString('it-IT') + ' GHz' : b.mhz + ' MHz') + (Sim.cwContest() ? ' CW' : ' SSB');
+    const b = Sim.band; $('bandName').textContent = '∿ ' + (b.mhz >= 1000 ? (b.mhz / 1000).toLocaleString(Lang.culture) + ' GHz' : b.mhz + ' MHz') + (Sim.cwContest() ? ' CW' : ' SSB');
     $('bandSel').value = b.b; $('hBand').textContent = b.b;
   }
   function stepBand(d) { const L = Sim.BANDS, i = L.indexOf(Sim.band); setBand(L[Math.max(0, Math.min(L.length - 1, i + d))].b); }
   function setBand(b) {
-    if (Sim.busy || Sim.working) { setStatus('Finisci il QSO prima di cambiare banda'); showBand(); return; }
+    if (Sim.busy || Sim.working) { setStatus(T('Finisci il QSO prima di cambiare banda')); showBand(); return; }
     Sim.setBand(b); showBand(); onVfo(Sim.vfo); wf.width = 0; updStats(); clearEntry();
-    setStatus('QSY ' + Sim.band.b + ' — progressivo ' + String(Sim.stats().nextNr).padStart(3, '0') + '. Chiama CQ (F1) o cerca in banda');
+    setStatus(T('QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda', Sim.band.b, String(Sim.stats().nextNr).padStart(3, '0')));
   }
   $('bandSel').onchange = () => { setBand($('bandSel').value); $('entry').focus(); };
   function logRow(q) {
-    const tr = q.tr; tr.className = q.ok ? '' : 'bad'; tr.title = q.ok ? '' : 'Errore: ' + q.err.join(', ') + (q.truth ? '  — corretto: ' + q.truth : '');
+    const tr = q.tr; tr.className = q.ok ? '' : 'bad'; tr.title = q.ok ? '' : T('Errore: {0}', errList(q)) + (q.truth ? T('  — corretto: {0}', q.truth) : '');
     tr.innerHTML = `<td>${q.utc}</td>${$('thBand').classList.contains('hidden') ? '' : '<td>' + (q.band || '144') + '</td>'}<td class=call>${q.call}</td><td>${q.rsS}</td><td>${q.nrS}</td><td>${q.rsR}</td><td>${q.nrR ? String(q.nrR).padStart(3, '0') : '---'}</td><td>${q.loc}</td>${$('thExtra').classList.contains('hidden') ? '' : '<td>' + (q.extra || '') + '</td>'}<td>${q.km}</td><td class=pts>${q.pts}${q.bonus ? ' <small class=amber>+' + q.bonus + '</small>' : ''}</td>`;
   }
   function updStats() {
     const s = Sim.stats();
     $('nextNr').textContent = String(s.nextNr).padStart(3, '0'); $('sPts').textContent = s.points; $('sValid').textContent = s.valid;
     $('sErr').textContent = s.errPct + '%'; $('sRate').textContent = s.rate; $('sAvg').textContent = s.avg + 'k';
-    $('sMult').textContent = s.mults; $('sQsoPts').textContent = s.qsoPts + ' pt QSO';
+    $('sMult').textContent = s.mults; $('sQsoPts').textContent = T('{0} pt QSO', s.qsoPts);
     if (s.perBand) $('bandPts').textContent = s.perBand.map(x => x.b + ': ' + x.pts + (x.coef !== 1 ? '×' + x.coef : '')).join(' · ') || '—';
     $('sBest').textContent = (s.best ? s.best.km : 0) + ' km'; $('sBestCall').textContent = s.best ? s.best.call + ' ' + s.best.loc : '---';
   }
@@ -394,14 +403,14 @@
   });
   $('btnZoom').onclick = () => { zoom = !zoom; $('btnZoom').classList.toggle('on', zoom); wc.fillStyle = '#000'; wc.fillRect(0, 0, wf.width, wf.height); $('entry').focus(); };
   $('btnRun').onclick = () => { Sim.setVfo(Sim.cqFreq); $('entry').focus(); };
-  function showSpeed() { $('btnSpd').textContent = 'VEL: ' + Sim.SPEED_NAME[Sim.speed]; }
+  function showSpeed() { $('btnSpd').textContent = T('VEL: {0}', T(Sim.SPEED_NAME[Sim.speed])); }
   function stepSpeed(dir) {
     if (!running) return;
     const L = Sim.SPEEDS, cur = Sim.speed === 'mixed' ? 'normal' : Sim.speed;
     const i = Math.max(0, Math.min(L.length - 1, L.indexOf(cur) + dir));
-    Sim.setSpeed(L[i]); showSpeed(); setStatus('Velocità spelling: ' + Sim.SPEED_NAME[L[i]]);
+    Sim.setSpeed(L[i]); showSpeed(); setStatus(T('Velocità spelling: {0}', T(Sim.SPEED_NAME[L[i]])));
   }
-  $('btnSpd').onclick = () => { const L = [...Sim.SPEEDS, 'mixed'], i = (L.indexOf(Sim.speed) + 1) % L.length; Sim.setSpeed(L[i]); showSpeed(); setStatus('Velocità spelling: ' + Sim.SPEED_NAME[L[i]]); $('entry').focus(); };
+  $('btnSpd').onclick = () => { const L = [...Sim.SPEEDS, 'mixed'], i = (L.indexOf(Sim.speed) + 1) % L.length; Sim.setSpeed(L[i]); showSpeed(); setStatus(T('Velocità spelling: {0}', T(Sim.SPEED_NAME[L[i]]))); $('entry').focus(); };
 
   /* old band monitor (replaced by the waterfall)
   const heard = new Map();
@@ -425,8 +434,8 @@
   // ---------- external logger bridge (N1MM Logger+ / QARTest UDP via local host) ----------
   function connectBridge() {
     es = new EventSource('/events');
-    es.onopen = () => setStatus('Collegato al ponte UDP — in ascolto di ' + cfg.logger.toUpperCase());
-    es.onerror = () => setStatus('Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe');
+    es.onopen = () => setStatus(T('Collegato al ponte UDP — in ascolto di {0}', cfg.logger.toUpperCase()));
+    es.onerror = () => setStatus(T('Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe'));
     es.onmessage = (ev) => {
       const m = JSON.parse(ev.data), f = m.f || {};
       const get = (...names) => { for (const n of names) for (const k in f) if (k.toLowerCase() === n.toLowerCase() && f[k]) return f[k]; return ''; };
@@ -476,12 +485,14 @@
       if (state === 'speaking' && txt) setStatus('🎙 ' + txt);
       if (state === 'idle' && !txt) release();
       if (state === 'loading' || state === 'ready') setStatus('🎙 ' + txt);
-      if (state === 'error') { release(); setStatus('Microfono: ' + txt); }
+      if (state === 'error') { release(); setStatus(T('Microfono: {0}', txt)); }
     }, cfg.micEngine);
   }
   drawLb();
-  // heartbeat: the host program closes itself a few minutes after this window is closed
-  setInterval(() => fetch('/ping', { cache: 'no-store' }).catch(() => {}), 15000); fetch('/ping').catch(() => {});
+  // heartbeat: the host program closes itself a few minutes after this window is closed (it also learns the language of its own messages)
+  const ping = () => fetch('/ping?lang=' + Lang.code, { cache: 'no-store' }).catch(() => {});
+  setInterval(ping, 15000);
+  Lang.onChange(() => { ping(); drawLb(); drawRecs(); fillSinks(); $('loadMsg').textContent = ''; });     // lists drawn by the code
   // ---------- audio diagnostics: output meter, auto-resume, test ----------
   const resumeAudio = () => { if (Audio.ctx && Audio.ctx.state !== 'running') Audio.ctx.resume(); };
   document.addEventListener('pointerdown', resumeAudio); document.addEventListener('keydown', resumeAudio);
@@ -492,7 +503,7 @@
     if (!Audio.ctx || !running) return;
     const st = Audio.ctx.state, lv = Audio.level(), db = 20 * Math.log10(lv + 1e-6);
     $('sMeter').style.clipPath = 'inset(0 ' + (100 - Math.max(0, Math.min(100, (db + 50) * 2))) + '% 0 0)';
-    $('sAudio').textContent = st === 'running' ? '' : 'AUDIO OFF — clic qui'; $('sAudio').className = st === 'running' ? '' : 'off';
+    $('sAudio').textContent = st === 'running' ? '' : T('AUDIO OFF — clic qui'); $('sAudio').className = st === 'running' ? '' : 'off';
   }, 120);
   // sound cards: output (radio USB codecs / virtual cables are often the system default) and microphone for Voice Input
   const esc = (t) => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -501,32 +512,32 @@
     $(id).innerHTML = '<option value="">' + none + '</option>' + list.filter(d => d.deviceId && d.deviceId !== 'default' && d.deviceId !== 'communications')
       .map((d, i) => '<option value="' + esc(d.deviceId) + '">' + esc(d.label || word + ' ' + (i + 1)) + '</option>').join('');
     $(id).value = cur; if ($(id).value !== cur) $(id).value = '';
-    if (cur && !$(id).value) $(id).insertAdjacentHTML('beforeend', '<option value="' + esc(cur) + '" disabled>(scheda scelta non collegata)</option>');
+    if (cur && !$(id).value) $(id).insertAdjacentHTML('beforeend', '<option value="' + esc(cur) + '" disabled>' + T('(scheda scelta non collegata)') + '</option>');
   }
   async function fillSinks() {
     if (!navigator.mediaDevices?.enumerateDevices) return;
     const all = await navigator.mediaDevices.enumerateDevices();
-    fillSel('sink', all.filter(d => d.kind === 'audiooutput'), 'vcs_sink', 'Predefinita di sistema', 'Uscita');
-    fillSel('micDev', all.filter(d => d.kind === 'audioinput'), 'vcs_mic', 'Predefinito di sistema', 'Microfono');
-    if (!HTMLMediaElement.prototype.setSinkId) { $('sink').disabled = true; $('sink').title = 'Questo browser non permette di scegliere l\'uscita: usa Chrome o Edge'; }
+    fillSel('sink', all.filter(d => d.kind === 'audiooutput'), 'vcs_sink', T('Predefinita di sistema'), T('Uscita'));
+    fillSel('micDev', all.filter(d => d.kind === 'audioinput'), 'vcs_mic', T('Predefinito di sistema'), T('Microfono'));
+    if (!HTMLMediaElement.prototype.setSinkId) { $('sink').disabled = true; $('sink').title = T('Questo browser non permette di scegliere l\'uscita: usa Chrome o Edge'); }
   }
   fillSinks();
   navigator.mediaDevices?.addEventListener?.('devicechange', fillSinks);     // a USB codec plugged in or removed
-  $('micDev').onchange = () => { localStorage.setItem('vcs_mic', $('micDev').value); $('loadMsg').textContent = 'Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).'; };
+  $('micDev').onchange = () => { localStorage.setItem('vcs_mic', $('micDev').value); $('loadMsg').textContent = T('Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).'); };
   // Edge/Chrome show the names (and the real ids) of the sound cards only after the microphone permission:
   // without it the lists stay at "Predefinita". Ask once by itself, and explain what is wrong when it fails.
   async function askDevices(quiet) {
     try { const s = await navigator.mediaDevices.getUserMedia({ audio: true }); s.getTracks().forEach(t => t.stop()); }
     catch (e) {
       if (!quiet) $('loadMsg').innerHTML = e.name === 'NotFoundError'
-        ? 'Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.'
-        : e.name === 'NotReadableError' ? 'Il microfono è occupato da un altro programma: chiudilo e riprova.'
-        : 'Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.';
+        ? T('Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.')
+        : e.name === 'NotReadableError' ? T('Il microfono è occupato da un altro programma: chiudilo e riprova.')
+        : T('Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.');
       await fillSinks(); return false;
     }
     await fillSinks();
     const n = (await navigator.mediaDevices.enumerateDevices()).filter(d => d.label && d.deviceId !== 'default' && d.deviceId !== 'communications').length;
-    if (!quiet) $('loadMsg').textContent = n ? n + ' schede audio trovate.' : 'Nessuna scheda con nome: riprova dopo aver collegato la scheda.';
+    if (!quiet) $('loadMsg').textContent = n ? T('{0} schede audio trovate.', n) : T('Nessuna scheda con nome: riprova dopo aver collegato la scheda.');
     return true;
   }
   $('listSinks').onclick = () => askDevices(false);
@@ -537,7 +548,7 @@
       else if (st === 'prompt' && !localStorage.getItem('vcs_askedMic')) { localStorage.setItem('vcs_askedMic', '1'); await askDevices(true); }
     } catch (e) {}
   })();
-  $('sink').onchange = async () => { localStorage.setItem('vcs_sink', $('sink').value); try { await Audio.setSink($('sink').value); } catch (e) { $('loadMsg').textContent = 'Uscita non disponibile: ' + e.message; } };
+  $('sink').onchange = async () => { localStorage.setItem('vcs_sink', $('sink').value); try { await Audio.setSink($('sink').value); } catch (e) { $('loadMsg').textContent = T('Uscita non disponibile: {0}', e.message); } };
   $('native').value = localStorage.getItem('vcs_native') || '0';
   $('native').onchange = () => { localStorage.setItem('vcs_native', $('native').value); if (Audio.ctx) location.reload(); };
   // a beep through a plain <audio> element: a different path from the Web Audio engine
@@ -551,19 +562,19 @@
     await el.play();
   }
   $('testAudio').onclick = async () => {
-    $('loadMsg').textContent = 'Prova audio…';
+    $('loadMsg').textContent = T('Prova audio…');
     try {
       if (!Audio.ctx) { await Audio.init(); await Sim.load(); }
       await Audio.ctx.resume(); Audio.setVolume(0.9 * +$('vol').value);
       const v = Audio.voicesFor('en')[0];
       await Audio.transmit({ voice: v, speed: 'normal', pitch: 1, micLow: 50, micPeak: 0, proc: 1.8, snr: 25, freq: Audio.vfo + 40, qsbDepth: 0, qsbPeriod: 5, qsbPhase: 0 },
         ['L_I', 120, 'L_C', 120, 'D_8', 120, 'L_T', 120, 'L_E', 120, 'L_M'], 0.2);
-      setTimeout(() => $('loadMsg').textContent = 'Stato audio: ' + Audio.ctx.state + ' · ' + Audio.ctx.sampleRate + ' Hz · livello ' + (20 * Math.log10(Audio.level() + 1e-6)).toFixed(0) + ' dBFS. Fra poco un BEEP.', 1500);
+      setTimeout(() => $('loadMsg').textContent = T('Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.', Audio.ctx.state, Audio.ctx.sampleRate, (20 * Math.log10(Audio.level() + 1e-6)).toFixed(0)), 1500);
       setTimeout(async () => {
-        try { await beep(); } catch (e) { $('loadMsg').textContent += ' BEEP bloccato: ' + e.message; return; }
-        $('loadMsg').textContent = 'Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.';
+        try { await beep(); } catch (e) { $('loadMsg').textContent += ' ' + T('BEEP bloccato: {0}', e.message); return; }
+        $('loadMsg').textContent = T('Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.');
       }, 3500);
-    } catch (e) { $('loadMsg').textContent = 'Errore audio: ' + e.message; }
+    } catch (e) { $('loadMsg').textContent = T('Errore audio: {0}', e.message); }
   };
   if (location.hash === "#autostart") setTimeout(() => $("start").click(), 300);   // test hook
 })();
