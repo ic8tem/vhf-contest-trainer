@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Έλεγχος της βάσης σταθμών (διακριτικά και locator)
+Guida	Οδηγός
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Κάθε μπάντα: βαθμοί σε km. Σύνολο = 144 + άθροισμα(μπάντα × συντελεστής)
+vuoto = non socio	κενό = όχι μέλος
+Livello audio in uscita — clic per riattivare l'audio	Στάθμη ήχου εξόδου — κλικ για να ενεργοποιηθεί ξανά ο ήχος
+F12: filtro CW stretto 500 Hz sul pitch	F12: στενό φίλτρο CW 500 Hz στον τόνο
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Κεραία: Ctrl+← → ±10°, Ctrl+Shift ±45°, κλικ ή ροδέλα στην πυξίδα
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Οι εκπομπές σας χρησιμοποιούν την ηχογραφημένη φωνή σας (Η ΦΩΝΗ ΜΟΥ στις ρυθμίσεις)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Αλλαγή μπάντας (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Ροδέλα: 20 Hz · Shift+ροδέλα: 500 Hz · Ctrl+ροδέλα: 5 kHz
+Velocità spelling (tasti + / −)	Ταχύτητα συλλαβισμού (πλήκτρα + / −)
+Zoom ±25 kHz	Zoom ±25 kHz
+Torna alla frequenza di RUN	Επιστροφή στη συχνότητα RUN
+Clic: sintonizza · rotella: VFO	Κλικ: συντονισμός · ροδέλα: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: κείμενο που αποκωδικοποιείται από τον ήχο που ακούτε
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / κλήση / log   (F1 CQ · F5 επανάληψη · F6 NR? · F7 LOC? · Esc σταματά το TX / καθαρίζει)
+F6: chiedi di ripetere solo il progressivo	F6: ζητά επανάληψη μόνο του αύξοντα αριθμού
+F7: chiedi di ripetere solo il locatore	F7: ζητά επανάληψη μόνο του locator
+CONTEST SETUP	ΡΥΘΜΙΣΕΙΣ ΔΙΑΓΩΝΙΣΜΟΥ
+CONFIGURE	ΡΥΘΜΙΣΕΙΣ
+REGISTRAZIONI	ΗΧΟΓΡΑΦΗΣΕΙΣ
+LEADERBOARD	ΚΑΤΑΤΑΞΗ
+HELP	ΒΟΗΘΕΙΑ
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 Νοέμβριος (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Διαγωνισμός Lazio (RS + NR + LOC + PROV · km × συντ. ζώνης)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	Διαγωνισμός τμημάτων ARI (RS + NR + LOC + SEZ · km × αρ. τμημάτων)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, χωρίς αύξοντα · km + μπόνους τετραγώνων)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Γενικός ιταλικός εθνικός (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Πολλές μπάντες 144 MHz – 24 GHz (RS + NR + LOC · km ανά μπάντα, γενική × συντ.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	ΣΥΝΤΕΛΕΣΤΕΣ ΓΕΝΙΚΗΣ (μόνο από 432 και πάνω· 144 = 1)
+MY PROV	Η ΕΠΑΡΧΙΑ ΜΟΥ
+MY SEZ ARI	ΤΟ ΤΜΗΜΑ ARI ΜΟΥ
+SPELLING SPEED	ΤΑΧΥΤΗΤΑ ΣΥΛΛΑΒΙΣΜΟΥ
+Molto lento	Πολύ αργά
+Lento	Αργά
+Normale	Κανονικά
+Veloce	Γρήγορα
+Molto veloce	Πολύ γρήγορα
+Misto (ogni stazione diversa)	Μικτά (κάθε σταθμός διαφορετικά)
+MY VOICE (TX)	Η ΦΩΝΗ ΜΟΥ (TX)
+Sintetica (automatica)	Συνθετική (αυτόματα)
+La mia voce registrata (IC8TEM)	Η ηχογραφημένη φωνή μου (IC8TEM)
+VOICE STYLE	ΥΦΟΣ ΦΩΝΗΣ
+Cantilena (operatori anziani)	Τραγουδιστά (παλαιότεροι χειριστές)
+Misto	Μικτά
+Speller neutro	Ουδέτερος συλλαβισμός
+DURATION	ΔΙΑΡΚΕΙΑ
+Interno	Εσωτερικό
+MIC LANG	ΓΛΩΣΣΑ ΜΙΚΡΟΦΩΝΟΥ
+MIC ENGINE	ΑΝΑΓΝΩΡΙΣΗ ΦΩΝΗΣ
+Offline (Vosk, senza internet)	Εκτός σύνδεσης (Vosk, χωρίς internet)
+Online (Edge/Chrome)	Σε σύνδεση (Edge/Chrome)
+NOISE	ΘΟΡΥΒΟΣ
+Basso	Χαμηλός
+Alto	Υψηλός
+BAND ACTIVITY (S&P)	ΚΙΝΗΣΗ ΣΤΗΝ ΜΠΑΝΤΑ (S&P)
+Nessuna (solo RUN)	Καμία (μόνο RUN)
+5 stazioni in CQ	5 σταθμοί καλούν CQ
+10 stazioni in CQ	10 σταθμοί καλούν CQ
+20 stazioni in CQ	20 σταθμοί καλούν CQ
+RUN FREQ (MHz)	ΣΥΧΝΟΤΗΤΑ RUN (MHz)
+RISPOSTE IN CW (QSO MISTI)	ΑΠΑΝΤΗΣΕΙΣ ΣΕ CW (ΜΙΚΤΑ QSO)
+Nessuna	Καμία
+Qualcuna	Μερικές
+Spesso	Συχνά
+QRM IN RUN	QRM ΣΤΟ RUN
+Nessuno	Κανένα
+Leggero (1 stazione)	Ελαφρύ (1 σταθμός)
+Forte (2–3 stazioni)	Ισχυρό (2–3 σταθμοί)
+RUMORI INTERMITTENTI	ΔΙΑΚΟΠΤΟΜΕΝΟΙ ΘΟΡΥΒΟΙ
+Ogni tanto	Πού και πού
+MY CW SPEED (WPM)	Η ΤΑΧΥΤΗΤΑ CW ΜΟΥ (WPM)
+CW SPEED STAZIONI	ΤΑΧΥΤΗΤΑ CW ΣΤΑΘΜΩΝ
+Lento (12–20 WPM)	Αργά (12–20 WPM)
+Normale (16–28 WPM)	Κανονικά (16–28 WPM)
+Veloce (22–32 WPM)	Γρήγορα (22–32 WPM)
+Molto veloce (28–40 WPM)	Πολύ γρήγορα (28–40 WPM)
+English Only	Μόνο αγγλικά
+Pileup Mode	Λειτουργία pileup
+TX Monitor (ascolta la mia trasmissione)	Ακρόαση TX (ακούω την εκπομπή μου)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (αποκωδικοποιεί όποιον σας καλεί σε CW)
+Antenna direttiva (puntala con Ctrl+← →)	Κατευθυντική κεραία (στρέψτε με Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Βοήθεια βάσης (διακριτικό ↔ locator, ήδη στο log)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Φωνητική εισαγωγή (μιλήστε στο μικρόφωνο: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	ΕΞΟΔΟΣ ΗΧΟΥ
+Predefinita di sistema	Προεπιλογή συστήματος
+MICROFONO (Voice Input)	ΜΙΚΡΟΦΩΝΟ (Φωνητική εισαγωγή)
+Predefinito di sistema	Προεπιλογή συστήματος
+MODALITÀ AUDIO	ΛΕΙΤΟΥΡΓΙΑ ΗΧΟΥ
+Standard (16 kHz)	Τυπική (16 kHz)
+Compatibile (frequenza della scheda)	Συμβατή (συχνότητα της κάρτας)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 ΛΙΣΤΑ ΚΑΡΤΩΝ ΗΧΟΥ (έξοδοι και μικρόφωνα με το όνομά τους: ο browser ζητά άδεια για το μικρόφωνο)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 ΔΟΚΙΜΗ ΗΧΟΥ: θόρυβος + φωνή, μετά ένα ΜΠΙΠ
+START SIMULATION	ΕΝΑΡΞΗ ΠΡΟΣΟΜΟΙΩΣΗΣ
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Φορτώστε τα αρχεία WAV με QSO που ηχογράφησε το N1MM (ή άλλα προγράμματα). Η αναγνώριση εκτός σύνδεσης βρίσκει το διακριτικό και το σημείο όπου λέγεται: στον διαγωνισμό αυτές οι αληθινές φωνές σας καλούν μαζί με τις συνθετικές. Αν το διακριτικό είναι στο όνομα του αρχείου (όπως στο N1MM), χρησιμοποιείται αυτό. Ελέγξτε τη στήλη CALL και διορθώστε αν χρειάζεται. Τα αρχεία μένουν μόνο σε αυτόν τον υπολογιστή.
+LINGUA DELLE REGISTRAZIONI	ΓΛΩΣΣΑ ΗΧΟΓΡΑΦΗΣΕΩΝ
+USO NEL CONTEST	ΧΡΗΣΗ ΣΤΟΝ ΔΙΑΓΩΝΙΣΜΟ
+Non usare	Χωρίς χρήση
+1 chiamata su 5	1 κλήση στις 5
+Metà delle chiamate	Οι μισές κλήσεις
+Solo le mie registrazioni	Μόνο οι ηχογραφήσεις μου
+📂 CARICA FILE WAV	📂 ΦΟΡΤΩΣΗ ΑΡΧΕΙΩΝ WAV
+SENTITO	ΑΚΟΥΣΤΗΚΕ
+SEC	ΔΕΥΤ
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 ΔΙΑΓΡΑΦΗ ΟΛΩΝ ΤΩΝ ΗΧΟΓΡΑΦΗΣΕΩΝ
+DATA	ΗΜΕΡ.
+PUNTI	ΒΑΘΜΟΙ
+ERR	ΛΑΘΗ
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   ΚΑΝΕΝΑ QSO
+FILTRO 2.7k	ΦΙΛΤΡΟ 2.7k
+🎙 TX: la mia voce	🎙 TX: η φωνή μου
+VEL	ΤΑΧ
+CW SKIMMER · in ascolto	CW SKIMMER · ακούει
+▣ CALLSIGN	▣ ΔΙΑΚΡΙΤΙΚΟ
+▢ RCVD SERIAL	▢ ΛΗΦΘΕΙΣ ΑΡ.
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) ΕΠΟΜΕΝΟ NR
+🏆 LIVE STATS	🏆 ΖΩΝΤΑΝΑ ΣΤΑΤΙΣΤΙΚΑ
+TOTAL POINTS	ΣΥΝΟΛΟ ΒΑΘΜΩΝ
+VALID QSOS	ΕΓΚΥΡΑ QSO
+ERRORS	ΛΑΘΗ
+RATE/H	QSO/ΩΡΑ
+AVG QRB	ΜΕΣΟ QRB
+SEZIONI (MOLT.)	ΤΜΗΜΑΤΑ (ΠΟΛ.)
+PUNTI PER BANDA	ΒΑΘΜΟΙ ΑΝΑ ΜΠΑΝΤΑ
+BEST DX	ΚΑΛΥΤΕΡΟ DX
+READY	ΕΤΟΙΜΟ
+F5: REPEAT	F5: ΕΠΑΝΑΛΗΨΗ
+ESC: STOP TX	ESC: ΣΤΟΠ TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: ΚΕΙΜΕΝΟ ΣΕ CW
+F12: FILTRO CW	F12: ΦΙΛΤΡΟ CW
+↑↓ / ROTELLA: VFO	↑↓ / ΡΟΔΕΛΑ: VFO
++ / −: VEL	+ / −: ΤΑΧ
+CTRL+↑↓: BANDA	CTRL+↑↓: ΜΠΑΝΤΑ
+? HELP	? ΒΟΗΘΕΙΑ
+Archivio non disponibile: {0}	Το αρχείο δεν είναι διαθέσιμο: {0}
+Ascolta il pezzo usato	Ακούστε το τμήμα που χρησιμοποιείται
+Elimina	Διαγραφή
+Nessuna registrazione.	Καμία ηχογράφηση.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	{0} ηχογραφήσεις, {1} έτοιμες για τον διαγωνισμό (γράψτε το CALL όπου είναι κόκκινο).
+{0} registrazioni, {1} pronte per il contest.	{0} ηχογραφήσεις, {1} έτοιμες για τον διαγωνισμό.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Αρχείο {0}/{1}: {2}  (την πρώτη φορά φορτώνει η αναγνώριση, λίγα δευτερόλεπτα)
+Errore: {0}	Σφάλμα: {0}
+Cancellare tutte le registrazioni caricate?	Διαγραφή όλων των φορτωμένων ηχογραφήσεων;
+Nessun risultato	Κανένα αποτέλεσμα
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	Η ΣΥΧΝΟΤΗΤΑ RUN πρέπει να είναι μεταξύ 144.000 και 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	Ελέγξτε διακριτικό και locator (6 χαρακτήρες).
+Caricamento voci e database…	Φόρτωση φωνών και βάσης δεδομένων…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Σφάλμα: {0} (ξεκινήστε το με το VHFContestTrainer.exe)
+SEZIONE ARI	ΤΜΗΜΑ ARI
+PROVINCIA	ΕΠΑΡΧΙΑ
+DATABASE · scrivi un pezzo di nominativo o un locatore	ΒΑΣΗ ΔΕΔΟΜΕΝΩΝ · γράψτε μέρος διακριτικού ή έναν locator
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / κλήση / log   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter κείμενο σε CW · F12 φίλτρο 500 Hz · Esc σταματά το TX)
+LOG INTERNO	ΕΣΩΤΕΡΙΚΟ LOG
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Αναμονή για {0} (UDP 12060)… πατήστε F1/CQ στο πρόγραμμα log
+READY — premi Invio o F1 per chiamare CQ	ΕΤΟΙΜΟ — πατήστε Enter ή F1 για κλήση CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	ΤΕΛΟΣ ΔΙΑΓΩΝΙΣΜΟΥ — QSO: {0} · έγκυρα: {1} · βαθμοί: {2} · λάθη: {3}% · ρυθμός: {4}/ώρα
+FILTRO 500	ΦΙΛΤΡΟ 500
+NIL: nessuna stazione {0}	NIL: κανένας σταθμός {0}
+NON COPIATO: {0}	ΔΕΝ ΕΛΗΦΘΗ: {0}
+QSO {0} ERRATO: {1}	QSO {0} ΛΑΘΟΣ: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: τώρα σας έλαβε  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} ΔΕΝ ΣΑΣ ΕΛΑΒΕ: {1}. Επαναλάβετε (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} ζητά να επαναλάβετε {1}: πατήστε F2 ή Enter (κενή γραμμή) για να στείλετε μόνο αυτό
+✓ A LOG	✓ ΣΤΟ LOG
+nessun nominativo con {0}	κανένα διακριτικό με {0}
+a log: {0}	στο log: {0}
+nessuna stazione nel database	κανένας σταθμός στη βάση
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX ΔΙΑΚΟΠΗΚΕ: {0} άκουσε μόνο ένα μέρος. Επαναλάβετε (F2)
+TX INTERROTTA	TX ΔΙΑΚΟΠΗΚΕ
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	ΔΙΠΛΗ ΕΚΠΟΜΠΗ με {0}: εξέπεμπε ακόμη και δεν σας άκουσε. Περιμένετε να τελειώσει και επαναλάβετε (F2)
+Finisci il QSO prima di cambiare banda	Τελειώστε το QSO πριν αλλάξετε μπάντα
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — αύξων αριθμός {1}. Καλέστε CQ (F1) ή ψάξτε στην μπάντα
+  — corretto: {0}	  — σωστό: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	ΤΑΧ: {0}
+Velocità spelling: {0}	Ταχύτητα συλλαβισμού: {0}
+Collegato al ponte UDP — in ascolto di {0}	Σύνδεση με τη γέφυρα UDP — ακρόαση {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	Η γέφυρα UDP δεν είναι προσβάσιμη: ξεκινήστε το πρόγραμμα με το VHFContestTrainer.exe
+Microfono: {0}	Μικρόφωνο: {0}
+AUDIO OFF — clic qui	ΗΧΟΣ ΚΛΕΙΣΤΟΣ — κλικ εδώ
+(scheda scelta non collegata)	(η επιλεγμένη κάρτα δεν είναι συνδεδεμένη)
+Uscita	Έξοδος
+Microfono	Μικρόφωνο
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	Αυτός ο browser δεν επιτρέπει επιλογή εξόδου: χρησιμοποιήστε Chrome ή Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Επιλέχθηκε μικρόφωνο: ισχύει από την επόμενη εκκίνηση της φωνητικής εισαγωγής (εκτός σύνδεσης/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Δεν βρέθηκε είσοδος ήχου: χωρίς μικρόφωνο (μετράει και το USB codec του πομποδέκτη) ο Edge και ο Chrome δεν δείχνουν τα ονόματα των καρτών. Συνδέστε ή ενεργοποιήστε μια είσοδο και δοκιμάστε ξανά.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	Το μικρόφωνο χρησιμοποιείται από άλλο πρόγραμμα: κλείστε το και δοκιμάστε ξανά.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Η άδεια μικροφώνου δεν δόθηκε. Στον Edge: εικονίδιο λουκέτου (ή κάμερας) πάνω → Μικρόφωνο → Να επιτρέπεται. Στα Windows: Ρυθμίσεις › Προστασία προσωπικών δεδομένων › Μικρόφωνο → "Να επιτρέπεται στις εφαρμογές υπολογιστή η πρόσβαση στο μικρόφωνο". Μετά δοκιμάστε ξανά.
+{0} schede audio trovate.	Βρέθηκαν {0} κάρτες ήχου.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Καμία κάρτα με όνομα: συνδέστε την κάρτα και δοκιμάστε ξανά.
+Uscita non disponibile: {0}	Η έξοδος δεν είναι διαθέσιμη: {0}
+Prova audio…	Δοκιμή ήχου…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Κατάσταση ήχου: {0} · {1} Hz · στάθμη {2} dBFS. Σε λίγο ένα ΜΠΙΠ.
+BEEP bloccato: {0}	Το ΜΠΙΠ εμποδίστηκε: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Ακούτε μόνο το ΜΠΙΠ; Βάλτε ΛΕΙΤΟΥΡΓΙΑ ΗΧΟΥ = Συμβατή. Δεν ακούτε τίποτα; Επιλέξτε άλλη συσκευή στο ΕΞΟΔΟΣ ΗΧΟΥ (πατήστε πρώτα ΛΙΣΤΑ ΚΑΡΤΩΝ ΗΧΟΥ) και δοκιμάστε ξανά.
+Errore audio: {0}	Σφάλμα ήχου: {0}
+lib/vosk.js mancante	λείπει το lib/vosk.js
+carico il riconoscimento offline ({0})…	φόρτωση αναγνώρισης εκτός σύνδεσης ({0})…
+riconoscimento offline pronto ({0} parole)	η αναγνώριση εκτός σύνδεσης είναι έτοιμη ({0} λέξεις)
+riconoscimento del browser non disponibile: usa Edge o Chrome	η αναγνώριση φωνής του browser δεν είναι διαθέσιμη: χρησιμοποιήστε Edge ή Chrome
+riconoscimento…	αναγνώριση…
+il PROGRESSIVO	τον ΑΥΞΟΝΤΑ ΑΡΙΘΜΟ
+il LOCATORE	τον LOCATOR
+la PROVINCIA	την ΕΠΑΡΧΙΑ
+la SEZIONE ARI	το ΤΜΗΜΑ ARI
+MOLTO LENTO	ΠΟΛΥ ΑΡΓΑ
+LENTO	ΑΡΓΑ
+NORMALE	ΚΑΝΟΝΙΚΑ
+VELOCE	ΓΡΗΓΟΡΑ
+MOLTO VELOCE	ΠΟΛΥ ΓΡΗΓΟΡΑ
+MISTO	ΜΙΚΤΑ
+hai interrotto la trasmissione	διακόψατε την εκπομπή
+hai trasmesso sopra di lui	εκπέμψατε πάνω του
+(nessuna)	(κανένα)
+SEZ	ΤΜΗΜ
+ripeti	επαναλάβετε
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Έλεγχος βάσης σταθμών
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Τα log των διαγωνισμών σας: από αυτά παίρνονται αληθινά διακριτικά και locator και διορθώνεται η βάση
+Cerca nominativo o locatore	Αναζήτηση διακριτικού ή locator
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Ελέγχει διακριτικά και locator: μορφή, ανύπαρκτα ιταλικά προθέματα, locator μακριά από τη χώρα του προθέματος, ίδιο διακριτικό με πολλά locator. Το CSV είναι του ρομπότ της IARU (<code>"CALL";"LOCATOR"</code> ανά γραμμή). Το <b>Χρήση στον trainer</b> αποθηκεύει την καθαρή έκδοση σε αυτόν τον browser: ο διαγωνισμός θα χρησιμοποιεί αυτήν αντί για την ενσωματωμένη βάση.
+🗂 Verifica database stazioni	🗂 Έλεγχος βάσης σταθμών
+Database incluso	Ενσωματωμένη βάση
+📂 Apri CSV…	📂 Άνοιγμα CSV…
+📥 Correggi con ADIF / EDI…	📥 Διόρθωση με ADIF / EDI…
+⬇ CSV pulito	⬇ Καθαρό CSV
+⬇ CSV errori	⬇ CSV λαθών
+Usa nel trainer	Χρήση στον trainer
+RIGA	ΓΡΑΜΜΗ
+NOMINATIVO	ΔΙΑΚΡΙΤΙΚΟ
+LOCATORE	LOCATOR
+PROBLEMA	ΠΡΟΒΛΗΜΑ
+CORREZIONE PROPOSTA	ΠΡΟΤΕΙΝΟΜΕΝΗ ΔΙΟΡΘΩΣΗ
+nel database a {0}	στη βάση στο {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	στη βάση στο {0} (και ο locator έχει έναν λάθος χαρακτήρα)
+esiste, ma a {0} km	υπάρχει, αλλά στα {0} km
+non presente nel database	δεν υπάρχει στη βάση
+uguale alla riga {0}	ίδια με τη γραμμή {0}
+formato del nominativo	μορφή του διακριτικού
+manca il nominativo	λείπει το διακριτικό
+formato del locatore (6 caratteri, es. JN70CN)	μορφή του locator (6 χαρακτήρες, π.χ. JN70CN)
+manca il locatore	λείπει ο locator
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	δεν υπάρχει στην Ιταλία (IK9/IZ9, IT μόνο 9, IS μόνο 0, IN και IV μόνο 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	δύο ψηφία περιοχής: ένα κανονικό ιταλικό διακριτικό έχει ένα (π.χ. I22NNZ: το W είναι κάτω από το 2, άρα IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	ανύπαρκτο πρόθεμα (οι αρχάριοι UK είναι 2E0 2W0 2M0 2I0 2D0 2J0 2U0· το E0 δεν έχει αποδοθεί)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 και μετά ψηφίο: μάλλον DO με το γράμμα O γραμμένο ως μηδέν
+{0}: atteso {1}	{0}: αναμενόταν {1}
+{0} locatori, distanti fino a {1} km	{0} locator, σε απόσταση έως {1} km
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} υπάρχει {1} φορές στη βάση στον ίδιο locator ({2}), {3} μόνο μία φορά
+da confermare	προς επιβεβαίωση
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} και IK{0} είναι η ίδια άδεια: {1} ({2} φορές) και {3} ({4} φορές) δεν μπορούν να υπάρχουν και τα δύο
+stesso numero di presenze: scegli tu	ίδιος αριθμός εμφανίσεων: επιλέξτε εσείς
+nell'elenco delle correzioni confermate	στη λίστα των επιβεβαιωμένων διορθώσεων
+{0} — {1} stazioni pulite	{0} — {1} καθαροί σταθμοί
+database incluso ({0} stazioni)	ενσωματωμένη βάση ({0} σταθμοί)
+database corretto con {0} log	βάση διορθωμένη με {0} log
+righe · {0} buone	γραμμές · {0} καλές
+{0} segnalazioni (prime 1000)	{0} επισημάνσεις (τα πρώτα 1000)
+{0} segnalazioni	{0} επισημάνσεις
+tenuto com'è (scelta tua)	έμεινε ως έχει (δική σας επιλογή)
+annulla	αναίρεση
+sicura	σίγουρη
+possibile	πιθανή
+Sì, è questo	Ναι, αυτό είναι
+No, il nominativo è giusto	Όχι, το διακριτικό είναι σωστό
+Nel trainer ora è attivo: {0}	Ενεργή τώρα στον trainer: {0}
+torna al database incluso	επιστροφή στην ενσωματωμένη βάση
+Nel trainer ora è attivo il database incluso.	Στον trainer είναι τώρα ενεργή η ενσωματωμένη βάση.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	Δεν βρέθηκε έγκυρο QSO στα αρχεία (χρειάζονται διακριτικό και locator 6 χαρακτήρων).
+Dai tuoi log	Από τα log σας
+{0} QSO, {1} stazioni	{0} QSO, {1} σταθμοί
+{0} nuove	{0} νέοι
+{0} locatori corretti	{0} locator διορθώθηκαν
+{0} confermate	{0} επιβεβαιωμένοι
+Correzioni:	Διορθώσεις:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Πατήστε <b>Χρήση στον trainer</b> για να τη χρησιμοποιήσετε στους επόμενους διαγωνισμούς.
+Spazio del browser esaurito: database troppo grande.	Ο χώρος του browser εξαντλήθηκε: πολύ μεγάλη βάση.
+Fatto: il prossimo contest userà {0} stazioni.	Έγινε: ο επόμενος διαγωνισμός θα χρησιμοποιήσει {0} σταθμούς.
+Nominativo non valido	Μη έγκυρο διακριτικό
+Locatore non valido	Μη έγκυρος locator
+Prefisso italiano inesistente	Ανύπαρκτο ιταλικό πρόθεμα
+Locatore lontano dal paese	Locator μακριά από τη χώρα
+Forse un altro nominativo scritto male	Ίσως άλλο διακριτικό γραμμένο λάθος
+Stesso nominativo, locatori lontani	Ίδιο διακριτικό, μακρινά locator
+Righe doppie (uguali)	Διπλές γραμμές (ίδιες)
+confermata da te	επιβεβαιωμένη από εσάς
+correzione confermata (elenco del trainer)	επιβεβαιωμένη διόρθωση (λίστα του trainer)
+Finestra chiusa: il programma si chiude.	Το παράθυρο έκλεισε: το πρόγραμμα τερματίζεται.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	Η γέφυρα UDP ακούει στη θύρα {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Κλείστε αυτό το παράθυρο για έξοδο.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: φορτώθηκε το μοντέλο DeepCW
+Pacchetto UDP non XML ignorato: {0}	Αγνοήθηκε πακέτο UDP που δεν είναι XML: {0}
+Porta UDP {0} non disponibile: {1}	Η θύρα UDP {0} δεν είναι διαθέσιμη: {1}
+Apri {0} nel browser.	Ανοίξτε το {0} στον browser.

@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	Gyakorló szimulátor fónia VHF-versenyekhez, a Morse Runnerhez hasonló, de hangokkal. Az állomások válaszolnak a CQ-jára, pileupban is, CQ-t hívnak a sávban az S&amp;P-hez, és átadják a választott verseny ellenőrző adatait. A hang olyan, mint egy SSB-vevőé: 300–2800 Hz-es sáv, kompresszió, zaj, recsegés, QSB és AGC.
+Avvio	Indítás
+Il setup	A beállítások
+Contest disponibili	Elérhető versenyek
+Tastiera e log	Billentyűzet és napló
+Pileup, waterfall e S&amp;P	Pileup, vízesés és S&amp;P
+Doppio	Egyidejű adás
+QSO misti SSB/CW	Vegyes SSB/CW QSO-k
+QRM in RUN	QRM RUN közben
+Multibanda	Több sáv
+Propagazione	Terjedés
+Voci e lingue	Hangok és nyelvek
+Sezioni ARI	ARI-szekciók
+Le mie registrazioni	Saját felvételek
+Voice Input (microfono)	Hangbevitel (mikrofon)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	Hangproblémák
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	Kattintson duplán a <code>VHFContestTrainer.exe</code> fájlra. Egyetlen fájl, amely tartalmazza az oldalakat, a hangokat és a beszédfelismerést, és internet nélkül működik. Megnyílik egy Edge- vagy Chrome-ablak. Kilépéshez zárja be az ablakot: a program néhány perc múlva magától leáll, vagy zárja be rögtön a fekete ablakot.
+CAMPO	MEZŐ
+A COSA SERVE	MIRE VALÓ
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	Az ön hívójele és lokátora. Innen számolódnak a távolságok és a pontok.
+Il regolamento: scambio e punteggio (vedi sotto).	A szabályok: ellenőrző adatok és pontozás (lásd lent).
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	Az ön megyéje (üres: a lokátorból adódik) és ARI-szekciója (üres: nem tag, és nem ad szekciót).
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	Az állomások betűzési sebessége, a nagyon lassútól a nagyon gyorsig. A "Vegyes" minden állomásnak saját tempót ad.
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	Éneklő (idősebb operátorok, az állomások 85%-a), vegyes vagy semleges betűzés.
+Durata della sessione in minuti.	A gyakorlás hossza percben.
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	Belső napló, vagy N1MM Logger+ / QARTest UDP-n keresztül.
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	A beszédfelismerés nyelve és módja (offline Vosk vagy online).
+Livello del rumore di banda.	A sávzaj szintje.
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	Hány állomás hív CQ-t a sávban az S&amp;P-hez (0 = csak RUN).
+La tua frequenza di CQ iniziale.	A kezdő CQ-frekvenciája.
+Quante stazioni ti rispondono in telegrafia (QSO misti).	Hány állomás válaszol távíróval (vegyes QSO-k).
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	Zavaró állomások: 10-ből 7-szer 1 kHz-cel feljebb vagy lejjebb, 10-ből 3-szor pontosan az ön frekvenciáján.
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	Az IARU R1 novemberi versenye: csak CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Ön is CW-ben ad.
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	Kérje újra csak a sorszámot vagy csak a lokátort. Ha az állomás kéri öntől: az F2 vagy üres sorban az Enter csak azt a részt küldi.
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	Folyamatosan dekódolja (DeepCW modell) a CW-ben hívó állomásokat: szöveg a vízesés alatt, hívójel a nyom mellett. Csak a képernyőn.
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	Jövő-menő helyi zavarok: villanypásztor, elhaladó autó, villanyvezeték, elcsúszó vivő, közeli állomás splattere, kapcsolóüzemű tápegység.
+Tutti parlano inglese, anche gli italiani.	Mindenki angolul beszél, az olaszok is.
+Rispondono più stazioni insieme (fino a 6).	Egyszerre több állomás válaszol (legfeljebb 6).
+Senti la tua trasmissione, con una voce sintetica.	Szintetikus hangon hallja a saját adását.
+Parli al microfono invece di usare la tastiera.	Billentyűzet helyett a mikrofonba beszél.
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	Kimeneti hangkártya; "Kompatibilis", ha egyes illesztőprogramokkal semmit sem hall.
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"A felvett hangom": az adásai a saját felvételeivel (angol betűzés); a hiányzó szavak szintetikus hangon.
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	A hangbevitel mikrofonja (offline). A nevekhez nyomja meg: HANGKÁRTYÁK LISTÁJA; a lista magától frissül, ha USB-kártyát csatlakoztat. Az online felismerés mindig az alapértelmezett mikrofont használja.
+PROFILO	VERSENY
+SCAMBIO	ELLENŐRZŐ ADATOK
+PUNTI	PONTOK
+RS + progressivo + locatore	RS + sorszám + lokátor
+km troncati + 1	egész km + 1
+Contest Lazio	Lazio verseny
+RS + progressivo + locatore + provincia	RS + sorszám + lokátor + megye
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × a legnagyobb szorzó (Észak ×1, Közép ×2, Dél/Lazio ×4, külföld ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + sorszám + lokátor + szekciókód (pl. C17)
+km × numero di sezioni (estero = 0)	km × a szekciók száma (külföld = 0)
+RS + locatore (senza progressivo)	RS + lokátor (sorszám nélkül)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + bónusz minden új olasz négyzetért
+Nazionale IT generico	Általános olasz verseny
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	Több sáv 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + sorszám (sávonként külön) + lokátor
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	1 pt/km minden sávban; összes = 144 + összeg(sáv × szorzó), szorzók csak 432-től felfelé
+Tutto si scrive in una sola riga, come in Tucnak.	Mindent egyetlen sorba kell írni, mint a Tucnakban.
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	<kbd>Enter</kbd> üres sorban vagy <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	Írja be a hívójelet, és nyomjon <kbd>Enter</kbd> billentyűt: átadja a riportot. Az <kbd>F2</kbd> megismétli.
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	Írja mellé, amit vesz, például <code>S51VC 59012 JN76XP</code> (szükség esetén <code>NA</code> vagy <code>C17</code> is), és nyomjon <kbd>Enter</kbd> billentyűt: a QSO a naplóba kerül.
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	Hívójelrészlet (<code>IK4</code>, <code>S5?</code>) és <kbd>Enter</kbd>: kibetűzi a részletet, és azt mondja: "QRZ?". Csak az illeszkedő állomások ismételnek.
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> ismétlést kér, <kbd>F6</kbd> a sorszámot, <kbd>F7</kbd> a lokátort (vagy a megyét/szekciót). Az <kbd>Esc</kbd> leállítja az adását (az állomás csak egy részét hallja, ezért ismételnie kell); ha nem ad, törli a sort.
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	A <kbd>+</kbd> és a <kbd>−</kbd> a verseny közben változtatja a betűzési sebességet.
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	A napló piros sorai hibás QSO-k: vigye föléjük az egeret a hiba és a helyes adatok megtekintéséhez.
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	A vízesés a 144.150–144.400 MHz tartományt mutatja (ZOOM: ±25 kHz). A VFO a zöld szám; a sárga vonal a RUN frekvenciája.
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	<b>Egérgörgő</b>: 20 Hz lépésenként, Shifttel 500 Hz, Ctrl-lal 5 kHz. Nyilak <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Run közben a görgő RIT-ként működik: szinte minden állomás kissé elhangolt (40–100 Hz, néha akár 200 Hz). A "Δ" az eltérést mutatja.
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	<b>Kattintás</b> egy nyomra: ráhangol egy CQ-t hívó állomásra. Írja be a hívójelet, és <kbd>Enter</kbd> a híváshoz.
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	A <b>RUN</b> visszaviszi a CQ-frekvenciára. Ha máshol hív CQ-t, az lesz az új RUN frekvencia.
+Doppio: non trasmettere sopra la stazione	Egyidejű adás: ne adjon rá az állomásra
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	Ha akkor kezdi, amikor az állomás még betűz, nem hallja önt: éppen ad. Csak az üzenetnek azt a részét veszi, amely a befejezése után érkezik. Ha lemaradt az elejéről, nem vette önt: hallgat, vagy gyakrabban megkérdezi: "again?".
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	Várja meg, míg befejezi, és ismételje meg az üzenetet (<kbd>F2</kbd>). Ha úgy naplóz, hogy nem vették, a QSO hibás: "NEM VETTE". S&amp;P-ben ugyanez érvényes. Ha a CQ-jára ad rá, nem hallja önt; ha a riportjára adja rá a sajátját, újra kéri, és a QSO hibás marad, amíg meg nem ismétli.
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	Ha a(z) VÁLASZOK CW-BEN be van kapcsolva, egyes állomások távíróval válaszolnak, 300 és 800 Hz közötti hangon, 16 és 28 WPM közötti sebességgel. RST-t adnak ("5NN", "579"). Ön fónián válaszol, és 59 helyett <b>599</b>-et ad, ahogy a vegyes QSO-nál előírt. A naplóban a riport 3 számjegyű.
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	Olyan állomások, amelyek nem hallják önt, CQ-t hívnak és QSO-znak, 10-ből 7-szer 1 kHz-cel feljebb vagy lejjebb (a szűrőben eltolva hallja őket), 10-ből 3-szor pontosan az ön frekvenciáján. Aki pontosan az ön frekvenciáján dolgozik, 10 dB-lel gyengébb, mint HF-en. Az "Enyhe" egy állomás, az "Erős" 2–3.
+Contest multibanda	Többsávos verseny
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	Sávok: 144, 432, 1296, 2320, 5760, 10368 és 24048 MHz. Sávot a <b>Ctrl+↑ / Ctrl+↓</b> billentyűkkel vagy a sáv neve melletti menüvel válthat (befejezett QSO után). Minden sávnak saját sorszámozása van, és ugyanaz az állomás másik sávon újra dolgozható. Minél magasabb a frekvencia, annál kevesebb az állomás és rövidebb a hatótáv: 432-n kicsit közelebbre jut, mint 144-en, 24 GHz-en csak közeli állomásokat ér el. Pontok: km minden sávban; az összesítésben a 432 feletti sávok a szorzójukkal szorzódnak (mező: ÖSSZESÍTETT SZORZÓK, például <code>432=2 1296=3</code>), a 144 1-nek számít.
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	Körülbelül 350 km-en belül a jelek erősek, és szinte elnyomják a zajt.
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	500 és 1000 km között gyengék, közel a zajhoz. A szokásos hatótáv körülbelül 1000 km.
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: amikor repülőgép halad át, a jel 10–25 másodpercre megerősödik, gyors lüktetéssel és kis Doppler-eltolódással. Már 450–500 km-től előfordul, és körülbelül 1100 km-ig tesz lehetővé összeköttetést.
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: 1000 km felett néha átjön valaki néhány percnyi jó tropóval, stabil jellel, amely aztán a zajba süllyed.
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	Férfihangok olaszul, angolul, németül, franciául, spanyolul, oroszul és ukránul: Piper, Windows (Cosimo) és Edge neurális hangok, mind a csomagban. Minden állomásnak saját hangszíne is van, így ugyanaz a hang különböző embereknek tűnik.
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	Ha a hívójele olasz, vagy a verseny olasz nemzeti, az olaszok 95%-a olaszul válaszol. A betűzés váltogatja az ICAO-t és a használatos olasz szavakat (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	Sok olasz egy szóban mondja az előtagot: "ikappa", "izeta", "itinove", "iessezero". IW esetén legfeljebb "ivudoppia".
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	A külföldiek a saját nyelvükön, angolul, vagy a saját akcentusukkal angolul beszélnek.
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	Az ön hangja az állomáshoz igazodik: olaszokkal olaszul, külföldiekkel angolul. CQ-nál a verseny dönt.
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	Minden ARI-szekció a saját városában van. Az állomás a lokátorához legközelebbi szekciót adja, néha egy másikat kb. tíz km-en belül (Torre del Greco: Portici, Castellammare, Pompei vagy Napoli). A szekcióállomások (IQ…) a saját városukból adnak. 10% nem ARI-tag, és nem ad szekciót.
+Le mie registrazioni (WAV di N1MM)	Saját felvételek (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	<b>FELVÉTELEK</b> lap → <b>WAV FÁJLOK BETÖLTÉSE</b>. Válassza ki az N1MM-mel felvett QSO-k fájljait (más programoké is jó).
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	Az offline felismerés megkeresi a hívójelet és azt a helyet, ahol elhangzik, és csak azt a részletet tartja meg. Ha a hívójel a fájlnévben van, mint az N1MM-nél, azt használja.
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	A ▶ gombbal meghallgatja a kiválasztott részletet. Ha a CALL hibás vagy hiányzik (piros), javítsa ki.
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	HASZNÁLAT A VERSENYBEN: megadja, hány hívás jöjjön a felvételekből, egészen a "Csak a saját felvételeim" beállításig.
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	A versenyben ezek a valódi hangok hívják; utána az adatcserét a szintetikus hang végzi. A fájlok csak ezen a számítógépen maradnak.
+Voice Input (parli al microfono)	Hangbevitel (beszéljen a mikrofonba)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	A "CQ contest India Charlie Otto Tango Echo Mike QRZ?" elindítja a CQ-t.
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	A hívójel, majd "cinque nove…" vagy "five nine…" átadja a riportot. A "ripeti", "numero?", "locatore?" (angolul "again", "number?", "locator?") ismétlést kér. Ha az adatok a sorban vannak, a "QSL grazie" naplózza a QSO-t.
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	A hívójel részlete, majd "QRZ?" részleges hívás.
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	Használjon fejhallgatót. Az offline felismerés (Vosk) internet nélkül működik; első alkalommal néhány másodpercig töltődik.
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Jelölje be: Radio, Contacts és External Call Lookup, cél: <code>127.0.0.1:12060</code>.<br> QARTest: Options &gt; External Broadcast Data. Kapcsolja be: QSO, Call Lookup és Radio info, IP 127.0.0.1, port 12060.
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	A beállításokban válassza: LOGGER = N1MM vagy QARTest. A naplózó funkcióbillentyűi vezérlik a trénert, amely értékeli a naplózott QSO-kat.
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	Nem hall semmit? Használja a beállításokban: <b>HANGPRÓBA</b>. Ellenőrizze a Windows hangerejét, a VOL csúszkát és a kimenetet (HANGKIMENET). Ha a 🔊 kijelző mozog, de nem hall semmit, próbálja: HANGMÓD = Kompatibilis.

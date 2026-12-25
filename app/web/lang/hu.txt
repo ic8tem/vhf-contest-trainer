@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Az állomás-adatbázis ellenőrzése (hívójelek és lokátorok)
+Guida	Útmutató
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Minden sáv: pontok km-ben. Összesen = 144 + összeg(sáv × szorzó)
+vuoto = non socio	üres = nem tag
+Livello audio in uscita — clic per riattivare l'audio	Kimeneti hangszint — kattintson a hang visszakapcsolásához
+F12: filtro CW stretto 500 Hz sul pitch	F12: keskeny, 500 Hz-es CW-szűrő a hangmagasságon
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, kattintás vagy görgő az iránytűn
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Az adásai a felvett hangját használják (SAJÁT HANG a beállításokban)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Sávváltás (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Görgő: 20 Hz · Shift+görgő: 500 Hz · Ctrl+görgő: 5 kHz
+Velocità spelling (tasti + / −)	Betűzési sebesség (+ / − billentyűk)
+Zoom ±25 kHz	Nagyítás ±25 kHz
+Torna alla frequenza di RUN	Vissza a RUN frekvenciára
+Clic: sintonizza · rotella: VFO	Kattintás: hangolás · görgő: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: a hallott hangból dekódolt szöveg
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / hívás / napló   (F1 CQ · F5 ismétlés · F6 NR? · F7 LOC? · Esc: TX leállítása / törlés)
+F6: chiedi di ripetere solo il progressivo	F6: csak a sorszám megismételtetése
+F7: chiedi di ripetere solo il locatore	F7: csak a lokátor megismételtetése
+CONTEST SETUP	VERSENYBEÁLLÍTÁSOK
+CONFIGURE	BEÁLLÍTÁSOK
+REGISTRAZIONI	FELVÉTELEK
+LEADERBOARD	RANGLISTA
+HELP	SÚGÓ
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 november (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Lazio verseny (RS + NR + LOC + PROV · km × zónaszorzó)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	ARI-szekciók versenye (RS + NR + LOC + SEZ · km × szekciók száma)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, sorszám nélkül · km + négyzetbónusz)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Általános olasz verseny (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Több sáv 144 MHz – 24 GHz (RS + NR + LOC · km sávonként, összes × szorzó)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	ÖSSZESÍTETT SZORZÓK (csak 432-től felfelé; 144 = 1)
+MY PROV	SAJÁT MEGYE
+MY SEZ ARI	SAJÁT ARI-SZEKCIÓ
+SPELLING SPEED	BETŰZÉSI SEBESSÉG
+Molto lento	Nagyon lassú
+Lento	Lassú
+Normale	Normál
+Veloce	Gyors
+Molto veloce	Nagyon gyors
+Misto (ogni stazione diversa)	Vegyes (minden állomás más)
+MY VOICE (TX)	SAJÁT HANG (TX)
+Sintetica (automatica)	Szintetikus (automatikus)
+La mia voce registrata (IC8TEM)	A felvett hangom (IC8TEM)
+VOICE STYLE	HANGSTÍLUS
+Cantilena (operatori anziani)	Éneklő (idősebb operátorok)
+Misto	Vegyes
+Speller neutro	Semleges betűzés
+DURATION	IDŐTARTAM
+Interno	Belső
+MIC LANG	MIKROFON NYELVE
+MIC ENGINE	BESZÉDFELISMERÉS
+Offline (Vosk, senza internet)	Offline (Vosk, internet nélkül)
+Online (Edge/Chrome)	Online (Edge/Chrome)
+NOISE	ZAJ
+Basso	Alacsony
+Alto	Magas
+BAND ACTIVITY (S&P)	SÁVFORGALOM (S&P)
+Nessuna (solo RUN)	Nincs (csak RUN)
+5 stazioni in CQ	5 állomás hív CQ-t
+10 stazioni in CQ	10 állomás hív CQ-t
+20 stazioni in CQ	20 állomás hív CQ-t
+RUN FREQ (MHz)	RUN FREKVENCIA (MHz)
+RISPOSTE IN CW (QSO MISTI)	VÁLASZOK CW-BEN (VEGYES QSO-K)
+Nessuna	Nincs
+Qualcuna	Néhány
+Spesso	Gyakran
+QRM IN RUN	QRM RUN KÖZBEN
+Nessuno	Nincs
+Leggero (1 stazione)	Enyhe (1 állomás)
+Forte (2–3 stazioni)	Erős (2–3 állomás)
+RUMORI INTERMITTENTI	IDŐSZAKOS ZAJOK
+Ogni tanto	Néha
+MY CW SPEED (WPM)	SAJÁT CW-SEBESSÉG (WPM)
+CW SPEED STAZIONI	ÁLLOMÁSOK CW-SEBESSÉGE
+Lento (12–20 WPM)	Lassú (12–20 WPM)
+Normale (16–28 WPM)	Normál (16–28 WPM)
+Veloce (22–32 WPM)	Gyors (22–32 WPM)
+Molto veloce (28–40 WPM)	Nagyon gyors (28–40 WPM)
+English Only	Csak angol
+Pileup Mode	Pileup mód
+TX Monitor (ascolta la mia trasmissione)	TX-figyelés (hallom a saját adásomat)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (dekódolja, ki hívja CW-ben)
+Antenna direttiva (puntala con Ctrl+← →)	Irányított antenna (forgatás: Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Adatbázis-segítség (hívójel ↔ lokátor, már a naplóban)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Hangbevitel (beszéljen a mikrofonba: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	HANGKIMENET
+Predefinita di sistema	Rendszer alapértelmezettje
+MICROFONO (Voice Input)	MIKROFON (Hangbevitel)
+Predefinito di sistema	Rendszer alapértelmezettje
+MODALITÀ AUDIO	HANGMÓD
+Standard (16 kHz)	Normál (16 kHz)
+Compatibile (frequenza della scheda)	Kompatibilis (a hangkártya frekvenciája)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 HANGKÁRTYÁK LISTÁJA (kimenetek és mikrofonok névvel: a böngésző engedélyt kér a mikrofonhoz)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 HANGPRÓBA: zaj + beszéd, majd egy SÍPSZÓ
+START SIMULATION	SZIMULÁCIÓ INDÍTÁSA
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Töltse be az N1MM-mel (vagy más programmal) felvett QSO-k WAV fájljait. Az offline felismerés megkeresi a hívójelet és azt a helyet, ahol elhangzik: a versenyben ezek a valódi hangok a szintetikusakkal együtt hívják. Ha a hívójel a fájlnévben van (mint az N1MM-nél), azt használja. Ellenőrizze a CALL oszlopot, és szükség esetén javítsa. A fájlok csak ezen a számítógépen maradnak.
+LINGUA DELLE REGISTRAZIONI	A FELVÉTELEK NYELVE
+USO NEL CONTEST	HASZNÁLAT A VERSENYBEN
+Non usare	Nincs használat
+1 chiamata su 5	Minden 5. hívás
+Metà delle chiamate	A hívások fele
+Solo le mie registrazioni	Csak a saját felvételeim
+📂 CARICA FILE WAV	📂 WAV FÁJLOK BETÖLTÉSE
+SENTITO	HALLOTT
+SEC	MP
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 ÖSSZES FELVÉTEL TÖRLÉSE
+DATA	DÁTUM
+PUNTI	PONTOK
+ERR	HIBA
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   NINCS QSO
+FILTRO 2.7k	SZŰRŐ 2.7k
+🎙 TX: la mia voce	🎙 TX: saját hang
+VEL	SEB
+CW SKIMMER · in ascolto	CW SKIMMER · figyel
+▣ CALLSIGN	▣ HÍVÓJEL
+▢ RCVD SERIAL	▢ VETT SORSZÁM
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) KÖVETKEZŐ NR
+🏆 LIVE STATS	🏆 ÉLŐ STATISZTIKA
+TOTAL POINTS	ÖSSZPONTSZÁM
+VALID QSOS	ÉRVÉNYES QSO-K
+ERRORS	HIBÁK
+RATE/H	QSO/ÓRA
+AVG QRB	ÁTL. QRB
+SEZIONI (MOLT.)	SZEKCIÓK (SZORZÓ)
+PUNTI PER BANDA	PONTOK SÁVONKÉNT
+BEST DX	LEGJOBB DX
+READY	KÉSZ
+F5: REPEAT	F5: ISMÉTLÉS
+ESC: STOP TX	ESC: TX STOP
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: SZÖVEG CW-BEN
+F12: FILTRO CW	F12: CW-SZŰRŐ
+↑↓ / ROTELLA: VFO	↑↓ / EGÉRGÖRGŐ: VFO
++ / −: VEL	+ / −: SEB
+CTRL+↑↓: BANDA	CTRL+↑↓: SÁV
+? HELP	? SÚGÓ
+Archivio non disponibile: {0}	Az archívum nem érhető el: {0}
+Ascolta il pezzo usato	A használt részlet meghallgatása
+Elimina	Törlés
+Nessuna registrazione.	Nincs felvétel.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	{0} felvétel, {1} kész a versenyre (írja be a CALL mezőt, ahol piros).
+{0} registrazioni, {1} pronte per il contest.	{0} felvétel, {1} kész a versenyre.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Fájl {0}/{1}: {2}  (első alkalommal betöltődik a felismerés, néhány másodperc)
+Errore: {0}	Hiba: {0}
+Cancellare tutte le registrazioni caricate?	Törli az összes betöltött felvételt?
+Nessun risultato	Nincs eredmény
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	A RUN FREKVENCIA 144.000 és 146.000 MHz között legyen.
+Controlla nominativo e locator (6 caratteri).	Ellenőrizze a hívójelet és a lokátort (6 karakter).
+Caricamento voci e database…	Hangok és adatbázis betöltése…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Hiba: {0} (indítsa a VHFContestTrainer.exe fájllal)
+SEZIONE ARI	ARI-SZEKCIÓ
+PROVINCIA	MEGYE
+DATABASE · scrivi un pezzo di nominativo o un locatore	ADATBÁZIS · írjon be egy hívójelrészletet vagy lokátort
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / hívás / napló   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter szöveg CW-ben · F12 500 Hz-es szűrő · Esc: TX leállítása)
+LOG INTERNO	BELSŐ NAPLÓ
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Várakozás: {0} (UDP 12060)… nyomja meg az F1/CQ gombot a naplózóban
+READY — premi Invio o F1 per chiamare CQ	KÉSZ — CQ hívásához nyomjon Entert vagy F1-et
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	VERSENY VÉGE — QSO: {0} · érvényes: {1} · pont: {2} · hiba: {3}% · ütem: {4}/óra
+FILTRO 500	SZŰRŐ 500
+NIL: nessuna stazione {0}	NIL: nincs ilyen állomás: {0}
+NON COPIATO: {0}	NEM VETTE: {0}
+QSO {0} ERRATO: {1}	QSO {0} HIBÁS: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: most már vette  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} NEM VETTE ÖNT: {1}. Ismételjen (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} ezt kéri újra: {1}. F2 vagy Enter (üres sor) csak ezt küldi el
+✓ A LOG	✓ NAPLÓBAN
+nessun nominativo con {0}	nincs hívójel ezzel: {0}
+a log: {0}	a naplóban: {0}
+nessuna stazione nel database	nincs állomás az adatbázisban
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX MEGSZAKÍTVA: {0} csak egy részét hallotta. Ismételjen (F2)
+TX INTERROTTA	TX MEGSZAKÍTVA
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	EGYSZERRE ADTAK: {0} még adott, és nem hallotta önt. Várja meg, míg befejezi, majd ismételjen (F2)
+Finisci il QSO prima di cambiare banda	Sávváltás előtt fejezze be a QSO-t
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — sorszám {1}. Hívjon CQ-t (F1), vagy keressen a sávban
+  — corretto: {0}	  — helyesen: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	SEB: {0}
+Velocità spelling: {0}	Betűzési sebesség: {0}
+Collegato al ponte UDP — in ascolto di {0}	Csatlakozva az UDP-hídhoz — figyelve: {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	Az UDP-híd nem érhető el: indítsa a programot a VHFContestTrainer.exe fájllal
+Microfono: {0}	Mikrofon: {0}
+AUDIO OFF — clic qui	HANG KI — kattintson ide
+(scheda scelta non collegata)	(a választott kártya nincs csatlakoztatva)
+Uscita	Kimenet
+Microfono	Mikrofon
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	Ebben a böngészőben nem választható a kimenet: használjon Chrome-ot vagy Edge-et
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Mikrofon kiválasztva: a hangbevitel következő indításától érvényes (offline/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Nem található hangbemenet: mikrofon nélkül (a rádió USB-kodekje is megfelel) az Edge és a Chrome nem mutatja a hangkártyák nevét. Csatlakoztasson vagy engedélyezzen egy bemenetet, és próbálja újra.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	A mikrofont egy másik program használja: zárja be, és próbálja újra.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	A mikrofon engedélye megtagadva. Edge-ben: lakat (vagy kamera) ikon felül → Mikrofon → Engedélyezés. Windowsban: Gépház › Adatvédelem › Mikrofon → "Asztali alkalmazások hozzáférhetnek a mikrofonhoz". Utána próbálja újra.
+{0} schede audio trovate.	{0} hangkártya található.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Nincs névvel rendelkező kártya: csatlakoztassa a kártyát, és próbálja újra.
+Uscita non disponibile: {0}	A kimenet nem érhető el: {0}
+Prova audio…	Hangpróba…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Hang állapota: {0} · {1} Hz · szint {2} dBFS. Mindjárt jön egy SÍPSZÓ.
+BEEP bloccato: {0}	SÍPSZÓ letiltva: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Csak a SÍPSZÓT hallja? Állítsa be: HANGMÓD = Kompatibilis. Semmit sem hall? Válasszon másik eszközt itt: HANGKIMENET (előbb nyomja meg: HANGKÁRTYÁK LISTÁJA), és próbálja újra.
+Errore audio: {0}	Hanghiba: {0}
+lib/vosk.js mancante	hiányzik a lib/vosk.js
+carico il riconoscimento offline ({0})…	az offline felismerés betöltése ({0})…
+riconoscimento offline pronto ({0} parole)	az offline felismerés kész ({0} szó)
+riconoscimento del browser non disponibile: usa Edge o Chrome	a böngésző beszédfelismerése nem érhető el: használjon Edge-et vagy Chrome-ot
+riconoscimento…	felismerés…
+il PROGRESSIVO	SORSZÁM
+il LOCATORE	LOKÁTOR
+la PROVINCIA	MEGYE
+la SEZIONE ARI	ARI-SZEKCIÓ
+MOLTO LENTO	NAGYON LASSÚ
+LENTO	LASSÚ
+NORMALE	NORMÁL
+VELOCE	GYORS
+MOLTO VELOCE	NAGYON GYORS
+MISTO	VEGYES
+hai interrotto la trasmissione	megszakította az adást
+hai trasmesso sopra di lui	ráadott az adására
+(nessuna)	(nincs)
+SEZ	SZEK
+ripeti	ismételjen
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Az állomás-adatbázis ellenőrzése
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	A versenynaplói: ezekből nyeri ki a valódi hívójeleket és lokátorokat, és javítja az adatbázist
+Cerca nominativo o locatore	Hívójel vagy lokátor keresése
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Ellenőrzi a hívójeleket és lokátorokat: formátum, nem létező olasz előtagok, az előtag országától távoli lokátor, azonos hívójel több lokátorral. A CSV az IARU robotjáé (soronként <code>"CALL";"LOCATOR"</code>). A(z) <b>Használat a trénerben</b> gomb ebbe a böngészőbe menti a megtisztított változatot: a verseny ezt használja a beépített adatbázis helyett.
+🗂 Verifica database stazioni	🗂 Az állomás-adatbázis ellenőrzése
+Database incluso	Beépített adatbázis
+📂 Apri CSV…	📂 CSV megnyitása…
+📥 Correggi con ADIF / EDI…	📥 Javítás ADIF / EDI alapján…
+⬇ CSV pulito	⬇ Tiszta CSV
+⬇ CSV errori	⬇ Hibák CSV-ben
+Usa nel trainer	Használat a trénerben
+RIGA	SOR
+NOMINATIVO	HÍVÓJEL
+LOCATORE	LOKÁTOR
+PROBLEMA	PROBLÉMA
+CORREZIONE PROPOSTA	JAVASOLT JAVÍTÁS
+nel database a {0}	az adatbázisban itt: {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	az adatbázisban itt: {0} (a lokátorban is hibás egy karakter)
+esiste, ma a {0} km	létezik, de {0} km-re
+non presente nel database	nincs az adatbázisban
+uguale alla riga {0}	megegyezik a(z) {0}. sorral
+formato del nominativo	a hívójel formátuma
+manca il nominativo	hiányzik a hívójel
+formato del locatore (6 caratteri, es. JN70CN)	a lokátor formátuma (6 karakter, pl. JN70CN)
+manca il locatore	hiányzik a lokátor
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	Olaszországban nem létezik (IK9/IZ9, IT csak 9, IS csak 0, IN és IV csak 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	két körzetszám: egy szokásos olasz hívójelben egy van (pl. I22NNZ: a W a 2 alatt van, tehát IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	nem létező előtag (a brit kezdők: 2E0 2W0 2M0 2I0 2D0 2J0 2U0; az E0 nincs kiosztva)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 után számjegy: valószínűleg DO, az O betű nullaként írva
+{0}: atteso {1}	{0}: várt {1}
+{0} locatori, distanti fino a {1} km	{0} lokátor, legfeljebb {1} km távolságra
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} {1} alkalommal szerepel az adatbázisban ugyanabban a lokátorban ({2}), {3} csak egyszer
+da confermare	megerősítésre vár
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} és IK{0} ugyanaz az engedély: {1} ({2} alkalom) és {3} ({4} alkalom) nem létezhet egyszerre
+stesso numero di presenze: scegli tu	azonos számú előfordulás: ön dönt
+nell'elenco delle correzioni confermate	a megerősített javítások listáján
+{0} — {1} stazioni pulite	{0} — {1} tiszta állomás
+database incluso ({0} stazioni)	beépített adatbázis ({0} állomás)
+database corretto con {0} log	{0} naplóval javított adatbázis
+righe · {0} buone	sor · {0} jó
+{0} segnalazioni (prime 1000)	{0} jelzés (az első 1000)
+{0} segnalazioni	{0} jelzés
+tenuto com'è (scelta tua)	változatlanul hagyva (ön döntött így)
+annulla	visszavonás
+sicura	biztos
+possibile	lehetséges
+Sì, è questo	Igen, ez az
+No, il nominativo è giusto	Nem, a hívójel helyes
+Nel trainer ora è attivo: {0}	A trénerben most aktív: {0}
+torna al database incluso	vissza a beépített adatbázishoz
+Nel trainer ora è attivo il database incluso.	A trénerben most a beépített adatbázis aktív.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	Nincs érvényes QSO a fájlokban (hívójel és 6 karakteres lokátor szükséges).
+Dai tuoi log	Az ön naplóiból
+{0} QSO, {1} stazioni	{0} QSO, {1} állomás
+{0} nuove	{0} új
+{0} locatori corretti	{0} javított lokátor
+{0} confermate	{0} megerősített
+Correzioni:	Javítások:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	A következő versenyeken való használathoz nyomja meg: <b>Használat a trénerben</b>.
+Spazio del browser esaurito: database troppo grande.	A böngésző tárhelye betelt: túl nagy az adatbázis.
+Fatto: il prossimo contest userà {0} stazioni.	Kész: a következő verseny {0} állomást használ.
+Nominativo non valido	Érvénytelen hívójel
+Locatore non valido	Érvénytelen lokátor
+Prefisso italiano inesistente	Nem létező olasz előtag
+Locatore lontano dal paese	Az országtól távoli lokátor
+Forse un altro nominativo scritto male	Talán egy másik, elírt hívójel
+Stesso nominativo, locatori lontani	Azonos hívójel, távoli lokátorok
+Righe doppie (uguali)	Ismétlődő sorok (azonosak)
+confermata da te	ön erősítette meg
+correzione confermata (elenco del trainer)	megerősített javítás (a tréner listája)
+Finestra chiusa: il programma si chiude.	Az ablak bezárult: a program kilép.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	Az UDP-híd a(z) {0} porton figyel (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Kilépéshez zárja be ezt az ablakot.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: a DeepCW modell betöltve
+Pacchetto UDP non XML ignorato: {0}	Nem XML UDP-csomag figyelmen kívül hagyva: {0}
+Porta UDP {0} non disponibile: {1}	A(z) {0} UDP-port nem érhető el: {1}
+Apri {0} nel browser.	Nyissa meg a böngészőben: {0}
