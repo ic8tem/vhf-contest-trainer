@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Sprawdź bazę stacji (znaki i lokatory)
+Guida	Instrukcja
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Każde pasmo: punkty w km. Razem = 144 + suma(pasmo × współczynnik)
+vuoto = non socio	puste = nie członek
+Livello audio in uscita — clic per riattivare l'audio	Poziom dźwięku na wyjściu — kliknij, aby ponownie włączyć dźwięk
+F12: filtro CW stretto 500 Hz sul pitch	F12: wąski filtr CW 500 Hz na wysokości tonu
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Antena: Ctrl+← → ±10°, Ctrl+Shift ±45°, kliknięcie lub kółko na kompasie
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Twoje nadawanie używa twojego nagranego głosu (MÓJ GŁOS w ustawieniach)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Zmiana pasma (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Kółko: 20 Hz · Shift+kółko: 500 Hz · Ctrl+kółko: 5 kHz
+Velocità spelling (tasti + / −)	Szybkość literowania (klawisze + / −)
+Zoom ±25 kHz	Powiększenie ±25 kHz
+Torna alla frequenza di RUN	Powrót na częstotliwość RUN
+Clic: sintonizza · rotella: VFO	Kliknięcie: dostrój · kółko: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: tekst zdekodowany z dźwięku, który słyszysz
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / wołaj / do logu   (F1 CQ · F5 powtórz · F6 NR? · F7 LOC? · Esc zatrzymuje TX / czyści)
+F6: chiedi di ripetere solo il progressivo	F6: poproś o powtórzenie tylko numeru
+F7: chiedi di ripetere solo il locatore	F7: poproś o powtórzenie tylko lokatora
+CONTEST SETUP	USTAWIENIA ZAWODÓW
+CONFIGURE	USTAWIENIA
+REGISTRAZIONI	NAGRANIA
+LEADERBOARD	RANKING
+HELP	POMOC
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 listopad (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Zawody Lazio (RS + NR + LOC + PROV · km × wsp. strefy)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	Zawody sekcji ARI (RS + NR + LOC + SEZ · km × liczba sekcji)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, bez numeru · km + premia za kwadraty)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Ogólne zawody włoskie (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Wiele pasm 144 MHz – 24 GHz (RS + NR + LOC · km na pasmo, ogółem × wsp.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	WSPÓŁCZYNNIKI OGÓLNE (tylko od 432 w górę; 144 = 1)
+MY PROV	MOJA PROWINCJA
+MY SEZ ARI	MOJA SEKCJA ARI
+SPELLING SPEED	SZYBKOŚĆ LITEROWANIA
+Molto lento	Bardzo wolno
+Lento	Wolno
+Normale	Normalnie
+Veloce	Szybko
+Molto veloce	Bardzo szybko
+Misto (ogni stazione diversa)	Mieszane (każda stacja inaczej)
+MY VOICE (TX)	MÓJ GŁOS (TX)
+Sintetica (automatica)	Syntetyczny (automatyczny)
+La mia voce registrata (IC8TEM)	Mój nagrany głos (IC8TEM)
+VOICE STYLE	STYL GŁOSU
+Cantilena (operatori anziani)	Śpiewny (starsi operatorzy)
+Misto	Mieszane
+Speller neutro	Literowanie neutralne
+DURATION	CZAS TRWANIA
+Interno	Wewnętrzny
+MIC LANG	JĘZYK MIKROFONU
+MIC ENGINE	ROZPOZNAWANIE MOWY
+Offline (Vosk, senza internet)	Offline (Vosk, bez internetu)
+Online (Edge/Chrome)	Online (Edge/Chrome)
+NOISE	SZUM
+Basso	Niski
+Alto	Wysoki
+BAND ACTIVITY (S&P)	AKTYWNOŚĆ NA PAŚMIE (S&P)
+Nessuna (solo RUN)	Brak (tylko RUN)
+5 stazioni in CQ	5 stacji woła CQ
+10 stazioni in CQ	10 stacji woła CQ
+20 stazioni in CQ	20 stacji woła CQ
+RUN FREQ (MHz)	CZĘST. RUN (MHz)
+RISPOSTE IN CW (QSO MISTI)	ODPOWIEDZI W CW (QSO MIESZANE)
+Nessuna	Brak
+Qualcuna	Kilka
+Spesso	Często
+QRM IN RUN	QRM PODCZAS RUN
+Nessuno	Brak
+Leggero (1 stazione)	Lekki (1 stacja)
+Forte (2–3 stazioni)	Silny (2–3 stacje)
+RUMORI INTERMITTENTI	ZAKŁÓCENIA PRZERYWANE
+Ogni tanto	Od czasu do czasu
+MY CW SPEED (WPM)	MOJA SZYBKOŚĆ CW (WPM)
+CW SPEED STAZIONI	SZYBKOŚĆ CW STACJI
+Lento (12–20 WPM)	Wolno (12–20 WPM)
+Normale (16–28 WPM)	Normalnie (16–28 WPM)
+Veloce (22–32 WPM)	Szybko (22–32 WPM)
+Molto veloce (28–40 WPM)	Bardzo szybko (28–40 WPM)
+English Only	Tylko angielski
+Pileup Mode	Tryb pileup
+TX Monitor (ascolta la mia trasmissione)	Odsłuch TX (słyszę swoje nadawanie)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (dekoduje, kto woła cię w CW)
+Antenna direttiva (puntala con Ctrl+← →)	Antena kierunkowa (obracaj przez Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Pomoc z bazy (znak ↔ lokator, już w logu)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Wprowadzanie głosem (mów do mikrofonu: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	WYJŚCIE DŹWIĘKU
+Predefinita di sistema	Domyślne systemowe
+MICROFONO (Voice Input)	MIKROFON (Wprowadzanie głosem)
+Predefinito di sistema	Domyślny systemowy
+MODALITÀ AUDIO	TRYB DŹWIĘKU
+Standard (16 kHz)	Standardowy (16 kHz)
+Compatibile (frequenza della scheda)	Zgodny (częstotliwość karty)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 POKAŻ KARTY DŹWIĘKOWE (wyjścia i mikrofony z nazwami: przeglądarka prosi o dostęp do mikrofonu)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 TEST DŹWIĘKU: szum + głos, potem SYGNAŁ
+START SIMULATION	URUCHOM SYMULACJĘ
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Wczytaj pliki WAV z nagraniami QSO z N1MM (także z innych programów). Rozpoznawanie offline znajduje znak i miejsce, w którym został wypowiedziany: w zawodach te prawdziwe głosy wołają cię razem z syntetycznymi. Jeśli znak jest w nazwie pliku (jak w N1MM), używany jest ten znak. Sprawdź kolumnę CALL i popraw w razie potrzeby. Pliki pozostają tylko na tym komputerze.
+LINGUA DELLE REGISTRAZIONI	JĘZYK NAGRAŃ
+USO NEL CONTEST	UŻYCIE W ZAWODACH
+Non usare	Nie używaj
+1 chiamata su 5	1 wywołanie na 5
+Metà delle chiamate	Połowa wywołań
+Solo le mie registrazioni	Tylko moje nagrania
+📂 CARICA FILE WAV	📂 WCZYTAJ PLIKI WAV
+SENTITO	USŁYSZANO
+SEC	SEK
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 USUŃ WSZYSTKIE NAGRANIA
+DATA	DATA
+PUNTI	PUNKTY
+ERR	BŁĘDY
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   BRAK QSO
+FILTRO 2.7k	FILTR 2.7k
+🎙 TX: la mia voce	🎙 TX: mój głos
+VEL	SZYBK
+CW SKIMMER · in ascolto	CW SKIMMER · nasłuchuje
+▣ CALLSIGN	▣ ZNAK
+▢ RCVD SERIAL	▢ ODEBRANY NR
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) NASTĘPNY NR
+🏆 LIVE STATS	🏆 STATYSTYKI NA ŻYWO
+TOTAL POINTS	SUMA PUNKTÓW
+VALID QSOS	WAŻNE QSO
+ERRORS	BŁĘDY
+RATE/H	QSO/H
+AVG QRB	ŚR. QRB
+SEZIONI (MOLT.)	SEKCJE (MNOŻ.)
+PUNTI PER BANDA	PUNKTY NA PASMO
+BEST DX	NAJLEPSZY DX
+READY	GOTOWY
+F5: REPEAT	F5: POWTÓRZ
+ESC: STOP TX	ESC: STOP TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: TEKST W CW
+F12: FILTRO CW	F12: FILTR CW
+↑↓ / ROTELLA: VFO	↑↓ / KÓŁKO MYSZY: VFO
++ / −: VEL	+ / −: SZYBK
+CTRL+↑↓: BANDA	CTRL+↑↓: PASMO
+? HELP	? POMOC
+Archivio non disponibile: {0}	Archiwum niedostępne: {0}
+Ascolta il pezzo usato	Odsłuchaj używany fragment
+Elimina	Usuń
+Nessuna registrazione.	Brak nagrań.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	Nagrania: {0}, gotowe do zawodów: {1} (wpisz CALL tam, gdzie jest czerwono).
+{0} registrazioni, {1} pronte per il contest.	Nagrania: {0}, gotowe do zawodów: {1}.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Plik {0}/{1}: {2}  (za pierwszym razem wczytuje się rozpoznawanie, kilka sekund)
+Errore: {0}	Błąd: {0}
+Cancellare tutte le registrazioni caricate?	Usunąć wszystkie wczytane nagrania?
+Nessun risultato	Brak wyników
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	CZĘST. RUN musi być między 144.000 a 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	Sprawdź znak i lokator (6 znaków).
+Caricamento voci e database…	Wczytywanie głosów i bazy danych…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Błąd: {0} (uruchom przez VHFContestTrainer.exe)
+SEZIONE ARI	SEKCJA ARI
+PROVINCIA	PROWINCJA
+DATABASE · scrivi un pezzo di nominativo o un locatore	BAZA · wpisz część znaku lub lokator
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / wołaj / do logu   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter tekst w CW · F12 filtr 500 Hz · Esc zatrzymuje TX)
+LOG INTERNO	LOG WEWNĘTRZNY
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Oczekiwanie na {0} (UDP 12060)… naciśnij F1/CQ w programie logującym
+READY — premi Invio o F1 per chiamare CQ	GOTOWY — naciśnij Enter lub F1, aby wołać CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	KONIEC ZAWODÓW — QSO: {0} · ważne: {1} · punkty: {2} · błędy: {3}% · tempo: {4}/h
+FILTRO 500	FILTR 500
+NIL: nessuna stazione {0}	NIL: brak stacji {0}
+NON COPIATO: {0}	NIE ODEBRANO: {0}
+QSO {0} ERRATO: {1}	QSO {0} BŁĘDNE: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: teraz cię odebrał  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} CIĘ NIE ODEBRAŁ: {1}. Powtórz (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} prosi, aby powtórzyć {1}: naciśnij F2 lub Enter (pusty wiersz), aby wysłać tylko to
+✓ A LOG	✓ W LOGU
+nessun nominativo con {0}	brak znaku z {0}
+a log: {0}	w logu: {0}
+nessuna stazione nel database	brak stacji w bazie
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX PRZERWANE: {0} usłyszał tylko część. Powtórz (F2)
+TX INTERROTTA	TX PRZERWANE
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	NAŁOŻENIE z {0}: jeszcze nadawał i cię nie słyszał. Poczekaj, aż skończy, potem powtórz (F2)
+Finisci il QSO prima di cambiare banda	Dokończ QSO przed zmianą pasma
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — numer {1}. Wołaj CQ (F1) lub szukaj na paśmie
+  — corretto: {0}	  — poprawnie: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	SZYBK: {0}
+Velocità spelling: {0}	Szybkość literowania: {0}
+Collegato al ponte UDP — in ascolto di {0}	Połączono z mostem UDP — nasłuch {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	Most UDP nieosiągalny: uruchom program przez VHFContestTrainer.exe
+Microfono: {0}	Mikrofon: {0}
+AUDIO OFF — clic qui	DŹWIĘK WYŁ. — kliknij tutaj
+(scheda scelta non collegata)	(wybrana karta nie jest podłączona)
+Uscita	Wyjście
+Microfono	Mikrofon
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	Ta przeglądarka nie pozwala wybrać wyjścia: użyj Chrome lub Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Wybrano mikrofon: obowiązuje od następnego uruchomienia wprowadzania głosem (offline/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Nie znaleziono wejścia dźwięku: bez mikrofonu (kodek USB radia też się liczy) Edge i Chrome nie pokazują nazw kart. Podłącz lub włącz wejście i spróbuj ponownie.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	Mikrofon jest używany przez inny program: zamknij go i spróbuj ponownie.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Odmówiono dostępu do mikrofonu. W Edge: ikona kłódki (lub kamery) u góry → Mikrofon → Zezwalaj. W Windows: Ustawienia › Prywatność › Mikrofon → "Zezwalaj aplikacjom klasycznym na dostęp do mikrofonu". Potem spróbuj ponownie.
+{0} schede audio trovate.	Znalezione karty dźwiękowe: {0}.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Żadna karta nie ma nazwy: podłącz kartę i spróbuj ponownie.
+Uscita non disponibile: {0}	Wyjście niedostępne: {0}
+Prova audio…	Test dźwięku…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Stan dźwięku: {0} · {1} Hz · poziom {2} dBFS. Za chwilę SYGNAŁ.
+BEEP bloccato: {0}	SYGNAŁ zablokowany: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Słyszysz tylko SYGNAŁ? Ustaw TRYB DŹWIĘKU = Zgodny. Nic nie słyszysz? Wybierz inne urządzenie w polu WYJŚCIE DŹWIĘKU (najpierw naciśnij POKAŻ KARTY DŹWIĘKOWE) i spróbuj ponownie.
+Errore audio: {0}	Błąd dźwięku: {0}
+lib/vosk.js mancante	brak lib/vosk.js
+carico il riconoscimento offline ({0})…	wczytywanie rozpoznawania offline ({0})…
+riconoscimento offline pronto ({0} parole)	rozpoznawanie offline gotowe (słów: {0})
+riconoscimento del browser non disponibile: usa Edge o Chrome	rozpoznawanie mowy w przeglądarce niedostępne: użyj Edge lub Chrome
+riconoscimento…	rozpoznawanie…
+il PROGRESSIVO	NUMER
+il LOCATORE	LOKATOR
+la PROVINCIA	PROWINCJĘ
+la SEZIONE ARI	SEKCJĘ ARI
+MOLTO LENTO	BARDZO WOLNO
+LENTO	WOLNO
+NORMALE	NORMALNIE
+VELOCE	SZYBKO
+MOLTO VELOCE	BARDZO SZYBKO
+MISTO	MIESZANE
+hai interrotto la trasmissione	przerwałeś nadawanie
+hai trasmesso sopra di lui	nadawałeś na nim
+(nessuna)	(brak)
+SEZ	SEK
+ripeti	powtórz
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Kontrola bazy stacji
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Twoje logi z zawodów: z nich pobierane są prawdziwe znaki i lokatory, a baza jest poprawiana
+Cerca nominativo o locatore	Szukaj znaku lub lokatora
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Sprawdza znaki i lokatory: format, nieistniejące włoskie prefiksy, lokator daleko od kraju prefiksu, ten sam znak z kilkoma lokatorami. CSV pochodzi z robota IARU (<code>"CALL";"LOCATOR"</code> w każdym wierszu). <b>Użyj w trenażerze</b> zapisuje oczyszczoną wersję w tej przeglądarce: zawody użyją jej zamiast wbudowanej bazy.
+🗂 Verifica database stazioni	🗂 Kontrola bazy stacji
+Database incluso	Wbudowana baza
+📂 Apri CSV…	📂 Otwórz CSV…
+📥 Correggi con ADIF / EDI…	📥 Popraw z ADIF / EDI…
+⬇ CSV pulito	⬇ Oczyszczony CSV
+⬇ CSV errori	⬇ CSV z błędami
+Usa nel trainer	Użyj w trenażerze
+RIGA	WIERSZ
+NOMINATIVO	ZNAK
+LOCATORE	LOKATOR
+PROBLEMA	PROBLEM
+CORREZIONE PROPOSTA	PROPONOWANA POPRAWKA
+nel database a {0}	w bazie w {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	w bazie w {0} (lokator też ma jeden błędny znak)
+esiste, ma a {0} km	istnieje, ale w odległości {0} km
+non presente nel database	brak w bazie
+uguale alla riga {0}	taki sam jak wiersz {0}
+formato del nominativo	format znaku
+manca il nominativo	brak znaku
+formato del locatore (6 caratteri, es. JN70CN)	format lokatora (6 znaków, np. JN70CN)
+manca il locatore	brak lokatora
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	nie istnieje we Włoszech (IK9/IZ9, IT tylko 9, IS tylko 0, IN i IV tylko 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	dwie cyfry okręgu: zwykły włoski znak ma jedną (np. I22NNZ: W leży pod 2, więc IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	prefiks nie istnieje (brytyjscy nowicjusze to 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 nie jest przydzielony)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0, po którym jest cyfra: prawdopodobnie DO z literą O zapisaną jako zero
+{0}: atteso {1}	{0}: oczekiwano {1}
+{0} locatori, distanti fino a {1} km	lokatory: {0}, odległe do {1} km
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} jest w bazie {1} razy w tym samym lokatorze ({2}), {3} tylko raz
+da confermare	do potwierdzenia
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} i IK{0} to ta sama licencja: {1} ({2} razy) i {3} ({4} razy) nie mogą istnieć oba
+stesso numero di presenze: scegli tu	taka sama liczba wystąpień: wybierz sam
+nell'elenco delle correzioni confermate	na liście potwierdzonych poprawek
+{0} — {1} stazioni pulite	{0} — oczyszczone stacje: {1}
+database incluso ({0} stazioni)	wbudowana baza (stacje: {0})
+database corretto con {0} log	baza poprawiona logami ({0})
+righe · {0} buone	wiersze · dobre: {0}
+{0} segnalazioni (prime 1000)	zgłoszenia: {0} (pierwsze 1000)
+{0} segnalazioni	zgłoszenia: {0}
+tenuto com'è (scelta tua)	pozostawiono bez zmian (twój wybór)
+annulla	cofnij
+sicura	pewna
+possibile	możliwa
+Sì, è questo	Tak, to ten
+No, il nominativo è giusto	Nie, znak jest poprawny
+Nel trainer ora è attivo: {0}	W trenażerze aktywna jest teraz: {0}
+torna al database incluso	wróć do wbudowanej bazy
+Nel trainer ora è attivo il database incluso.	W trenażerze aktywna jest teraz wbudowana baza.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	W plikach nie znaleziono ważnych QSO (potrzebny znak i 6-znakowy lokator).
+Dai tuoi log	Z twoich logów
+{0} QSO, {1} stazioni	QSO: {0}, stacje: {1}
+{0} nuove	nowe: {0}
+{0} locatori corretti	poprawione lokatory: {0}
+{0} confermate	potwierdzone: {0}
+Correzioni:	Poprawki:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Naciśnij <b>Użyj w trenażerze</b>, aby użyć jej w następnych zawodach.
+Spazio del browser esaurito: database troppo grande.	Brak miejsca w przeglądarce: baza jest za duża.
+Fatto: il prossimo contest userà {0} stazioni.	Gotowe: następne zawody użyją stacji: {0}.
+Nominativo non valido	Nieprawidłowy znak
+Locatore non valido	Nieprawidłowy lokator
+Prefisso italiano inesistente	Nieistniejący włoski prefiks
+Locatore lontano dal paese	Lokator daleko od kraju
+Forse un altro nominativo scritto male	Może inny znak z literówką
+Stesso nominativo, locatori lontani	Ten sam znak, odległe lokatory
+Righe doppie (uguali)	Powtórzone wiersze (jednakowe)
+confermata da te	potwierdzona przez ciebie
+correzione confermata (elenco del trainer)	potwierdzona poprawka (lista trenażera)
+Finestra chiusa: il programma si chiude.	Okno zamknięte: program kończy pracę.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	Most UDP nasłuchuje na porcie {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Aby zakończyć, zamknij to okno.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: wczytano model DeepCW
+Pacchetto UDP non XML ignorato: {0}	Zignorowano pakiet UDP, który nie jest XML: {0}
+Porta UDP {0} non disponibile: {1}	Port UDP {0} niedostępny: {1}
+Apri {0} nel browser.	Otwórz {0} w przeglądarce.

@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Skontrolovať databázu staníc (značky a lokátory)
+Guida	Príručka
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Každé pásmo: body v km. Celkom = 144 + súčet(pásmo × koeficient)
+vuoto = non socio	prázdne = nie som člen
+Livello audio in uscita — clic per riattivare l'audio	Úroveň výstupného zvuku — kliknutím zvuk znova zapnete
+F12: filtro CW stretto 500 Hz sul pitch	F12: úzky filter CW 500 Hz na výške tónu
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Anténa: Ctrl+← → ±10°, Ctrl+Shift ±45°, kliknutie alebo koliesko na kompase
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Vaše vysielanie používa váš nahraný hlas (MÔJ HLAS v nastaveniach)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Zmena pásma (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Koliesko: 20 Hz · Shift+koliesko: 500 Hz · Ctrl+koliesko: 5 kHz
+Velocità spelling (tasti + / −)	Rýchlosť hláskovania (klávesy + / −)
+Zoom ±25 kHz	Priblíženie ±25 kHz
+Torna alla frequenza di RUN	Späť na frekvenciu RUN
+Clic: sintonizza · rotella: VFO	Kliknutie: naladiť · koliesko: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: text dekódovaný zo zvuku, ktorý počujete
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / zavolať / do denníka   (F1 CQ · F5 opakovať · F6 NR? · F7 LOC? · Esc zastaví TX / vymaže)
+F6: chiedi di ripetere solo il progressivo	F6: požiadať o zopakovanie len čísla
+F7: chiedi di ripetere solo il locatore	F7: požiadať o zopakovanie len lokátora
+CONTEST SETUP	NASTAVENIA PRETEKU
+CONFIGURE	NASTAVENIA
+REGISTRAZIONI	NAHRÁVKY
+LEADERBOARD	REBRÍČEK
+HELP	POMOC
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 november (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Pretek Lazio (RS + NR + LOC + PROV · km × koef. zóny)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	Pretek sekcií ARI (RS + NR + LOC + SEZ · km × počet sekcií)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, bez čísla · km + bonus za štvorce)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Všeobecný taliansky pretek (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Viac pásiem 144 MHz – 24 GHz (RS + NR + LOC · km na pásmo, celkom × koef.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	KOEFICIENTY CELKOVÉHO VÝSLEDKU (len od 432 vyššie; 144 = 1)
+MY PROV	MOJA PROVINCIA
+MY SEZ ARI	MOJA SEKCIA ARI
+SPELLING SPEED	RÝCHLOSŤ HLÁSKOVANIA
+Molto lento	Veľmi pomaly
+Lento	Pomaly
+Normale	Normálne
+Veloce	Rýchlo
+Molto veloce	Veľmi rýchlo
+Misto (ogni stazione diversa)	Zmiešane (každá stanica inak)
+MY VOICE (TX)	MÔJ HLAS (TX)
+Sintetica (automatica)	Syntetický (automaticky)
+La mia voce registrata (IC8TEM)	Môj nahraný hlas (IC8TEM)
+VOICE STYLE	ŠTÝL HLASU
+Cantilena (operatori anziani)	Spevavo (starší operátori)
+Misto	Zmiešane
+Speller neutro	Neutrálne hláskovanie
+DURATION	TRVANIE
+Interno	Vnútorný
+MIC LANG	JAZYK MIKROFÓNU
+MIC ENGINE	ROZPOZNÁVANIE REČI
+Offline (Vosk, senza internet)	Offline (Vosk, bez internetu)
+Online (Edge/Chrome)	Online (Edge/Chrome)
+NOISE	ŠUM
+Basso	Nízky
+Alto	Vysoký
+BAND ACTIVITY (S&P)	AKTIVITA NA PÁSME (S&P)
+Nessuna (solo RUN)	Žiadna (len RUN)
+5 stazioni in CQ	5 staníc volá CQ
+10 stazioni in CQ	10 staníc volá CQ
+20 stazioni in CQ	20 staníc volá CQ
+RUN FREQ (MHz)	FREKVENCIA RUN (MHz)
+RISPOSTE IN CW (QSO MISTI)	ODPOVEDE V CW (ZMIEŠANÉ QSO)
+Nessuna	Žiadne
+Qualcuna	Niekoľko
+Spesso	Často
+QRM IN RUN	QRM PRI RUN
+Nessuno	Žiadne
+Leggero (1 stazione)	Slabé (1 stanica)
+Forte (2–3 stazioni)	Silné (2–3 stanice)
+RUMORI INTERMITTENTI	OBČASNÉ RUŠENIE
+Ogni tanto	Občas
+MY CW SPEED (WPM)	MOJA RÝCHLOSŤ CW (WPM)
+CW SPEED STAZIONI	RÝCHLOSŤ CW STANÍC
+Lento (12–20 WPM)	Pomaly (12–20 WPM)
+Normale (16–28 WPM)	Normálne (16–28 WPM)
+Veloce (22–32 WPM)	Rýchlo (22–32 WPM)
+Molto veloce (28–40 WPM)	Veľmi rýchlo (28–40 WPM)
+English Only	Len angličtina
+Pileup Mode	Režim pileup
+TX Monitor (ascolta la mia trasmissione)	Odposluch TX (počujem svoje vysielanie)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (dekóduje, kto vás volá v CW)
+Antenna direttiva (puntala con Ctrl+← →)	Smerová anténa (otáčajte pomocou Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Pomoc z databázy (značka ↔ lokátor, už v denníku)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Hlasový vstup (hovorte do mikrofónu: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	VÝSTUP ZVUKU
+Predefinita di sistema	Predvolený systémový
+MICROFONO (Voice Input)	MIKROFÓN (Hlasový vstup)
+Predefinito di sistema	Predvolený systémový
+MODALITÀ AUDIO	REŽIM ZVUKU
+Standard (16 kHz)	Štandardný (16 kHz)
+Compatibile (frequenza della scheda)	Kompatibilný (frekvencia karty)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 ZOBRAZIŤ ZVUKOVÉ KARTY (výstupy a mikrofóny s názvami: prehliadač žiada o povolenie mikrofónu)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 SKÚŠKA ZVUKU: šum + hlas, potom PÍPNUTIE
+START SIMULATION	SPUSTIŤ SIMULÁCIU
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Načítajte súbory WAV s nahrávkami QSO z N1MM (aj z iných programov). Offline rozpoznávanie nájde značku a miesto, kde je vyslovená: v preteku vás tieto skutočné hlasy volajú spolu so syntetickými. Ak je značka v názve súboru (ako pri N1MM), použije sa tá. Skontrolujte stĺpec CALL a podľa potreby ho opravte. Súbory zostávajú len v tomto počítači.
+LINGUA DELLE REGISTRAZIONI	JAZYK NAHRÁVOK
+USO NEL CONTEST	POUŽITIE V PRETEKU
+Non usare	Nepoužívať
+1 chiamata su 5	1 volanie z 5
+Metà delle chiamate	Polovica volaní
+Solo le mie registrazioni	Len moje nahrávky
+📂 CARICA FILE WAV	📂 NAČÍTAŤ SÚBORY WAV
+SENTITO	POČUTÉ
+SEC	SEK
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 VYMAZAŤ VŠETKY NAHRÁVKY
+DATA	DÁTUM
+PUNTI	BODY
+ERR	CHYBY
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   ŽIADNE QSO
+FILTRO 2.7k	FILTER 2.7k
+🎙 TX: la mia voce	🎙 TX: môj hlas
+VEL	RÝCHL
+CW SKIMMER · in ascolto	CW SKIMMER · počúva
+▣ CALLSIGN	▣ VOLACIA ZNAČKA
+▢ RCVD SERIAL	▢ PRIJATÉ ČÍSLO
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) ĎALŠIE ČÍSLO
+🏆 LIVE STATS	🏆 ŽIVÁ ŠTATISTIKA
+TOTAL POINTS	BODY SPOLU
+VALID QSOS	PLATNÉ QSO
+ERRORS	CHYBY
+RATE/H	QSO/H
+AVG QRB	PRIEM. QRB
+SEZIONI (MOLT.)	SEKCIE (NÁS.)
+PUNTI PER BANDA	BODY PODĽA PÁSIEM
+BEST DX	NAJLEPŠÍ DX
+READY	PRIPRAVENÉ
+F5: REPEAT	F5: OPAKOVAŤ
+ESC: STOP TX	ESC: ZASTAVIŤ TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: TEXT V CW
+F12: FILTRO CW	F12: FILTER CW
+↑↓ / ROTELLA: VFO	↑↓ / KOLIESKO MYŠI: VFO
++ / −: VEL	+ / −: RÝCHL
+CTRL+↑↓: BANDA	CTRL+↑↓: PÁSMO
+? HELP	? POMOC
+Archivio non disponibile: {0}	Archív nie je dostupný: {0}
+Ascolta il pezzo usato	Prehrať použitý úsek
+Elimina	Vymazať
+Nessuna registrazione.	Žiadne nahrávky.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	Nahrávky: {0}, pripravené na pretek: {1} (doplňte CALL tam, kde je červená).
+{0} registrazioni, {1} pronte per il contest.	Nahrávky: {0}, pripravené na pretek: {1}.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Súbor {0}/{1}: {2}  (prvýkrát sa načítava rozpoznávanie, niekoľko sekúnd)
+Errore: {0}	Chyba: {0}
+Cancellare tutte le registrazioni caricate?	Vymazať všetky načítané nahrávky?
+Nessun risultato	Žiadne výsledky
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	FREKVENCIA RUN musí byť medzi 144.000 a 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	Skontrolujte značku a lokátor (6 znakov).
+Caricamento voci e database…	Načítavajú sa hlasy a databáza…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Chyba: {0} (spustite cez VHFContestTrainer.exe)
+SEZIONE ARI	SEKCIA ARI
+PROVINCIA	PROVINCIA
+DATABASE · scrivi un pezzo di nominativo o un locatore	DATABÁZA · napíšte časť značky alebo lokátor
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / zavolať / do denníka   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter text v CW · F12 filter 500 Hz · Esc zastaví TX)
+LOG INTERNO	VNÚTORNÝ DENNÍK
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Čakám na {0} (UDP 12060)… v denníku stlačte F1/CQ
+READY — premi Invio o F1 per chiamare CQ	PRIPRAVENÉ — stlačte Enter alebo F1 na volanie CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	KONIEC PRETEKU — QSO: {0} · platné: {1} · body: {2} · chyby: {3}% · tempo: {4}/h
+FILTRO 500	FILTER 500
+NIL: nessuna stazione {0}	NIL: žiadna stanica {0}
+NON COPIATO: {0}	NEPRIJATÉ: {0}
+QSO {0} ERRATO: {1}	QSO {0} CHYBNÉ: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: teraz vás prijal  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} VÁS NEPRIJAL: {1}. Opakujte (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} žiada, aby ste zopakovali {1}: stlačte F2 alebo Enter (prázdny riadok) a odošle sa len to
+✓ A LOG	✓ V DENNÍKU
+nessun nominativo con {0}	žiadna značka s {0}
+a log: {0}	v denníku: {0}
+nessuna stazione nel database	žiadna stanica v databáze
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX PRERUŠENÉ: {0} počul len časť. Opakujte (F2)
+TX INTERROTTA	TX PRERUŠENÉ
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	DVOJITÉ VYSIELANIE s {0}: ešte vysielal a nepočul vás. Počkajte, kým skončí, a potom opakujte (F2)
+Finisci il QSO prima di cambiare banda	Pred zmenou pásma dokončite QSO
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — poradové číslo {1}. Volajte CQ (F1) alebo hľadajte na pásme
+  — corretto: {0}	  — správne: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	RÝCHL: {0}
+Velocità spelling: {0}	Rýchlosť hláskovania: {0}
+Collegato al ponte UDP — in ascolto di {0}	Pripojené k mostu UDP — počúvam {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	Most UDP nie je dostupný: spustite program cez VHFContestTrainer.exe
+Microfono: {0}	Mikrofón: {0}
+AUDIO OFF — clic qui	ZVUK VYPNUTÝ — kliknite sem
+(scheda scelta non collegata)	(vybraná karta nie je pripojená)
+Uscita	Výstup
+Microfono	Mikrofón
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	Tento prehliadač neumožňuje vybrať výstup: použite Chrome alebo Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Mikrofón vybraný: platí od ďalšieho spustenia hlasového vstupu (offline/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Nenašiel sa žiadny zvukový vstup: bez mikrofónu (počíta sa aj USB kodek rádia) Edge a Chrome nezobrazujú názvy kariet. Pripojte alebo povoľte vstup a skúste to znova.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	Mikrofón používa iný program: zatvorte ho a skúste to znova.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Prístup k mikrofónu bol zamietnutý. V Edge: ikona zámku (alebo kamery) hore → Mikrofón → Povoliť. Vo Windows: Nastavenia › Ochrana osobných údajov › Mikrofón → "Povoliť desktopovým aplikáciám prístup k mikrofónu". Potom to skúste znova.
+{0} schede audio trovate.	Nájdené zvukové karty: {0}.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Žiadna karta nemá názov: pripojte kartu a skúste to znova.
+Uscita non disponibile: {0}	Výstup nie je dostupný: {0}
+Prova audio…	Skúška zvuku…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Stav zvuku: {0} · {1} Hz · úroveň {2} dBFS. O chvíľu PÍPNUTIE.
+BEEP bloccato: {0}	PÍPNUTIE zablokované: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Počujete len PÍPNUTIE? Nastavte REŽIM ZVUKU = Kompatibilný. Nepočujete nič? Vyberte iné zariadenie v poli VÝSTUP ZVUKU (najprv stlačte ZOBRAZIŤ ZVUKOVÉ KARTY) a skúste to znova.
+Errore audio: {0}	Chyba zvuku: {0}
+lib/vosk.js mancante	chýba lib/vosk.js
+carico il riconoscimento offline ({0})…	načítavam offline rozpoznávanie ({0})…
+riconoscimento offline pronto ({0} parole)	offline rozpoznávanie pripravené (slov: {0})
+riconoscimento del browser non disponibile: usa Edge o Chrome	rozpoznávanie reči v prehliadači nie je dostupné: použite Edge alebo Chrome
+riconoscimento…	rozpoznávanie…
+il PROGRESSIVO	PORADOVÉ ČÍSLO
+il LOCATORE	LOKÁTOR
+la PROVINCIA	PROVINCIU
+la SEZIONE ARI	SEKCIU ARI
+MOLTO LENTO	VEĽMI POMALY
+LENTO	POMALY
+NORMALE	NORMÁLNE
+VELOCE	RÝCHLO
+MOLTO VELOCE	VEĽMI RÝCHLO
+MISTO	ZMIEŠANE
+hai interrotto la trasmissione	prerušili ste vysielanie
+hai trasmesso sopra di lui	vysielali ste cez neho
+(nessuna)	(žiadna)
+SEZ	SEK
+ripeti	opakujte
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Kontrola databázy staníc
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Vaše pretekové denníky: z nich sa vezmú skutočné značky a lokátory a databáza sa opraví
+Cerca nominativo o locatore	Hľadať značku alebo lokátor
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Kontroluje značky a lokátory: formát, neexistujúce talianske prefixy, lokátor ďaleko od krajiny prefixu, rovnakú značku s viacerými lokátormi. CSV je z robota IARU (<code>"CALL";"LOCATOR"</code> v každom riadku). <b>Použiť v trenažéri</b> uloží vyčistenú verziu do tohto prehliadača: pretek použije ju namiesto vstavanej databázy.
+🗂 Verifica database stazioni	🗂 Kontrola databázy staníc
+Database incluso	Vstavaná databáza
+📂 Apri CSV…	📂 Otvoriť CSV…
+📥 Correggi con ADIF / EDI…	📥 Opraviť podľa ADIF / EDI…
+⬇ CSV pulito	⬇ Vyčistené CSV
+⬇ CSV errori	⬇ CSV s chybami
+Usa nel trainer	Použiť v trenažéri
+RIGA	RIADOK
+NOMINATIVO	VOLACIA ZNAČKA
+LOCATORE	LOKÁTOR
+PROBLEMA	PROBLÉM
+CORREZIONE PROPOSTA	NAVRHOVANÁ OPRAVA
+nel database a {0}	v databáze v {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	v databáze v {0} (aj lokátor má jeden chybný znak)
+esiste, ma a {0} km	existuje, ale {0} km ďaleko
+non presente nel database	nie je v databáze
+uguale alla riga {0}	rovnaké ako riadok {0}
+formato del nominativo	formát značky
+manca il nominativo	chýba značka
+formato del locatore (6 caratteri, es. JN70CN)	formát lokátora (6 znakov, napr. JN70CN)
+manca il locatore	chýba lokátor
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	v Taliansku neexistuje (IK9/IZ9, IT len 9, IS len 0, IN a IV len 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	dve číslice oblasti: bežná talianska značka má jednu (napr. I22NNZ: W je pod 2, teda IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	prefix neexistuje (britskí začiatočníci sú 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 nie je pridelený)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 a za ním číslica: pravdepodobne DO s písmenom O zapísaným ako nula
+{0}: atteso {1}	{0}: očakávané {1}
+{0} locatori, distanti fino a {1} km	lokátorov: {0}, vzdialených až {1} km
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} je v databáze {1}-krát v rovnakom lokátore ({2}), {3} len raz
+da confermare	na potvrdenie
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} a IK{0} sú rovnaká licencia: {1} ({2}-krát) a {3} ({4}-krát) nemôžu existovať obe
+stesso numero di presenze: scegli tu	rovnaký počet výskytov: vyberte sami
+nell'elenco delle correzioni confermate	v zozname potvrdených opráv
+{0} — {1} stazioni pulite	{0} — vyčistených staníc: {1}
+database incluso ({0} stazioni)	vstavaná databáza (staníc: {0})
+database corretto con {0} log	databáza opravená podľa denníkov ({0})
+righe · {0} buone	riadkov · dobrých: {0}
+{0} segnalazioni (prime 1000)	upozornení: {0} (prvých 1000)
+{0} segnalazioni	upozornení: {0}
+tenuto com'è (scelta tua)	ponechané bez zmeny (vaša voľba)
+annulla	vrátiť späť
+sicura	istá
+possibile	možná
+Sì, è questo	Áno, je to ona
+No, il nominativo è giusto	Nie, značka je správna
+Nel trainer ora è attivo: {0}	V trenažéri je teraz aktívna: {0}
+torna al database incluso	späť na vstavanú databázu
+Nel trainer ora è attivo il database incluso.	V trenažéri je teraz aktívna vstavaná databáza.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	V súboroch sa nenašlo platné QSO (treba značku a 6-znakový lokátor).
+Dai tuoi log	Z vašich denníkov
+{0} QSO, {1} stazioni	QSO: {0}, staníc: {1}
+{0} nuove	nových: {0}
+{0} locatori corretti	opravených lokátorov: {0}
+{0} confermate	potvrdených: {0}
+Correzioni:	Opravy:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Stlačte <b>Použiť v trenažéri</b>, ak ju chcete použiť v ďalších pretekoch.
+Spazio del browser esaurito: database troppo grande.	Miesto v prehliadači je vyčerpané: databáza je príliš veľká.
+Fatto: il prossimo contest userà {0} stazioni.	Hotovo: počet staníc pre ďalší pretek: {0}.
+Nominativo non valido	Neplatná značka
+Locatore non valido	Neplatný lokátor
+Prefisso italiano inesistente	Neexistujúci taliansky prefix
+Locatore lontano dal paese	Lokátor ďaleko od krajiny
+Forse un altro nominativo scritto male	Možno iná, zle napísaná značka
+Stesso nominativo, locatori lontani	Rovnaká značka, vzdialené lokátory
+Righe doppie (uguali)	Zdvojené riadky (rovnaké)
+confermata da te	potvrdená vami
+correzione confermata (elenco del trainer)	potvrdená oprava (zoznam trenažéra)
+Finestra chiusa: il programma si chiude.	Okno zatvorené: program sa ukončuje.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	Most UDP počúva na porte {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Program ukončíte zatvorením tohto okna.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: model DeepCW načítaný
+Pacchetto UDP non XML ignorato: {0}	Paket UDP, ktorý nie je XML, ignorovaný: {0}
+Porta UDP {0} non disponibile: {1}	Port UDP {0} nie je dostupný: {1}
+Apri {0} nel browser.	Otvorte {0} v prehliadači.

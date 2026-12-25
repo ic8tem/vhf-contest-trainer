@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	Tréningový simulátor VHF pretekov na fónii, podobný programu Morse Runner, ale s hlasmi. Stanice odpovedajú na vaše CQ, aj v pileupe, volajú na pásme CQ pre S&amp;P a odovzdávajú kód zvoleného preteku. Zvuk je ako z prijímača SSB: pásmo 300–2800 Hz, kompresia, šum, praskanie, QSB a AGC.
+Avvio	Spustenie
+Il setup	Nastavenia
+Contest disponibili	Dostupné preteky
+Tastiera e log	Klávesnica a denník
+Pileup, waterfall e S&amp;P	Pileup, vodopád a S&amp;P
+Doppio	Dvojité vysielanie
+QSO misti SSB/CW	Zmiešané QSO SSB/CW
+QRM in RUN	QRM pri RUN
+Multibanda	Viac pásiem
+Propagazione	Šírenie
+Voci e lingue	Hlasy a jazyky
+Sezioni ARI	Sekcie ARI
+Le mie registrazioni	Moje nahrávky
+Voice Input (microfono)	Hlasový vstup (mikrofón)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	Problémy so zvukom
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	Dvakrát kliknite na <code>VHFContestTrainer.exe</code>. Je to jediný súbor, ktorý obsahuje stránky, hlasy aj rozpoznávanie reči a funguje bez internetu. Otvorí sa okno Edge alebo Chrome. Program ukončíte zatvorením okna: po niekoľkých minútach skončí sám, alebo hneď zatvorte čierne okno.
+CAMPO	POLE
+A COSA SERVE	NA ČO SLÚŽI
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	Vaša značka a váš lokátor. Odtiaľto sa počítajú vzdialenosti a body.
+Il regolamento: scambio e punteggio (vedi sotto).	Pravidlá: odovzdávaný kód a bodovanie (pozri nižšie).
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	Vaša provincia (prázdne: odvodí sa z lokátora) a vaša sekcia ARI (prázdne: nie ste člen a sekciu neodovzdávate).
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	Rýchlosť hláskovania staníc, od veľmi pomalej po veľmi rýchlu. "Zmiešane" dá každej stanici vlastné tempo.
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	Spevavo (starší operátori, 85 % staníc), zmiešane alebo neutrálne hláskovanie.
+Durata della sessione in minuti.	Trvanie cvičenia v minútach.
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	Vnútorný denník alebo N1MM Logger+ / QARTest cez UDP.
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	Jazyk a spôsob rozpoznávania reči (Vosk offline alebo online).
+Livello del rumore di banda.	Úroveň šumu pásma.
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	Koľko staníc volá na pásme CQ pre S&amp;P (0 = len RUN).
+La tua frequenza di CQ iniziale.	Vaša počiatočná frekvencia CQ.
+Quante stazioni ti rispondono in telegrafia (QSO misti).	Koľko staníc vám odpovie telegrafiou (zmiešané QSO).
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	Rušiace stanice: 7-krát z 10 o 1 kHz vyššie alebo nižšie, 3-krát z 10 presne na vašej frekvencii.
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	Novembrový pretek IARU R1: len CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Aj vy vysielate v CW.
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	Požiadajte o zopakovanie len čísla alebo len lokátora. Keď o to žiada stanica vás: F2 alebo Enter v prázdnom riadku odošle len túto časť.
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	Priebežne dekóduje (model DeepCW) stanice, ktoré vás volajú v CW: text pod vodopádom, značka vedľa stopy. Len na obrazovke.
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	Miestne rušenie, ktoré prichádza a odchádza: elektrický ohradník, prechádzajúce auto, elektrické vedenie, plávajúca nosná, splatter blízkej stanice, spínaný zdroj.
+Tutti parlano inglese, anche gli italiani.	Všetci hovoria po anglicky, aj Taliani.
+Rispondono più stazioni insieme (fino a 6).	Odpovedá viac staníc naraz (až 6).
+Senti la tua trasmissione, con una voce sintetica.	Počujete svoje vysielanie syntetickým hlasom.
+Parli al microfono invece di usare la tastiera.	Namiesto písania na klávesnici hovoríte do mikrofónu.
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	Výstupná zvuková karta; "Kompatibilný", ak s niektorými ovládačmi nič nepočujete.
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"Môj nahraný hlas": vaše vysielanie z vašich nahrávok (anglické hláskovanie); chýbajúce slová povie syntetický hlas.
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	Mikrofón pre hlasový vstup (offline). Názvy zobrazíte tlačidlom ZOBRAZIŤ ZVUKOVÉ KARTY; zoznam sa po pripojení USB karty obnoví sám. Online rozpoznávanie vždy používa predvolený mikrofón.
+PROFILO	PRETEK
+SCAMBIO	KÓD
+PUNTI	BODY
+RS + progressivo + locatore	RS + poradové číslo + lokátor
+km troncati + 1	celé km + 1
+Contest Lazio	Pretek Lazio
+RS + progressivo + locatore + provincia	RS + poradové číslo + lokátor + provincia
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × najvyšší koeficient (sever ×1, stred ×2, juh/Lazio ×4, zahraničie ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + poradové číslo + lokátor + kód sekcie (napr. C17)
+km × numero di sezioni (estero = 0)	km × počet sekcií (zahraničie = 0)
+RS + locatore (senza progressivo)	RS + lokátor (bez poradového čísla)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + bonus za každý nový taliansky štvorec
+Nazionale IT generico	Všeobecný taliansky pretek
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	Viac pásiem 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + poradové číslo (zvlášť na každom pásme) + lokátor
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	1 pt/km na každom pásme; celkom = 144 + súčet(pásmo × koeficient), koeficienty len od 432 vyššie
+Tutto si scrive in una sola riga, come in Tucnak.	Všetko sa píše do jediného riadka, ako v programe Tucnak.
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	<kbd>Enter</kbd> v prázdnom riadku alebo <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	Napíšte značku a stlačte <kbd>Enter</kbd>: odovzdáte report. <kbd>F2</kbd> ho zopakuje.
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	Doplňte, čo prijmete, napríklad <code>S51VC 59012 JN76XP</code> (podľa potreby s <code>NA</code> alebo <code>C17</code>), a stlačte <kbd>Enter</kbd>: QSO je v denníku.
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	Časť značky (<code>IK4</code>, <code>S5?</code>) a <kbd>Enter</kbd>: túto časť vyhláskujete a poviete "QRZ?". Zopakujú len stanice, ktoré zodpovedajú.
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> žiada o opakovanie, <kbd>F6</kbd> sa pýta na číslo, <kbd>F7</kbd> na lokátor (alebo provinciu/sekciu). <kbd>Esc</kbd> zastaví vaše vysielanie (stanica počuje len časť a musíte opakovať); ak nevysielate, vymaže riadok.
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> a <kbd>−</kbd> menia počas preteku rýchlosť hláskovania.
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	Červené riadky v denníku sú chybné QSO: prejdite na ne myšou a uvidíte chybu aj správne údaje.
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	Vodopád ukazuje 144.150–144.400 MHz (ZOOM: ±25 kHz). VFO je zelené číslo; žltá čiara je vaša frekvencia RUN.
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	<b>Koliesko</b> myši: 20 Hz na krok, so Shift 500 Hz, s Ctrl 5 kHz. Šípky <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Pri run funguje koliesko ako RIT: takmer všetky stanice sú trochu mimo (40–100 Hz, niekedy až 200 Hz). "Δ" ukazuje odchýlku.
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	<b>Kliknutie</b> na stopu: naladíte stanicu volajúcu CQ. Napíšte značku a <kbd>Enter</kbd> na zavolanie.
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> vás vráti na frekvenciu CQ. Keď zavoláte CQ inde, stane sa to novou frekvenciou RUN.
+Doppio: non trasmettere sopra la stazione	Dvojité vysielanie: nevysielajte cez stanicu
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	Ak začnete, kým stanica ešte hláskuje, nepočuje vás: vysiela. Prijme len tú časť vašej správy, ktorá príde po jej skončení. Ak prišla o začiatok, neprijala vás: mlčí, alebo sa častejšie opýta "again?".
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	Počkajte, kým skončí, a správu zopakujte (<kbd>F2</kbd>). Ak zapíšete spojenie bez toho, aby vás prijala, QSO je chybné: "NEPRIJATÉ". Pri S&amp;P platí to isté. Ak voláte cez jej CQ, nepočuje vás; ak pošlete report cez jej report, vyžiada si ho znova a QSO zostane chybné, kým ho nezopakujete.
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	S voľbou ODPOVEDE V CW vám niektoré stanice odpovedia telegrafiou, tónom medzi 300 a 800 Hz a rýchlosťou medzi 16 a 28 WPM. Odovzdajú RST ("5NN", "579"). Vy odpovedáte fonicky a dávate <b>599</b> namiesto 59, ako je určené pre zmiešané QSO. V denníku má report 3 číslice.
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	Stanice, ktoré vás nepočúvajú, volajú CQ a robia QSO, 7-krát z 10 o 1 kHz vyššie alebo nižšie (vo filtri ich počujete posunuté), 3-krát z 10 presne na vašej frekvencii. Kto pracuje presne na vašej frekvencii, je o 10 dB slabší než na HF. "Slabé" je jedna stanica, "Silné" sú 2–3.
+Contest multibanda	Pretek na viacerých pásmach
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	Pásma 144, 432, 1296, 2320, 5760, 10368 a 24048 MHz. Pásmo meníte pomocou <b>Ctrl+↑ / Ctrl+↓</b> alebo ponukou vedľa názvu pásma (po dokončení QSO). Každé pásmo má vlastné číslovanie a tú istú stanicu môžete na inom pásme urobiť znova. Čím vyššia frekvencia, tým menej staníc a kratší dosah: na 432 dosiahnete o niečo bližšie než na 144, na 24 GHz urobíte len blízke stanice. Body: km na každom pásme; v celkovom výsledku sa pásma od 432 násobia svojím koeficientom (pole KOEFICIENTY CELKOVÉHO VÝSLEDKU, napríklad <code>432=2 1296=3</code>), 144 sa počíta ako 1.
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	Do približne 350 km sú signály silné a takmer prekryjú šum.
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	Medzi 500 a 1000 km sú slabé, blízko šumu. Bežný dosah je asi 1000 km.
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: keď letí okolo lietadlo, signál na 10–25 sekúnd zosilnie, s rýchlym chvením a malým Dopplerovým posunom. Stáva sa to už od 450–500 km a umožňuje spojenia až do asi 1100 km.
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: nad 1000 km sa občas niekto ozve na niekoľko minút dobrého tropa, so stabilným signálom, ktorý potom zapadne do šumu.
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	Mužské hlasy v taliančine, angličtine, nemčine, francúzštine, španielčine, ruštine a ukrajinčine: Piper, Windows (Cosimo) a neurónové hlasy Edge, všetko už obsiahnuté. Každá stanica má aj vlastnú farbu hlasu, takže ten istý hlas znie ako rôzni ľudia.
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	Ak je vaša značka talianska alebo je pretek taliansky národný, 95 % Talianov odpovie po taliansky. Pri hláskovaní sa strieda ICAO s používanými talianskymi slovami (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	Mnohí Taliani hovoria prefix jedným slovom: "ikappa", "izeta", "itinove", "iessezero". Pri IW nanajvýš "ivudoppia".
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	Cudzinci hovoria svojím jazykom, po anglicky, alebo po anglicky so svojím prízvukom.
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	Váš hlas sa riadi stanicou: s Talianmi po taliansky, s cudzincami po anglicky. Pri CQ rozhoduje pretek.
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	Každá sekcia ARI je umiestnená vo svojom meste. Stanica odovzdá sekciu najbližšiu svojmu lokátoru, niekedy inú v okruhu asi desiatich km (Torre del Greco: Portici, Castellammare, Pompei alebo Napoli). Stanice sekcií (IQ…) vysielajú zo svojho mesta. 10 % nie je členom ARI a sekciu neodovzdáva.
+Le mie registrazioni (WAV di N1MM)	Moje nahrávky (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	Karta <b>NAHRÁVKY</b> → <b>NAČÍTAŤ SÚBORY WAV</b>. Vyberte súbory QSO nahrané programom N1MM (môžu byť aj z iných programov).
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	Offline rozpoznávanie nájde značku a miesto, kde je vyslovená, a ponechá len tento úsek. Ak je značka v názve súboru, ako pri N1MM, použije sa tá.
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	Tlačidlom ▶ si vypočujete vybraný úsek. Ak je CALL chybný alebo chýba (červeno), opravte ho.
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	POUŽITIE V PRETEKU určuje, koľko volaní pochádza z nahrávok, až po "Len moje nahrávky".
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	V preteku vás volajú tieto skutočné hlasy; potom výmenu urobí syntetický hlas. Súbory zostávajú len v tomto počítači.
+Voice Input (parli al microfono)	Hlasový vstup (hovorte do mikrofónu)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" spustí CQ.
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	Značka, po ktorej nasleduje "cinque nove…" alebo "five nine…", odovzdá report. "ripeti", "numero?", "locatore?" (po anglicky "again", "number?", "locator?") žiadajú o opakovanie. Keď sú údaje v riadku, "QSL grazie" zapíše QSO do denníka.
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	Časť značky, po ktorej nasleduje "QRZ?", je čiastočné volanie.
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	Používajte slúchadlá. Offline rozpoznávanie (Vosk) funguje bez internetu; prvýkrát sa načítava niekoľko sekúnd.
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Začiarknite Radio, Contacts a External Call Lookup, s cieľom <code>127.0.0.1:12060</code>.<br> QARTest: Options &gt; External Broadcast Data. Zapnite QSO, Call Lookup a Radio info, s IP 127.0.0.1 a portom 12060.
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	V nastaveniach zvoľte LOGGER = N1MM alebo QARTest. Funkčné klávesy denníka riadia trenažér, ktorý hodnotí zapísané QSO.
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	Nepočujete nič? V nastaveniach použite <b>SKÚŠKA ZVUKU</b>. Skontrolujte hlasitosť Windows, posuvník VOL a pole VÝSTUP ZVUKU. Ak sa ukazovateľ 🔊 hýbe, ale nič nepočujete, skúste REŽIM ZVUKU = Kompatibilný.
