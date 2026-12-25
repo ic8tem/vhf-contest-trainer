@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	VHF fonijos varžybų treniruoklis, panašus į Morse Runner, bet su balsais. Stotys atsako į jūsų CQ, taip pat ir pileup metu, juostoje kviečia CQ darbui S&amp;P ir perduoda pasirinktų varžybų apsikeitimą. Garsas toks kaip SSB imtuvo: 300–2800 Hz juosta, kompresija, triukšmas, traškesiai, QSB ir AGC.
+Avvio	Paleidimas
+Il setup	Nustatymai
+Contest disponibili	Galimos varžybos
+Tastiera e log	Klaviatūra ir žurnalas
+Pileup, waterfall e S&amp;P	Pileup, krioklys ir S&amp;P
+Doppio	Dvigubas perdavimas
+QSO misti SSB/CW	Mišrūs QSO SSB/CW
+QRM in RUN	QRM per RUN
+Multibanda	Kelios juostos
+Propagazione	Sklidimas
+Voci e lingue	Balsai ir kalbos
+Sezioni ARI	ARI sekcijos
+Le mie registrazioni	Mano įrašai
+Voice Input (microfono)	Įvestis balsu (mikrofonas)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	Garso problemos
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	Dukart spustelėkite <code>VHFContestTrainer.exe</code>. Tai vienas failas su puslapiais, balsais ir kalbos atpažinimu, veikiantis be interneto. Atsiveria Edge arba Chrome langas. Norėdami išeiti, uždarykite langą: po kelių minučių programa užsidaro pati, arba iškart uždarykite juodą langą.
+CAMPO	LAUKAS
+A COSA SERVE	KAM JIS SKIRTAS
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	Jūsų šaukinys ir lokatorius. Nuo čia skaičiuojami atstumai ir taškai.
+Il regolamento: scambio e punteggio (vedi sotto).	Taisyklės: apsikeitimas ir taškai (žr. toliau).
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	Jūsų provincija (tuščia: nustatoma pagal lokatorių) ir jūsų ARI sekcija (tuščia: nesate narys ir sekcijos neperduodate).
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	Stočių paraidžiavimo greitis, nuo labai lėto iki labai greito. "Mišriai" kiekvienai stočiai suteikia savo tempą.
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	Dainingai (vyresni operatoriai, 85 % stočių), mišriai arba neutralus paraidžiavimas.
+Durata della sessione in minuti.	Seanso trukmė minutėmis.
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	Vidinis žurnalas arba N1MM Logger+ / QARTest per UDP.
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	Kalbos atpažinimo kalba ir būdas (Vosk neprisijungus arba internetu).
+Livello del rumore di banda.	Juostos triukšmo lygis.
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	Kiek stočių juostoje kviečia CQ darbui S&amp;P (0 = tik RUN).
+La tua frequenza di CQ iniziale.	Jūsų pradinis CQ dažnis.
+Quante stazioni ti rispondono in telegrafia (QSO misti).	Kiek stočių jums atsako telegrafu (mišrūs QSO).
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	Trukdančios stotys: 7 kartus iš 10 – 1 kHz aukščiau arba žemiau, 3 kartus iš 10 – tiksliai jūsų dažnyje.
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	IARU R1 lapkričio varžybos: tik CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Jūs taip pat perduodate CW.
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	Paprašykite pakartoti tik eilės numerį arba tik lokatorių. Jei to prašo jūsų stotis: F2 arba Enter tuščioje eilutėje siunčia tik tą dalį.
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	Tiesiogiai dekoduoja (DeepCW modelis) stotis, kurios jus kviečia CW: tekstas po kriokliu, šaukinys šalia pėdsako. Tik ekrane.
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	Vietiniai trikdžiai, kurie atsiranda ir dingsta: elektrinis piemuo, pravažiuojantis automobilis, elektros linija, slenkanti nešlio banga, artimos stoties splatter, impulsinis maitinimo šaltinis.
+Tutti parlano inglese, anche gli italiani.	Visi kalba angliškai, net italai.
+Rispondono più stazioni insieme (fino a 6).	Vienu metu atsako kelios stotys (iki 6).
+Senti la tua trasmissione, con una voce sintetica.	Girdite savo perdavimą sintetiniu balsu.
+Parli al microfono invece di usare la tastiera.	Užuot rašę klaviatūra, kalbate į mikrofoną.
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	Išvesties garso plokštė; "Suderinamas", jei su kai kuriomis tvarkyklėmis nieko negirdite.
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"Mano įrašytas balsas": jūsų perdavimai su jūsų įrašais (paraidžiavimas angliškai); trūkstamus žodžius ištaria sintetinis balsas.
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	Įvesties balsu mikrofonas (neprisijungus). Kad matytumėte pavadinimus, paspauskite RODYTI GARSO PLOKŠTES; sąrašas atsinaujina pats, kai prijungiate USB plokštę. Atpažinimas internetu visada naudoja numatytąjį mikrofoną.
+PROFILO	VARŽYBOS
+SCAMBIO	APSIKEITIMAS
+PUNTI	TAŠKAI
+RS + progressivo + locatore	RS + eilės numeris + lokatorius
+km troncati + 1	sveiki km + 1
+Contest Lazio	Lazio varžybos
+RS + progressivo + locatore + provincia	RS + eilės numeris + lokatorius + provincija
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × didžiausias koeficientas (šiaurė ×1, centras ×2, pietūs/Lazio ×4, užsienis ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + eilės numeris + lokatorius + sekcijos kodas (pvz., C17)
+km × numero di sezioni (estero = 0)	km × sekcijų skaičius (užsienis = 0)
+RS + locatore (senza progressivo)	RS + lokatorius (be eilės numerio)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + premija už kiekvieną naują Italijos kvadratą
+Nazionale IT generico	Bendros Italijos varžybos
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	Kelios juostos 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + eilės numeris (atskiras kiekvienoje juostoje) + lokatorius
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	1 pt/km kiekvienoje juostoje; bendrai = 144 + suma(juosta × koeficientas), koeficientai tik nuo 432 ir aukščiau
+Tutto si scrive in una sola riga, come in Tucnak.	Viskas rašoma vienoje eilutėje, kaip programoje Tucnak.
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	<kbd>Enter</kbd> tuščioje eilutėje arba <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	Įrašykite šaukinį ir paspauskite <kbd>Enter</kbd>: perduodate raportą. <kbd>F2</kbd> jį pakartoja.
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	Pridėkite, ką priimate, pavyzdžiui, <code>S51VC 59012 JN76XP</code> (jei reikia, su <code>NA</code> arba <code>C17</code>), ir paspauskite <kbd>Enter</kbd>: QSO įrašomas į žurnalą.
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	Šaukinio dalis (<code>IK4</code>, <code>S5?</code>) ir <kbd>Enter</kbd>: tą dalį ištariate paraidžiui ir sakote "QRZ?". Kartoja tik atitinkančios stotys.
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> prašo pakartoti, <kbd>F6</kbd> klausia numerio, <kbd>F7</kbd> – lokatoriaus (arba provincijos/sekcijos). <kbd>Esc</kbd> sustabdo jūsų perdavimą (stotis girdi tik dalį ir turite pakartoti); jei neperduodate, išvalo eilutę.
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> ir <kbd>−</kbd> varžybų metu keičia paraidžiavimo greitį.
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	Raudonos žurnalo eilutės yra klaidingi QSO: užveskite pelę, kad pamatytumėte klaidą ir teisingus duomenis.
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	Krioklys rodo 144.150–144.400 MHz (ZOOM: ±25 kHz). VFO yra žalias skaičius; geltona linija yra jūsų RUN dažnis.
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	<b>Pelės ratukas</b>: 20 Hz žingsniu, su Shift 500 Hz, su Ctrl 5 kHz. Rodyklės <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Per RUN ratukas veikia kaip RIT: beveik visos stotys šiek tiek nukrypusios (40–100 Hz, kartais iki 200 Hz). "Δ" rodo nuokrypį.
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	<b>Spustelėjimas</b> ant pėdsako: suderinate į CQ kviečiančią stotį. Įrašykite šaukinį ir <kbd>Enter</kbd>, kad ją pakviestumėte.
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> grąžina į CQ dažnį. Jei CQ kviečiate kitur, tas dažnis tampa naujuoju RUN dažniu.
+Doppio: non trasmettere sopra la stazione	Dvigubas perdavimas: neperduokite ant stoties viršaus
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	Jei pradedate, kai stotis dar paraidžiuoja, ji jūsų negirdi: ji perduoda. Ji priima tik tą jūsų pranešimo dalį, kuri ateina jai baigus. Jei praleido pradžią, jūsų nepriėmė: ji tyli arba, dažniau, klausia "again?".
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	Palaukite, kol ji baigs, ir pakartokite pranešimą (<kbd>F2</kbd>). Jei įrašote į žurnalą nepriimti, QSO klaidingas: "NEPRIIMTA". Dirbant S&amp;P taip pat. Jei kviečiate ant jos CQ viršaus, ji jūsų negirdi; jei perduodate raportą ant jos raporto, ji jo prašo dar kartą ir QSO lieka klaidingas, kol jo nepakartojate.
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	Su ATSAKYMAI CW kai kurios stotys jums atsako telegrafu, 300–800 Hz tonu ir 16–28 WPM greičiu. Jos perduoda RST ("5NN", "579"). Jūs atsakote fonija ir duodate <b>599</b> vietoj 59, kaip numatyta mišriam QSO. Žurnale raportas yra 3 skaitmenų.
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	Stotys, kurios jūsų negirdi, kviečia CQ ir vykdo QSO, 7 kartus iš 10 – 1 kHz aukščiau arba žemiau (filtre jas girdite pasislinkusias), 3 kartus iš 10 – tiksliai jūsų dažnyje. Dirbantys tiksliai jūsų dažnyje yra 10 dB silpnesni nei HF. "Silpnas" yra viena stotis, "Stiprus" – 2–3.
+Contest multibanda	Kelių juostų varžybos
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	Juostos 144, 432, 1296, 2320, 5760, 10368 ir 24048 MHz. Juostą keičiate <b>Ctrl+↑ / Ctrl+↓</b> arba meniu šalia juostos pavadinimo (baigę QSO). Kiekviena juosta turi savo eilės numerius ir tą pačią stotį galima dirbti dar kartą kitoje juostoje. Kuo aukštesnis dažnis, tuo mažiau stočių ir trumpesnis nuotolis: 432 pasiekiate kiek arčiau nei 144, 24 GHz dirbate tik su artimomis stotimis. Taškai: km kiekvienoje juostoje; bendrojoje įskaitoje juostos nuo 432 dauginamos iš savo koeficiento (laukas BENDROSIOS ĮSKAITOS KOEFICIENTAI, pavyzdžiui, <code>432=2 1296=3</code>), 144 skaičiuojama kaip 1.
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	Iki maždaug 350 km signalai stiprūs ir beveik užgožia triukšmą.
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	Nuo 500 iki 1000 km jie silpni, arti triukšmo. Įprastas nuotolis yra apie 1000 km.
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: praskrendant lėktuvui signalas 10–25 sekundėms sustiprėja, su greitu virpėjimu ir nedideliu Doplerio poslinkiu. Tai vyksta jau nuo 450–500 km ir leidžia užmegzti ryšius iki maždaug 1100 km.
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: toliau nei 1000 km retkarčiais kas nors atsiranda kelioms gero tropo minutėms, su stabiliu signalu, kuris paskui nugrimzta į triukšmą.
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	Vyriški balsai italų, anglų, vokiečių, prancūzų, ispanų, rusų ir ukrainiečių kalbomis: Piper, Windows (Cosimo) ir neuroniniai Edge balsai, jau įtraukti. Kiekviena stotis turi ir savo tembrą, todėl tas pats balsas skamba kaip skirtingi žmonės.
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	Jei jūsų šaukinys itališkas arba varžybos yra Italijos nacionalinės, 95 % italų atsako itališkai. Paraidžiuojant kaitaliojasi ICAO ir vartojami itališki žodžiai (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	Daug italų prefiksą ištaria vienu žodžiu: "ikappa", "izeta", "itinove", "iessezero". IW atveju daugiausia "ivudoppia".
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	Užsieniečiai kalba savo kalba, angliškai arba angliškai su savo akcentu.
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	Jūsų balsas prisitaiko prie stoties: su italais itališkai, su užsieniečiais angliškai. Kviečiant CQ lemia varžybos.
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	Kiekviena ARI sekcija yra savo mieste. Stotis perduoda artimiausią savo lokatoriui sekciją, kartais kitą maždaug dešimties km spinduliu (Torre del Greco: Portici, Castellammare, Pompei arba Napoli). Sekcijų stotys (IQ…) perduoda iš savo miesto. 10 % nėra ARI nariai ir sekcijos neperduoda.
+Le mie registrazioni (WAV di N1MM)	Mano įrašai (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	Kortelė <b>ĮRAŠAI</b> → <b>ĮKELTI WAV FAILUS</b>. Pasirinkite N1MM įrašytus QSO failus (tinka ir kitos programos).
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	Atpažinimas neprisijungus randa šaukinį ir vietą, kur jis ištariamas, ir palieka tik tą atkarpą. Jei šaukinys yra failo pavadinime, kaip daro N1MM, naudojamas jis.
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	Su ▶ klausote pasirinktos atkarpos. Jei CALL klaidingas arba jo nėra (raudonas), pataisykite.
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	NAUDOJIMAS VARŽYBOSE nustato, kiek kvietimų ateina iš įrašų, iki pat "Tik mano įrašai".
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	Varžybose jus kviečia šie tikri balsai; toliau apsikeitimą atlieka sintetinis balsas. Failai lieka tik šiame kompiuteryje.
+Voice Input (parli al microfono)	Įvestis balsu (kalbėkite į mikrofoną)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" paleidžia CQ.
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	Šaukinys, po kurio eina "cinque nove…" arba "five nine…", perduoda raportą. "ripeti", "numero?", "locatore?" (angliškai "again", "number?", "locator?") prašo pakartoti. Kai duomenys eilutėje, "QSL grazie" įrašo QSO į žurnalą.
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	Šaukinio dalis, po kurios eina "QRZ?", yra dalinis kvietimas.
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	Naudokite ausines. Atpažinimas neprisijungus (Vosk) veikia be interneto; pirmą kartą įkėlimas trunka kelias sekundes.
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Pažymėkite Radio, Contacts ir External Call Lookup, paskirtis <code>127.0.0.1:12060</code>.<br> QARTest: Options &gt; External Broadcast Data. Įjunkite QSO, Call Lookup ir Radio info, IP 127.0.0.1 ir prievadas 12060.
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	Nustatymuose pasirinkite LOGGER = N1MM arba QARTest. Žurnalo programos funkciniai klavišai valdo treniruoklį, kuris vertina įrašytus QSO.
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	Nieko negirdite? Nustatymuose naudokite <b>GARSO TESTAS</b>. Patikrinkite Windows garsumą, slankiklį VOL ir lauką GARSO IŠVESTIS. Jei indikatorius 🔊 juda, bet nieko negirdite, pabandykite GARSO REŽIMAS = Suderinamas.

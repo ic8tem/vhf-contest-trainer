@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Pārbaudīt staciju datubāzi (izsaukuma signāli un lokatori)
+Guida	Rokasgrāmata
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Katra josla: punkti kilometros. Kopā = 144 + summa(josla × koeficients)
+vuoto = non socio	tukšs = neesmu biedrs
+Livello audio in uscita — clic per riattivare l'audio	Izejas skaņas līmenis — noklikšķiniet, lai atkal ieslēgtu skaņu
+F12: filtro CW stretto 500 Hz sul pitch	F12: šaurs 500 Hz CW filtrs uz toņa
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Antena: Ctrl+← → ±10°, Ctrl+Shift ±45°, klikšķis vai ritenītis uz kompasa
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Jūsu raidījumi izmanto jūsu ierakstīto balsi (MANA BALSS iestatījumos)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Joslas maiņa (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Ritenītis: 20 Hz · Shift+ritenītis: 500 Hz · Ctrl+ritenītis: 5 kHz
+Velocità spelling (tasti + / −)	Burtošanas ātrums (taustiņi + / −)
+Zoom ±25 kHz	Tālummaiņa ±25 kHz
+Torna alla frequenza di RUN	Atpakaļ uz RUN frekvenci
+Clic: sintonizza · rotella: VFO	Klikšķis: noskaņot · ritenītis: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: teksts, dekodēts no dzirdamās skaņas
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / izsaukt / žurnālā   (F1 CQ · F5 atkārtot · F6 NR? · F7 LOC? · Esc aptur TX / notīra)
+F6: chiedi di ripetere solo il progressivo	F6: lūgt atkārtot tikai kārtas numuru
+F7: chiedi di ripetere solo il locatore	F7: lūgt atkārtot tikai lokatoru
+CONTEST SETUP	SACENSĪBU IESTATĪJUMI
+CONFIGURE	IESTATĪJUMI
+REGISTRAZIONI	IERAKSTI
+LEADERBOARD	REZULTĀTI
+HELP	PALĪDZĪBA
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 novembris (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Lazio sacensības (RS + NR + LOC + PROV · km × zonas koef.)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	ARI sekciju sacensības (RS + NR + LOC + SEZ · km × sekciju skaits)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, bez kārtas numura · km + kvadrātu bonuss)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Vispārīgas Itālijas sacensības (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Vairākas joslas 144 MHz – 24 GHz (RS + NR + LOC · km joslā, kopā × koef.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	KOPVĒRTĒJUMA KOEFICIENTI (tikai no 432 uz augšu; 144 = 1)
+MY PROV	MANA PROVINCE
+MY SEZ ARI	MANA ARI SEKCIJA
+SPELLING SPEED	BURTOŠANAS ĀTRUMS
+Molto lento	Ļoti lēni
+Lento	Lēni
+Normale	Normāli
+Veloce	Ātri
+Molto veloce	Ļoti ātri
+Misto (ogni stazione diversa)	Jaukti (katra stacija citādi)
+MY VOICE (TX)	MANA BALSS (TX)
+Sintetica (automatica)	Sintētiska (automātiski)
+La mia voce registrata (IC8TEM)	Mana ierakstītā balss (IC8TEM)
+VOICE STYLE	BALSS STILS
+Cantilena (operatori anziani)	Dziedoši (vecāki operatori)
+Misto	Jaukti
+Speller neutro	Neitrāla burtošana
+DURATION	ILGUMS
+Interno	Iekšējais
+MIC LANG	MIKROFONA VALODA
+MIC ENGINE	RUNAS ATPAZĪŠANA
+Offline (Vosk, senza internet)	Bezsaistē (Vosk, bez interneta)
+Online (Edge/Chrome)	Tiešsaistē (Edge/Chrome)
+NOISE	TROKSNIS
+Basso	Zems
+Alto	Augsts
+BAND ACTIVITY (S&P)	AKTIVITĀTE JOSLĀ (S&P)
+Nessuna (solo RUN)	Nav (tikai RUN)
+5 stazioni in CQ	5 stacijas sauc CQ
+10 stazioni in CQ	10 stacijas sauc CQ
+20 stazioni in CQ	20 stacijas sauc CQ
+RUN FREQ (MHz)	RUN FREKVENCE (MHz)
+RISPOSTE IN CW (QSO MISTI)	ATBILDES CW (JAUKTI QSO)
+Nessuna	Nav
+Qualcuna	Dažas
+Spesso	Bieži
+QRM IN RUN	QRM RUN LAIKĀ
+Nessuno	Nav
+Leggero (1 stazione)	Vājš (1 stacija)
+Forte (2–3 stazioni)	Stiprs (2–3 stacijas)
+RUMORI INTERMITTENTI	PERIODISKI TRAUCĒJUMI
+Ogni tanto	Laiku pa laikam
+MY CW SPEED (WPM)	MANS CW ĀTRUMS (WPM)
+CW SPEED STAZIONI	STACIJU CW ĀTRUMS
+Lento (12–20 WPM)	Lēni (12–20 WPM)
+Normale (16–28 WPM)	Normāli (16–28 WPM)
+Veloce (22–32 WPM)	Ātri (22–32 WPM)
+Molto veloce (28–40 WPM)	Ļoti ātri (28–40 WPM)
+English Only	Tikai angļu valoda
+Pileup Mode	Pileup režīms
+TX Monitor (ascolta la mia trasmissione)	TX klausīšanās (dzirdu savu raidījumu)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (dekodē, kas jūs sauc CW)
+Antenna direttiva (puntala con Ctrl+← →)	Virziena antena (grieziet ar Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Datubāzes palīdzība (izsaukuma signāls ↔ lokators, jau žurnālā)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Balss ievade (runājiet mikrofonā: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	AUDIO IZEJA
+Predefinita di sistema	Sistēmas noklusējums
+MICROFONO (Voice Input)	MIKROFONS (Balss ievade)
+Predefinito di sistema	Sistēmas noklusējums
+MODALITÀ AUDIO	AUDIO REŽĪMS
+Standard (16 kHz)	Standarta (16 kHz)
+Compatibile (frequenza della scheda)	Saderīgs (skaņas kartes frekvence)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 RĀDĪT SKAŅAS KARTES (izejas un mikrofoni ar nosaukumiem: pārlūks lūdz mikrofona atļauju)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 SKAŅAS PĀRBAUDE: troksnis + balss, tad PĪKSTIENS
+START SIMULATION	SĀKT SIMULĀCIJU
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Ielādējiet N1MM (arī citu programmu) ierakstīto QSO WAV failus. Bezsaistes atpazīšana atrod izsaukuma signālu un vietu, kur tas pateikts: sacensībās šīs īstās balsis jūs sauc kopā ar sintētiskajām. Ja izsaukuma signāls ir faila nosaukumā (kā dara N1MM), tiek izmantots tas. Pārbaudiet kolonnu CALL un vajadzības gadījumā izlabojiet. Faili paliek tikai šajā datorā.
+LINGUA DELLE REGISTRAZIONI	IERAKSTU VALODA
+USO NEL CONTEST	IZMANTOŠANA SACENSĪBĀS
+Non usare	Neizmantot
+1 chiamata su 5	1 izsaukums no 5
+Metà delle chiamate	Puse izsaukumu
+Solo le mie registrazioni	Tikai mani ieraksti
+📂 CARICA FILE WAV	📂 IELĀDĒT WAV FAILUS
+SENTITO	DZIRDĒTS
+SEC	SEK
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 DZĒST VISUS IERAKSTUS
+DATA	DATUMS
+PUNTI	PUNKTI
+ERR	KĻŪD
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   NAV QSO
+FILTRO 2.7k	FILTRS 2.7k
+🎙 TX: la mia voce	🎙 TX: mana balss
+VEL	ĀTR
+CW SKIMMER · in ascolto	CW SKIMMER · klausās
+▣ CALLSIGN	▣ IZSAUKUMA SIGNĀLS
+▢ RCVD SERIAL	▢ SAŅEMTAIS NR
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) NĀKAMAIS NR
+🏆 LIVE STATS	🏆 STATISTIKA TIEŠRAIDĒ
+TOTAL POINTS	PUNKTI KOPĀ
+VALID QSOS	DERĪGI QSO
+ERRORS	KĻŪDAS
+RATE/H	QSO/H
+AVG QRB	VID. QRB
+SEZIONI (MOLT.)	SEKCIJAS (REIZ.)
+PUNTI PER BANDA	PUNKTI PA JOSLĀM
+BEST DX	LABĀKAIS DX
+READY	GATAVS
+F5: REPEAT	F5: ATKĀRTOT
+ESC: STOP TX	ESC: APTURĒT TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: TEKSTS CW
+F12: FILTRO CW	F12: CW FILTRS
+↑↓ / ROTELLA: VFO	↑↓ / PELES RITENĪTIS: VFO
++ / −: VEL	+ / −: ĀTR
+CTRL+↑↓: BANDA	CTRL+↑↓: JOSLA
+? HELP	? PALĪDZĪBA
+Archivio non disponibile: {0}	Arhīvs nav pieejams: {0}
+Ascolta il pezzo usato	Klausīties izmantoto fragmentu
+Elimina	Dzēst
+Nessuna registrazione.	Nav ierakstu.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	Ieraksti: {0}, gatavi sacensībām: {1} (ierakstiet CALL, kur ir sarkans).
+{0} registrazioni, {1} pronte per il contest.	Ieraksti: {0}, gatavi sacensībām: {1}.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Fails {0}/{1}: {2}  (pirmajā reizē tiek ielādēta atpazīšana, dažas sekundes)
+Errore: {0}	Kļūda: {0}
+Cancellare tutte le registrazioni caricate?	Vai dzēst visus ielādētos ierakstus?
+Nessun risultato	Nav rezultātu
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	RUN FREKVENCEI jābūt no 144.000 līdz 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	Pārbaudiet izsaukuma signālu un lokatoru (6 rakstzīmes).
+Caricamento voci e database…	Ielādē balsis un datubāzi…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Kļūda: {0} (palaidiet to ar VHFContestTrainer.exe)
+SEZIONE ARI	ARI SEKCIJA
+PROVINCIA	PROVINCE
+DATABASE · scrivi un pezzo di nominativo o un locatore	DATUBĀZE · ierakstiet daļu no izsaukuma signāla vai lokatoru
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / izsaukt / žurnālā   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter teksts CW · F12 500 Hz filtrs · Esc aptur TX)
+LOG INTERNO	IEKŠĒJAIS ŽURNĀLS
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Gaida {0} (UDP 12060)… nospiediet F1/CQ žurnāla programmā
+READY — premi Invio o F1 per chiamare CQ	GATAVS — nospiediet Enter vai F1, lai sauktu CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	SACENSĪBU BEIGAS — QSO: {0} · derīgi: {1} · punkti: {2} · kļūdas: {3}% · temps: {4}/h
+FILTRO 500	FILTRS 500
+NIL: nessuna stazione {0}	NIL: nav stacijas {0}
+NON COPIATO: {0}	NAV UZTVERTS: {0}
+QSO {0} ERRATO: {1}	QSO {0} KĻŪDAINS: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: tagad viņš jūs uztvēra  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} JŪS NEUZTVĒRA: {1}. Atkārtojiet (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} lūdz atkārtot {1}: nospiediet F2 vai Enter (tukša rinda), lai nosūtītu tikai to
+✓ A LOG	✓ ŽURNĀLĀ
+nessun nominativo con {0}	nav izsaukuma signāla ar {0}
+a log: {0}	žurnālā: {0}
+nessuna stazione nel database	datubāzē nav stacijas
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX PĀRTRAUKTS: {0} dzirdēja tikai daļu. Atkārtojiet (F2)
+TX INTERROTTA	TX PĀRTRAUKTS
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	DUBULTA RAIDĪŠANA ar {0}: viņš vēl raidīja un jūs nedzirdēja. Pagaidiet, līdz viņš beidz, tad atkārtojiet (F2)
+Finisci il QSO prima di cambiare banda	Pabeidziet QSO, pirms maināt joslu
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — kārtas numurs {1}. Sauciet CQ (F1) vai meklējiet joslā
+  — corretto: {0}	  — pareizi: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	ĀTR: {0}
+Velocità spelling: {0}	Burtošanas ātrums: {0}
+Collegato al ponte UDP — in ascolto di {0}	Savienots ar UDP tiltu — klausās {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	UDP tilts nav sasniedzams: palaidiet programmu ar VHFContestTrainer.exe
+Microfono: {0}	Mikrofons: {0}
+AUDIO OFF — clic qui	SKAŅA IZSLĒGTA — noklikšķiniet šeit
+(scheda scelta non collegata)	(izvēlētā karte nav pievienota)
+Uscita	Izeja
+Microfono	Mikrofons
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	Šis pārlūks neļauj izvēlēties izeju: izmantojiet Chrome vai Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Mikrofons izvēlēts: stājas spēkā no nākamās balss ievades palaišanas (bezsaistē/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Nav atrasta neviena audio ieeja: bez mikrofona (der arī radiostacijas USB kodeks) Edge un Chrome nerāda skaņas karšu nosaukumus. Pievienojiet vai iespējojiet ieeju un mēģiniet vēlreiz.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	Mikrofonu izmanto cita programma: aizveriet to un mēģiniet vēlreiz.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Mikrofona atļauja liegta. Pārlūkā Edge: slēdzenes (vai kameras) ikona augšā → Mikrofons → Atļaut. Sistēmā Windows: Iestatījumi › Konfidencialitāte › Mikrofons → "Ļaut darbvirsmas programmām piekļūt mikrofonam". Pēc tam mēģiniet vēlreiz.
+{0} schede audio trovate.	Atrastās skaņas kartes: {0}.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Nevienai kartei nav nosaukuma: pievienojiet karti un mēģiniet vēlreiz.
+Uscita non disponibile: {0}	Izeja nav pieejama: {0}
+Prova audio…	Skaņas pārbaude…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Audio stāvoklis: {0} · {1} Hz · līmenis {2} dBFS. Tūlīt būs PĪKSTIENS.
+BEEP bloccato: {0}	PĪKSTIENS bloķēts: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Dzirdat tikai PĪKSTIENU? Iestatiet AUDIO REŽĪMS = Saderīgs. Nedzirdat neko? Izvēlieties citu ierīci laukā AUDIO IZEJA (vispirms nospiediet RĀDĪT SKAŅAS KARTES) un mēģiniet vēlreiz.
+Errore audio: {0}	Audio kļūda: {0}
+lib/vosk.js mancante	trūkst lib/vosk.js
+carico il riconoscimento offline ({0})…	ielādē bezsaistes atpazīšanu ({0})…
+riconoscimento offline pronto ({0} parole)	bezsaistes atpazīšana gatava (vārdi: {0})
+riconoscimento del browser non disponibile: usa Edge o Chrome	pārlūka runas atpazīšana nav pieejama: izmantojiet Edge vai Chrome
+riconoscimento…	atpazīšana…
+il PROGRESSIVO	KĀRTAS NUMURU
+il LOCATORE	LOKATORU
+la PROVINCIA	PROVINCI
+la SEZIONE ARI	ARI SEKCIJU
+MOLTO LENTO	ĻOTI LĒNI
+LENTO	LĒNI
+NORMALE	NORMĀLI
+VELOCE	ĀTRI
+MOLTO VELOCE	ĻOTI ĀTRI
+MISTO	JAUKTI
+hai interrotto la trasmissione	jūs pārtraucāt raidīšanu
+hai trasmesso sopra di lui	jūs raidījāt viņam pāri
+(nessuna)	(nav)
+SEZ	SEK
+ripeti	atkārtojiet
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Staciju datubāzes pārbaude
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Jūsu sacensību žurnāli: no tiem tiek ņemti īstie izsaukuma signāli un lokatori, un datubāze tiek izlabota
+Cerca nominativo o locatore	Meklēt izsaukuma signālu vai lokatoru
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Pārbauda izsaukuma signālus un lokatorus: formātu, neesošus Itālijas prefiksus, lokatoru tālu no prefiksa valsts, vienu izsaukuma signālu ar vairākiem lokatoriem. CSV ir no IARU robota (<code>"CALL";"LOCATOR"</code> katrā rindā). <b>Izmantot trenažierī</b> saglabā attīrīto versiju šajā pārlūkā: sacensībās to izmantos iekļautās datubāzes vietā.
+🗂 Verifica database stazioni	🗂 Staciju datubāzes pārbaude
+Database incluso	Iekļautā datubāze
+📂 Apri CSV…	📂 Atvērt CSV…
+📥 Correggi con ADIF / EDI…	📥 Labot ar ADIF / EDI…
+⬇ CSV pulito	⬇ Attīrīts CSV
+⬇ CSV errori	⬇ Kļūdu CSV
+Usa nel trainer	Izmantot trenažierī
+RIGA	RINDA
+NOMINATIVO	IZSAUKUMA SIGNĀLS
+LOCATORE	LOKATORS
+PROBLEMA	PROBLĒMA
+CORREZIONE PROPOSTA	IETEIKTAIS LABOJUMS
+nel database a {0}	datubāzē {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	datubāzē {0} (arī lokatorā ir viena nepareiza rakstzīme)
+esiste, ma a {0} km	eksistē, bet {0} km attālumā
+non presente nel database	nav datubāzē
+uguale alla riga {0}	tāda pati kā rinda {0}
+formato del nominativo	izsaukuma signāla formāts
+manca il nominativo	trūkst izsaukuma signāla
+formato del locatore (6 caratteri, es. JN70CN)	lokatora formāts (6 rakstzīmes, piem., JN70CN)
+manca il locatore	trūkst lokatora
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	Itālijā neeksistē (IK9/IZ9, IT tikai 9, IS tikai 0, IN un IV tikai 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	divi zonas cipari: parastam Itālijas izsaukuma signālam ir viens (piem., I22NNZ: W atrodas zem 2, tātad IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	prefikss neeksistē (britu iesācēji ir 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 nav piešķirts)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0, kam seko cipars: visticamāk DO ar burtu O, kas uzrakstīts kā nulle
+{0}: atteso {1}	{0}: gaidīts {1}
+{0} locatori, distanti fino a {1} km	lokatori: {0}, attālums līdz {1} km
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} datubāzē ir {1} reizes tajā pašā lokatorā ({2}), {3} tikai vienreiz
+da confermare	jāapstiprina
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} un IK{0} ir viena un tā pati licence: {1} ({2} reizes) un {3} ({4} reizes) nevar pastāvēt abi
+stesso numero di presenze: scegli tu	vienāds ierakstu skaits: izvēlieties pats
+nell'elenco delle correzioni confermate	apstiprināto labojumu sarakstā
+{0} — {1} stazioni pulite	{0} — attīrītas stacijas: {1}
+database incluso ({0} stazioni)	iekļautā datubāze (stacijas: {0})
+database corretto con {0} log	datubāze, izlabota ar žurnāliem ({0})
+righe · {0} buone	rindas · labas: {0}
+{0} segnalazioni (prime 1000)	piezīmes: {0} (pirmie 1000)
+{0} segnalazioni	piezīmes: {0}
+tenuto com'è (scelta tua)	atstāts, kā ir (jūsu izvēle)
+annulla	atsaukt
+sicura	drošs
+possibile	iespējams
+Sì, è questo	Jā, tas ir īstais
+No, il nominativo è giusto	Nē, izsaukuma signāls ir pareizs
+Nel trainer ora è attivo: {0}	Trenažierī tagad aktīva: {0}
+torna al database incluso	atpakaļ uz iekļauto datubāzi
+Nel trainer ora è attivo il database incluso.	Trenažierī tagad aktīva iekļautā datubāze.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	Failos nav neviena derīga QSO (vajadzīgs izsaukuma signāls un 6 rakstzīmju lokators).
+Dai tuoi log	No jūsu žurnāliem
+{0} QSO, {1} stazioni	QSO: {0}, stacijas: {1}
+{0} nuove	jaunas: {0}
+{0} locatori corretti	izlaboti lokatori: {0}
+{0} confermate	apstiprinātas: {0}
+Correzioni:	Labojumi:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Lai to izmantotu nākamajās sacensībās, nospiediet <b>Izmantot trenažierī</b>.
+Spazio del browser esaurito: database troppo grande.	Pārlūka krātuve ir pilna: datubāze ir pārāk liela.
+Fatto: il prossimo contest userà {0} stazioni.	Gatavs: nākamajās sacensībās izmantotās stacijas: {0}.
+Nominativo non valido	Nederīgs izsaukuma signāls
+Locatore non valido	Nederīgs lokators
+Prefisso italiano inesistente	Neesošs Itālijas prefikss
+Locatore lontano dal paese	Lokators tālu no valsts
+Forse un altro nominativo scritto male	Varbūt nepareizi uzrakstīts cits izsaukuma signāls
+Stesso nominativo, locatori lontani	Viens izsaukuma signāls, tāli lokatori
+Righe doppie (uguali)	Dubultas rindas (vienādas)
+confermata da te	jūsu apstiprināts
+correzione confermata (elenco del trainer)	apstiprināts labojums (trenažiera saraksts)
+Finestra chiusa: il programma si chiude.	Logs aizvērts: programma tiek aizvērta.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	UDP tilts klausās portā {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Lai izietu, aizveriet šo logu.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: DeepCW modelis ielādēts
+Pacchetto UDP non XML ignorato: {0}	UDP pakete, kas nav XML, ignorēta: {0}
+Porta UDP {0} non disponibile: {1}	UDP ports {0} nav pieejams: {1}
+Apri {0} nel browser.	Atveriet {0} pārlūkā.

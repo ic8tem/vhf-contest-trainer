@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	Patikrinti stočių duomenų bazę (šaukiniai ir lokatoriai)
+Guida	Vadovas
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	Kiekviena juosta: taškai kilometrais. Iš viso = 144 + suma(juosta × koeficientas)
+vuoto = non socio	tuščia = ne narys
+Livello audio in uscita — clic per riattivare l'audio	Išvesties garso lygis — spustelėkite, kad vėl įjungtumėte garsą
+F12: filtro CW stretto 500 Hz sul pitch	F12: siauras 500 Hz CW filtras ties tonu
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	Antena: Ctrl+← → ±10°, Ctrl+Shift ±45°, spustelėjimas arba ratukas ant kompaso
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	Jūsų perdavimai naudoja jūsų įrašytą balsą (MANO BALSAS nustatymuose)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	Juostos keitimas (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	Ratukas: 20 Hz · Shift+ratukas: 500 Hz · Ctrl+ratukas: 5 kHz
+Velocità spelling (tasti + / −)	Paraidžiavimo greitis (klavišai + / −)
+Zoom ±25 kHz	Mastelis ±25 kHz
+Torna alla frequenza di RUN	Grįžti į RUN dažnį
+Clic: sintonizza · rotella: VFO	Spustelėjimas: suderinti · ratukas: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: tekstas, dekoduotas iš girdimo garso
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / kviesti / į žurnalą   (F1 CQ · F5 kartoti · F6 NR? · F7 LOC? · Esc stabdo TX / išvalo)
+F6: chiedi di ripetere solo il progressivo	F6: prašyti pakartoti tik eilės numerį
+F7: chiedi di ripetere solo il locatore	F7: prašyti pakartoti tik lokatorių
+CONTEST SETUP	VARŽYBŲ NUSTATYMAI
+CONFIGURE	NUSTATYMAI
+REGISTRAZIONI	ĮRAŠAI
+LEADERBOARD	REZULTATAI
+HELP	PAGALBA
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 lapkritis (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Lazio varžybos (RS + NR + LOC + PROV · km × zonos koef.)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	ARI sekcijų varžybos (RS + NR + LOC + SEZ · km × sekcijų skaičius)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, be eilės numerio · km + kvadratų premija)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	Bendros Italijos varžybos (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	Kelios juostos 144 MHz – 24 GHz (RS + NR + LOC · km juostoje, bendrai × koef.)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	BENDROSIOS ĮSKAITOS KOEFICIENTAI (tik nuo 432 ir aukščiau; 144 = 1)
+MY PROV	MANO PROVINCIJA
+MY SEZ ARI	MANO ARI SEKCIJA
+SPELLING SPEED	PARAIDŽIAVIMO GREITIS
+Molto lento	Labai lėtai
+Lento	Lėtai
+Normale	Normaliai
+Veloce	Greitai
+Molto veloce	Labai greitai
+Misto (ogni stazione diversa)	Mišriai (kiekviena stotis kitaip)
+MY VOICE (TX)	MANO BALSAS (TX)
+Sintetica (automatica)	Sintetinis (automatinis)
+La mia voce registrata (IC8TEM)	Mano įrašytas balsas (IC8TEM)
+VOICE STYLE	BALSO STILIUS
+Cantilena (operatori anziani)	Dainingai (vyresni operatoriai)
+Misto	Mišriai
+Speller neutro	Neutralus paraidžiavimas
+DURATION	TRUKMĖ
+Interno	Vidinis
+MIC LANG	MIKROFONO KALBA
+MIC ENGINE	KALBOS ATPAŽINIMAS
+Offline (Vosk, senza internet)	Neprisijungus (Vosk, be interneto)
+Online (Edge/Chrome)	Internetu (Edge/Chrome)
+NOISE	TRIUKŠMAS
+Basso	Mažas
+Alto	Didelis
+BAND ACTIVITY (S&P)	AKTYVUMAS JUOSTOJE (S&P)
+Nessuna (solo RUN)	Nėra (tik RUN)
+5 stazioni in CQ	5 stotys kviečia CQ
+10 stazioni in CQ	10 stočių kviečia CQ
+20 stazioni in CQ	20 stočių kviečia CQ
+RUN FREQ (MHz)	RUN DAŽNIS (MHz)
+RISPOSTE IN CW (QSO MISTI)	ATSAKYMAI CW (MIŠRŪS QSO)
+Nessuna	Nėra
+Qualcuna	Keletas
+Spesso	Dažnai
+QRM IN RUN	QRM PER RUN
+Nessuno	Nėra
+Leggero (1 stazione)	Silpnas (1 stotis)
+Forte (2–3 stazioni)	Stiprus (2–3 stotys)
+RUMORI INTERMITTENTI	PROTARPINIAI TRIKDŽIAI
+Ogni tanto	Retkarčiais
+MY CW SPEED (WPM)	MANO CW GREITIS (WPM)
+CW SPEED STAZIONI	STOČIŲ CW GREITIS
+Lento (12–20 WPM)	Lėtai (12–20 WPM)
+Normale (16–28 WPM)	Normaliai (16–28 WPM)
+Veloce (22–32 WPM)	Greitai (22–32 WPM)
+Molto veloce (28–40 WPM)	Labai greitai (28–40 WPM)
+English Only	Tik anglų kalba
+Pileup Mode	Pileup režimas
+TX Monitor (ascolta la mia trasmissione)	TX klausymas (girdžiu savo perdavimą)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer (dekoduoja, kas jus kviečia CW)
+Antenna direttiva (puntala con Ctrl+← →)	Kryptinė antena (sukite Ctrl+← →)
+Aiuto database (nominativo ↔ locatore, già a log)	Duomenų bazės pagalba (šaukinys ↔ lokatorius, jau žurnale)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	Įvestis balsu (kalbėkite į mikrofoną: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	GARSO IŠVESTIS
+Predefinita di sistema	Numatytasis sistemos
+MICROFONO (Voice Input)	MIKROFONAS (Įvestis balsu)
+Predefinito di sistema	Numatytasis sistemos
+MODALITÀ AUDIO	GARSO REŽIMAS
+Standard (16 kHz)	Standartinis (16 kHz)
+Compatibile (frequenza della scheda)	Suderinamas (garso plokštės dažnis)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 RODYTI GARSO PLOKŠTES (išvestys ir mikrofonai su pavadinimais: naršyklė prašo mikrofono leidimo)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 GARSO TESTAS: triukšmas + balsas, tada PYPTELĖJIMAS
+START SIMULATION	PRADĖTI SIMULIACIJĄ
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	Įkelkite N1MM (ir kitų programų) įrašytų QSO WAV failus. Atpažinimas neprisijungus randa šaukinį ir vietą, kur jis ištariamas: varžybose šie tikri balsai jus kviečia kartu su sintetiniais. Jei šaukinys yra failo pavadinime (kaip daro N1MM), naudojamas jis. Patikrinkite stulpelį CALL ir prireikus pataisykite. Failai lieka tik šiame kompiuteryje.
+LINGUA DELLE REGISTRAZIONI	ĮRAŠŲ KALBA
+USO NEL CONTEST	NAUDOJIMAS VARŽYBOSE
+Non usare	Nenaudoti
+1 chiamata su 5	1 kvietimas iš 5
+Metà delle chiamate	Pusė kvietimų
+Solo le mie registrazioni	Tik mano įrašai
+📂 CARICA FILE WAV	📂 ĮKELTI WAV FAILUS
+SENTITO	IŠGIRSTA
+SEC	SEK
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 IŠTRINTI VISUS ĮRAŠUS
+DATA	DATA
+PUNTI	TAŠKAI
+ERR	KLAID
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   NĖRA QSO
+FILTRO 2.7k	FILTRAS 2.7k
+🎙 TX: la mia voce	🎙 TX: mano balsas
+VEL	GREIT
+CW SKIMMER · in ascolto	CW SKIMMER · klausosi
+▣ CALLSIGN	▣ ŠAUKINYS
+▢ RCVD SERIAL	▢ PRIIMTAS NR
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) KITAS NR
+🏆 LIVE STATS	🏆 TIESIOGINĖ STATISTIKA
+TOTAL POINTS	IŠ VISO TAŠKŲ
+VALID QSOS	GALIOJANTYS QSO
+ERRORS	KLAIDOS
+RATE/H	QSO/H
+AVG QRB	VID. QRB
+SEZIONI (MOLT.)	SEKCIJOS (DAUG.)
+PUNTI PER BANDA	TAŠKAI PAGAL JUOSTAS
+BEST DX	GERIAUSIAS DX
+READY	PARUOŠTA
+F5: REPEAT	F5: KARTOTI
+ESC: STOP TX	ESC: STABDYTI TX
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: TEKSTAS CW
+F12: FILTRO CW	F12: CW FILTRAS
+↑↓ / ROTELLA: VFO	↑↓ / PELĖS RATUKAS: VFO
++ / −: VEL	+ / −: GREIT
+CTRL+↑↓: BANDA	CTRL+↑↓: JUOSTA
+? HELP	? PAGALBA
+Archivio non disponibile: {0}	Archyvas nepasiekiamas: {0}
+Ascolta il pezzo usato	Klausyti naudojamos atkarpos
+Elimina	Ištrinti
+Nessuna registrazione.	Įrašų nėra.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	Įrašų: {0}, paruošta varžyboms: {1} (įrašykite CALL ten, kur raudona).
+{0} registrazioni, {1} pronte per il contest.	Įrašų: {0}, paruošta varžyboms: {1}.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	Failas {0}/{1}: {2}  (pirmą kartą įkeliamas atpažinimas, kelios sekundės)
+Errore: {0}	Klaida: {0}
+Cancellare tutte le registrazioni caricate?	Ištrinti visus įkeltus įrašus?
+Nessun risultato	Rezultatų nėra
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	RUN DAŽNIS turi būti nuo 144.000 iki 146.000 MHz.
+Controlla nominativo e locator (6 caratteri).	Patikrinkite šaukinį ir lokatorių (6 ženklai).
+Caricamento voci e database…	Įkeliami balsai ir duomenų bazė…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	Klaida: {0} (paleiskite per VHFContestTrainer.exe)
+SEZIONE ARI	ARI SEKCIJA
+PROVINCIA	PROVINCIJA
+DATABASE · scrivi un pezzo di nominativo o un locatore	DUOMENŲ BAZĖ · įrašykite šaukinio dalį arba lokatorių
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / kviesti / į žurnalą   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter tekstas CW · F12 500 Hz filtras · Esc stabdo TX)
+LOG INTERNO	VIDINIS ŽURNALAS
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	Laukiama {0} (UDP 12060)… žurnalo programoje paspauskite F1/CQ
+READY — premi Invio o F1 per chiamare CQ	PARUOŠTA — paspauskite Enter arba F1, kad kviestumėte CQ
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	VARŽYBŲ PABAIGA — QSO: {0} · galiojantys: {1} · taškai: {2} · klaidos: {3}% · tempas: {4}/h
+FILTRO 500	FILTRAS 500
+NIL: nessuna stazione {0}	NIL: nėra stoties {0}
+NON COPIATO: {0}	NEPRIIMTA: {0}
+QSO {0} ERRATO: {1}	QSO {0} KLAIDINGAS: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: dabar jus priėmė  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} JŪSŲ NEPRIĖMĖ: {1}. Pakartokite (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} prašo pakartoti {1}: paspauskite F2 arba Enter (tuščia eilutė), kad išsiųstumėte tik tai
+✓ A LOG	✓ ŽURNALE
+nessun nominativo con {0}	nėra šaukinio su {0}
+a log: {0}	žurnale: {0}
+nessuna stazione nel database	duomenų bazėje stoties nėra
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX NUTRAUKTAS: {0} girdėjo tik dalį. Pakartokite (F2)
+TX INTERROTTA	TX NUTRAUKTAS
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	DVIGUBAS PERDAVIMAS su {0}: jis dar perdavė ir jūsų negirdėjo. Palaukite, kol baigs, tada pakartokite (F2)
+Finisci il QSO prima di cambiare banda	Prieš keisdami juostą užbaikite QSO
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — eilės numeris {1}. Kvieskite CQ (F1) arba ieškokite juostoje
+  — corretto: {0}	  — teisingai: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	GREIT: {0}
+Velocità spelling: {0}	Paraidžiavimo greitis: {0}
+Collegato al ponte UDP — in ascolto di {0}	Prisijungta prie UDP tilto — klausomasi {0}
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	UDP tiltas nepasiekiamas: paleiskite programą per VHFContestTrainer.exe
+Microfono: {0}	Mikrofonas: {0}
+AUDIO OFF — clic qui	GARSAS IŠJUNGTAS — spustelėkite čia
+(scheda scelta non collegata)	(pasirinkta plokštė neprijungta)
+Uscita	Išvestis
+Microfono	Mikrofonas
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	Ši naršyklė neleidžia pasirinkti išvesties: naudokite Chrome arba Edge
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	Mikrofonas pasirinktas: galioja nuo kito įvesties balsu paleidimo (neprisijungus/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	Nerasta jokios garso įvesties: be mikrofono (tinka ir radijo stoties USB kodekas) Edge ir Chrome nerodo garso plokščių pavadinimų. Prijunkite arba įjunkite įvestį ir bandykite dar kartą.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	Mikrofoną naudoja kita programa: uždarykite ją ir bandykite dar kartą.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	Mikrofono leidimas atmestas. Naršyklėje Edge: spynos (arba kameros) piktograma viršuje → Mikrofonas → Leisti. Sistemoje Windows: Nustatymai › Privatumas › Mikrofonas → "Leisti darbalaukio programoms pasiekti mikrofoną". Tada bandykite dar kartą.
+{0} schede audio trovate.	Rasta garso plokščių: {0}.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	Nė viena plokštė neturi pavadinimo: prijunkite plokštę ir bandykite dar kartą.
+Uscita non disponibile: {0}	Išvestis nepasiekiama: {0}
+Prova audio…	Garso testas…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	Garso būsena: {0} · {1} Hz · lygis {2} dBFS. Netrukus bus PYPTELĖJIMAS.
+BEEP bloccato: {0}	PYPTELĖJIMAS užblokuotas: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	Girdite tik PYPTELĖJIMĄ? Nustatykite GARSO REŽIMAS = Suderinamas. Nieko negirdite? Lauke GARSO IŠVESTIS pasirinkite kitą įrenginį (pirma paspauskite RODYTI GARSO PLOKŠTES) ir bandykite dar kartą.
+Errore audio: {0}	Garso klaida: {0}
+lib/vosk.js mancante	trūksta lib/vosk.js
+carico il riconoscimento offline ({0})…	įkeliamas atpažinimas neprisijungus ({0})…
+riconoscimento offline pronto ({0} parole)	atpažinimas neprisijungus paruoštas (žodžių: {0})
+riconoscimento del browser non disponibile: usa Edge o Chrome	naršyklės kalbos atpažinimas nepasiekiamas: naudokite Edge arba Chrome
+riconoscimento…	atpažįstama…
+il PROGRESSIVO	EILĖS NUMERĮ
+il LOCATORE	LOKATORIŲ
+la PROVINCIA	PROVINCIJĄ
+la SEZIONE ARI	ARI SEKCIJĄ
+MOLTO LENTO	LABAI LĖTAI
+LENTO	LĖTAI
+NORMALE	NORMALIAI
+VELOCE	GREITAI
+MOLTO VELOCE	LABAI GREITAI
+MISTO	MIŠRIAI
+hai interrotto la trasmissione	nutraukėte perdavimą
+hai trasmesso sopra di lui	perdavėte ant jo viršaus
+(nessuna)	(nėra)
+SEZ	SEK
+ripeti	pakartokite
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — Stočių duomenų bazės tikrinimas
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	Jūsų varžybų žurnalai: iš jų paimami tikri šaukiniai bei lokatoriai ir pataisoma duomenų bazė
+Cerca nominativo o locatore	Ieškoti šaukinio arba lokatoriaus
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	Tikrina šaukinius ir lokatorius: formatą, neegzistuojančius Italijos prefiksus, lokatorių toli nuo prefikso šalies, tą patį šaukinį su keliais lokatoriais. CSV yra IARU roboto (<code>"CALL";"LOCATOR"</code> kiekvienoje eilutėje). <b>Naudoti treniruoklyje</b> išsaugo išvalytą versiją šioje naršyklėje: varžybos naudos ją vietoj įtrauktos duomenų bazės.
+🗂 Verifica database stazioni	🗂 Stočių duomenų bazės tikrinimas
+Database incluso	Įtraukta duomenų bazė
+📂 Apri CSV…	📂 Atverti CSV…
+📥 Correggi con ADIF / EDI…	📥 Taisyti pagal ADIF / EDI…
+⬇ CSV pulito	⬇ Išvalytas CSV
+⬇ CSV errori	⬇ Klaidų CSV
+Usa nel trainer	Naudoti treniruoklyje
+RIGA	EILUTĖ
+NOMINATIVO	ŠAUKINYS
+LOCATORE	LOKATORIUS
+PROBLEMA	PROBLEMA
+CORREZIONE PROPOSTA	SIŪLOMAS PATAISYMAS
+nel database a {0}	duomenų bazėje: {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	duomenų bazėje: {0} (lokatoriuje taip pat vienas klaidingas ženklas)
+esiste, ma a {0} km	yra, bet už {0} km
+non presente nel database	duomenų bazėje nėra
+uguale alla riga {0}	tokia pati kaip eilutė {0}
+formato del nominativo	šaukinio formatas
+manca il nominativo	trūksta šaukinio
+formato del locatore (6 caratteri, es. JN70CN)	lokatoriaus formatas (6 ženklai, pvz., JN70CN)
+manca il locatore	trūksta lokatoriaus
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	Italijoje neegzistuoja (IK9/IZ9, IT tik 9, IS tik 0, IN ir IV tik 3)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	du zonos skaitmenys: įprastas Italijos šaukinys turi vieną (pvz., I22NNZ: W yra po 2, taigi IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	prefiksas neegzistuoja (britų naujokai yra 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 nepriskirtas)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0, po kurio eina skaitmuo: tikriausiai DO, kai raidė O parašyta kaip nulis
+{0}: atteso {1}	{0}: tikėtasi {1}
+{0} locatori, distanti fino a {1} km	lokatorių: {0}, atstumas iki {1} km
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} duomenų bazėje yra {1} kart. tame pačiame lokatoriuje ({2}), {3} tik kartą
+da confermare	reikia patvirtinti
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} ir IK{0} yra ta pati licencija: {1} ({2} kart.) ir {3} ({4} kart.) negali egzistuoti abu
+stesso numero di presenze: scegli tu	vienodas įrašų skaičius: rinkitės patys
+nell'elenco delle correzioni confermate	patvirtintų pataisymų sąraše
+{0} — {1} stazioni pulite	{0} — išvalytų stočių: {1}
+database incluso ({0} stazioni)	įtraukta duomenų bazė (stočių: {0})
+database corretto con {0} log	duomenų bazė, pataisyta pagal žurnalus ({0})
+righe · {0} buone	eilutės · gerų: {0}
+{0} segnalazioni (prime 1000)	pastabų: {0} (pirmieji 1000)
+{0} segnalazioni	pastabų: {0}
+tenuto com'è (scelta tua)	palikta kaip yra (jūsų pasirinkimas)
+annulla	atšaukti
+sicura	tikras
+possibile	galimas
+Sì, è questo	Taip, tai jis
+No, il nominativo è giusto	Ne, šaukinys teisingas
+Nel trainer ora è attivo: {0}	Treniruoklyje dabar aktyvi: {0}
+torna al database incluso	grįžti prie įtrauktos duomenų bazės
+Nel trainer ora è attivo il database incluso.	Treniruoklyje dabar aktyvi įtraukta duomenų bazė.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	Failuose nerasta galiojančių QSO (reikia šaukinio ir 6 ženklų lokatoriaus).
+Dai tuoi log	Iš jūsų žurnalų
+{0} QSO, {1} stazioni	QSO: {0}, stočių: {1}
+{0} nuove	naujų: {0}
+{0} locatori corretti	pataisytų lokatorių: {0}
+{0} confermate	patvirtintų: {0}
+Correzioni:	Pataisymai:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	Kad naudotumėte kitose varžybose, paspauskite <b>Naudoti treniruoklyje</b>.
+Spazio del browser esaurito: database troppo grande.	Naršyklės vieta išnaudota: duomenų bazė per didelė.
+Fatto: il prossimo contest userà {0} stazioni.	Atlikta: kitose varžybose bus naudojama stočių: {0}.
+Nominativo non valido	Netinkamas šaukinys
+Locatore non valido	Netinkamas lokatorius
+Prefisso italiano inesistente	Neegzistuojantis Italijos prefiksas
+Locatore lontano dal paese	Lokatorius toli nuo šalies
+Forse un altro nominativo scritto male	Galbūt klaidingai parašytas kitas šaukinys
+Stesso nominativo, locatori lontani	Tas pats šaukinys, tolimi lokatoriai
+Righe doppie (uguali)	Pasikartojančios eilutės (vienodos)
+confermata da te	patvirtinta jūsų
+correzione confermata (elenco del trainer)	patvirtintas pataisymas (treniruoklio sąrašas)
+Finestra chiusa: il programma si chiude.	Langas uždarytas: programa baigia darbą.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	UDP tiltas klausosi prievado {0} (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	Norėdami išeiti, uždarykite šį langą.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: DeepCW modelis įkeltas
+Pacchetto UDP non XML ignorato: {0}	Ne XML UDP paketas ignoruotas: {0}
+Porta UDP {0} non disponibile: {1}	UDP prievadas {0} nepasiekiamas: {1}
+Apri {0} nel browser.	Atverkite {0} naršyklėje.
