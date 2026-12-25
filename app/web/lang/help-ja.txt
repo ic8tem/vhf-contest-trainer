@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	VHF 電話コンテストの練習シミュレーターです。Morse Runner に似ていますが、音声を使います。各局はパイルアップでもあなたの CQ に応答し、S&amp;P 用にバンド内で CQ を出し、選んだコンテストのナンバーを送ります。音は SSB 受信機そのものです：300–2800 Hz の帯域、コンプレッション、ノイズ、クラックル、QSB、AGC。
+Avvio	起動
+Il setup	設定
+Contest disponibili	利用できるコンテスト
+Tastiera e log	キーボードとログ
+Pileup, waterfall e S&amp;P	パイルアップ、ウォーターフォール、S&amp;P
+Doppio	送信の重複
+QSO misti SSB/CW	混合 QSO SSB/CW
+QRM in RUN	RUN 中の QRM
+Multibanda	マルチバンド
+Propagazione	伝搬
+Voci e lingue	声と言語
+Sezioni ARI	ARI 支部
+Le mie registrazioni	自分の録音
+Voice Input (microfono)	音声入力（マイク）
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	音声の問題
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	<code>VHFContestTrainer.exe</code> をダブルクリックします。ページ、音声、音声認識を含む単一ファイルで、ネットなしで動作します。Edge または Chrome のウィンドウが開きます。終了するにはウィンドウを閉じます。プログラムは数分後に自動で終了しますが、黒いウィンドウをすぐ閉じてもかまいません。
+CAMPO	項目
+A COSA SERVE	用途
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	自分のコールサインとロケーター。距離と得点はここから計算します。
+Il regolamento: scambio e punteggio (vedi sotto).	規約：ナンバー交換と得点（下記参照）。
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	自分の県（空欄：ロケーターから推定）と自分の ARI 支部（空欄：非会員で支部を送らない）。
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	各局のスペリング速度。とても遅いからとても速いまで。"混在" では局ごとに速さが異なります。
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	歌うような調子（年配の局、全体の 85%）、混在、または平坦なスペリング。
+Durata della sessione in minuti.	練習時間（分）。
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	内蔵ログ、または UDP 経由の N1MM Logger+ / QARTest。
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	音声認識の言語と方式（オフラインの Vosk またはオンライン）。
+Livello del rumore di banda.	バンドノイズのレベル。
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	S&amp;P 用にバンド内で CQ を出す局の数（0 = RUN のみ）。
+La tua frequenza di CQ iniziale.	最初の CQ 周波数。
+Quante stazioni ti rispondono in telegrafia (QSO misti).	電信で応答する局の数（混合 QSO）。
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	妨害局：10 回中 7 回は 1 kHz 上か下、3 回はちょうど自分の周波数。
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	11 月の IARU R1 コンテスト：CW のみ、144.025–144.150、RST + NR + LOC、1 pt/km。自分も CW で送信します。
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	シリアル番号だけ、またはロケーターだけの再送を求めます。相手局から求められたときは、F2 または空行で Enter を押すとその部分だけを送ります。
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	CW で呼ぶ局をリアルタイムで解読します（DeepCW モデル）：テキストはウォーターフォールの下、コールサインは信号の横に表示。画面表示のみです。
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	現れたり消えたりする近隣の雑音：電気柵、通過する車、送電線、ドリフトするキャリア、近くの局の splatter、スイッチング電源。
+Tutti parlano inglese, anche gli italiani.	イタリア人も含め全員が英語で話します。
+Rispondono più stazioni insieme (fino a 6).	複数の局が同時に応答します（最大 6 局）。
+Senti la tua trasmissione, con una voce sintetica.	自分の送信を合成音声で聞きます。
+Parli al microfono invece di usare la tastiera.	キーボードの代わりにマイクに話します。
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	出力サウンドカード。一部のドライバーで何も聞こえないときは "互換"。
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"録音した自分の声"：自分の録音で送信します（英語のスペリング）。足りない語は合成音声で補います。
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	音声入力（オフライン）で使うマイク。サウンドカード一覧 を押すと名前が表示されます。USB カードを接続すると一覧は自動更新されます。オンライン認識は常に既定のマイクを使います。
+PROFILO	コンテスト
+SCAMBIO	ナンバー交換
+PUNTI	得点
+RS + progressivo + locatore	RS + シリアル番号 + グリッドロケーター
+km troncati + 1	km 切り捨て + 1
+Contest Lazio	Lazio コンテスト
+RS + progressivo + locatore + provincia	RS + シリアル番号 + グリッドロケーター + 県
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × 最も高い係数（北部 ×1、中部 ×2、南部/Lazio ×4、国外 ×2）
+RS + progressivo + locatore + codice sezione (es. C17)	RS + シリアル番号 + グリッドロケーター + 支部コード（例 C17）
+km × numero di sezioni (estero = 0)	km × 支部数（国外 = 0）
+RS + locatore (senza progressivo)	RS + グリッドロケーター (シリアルなし)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + 新しいイタリアのグリッドごとにボーナス
+Nazionale IT generico	イタリア国内一般
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	マルチバンド 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + シリアル番号 (バンドごとに別) + グリッドロケーター
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	各バンド 1 pt/km、総合 = 144 + 合計(バンド × 係数)、係数は 432 以上のみ
+Tutto si scrive in una sola riga, come in Tucnak.	Tucnak と同じく、すべて 1 行に入力します。
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	空行で <kbd>Enter</kbd> または <kbd>F1</kbd>：CQ ("CQ contest IC8TEM QRZ?")。
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	コールサインを入力して <kbd>Enter</kbd>：レポートを送ります。<kbd>F2</kbd> で再送します。
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	受信した内容を加え、例えば <code>S51VC 59012 JN76XP</code>（必要なら <code>NA</code> や <code>C17</code> も）、<kbd>Enter</kbd> を押すと QSO がログに入ります。
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	コールサインの一部（<code>IK4</code>、<code>S5?</code>）と <kbd>Enter</kbd>：その部分をスペルして "QRZ?" と言います。一致する局だけが再送します。
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> は再送、<kbd>F6</kbd> は番号、<kbd>F7</kbd> はロケーター（または県/支部）を求めます。<kbd>Esc</kbd> は送信を止めます（相手には一部しか聞こえないので再送が必要）。送信中でなければ行を消去します。
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> と <kbd>−</kbd> でコンテスト中にスペリング速度を変えられます。
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	ログの赤い行は誤った QSO です。マウスを重ねると誤りと正しいデータが表示されます。
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	ウォーターフォールは 144.150–144.400 MHz を表示します（ZOOM：±25 kHz）。VFO は緑の数字、黄色の線が RUN 周波数です。
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	マウス<b>ホイール</b>：1 段 20 Hz、Shift で 500 Hz、Ctrl で 5 kHz。矢印 <kbd>↑</kbd><kbd>↓</kbd> は 20 Hz、<kbd>PgUp</kbd>/<kbd>PgDn</kbd> は 1 kHz。RUN 中のホイールは RIT として働きます。ほとんどの局は少しずれています（40–100 Hz、ときに 200 Hz まで）。"Δ" がずれを示します。
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	信号を<b>クリック</b>すると、CQ を出している局に同調します。コールサインを入力して <kbd>Enter</kbd> で呼びます。
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> で CQ 周波数に戻ります。別の場所で CQ を出すと、そこが新しい RUN 周波数になります。
+Doppio: non trasmettere sopra la stazione	送信の重複：相手の送信に重ねない
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	相手がまだスペル中に送信を始めると、相手は送信中なのであなたが聞こえません。相手が終わった後に届いた部分だけをコピーします。冒頭を聞き逃すとコピーできておらず、黙っているか、多くの場合 "again?" と尋ねます。
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	相手が終わるのを待って再送してください (<kbd>F2</kbd>)。コピーされないままログに入れると QSO は誤りになります："コピーされず"。S&amp;P でも同じです。相手の CQ に重ねて呼ぶと聞こえません。相手のレポートに重ねて送ると再度求められ、再送するまで QSO は誤りのままです。
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	CW での応答 を使うと、一部の局が電信で応答します。トーンは 300 から 800 Hz、速度は 16 から 28 WPM です。RST ("5NN"、"579") を送ってきます。こちらは電話で応答し、混合 QSO の決まりどおり 59 ではなく <b>599</b> を送ります。ログのレポートは 3 桁です。
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	あなたが聞こえていない局が CQ や QSO を行います。10 回中 7 回は 1 kHz 上か下（フィルター内でずれて聞こえる）、3 回はちょうど自分の周波数です。自分の周波数ちょうどの局は HF より 10 dB 弱く届きます。"弱い" は 1 局、"強い" は 2–3 局です。
+Contest multibanda	マルチバンドコンテスト
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	バンドは 144、432、1296、2320、5760、10368、24048 MHz です。<b>Ctrl+↑ / Ctrl+↓</b> またはバンド名の横のメニューで切り替えます（QSO 終了後）。番号はバンドごとに独立し、同じ局と別のバンドで再び交信できます。周波数が高いほど局は少なく、届く距離も短くなります。432 は 144 より少し近く、24 GHz は近くの局だけです。得点は各バンドの km です。総合では 432 以上のバンドに係数を掛けます（総合係数 欄、例 <code>432=2 1296=3</code>）。144 は 1 です。
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	約 350 km 以内では信号が強く、ノイズをほぼ覆います。
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	500 から 1000 km では弱く、ノイズに近くなります。通常の到達距離は約 1000 km です。
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>：飛行機が通ると 10–25 秒間信号が上がり、速いフラッターと小さなドップラーシフトを伴います。450–500 km から起こり、約 1100 km までの交信ができます。
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>：1000 km を超えると、良好な対流圏伝搬の数分間だけ、ときどき誰かが入感します。信号は安定していて、その後ノイズに沈みます。
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	イタリア語、英語、ドイツ語、フランス語、スペイン語、ロシア語、ウクライナ語の男性の声：Piper、Windows (Cosimo)、Edge のニューラル音声をすべて同梱しています。局ごとに声質も変えているので、同じ声でも別人のように聞こえます。
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	自分のコールサインがイタリアのもの、またはコンテストがイタリア国内のものなら、イタリア人の 95% はイタリア語で応答します。スペリングは ICAO と、よく使われるイタリア語の単語が入り混じります（Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara）。
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	多くのイタリア人はプリフィックスを 1 語で言います："ikappa"、"izeta"、"itinove"、"iessezero"。IW はせいぜい "ivudoppia" です。
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	外国の局は自国語、英語、または訛りのある英語で話します。
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	自分の声は相手局に合わせます：イタリア人とはイタリア語、外国の局とは英語。CQ ではコンテストが決めます。
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	各 ARI 支部はその都市に置かれています。局は自分のロケーターに最も近い支部を送り、ときには約 10 km 以内の別の支部を送ります（Torre del Greco：Portici、Castellammare、Pompei、Napoli）。支部局 (IQ…) はその都市から送信します。10% は ARI 会員ではなく、支部を送りません。
+Le mie registrazioni (WAV di N1MM)	自分の録音 (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	<b>録音</b> タブ → <b>WAV ファイルを読み込む</b>。N1MM で録音した QSO ファイルを選びます（他のソフトも可）。
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	オフライン認識がコールサインと発話位置を見つけ、その部分だけを残します。N1MM のようにファイル名にコールサインがあれば、それを使います。
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	▶ で選んだ部分を聞けます。CALL が誤りまたは空欄（赤）なら修正してください。
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	コンテストでの使用 で、録音から来る呼び出しの割合を "自分の録音のみ" まで選べます。
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	コンテストではこの本物の声があなたを呼び、その後のナンバー交換は合成音声が行います。ファイルはこのコンピューターにだけ残ります。
+Voice Input (parli al microfono)	音声入力（マイクに話す）
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" で CQ が始まります。
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	コールサインに続けて "cinque nove…" または "five nine…" と言うとレポートを送ります。"ripeti"、"numero?"、"locatore?"（英語では "again"、"number?"、"locator?"）で再送を求めます。データが行にあれば、"QSL grazie" で QSO をログに入れます。
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	コールサインの一部に続けて "QRZ?" と言うと部分コールになります。
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	ヘッドホンを使ってください。オフライン認識 (Vosk) はネットなしで動作します。初回は読み込みに数秒かかります。
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM：Config &gt; Configure Ports &gt; Broadcast Data。Radio、Contacts、External Call Lookup にチェックを入れ、宛先を <code>127.0.0.1:12060</code> にします。<br> QARTest：Options &gt; External Broadcast Data。QSO、Call Lookup、Radio info を有効にし、IP 127.0.0.1、ポート 12060 にします。
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	設定で LOGGER = N1MM または QARTest を選びます。ログソフトのファンクションキーがトレーナーを動かし、記録した QSO をトレーナーが採点します。
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	何も聞こえませんか？ 設定の <b>音声テスト</b> を使ってください。Windows の音量、VOL スライダー、音声出力 を確認します。🔊 の表示が動くのに聞こえないときは 音声モード = 互換 を試してください。

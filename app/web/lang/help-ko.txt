@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	VHF 음성 콘테스트 연습 시뮬레이터로, Morse Runner와 비슷하지만 목소리를 사용합니다. 국들은 파일업에서도 내 CQ에 응답하고, S&amp;P를 위해 밴드에서 CQ를 호출하며, 선택한 콘테스트의 교환 내용을 보냅니다. 소리는 SSB 수신기와 같습니다: 300–2800 Hz 대역, 압축, 잡음, 정전기 소음, QSB, AGC.
+Avvio	시작
+Il setup	설정
+Contest disponibili	사용 가능한 콘테스트
+Tastiera e log	키보드와 로그
+Pileup, waterfall e S&amp;P	파일업, 워터폴, S&amp;P
+Doppio	송신 겹침
+QSO misti SSB/CW	혼합 QSO SSB/CW
+QRM in RUN	RUN 중 QRM
+Multibanda	멀티밴드
+Propagazione	전파
+Voci e lingue	목소리와 언어
+Sezioni ARI	ARI 지부
+Le mie registrazioni	내 녹음
+Voice Input (microfono)	음성 입력(마이크)
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	오디오 문제
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	<code>VHFContestTrainer.exe</code>를 두 번 클릭하세요. 페이지, 음성, 음성 인식이 모두 든 단일 파일이며 인터넷 없이 동작합니다. Edge 또는 Chrome 창이 열립니다. 종료하려면 창을 닫으세요: 프로그램은 몇 분 뒤 스스로 종료되며, 검은 창을 바로 닫아도 됩니다.
+CAMPO	항목
+A COSA SERVE	용도
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	내 호출부호와 로케이터. 거리와 점수는 여기서 계산합니다.
+Il regolamento: scambio e punteggio (vedi sotto).	규칙: 교환 내용과 점수(아래 참조).
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	내 주(비움: 로케이터에서 추정)와 내 ARI 지부(비움: 회원이 아니며 지부를 보내지 않음).
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	국들의 스펠링 속도, 매우 느림부터 매우 빠름까지. "혼합"은 국마다 다른 속도를 줍니다.
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	노래하듯(나이 든 운용자, 국의 85%), 혼합 또는 단조로운 스펠링.
+Durata della sessione in minuti.	연습 시간(분).
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	내장 로그 또는 UDP를 통한 N1MM Logger+ / QARTest.
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	음성 인식의 언어와 방식(오프라인 Vosk 또는 온라인).
+Livello del rumore di banda.	밴드 잡음의 크기.
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	S&amp;P를 위해 밴드에서 CQ를 호출하는 국의 수(0 = RUN만).
+La tua frequenza di CQ iniziale.	처음 CQ 주파수.
+Quante stazioni ti rispondono in telegrafia (QSO misti).	전신으로 응답하는 국의 수(혼합 QSO).
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	방해하는 국: 10번 중 7번은 1 kHz 위나 아래, 3번은 정확히 내 주파수.
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	11월의 IARU R1 콘테스트: CW만, 144.025–144.150, RST + NR + LOC, 1 pt/km. 나도 CW로 송신합니다.
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	일련번호만 또는 로케이터만 다시 요청합니다. 상대가 나에게 요청하면 F2 또는 빈 줄에서 Enter로 그 부분만 보냅니다.
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	CW로 나를 부르는 국을 실시간으로 해독합니다(DeepCW 모델): 텍스트는 워터폴 아래, 호출부호는 신호 옆에 표시됩니다. 화면 표시만 합니다.
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	나타났다 사라지는 주변 잡음: 전기 울타리, 지나가는 차, 전력선, 흐르는 반송파, 가까운 국의 splatter, 스위칭 전원.
+Tutti parlano inglese, anche gli italiani.	이탈리아인도 포함해 모두 영어로 말합니다.
+Rispondono più stazioni insieme (fino a 6).	여러 국이 동시에 응답합니다(최대 6).
+Senti la tua trasmissione, con una voce sintetica.	내 송신을 합성 음성으로 듣습니다.
+Parli al microfono invece di usare la tastiera.	키보드 대신 마이크에 말합니다.
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	출력 사운드 카드. 일부 드라이버에서 아무것도 안 들리면 "호환".
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"녹음한 내 목소리": 내 녹음으로 송신합니다(영어 스펠링). 없는 단어는 합성 음성으로 말합니다.
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	음성 입력에 쓰는 마이크(오프라인). 이름을 보려면 사운드 카드 목록을(를) 누르세요. USB 카드를 연결하면 목록이 자동으로 갱신됩니다. 온라인 인식은 항상 기본 마이크를 사용합니다.
+PROFILO	콘테스트
+SCAMBIO	교환 내용
+PUNTI	점수
+RS + progressivo + locatore	RS + 일련번호 + 로케이터
+km troncati + 1	km 버림 + 1
+Contest Lazio	Lazio 콘테스트
+RS + progressivo + locatore + provincia	RS + 일련번호 + 로케이터 + 주(州)
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × 가장 높은 계수(북부 ×1, 중부 ×2, 남부/Lazio ×4, 해외 ×2)
+RS + progressivo + locatore + codice sezione (es. C17)	RS + 일련번호 + 로케이터 + 지부 코드(예: C17)
+km × numero di sezioni (estero = 0)	km × 지부 수(해외 = 0)
+RS + locatore (senza progressivo)	RS + 로케이터 (일련번호 없음)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + 새 이탈리아 그리드마다 보너스
+Nazionale IT generico	일반 이탈리아 국내
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	멀티밴드 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + 일련번호 (밴드마다 별도) + 로케이터
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	밴드마다 1 pt/km, 종합 = 144 + 합(밴드 × 계수), 계수는 432 이상만
+Tutto si scrive in una sola riga, come in Tucnak.	Tucnak처럼 모든 것을 한 줄에 입력합니다.
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	빈 줄에서 <kbd>Enter</kbd> 또는 <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	호출부호를 입력하고 <kbd>Enter</kbd>: 리포트를 보냅니다. <kbd>F2</kbd>는 다시 보냅니다.
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	받은 내용을 추가하고, 예를 들어 <code>S51VC 59012 JN76XP</code>(필요하면 <code>NA</code>나 <code>C17</code> 포함), <kbd>Enter</kbd>를 누르면 QSO가 로그에 들어갑니다.
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	호출부호 일부(<code>IK4</code>, <code>S5?</code>)와 <kbd>Enter</kbd>: 그 부분을 스펠링하고 "QRZ?"라고 말합니다. 일치하는 국만 반복합니다.
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd>는 반복, <kbd>F6</kbd>은 번호, <kbd>F7</kbd>은 로케이터(또는 주/지부)를 요청합니다. <kbd>Esc</kbd>는 송신을 멈춥니다(상대는 일부만 들으므로 반복해야 합니다). 송신 중이 아니면 줄을 지웁니다.
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd>와 <kbd>−</kbd>는 콘테스트 중 스펠링 속도를 바꿉니다.
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	로그의 빨간 줄은 잘못된 QSO입니다: 마우스를 올리면 오류와 올바른 데이터가 보입니다.
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	워터폴은 144.150–144.400 MHz를 보여 줍니다(ZOOM: ±25 kHz). VFO는 초록색 숫자이고 노란 선이 RUN 주파수입니다.
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	마우스 <b>휠</b>: 한 칸 20 Hz, Shift와 함께 500 Hz, Ctrl과 함께 5 kHz. 화살표 <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. RUN 중 휠은 RIT로 동작합니다: 거의 모든 국이 조금 벗어나 있습니다(40–100 Hz, 때로는 200 Hz까지). "Δ"는 차이를 보여 줍니다.
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	신호를 <b>클릭</b>하면 CQ를 호출하는 국에 동조합니다. 호출부호를 입력하고 <kbd>Enter</kbd>로 부르세요.
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b>은 CQ 주파수로 되돌립니다. 다른 곳에서 CQ를 호출하면 그곳이 새 RUN 주파수가 됩니다.
+Doppio: non trasmettere sopra la stazione	송신 겹침: 상대 위에 송신하지 마세요
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	상대가 아직 스펠링 중일 때 시작하면 상대는 송신 중이라 듣지 못합니다. 상대가 끝난 뒤에 도착한 부분만 복사합니다. 처음을 놓쳤다면 복사하지 못한 것입니다: 조용히 있거나, 더 자주 "again?"이라고 묻습니다.
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	상대가 끝나기를 기다렸다가 다시 보내세요 (<kbd>F2</kbd>). 복사되지 않은 채 로그에 넣으면 QSO는 오류입니다: "복사되지 않음". S&amp;P도 마찬가지입니다. 상대의 CQ 위에 부르면 듣지 못하고, 상대의 리포트 위에 리포트를 보내면 다시 요청하며, 반복할 때까지 QSO는 오류로 남습니다.
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	CW 응답을(를) 켜면 일부 국이 전신으로 응답합니다. 톤은 300에서 800 Hz, 속도는 16에서 28 WPM입니다. RST("5NN", "579")를 보냅니다. 나는 음성으로 응답하고 혼합 QSO 규정대로 59 대신 <b>599</b>를 보냅니다. 로그의 리포트는 3자리입니다.
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	나를 듣지 못하는 국들이 CQ를 호출하고 QSO를 합니다. 10번 중 7번은 1 kHz 위나 아래(필터에서 벗어나 들림), 3번은 정확히 내 주파수입니다. 정확히 내 주파수에 있는 국은 HF보다 10 dB 약합니다. "약함"은 한 국, "강함"은 2–3개 국입니다.
+Contest multibanda	멀티밴드 콘테스트
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	밴드는 144, 432, 1296, 2320, 5760, 10368, 24048 MHz입니다. <b>Ctrl+↑ / Ctrl+↓</b> 또는 밴드 이름 옆 메뉴로 바꿉니다(QSO를 마친 뒤). 밴드마다 번호가 따로 있고 같은 국과 다른 밴드에서 다시 교신할 수 있습니다. 주파수가 높을수록 국이 적고 거리가 짧습니다: 432는 144보다 조금 덜 멀고, 24 GHz는 가까운 국만 됩니다. 점수: 밴드마다 km이며, 종합에서는 432 이상의 밴드에 계수를 곱합니다(종합 계수 항목, 예: <code>432=2 1296=3</code>). 144는 1로 셉니다.
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	약 350 km 이내에서는 신호가 강해 잡음을 거의 덮습니다.
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	500에서 1000 km 사이는 약하고 잡음에 가깝습니다. 보통 거리는 약 1000 km입니다.
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>: 비행기가 지나가면 10–25초 동안 신호가 올라가며, 빠른 플러터와 작은 도플러 이동이 생깁니다. 450–500 km부터 일어나며 약 1100 km까지 교신할 수 있습니다.
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>: 1000 km를 넘으면 가끔 좋은 tropo가 몇 분 이어질 때 누군가 들어오며, 안정된 신호가 이후 잡음 속으로 가라앉습니다.
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	이탈리아어, 영어, 독일어, 프랑스어, 스페인어, 러시아어, 우크라이나어의 남성 목소리: Piper, Windows (Cosimo), Edge 신경망 음성이 모두 들어 있습니다. 국마다 음색도 달라 같은 목소리도 다른 사람처럼 들립니다.
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	내 호출부호가 이탈리아이거나 콘테스트가 이탈리아 국내용이면 이탈리아인의 95%가 이탈리아어로 응답합니다. 스펠링은 ICAO와 흔히 쓰는 이탈리아 단어를 번갈아 씁니다(Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	많은 이탈리아인이 접두어를 한 단어로 말합니다: "ikappa", "izeta", "itinove", "iessezero". IW는 기껏해야 "ivudoppia"입니다.
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	외국 국은 자기 언어, 영어, 또는 자기 억양의 영어로 말합니다.
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	내 목소리는 상대국을 따릅니다: 이탈리아인과는 이탈리아어, 외국인과는 영어. CQ에서는 콘테스트가 정합니다.
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	각 ARI 지부는 자기 도시에 있습니다. 국은 자기 로케이터에서 가장 가까운 지부를, 때로는 약 10 km 안의 다른 지부를 보냅니다(Torre del Greco: Portici, Castellammare, Pompei 또는 Napoli). 지부국 (IQ…)은 자기 도시에서 송신합니다. 10%는 ARI 회원이 아니며 지부를 보내지 않습니다.
+Le mie registrazioni (WAV di N1MM)	내 녹음 (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	<b>녹음</b> 탭 → <b>WAV 파일 불러오기</b>. N1MM으로 녹음한 QSO 파일을 고르세요(다른 프로그램도 됩니다).
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	오프라인 인식이 호출부호와 말한 위치를 찾아 그 부분만 남깁니다. N1MM처럼 파일 이름에 호출부호가 있으면 그것을 사용합니다.
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	▶로 선택한 부분을 듣습니다. CALL이 틀렸거나 비어 있으면(빨간색) 고치세요.
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	콘테스트에서 사용은 "내 녹음만"까지, 녹음에서 나오는 호출의 비율을 정합니다.
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	콘테스트에서 이 실제 목소리들이 나를 부르고, 이후 교환은 합성 음성이 합니다. 파일은 이 컴퓨터에만 남습니다.
+Voice Input (parli al microfono)	음성 입력(마이크에 말하기)
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?"라고 하면 CQ가 시작됩니다.
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	호출부호 뒤에 "cinque nove…" 또는 "five nine…"이라고 하면 리포트를 보냅니다. "ripeti", "numero?", "locatore?"(영어로 "again", "number?", "locator?")는 반복을 요청합니다. 데이터가 줄에 있으면 "QSL grazie"가 QSO를 로그에 넣습니다.
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	호출부호 일부 뒤에 "QRZ?"라고 하면 부분 호출입니다.
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	헤드폰을 사용하세요. 오프라인 인식(Vosk)은 인터넷 없이 동작하며, 처음에는 불러오는 데 몇 초 걸립니다.
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Radio, Contacts, External Call Lookup에 체크하고 대상은 <code>127.0.0.1:12060</code>.<br> QARTest: Options &gt; External Broadcast Data. QSO, Call Lookup, Radio info를 켜고 IP 127.0.0.1, 포트 12060.
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	설정에서 LOGGER = N1MM 또는 QARTest를 고르세요. 로그 프로그램의 기능 키가 트레이너를 움직이며, 트레이너가 기록된 QSO를 평가합니다.
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	아무것도 안 들립니까? 설정의 <b>오디오 테스트</b>을(를) 사용하세요. Windows 음량, VOL 슬라이더, 오디오 출력을(를) 확인하세요. 🔊 표시가 움직이는데 들리지 않으면 오디오 모드 = 호환을(를) 시도하세요.

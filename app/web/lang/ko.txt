@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	무선국 데이터베이스 확인(호출부호와 로케이터)
+Guida	안내서
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	각 밴드: km 단위 점수. 합계 = 144 + 합(밴드 × 계수)
+vuoto = non socio	비움 = 회원 아님
+Livello audio in uscita — clic per riattivare l'audio	오디오 출력 레벨 — 클릭하면 오디오가 다시 켜집니다
+F12: filtro CW stretto 500 Hz sul pitch	F12: 피치 중심의 500 Hz 협대역 CW 필터
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	안테나: Ctrl+← → ±10°, Ctrl+Shift ±45°, 나침반에서 클릭 또는 휠
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	송신에 녹음한 내 목소리를 사용합니다(설정의 내 목소리)
+Cambio banda (Ctrl+↑ / Ctrl+↓)	밴드 변경 (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	휠: 20 Hz · Shift+휠: 500 Hz · Ctrl+휠: 5 kHz
+Velocità spelling (tasti + / −)	스펠링 속도(+ / − 키)
+Zoom ±25 kHz	확대 ±25 kHz
+Torna alla frequenza di RUN	RUN 주파수로 돌아가기
+Clic: sintonizza · rotella: VFO	클릭: 동조 · 휠: VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer: 들리는 오디오에서 해독한 텍스트
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / 호출 / 로그   (F1 CQ · F5 반복 · F6 NR? · F7 LOC? · Esc로 TX 중지 / 지우기)
+F6: chiedi di ripetere solo il progressivo	F6: 일련번호만 다시 요청
+F7: chiedi di ripetere solo il locatore	F7: 로케이터만 다시 요청
+CONTEST SETUP	콘테스트 설정
+CONFIGURE	설정
+REGISTRAZIONI	녹음
+LEADERBOARD	순위표
+HELP	도움말
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 11월 (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Lazio 콘테스트 (RS + NR + LOC + PROV · km × 구역 계수)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	ARI 지부 콘테스트 (RS + NR + LOC + SEZ · km × 지부 수)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, 일련번호 없음 · km + 그리드 보너스)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	일반 이탈리아 국내 (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	멀티밴드 144 MHz – 24 GHz (RS + NR + LOC · 밴드별 km, 종합 × 계수)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	종합 계수 (432 이상만, 144 = 1)
+MY PROV	내 주(州)
+MY SEZ ARI	내 ARI 지부
+SPELLING SPEED	스펠링 속도
+Molto lento	매우 느림
+Lento	느림
+Normale	보통
+Veloce	빠름
+Molto veloce	매우 빠름
+Misto (ogni stazione diversa)	혼합(국마다 다름)
+MY VOICE (TX)	내 목소리 (TX)
+Sintetica (automatica)	합성(자동)
+La mia voce registrata (IC8TEM)	녹음한 내 목소리 (IC8TEM)
+VOICE STYLE	말투
+Cantilena (operatori anziani)	노래하듯(나이 든 운용자)
+Misto	혼합
+Speller neutro	단조로운 스펠링
+DURATION	시간
+Interno	내장
+MIC LANG	마이크 언어
+MIC ENGINE	음성 인식
+Offline (Vosk, senza internet)	오프라인(Vosk, 인터넷 불필요)
+Online (Edge/Chrome)	온라인(Edge/Chrome)
+NOISE	잡음
+Basso	낮음
+Alto	높음
+BAND ACTIVITY (S&P)	밴드 활동 (S&P)
+Nessuna (solo RUN)	없음(RUN만)
+5 stazioni in CQ	5개 국이 CQ 호출
+10 stazioni in CQ	10개 국이 CQ 호출
+20 stazioni in CQ	20개 국이 CQ 호출
+RUN FREQ (MHz)	RUN 주파수 (MHz)
+RISPOSTE IN CW (QSO MISTI)	CW 응답 (혼합 QSO)
+Nessuna	없음
+Qualcuna	조금
+Spesso	자주
+QRM IN RUN	RUN 중 QRM
+Nessuno	없음
+Leggero (1 stazione)	약함(1개 국)
+Forte (2–3 stazioni)	강함(2–3개 국)
+RUMORI INTERMITTENTI	간헐적 잡음
+Ogni tanto	가끔
+MY CW SPEED (WPM)	내 CW 속도 (WPM)
+CW SPEED STAZIONI	상대국 CW 속도
+Lento (12–20 WPM)	느림 (12–20 WPM)
+Normale (16–28 WPM)	보통 (16–28 WPM)
+Veloce (22–32 WPM)	빠름 (22–32 WPM)
+Molto veloce (28–40 WPM)	매우 빠름 (28–40 WPM)
+English Only	영어만
+Pileup Mode	파일업 모드
+TX Monitor (ascolta la mia trasmissione)	TX 모니터(내 송신 듣기)
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer(CW로 나를 부르는 국을 해독)
+Antenna direttiva (puntala con Ctrl+← →)	지향성 안테나(Ctrl+← →로 회전)
+Aiuto database (nominativo ↔ locatore, già a log)	데이터베이스 도움(호출부호 ↔ 로케이터, 이미 로그에 있음)
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	음성 입력 (마이크에 말하기: "CQ contest IC8TEM QRZ?")
+USCITA AUDIO	오디오 출력
+Predefinita di sistema	시스템 기본값
+MICROFONO (Voice Input)	마이크 (음성 입력)
+Predefinito di sistema	시스템 기본값
+MODALITÀ AUDIO	오디오 모드
+Standard (16 kHz)	표준 (16 kHz)
+Compatibile (frequenza della scheda)	호환 (사운드 카드 주파수)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 사운드 카드 목록 (출력과 마이크를 이름으로 표시: 브라우저가 마이크 권한을 요청합니다)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 오디오 테스트: 잡음 + 음성, 이어서 신호음
+START SIMULATION	시뮬레이션 시작
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	N1MM(다른 프로그램도 가능)으로 녹음한 QSO의 WAV 파일을 불러옵니다. 오프라인 인식이 호출부호와 말한 위치를 찾으며, 콘테스트에서 이 실제 목소리들이 합성 음성과 함께 나를 부릅니다. 파일 이름에 호출부호가 있으면(N1MM처럼) 그것을 사용합니다. CALL 열을 확인하고 필요하면 고치세요. 파일은 이 컴퓨터에만 남습니다.
+LINGUA DELLE REGISTRAZIONI	녹음 언어
+USO NEL CONTEST	콘테스트에서 사용
+Non usare	사용 안 함
+1 chiamata su 5	5번 중 1번
+Metà delle chiamate	호출의 절반
+Solo le mie registrazioni	내 녹음만
+📂 CARICA FILE WAV	📂 WAV 파일 불러오기
+SENTITO	인식 결과
+SEC	초
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 모든 녹음 삭제
+DATA	날짜
+PUNTI	점수
+ERR	오류
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   QSO 없음
+FILTRO 2.7k	필터 2.7k
+🎙 TX: la mia voce	🎙 TX: 내 목소리
+VEL	속도
+CW SKIMMER · in ascolto	CW SKIMMER · 듣는 중
+▣ CALLSIGN	▣ 호출부호
+▢ RCVD SERIAL	▢ 받은 번호
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) 다음 번호
+🏆 LIVE STATS	🏆 실시간 통계
+TOTAL POINTS	총점
+VALID QSOS	유효 QSO
+ERRORS	오류
+RATE/H	QSO/시간
+AVG QRB	평균 QRB
+SEZIONI (MOLT.)	지부(승수)
+PUNTI PER BANDA	밴드별 점수
+BEST DX	최장 DX
+READY	준비됨
+F5: REPEAT	F5: 반복
+ESC: STOP TX	ESC: TX 중지
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: CW 텍스트
+F12: FILTRO CW	F12: CW 필터
+↑↓ / ROTELLA: VFO	↑↓ / 마우스 휠: VFO
++ / −: VEL	+ / −: 속도
+CTRL+↑↓: BANDA	CTRL+↑↓: 밴드
+? HELP	? 도움말
+Archivio non disponibile: {0}	보관함을 사용할 수 없음: {0}
+Ascolta il pezzo usato	사용되는 부분 듣기
+Elimina	삭제
+Nessuna registrazione.	녹음이 없습니다.
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	녹음 {0}개, 콘테스트 준비 완료 {1}개(빨간 곳에 CALL을 입력하세요).
+{0} registrazioni, {1} pronte per il contest.	녹음 {0}개, 콘테스트 준비 완료 {1}개.
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	파일 {0}/{1}: {2}  (처음에는 인식 기능을 불러오느라 몇 초 걸립니다)
+Errore: {0}	오류: {0}
+Cancellare tutte le registrazioni caricate?	불러온 녹음을 모두 삭제할까요?
+Nessun risultato	결과 없음
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	RUN 주파수는 144.000에서 146.000 MHz 사이여야 합니다.
+Controlla nominativo e locator (6 caratteri).	호출부호와 로케이터(6자)를 확인하세요.
+Caricamento voci e database…	음성과 데이터베이스를 불러오는 중…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	오류: {0} (VHFContestTrainer.exe로 실행하세요)
+SEZIONE ARI	ARI 지부
+PROVINCIA	주(州)
+DATABASE · scrivi un pezzo di nominativo o un locatore	데이터베이스 · 호출부호 일부 또는 로케이터를 입력하세요
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / 호출 / 로그   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter CW 텍스트 · F12 500 Hz 필터 · Esc로 TX 중지)
+LOG INTERNO	내장 로그
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	{0} 대기 중 (UDP 12060)… 로그 프로그램에서 F1/CQ를 누르세요
+READY — premi Invio o F1 per chiamare CQ	준비됨 — Enter 또는 F1을 눌러 CQ를 호출하세요
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	콘테스트 종료 — QSO: {0} · 유효: {1} · 점수: {2} · 오류: {3}% · 속도: {4}/시간
+FILTRO 500	필터 500
+NIL: nessuna stazione {0}	NIL: {0} 국이 없음
+NON COPIATO: {0}	복사되지 않음: {0}
+QSO {0} ERRATO: {1}	QSO {0} 오류: {1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK: 이제 상대가 복사했습니다  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0}에서 복사하지 못함: {1}. 반복하세요 (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0}에서 다시 요청: {1}. 그것만 보내려면 F2 또는 Enter(빈 줄)를 누르세요
+✓ A LOG	✓ 로그에 있음
+nessun nominativo con {0}	{0}이(가) 들어간 호출부호 없음
+a log: {0}	로그: {0}
+nessuna stazione nel database	데이터베이스에 국이 없음
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX 중단: {0}에서 일부만 들었습니다. 반복하세요 (F2)
+TX INTERROTTA	TX 중단
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	{0}와(과) 송신 겹침: 상대가 아직 송신 중이라 듣지 못했습니다. 끝나기를 기다렸다가 반복하세요 (F2)
+Finisci il QSO prima di cambiare banda	밴드를 바꾸기 전에 QSO를 마치세요
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — 일련번호 {1}. CQ를 호출하거나 (F1) 밴드에서 찾으세요
+  — corretto: {0}	  — 정답: {0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	속도: {0}
+Velocità spelling: {0}	스펠링 속도: {0}
+Collegato al ponte UDP — in ascolto di {0}	UDP 브리지에 연결됨 — {0} 수신 대기
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	UDP 브리지에 연결할 수 없음: VHFContestTrainer.exe로 프로그램을 실행하세요
+Microfono: {0}	마이크: {0}
+AUDIO OFF — clic qui	오디오 꺼짐 — 여기를 클릭
+(scheda scelta non collegata)	(선택한 카드가 연결되지 않음)
+Uscita	출력
+Microfono	마이크
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	이 브라우저에서는 출력을 고를 수 없습니다: Chrome이나 Edge를 사용하세요
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	마이크 선택됨: 다음에 음성 입력을 시작할 때부터 적용됩니다(오프라인/Vosk).
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	오디오 입력을 찾을 수 없음: 마이크가 없으면(무전기의 USB 코덱도 됩니다) Edge와 Chrome이 카드 이름을 표시하지 않습니다. 입력을 연결하거나 켠 뒤 다시 시도하세요.
+Il microfono è occupato da un altro programma: chiudilo e riprova.	다른 프로그램이 마이크를 사용 중입니다: 그 프로그램을 닫고 다시 시도하세요.
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	마이크 권한이 거부되었습니다. Edge: 위쪽 자물쇠(또는 카메라) 아이콘 → 마이크 → 허용. Windows: 설정 › 개인 정보 › 마이크 → "데스크톱 앱이 마이크에 액세스하도록 허용". 그런 다음 다시 시도하세요.
+{0} schede audio trovate.	사운드 카드 {0}개를 찾았습니다.
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	이름이 있는 카드가 없음: 카드를 연결하고 다시 시도하세요.
+Uscita non disponibile: {0}	출력을 사용할 수 없음: {0}
+Prova audio…	오디오 테스트 중…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	오디오 상태: {0} · {1} Hz · 레벨 {2} dBFS. 곧 신호음이 납니다.
+BEEP bloccato: {0}	신호음이 차단됨: {0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	신호음만 들립니까? 오디오 모드 = 호환로 설정하세요. 아무것도 안 들립니까? 오디오 출력에서 다른 장치를 고르고(먼저 사운드 카드 목록을(를) 누르세요) 다시 시도하세요.
+Errore audio: {0}	오디오 오류: {0}
+lib/vosk.js mancante	lib/vosk.js 없음
+carico il riconoscimento offline ({0})…	오프라인 인식을 불러오는 중 ({0})…
+riconoscimento offline pronto ({0} parole)	오프라인 인식 준비됨(단어 {0}개)
+riconoscimento del browser non disponibile: usa Edge o Chrome	브라우저 음성 인식을 사용할 수 없음: Edge나 Chrome을 사용하세요
+riconoscimento…	인식 중…
+il PROGRESSIVO	일련번호
+il LOCATORE	로케이터
+la PROVINCIA	주(州)
+la SEZIONE ARI	ARI 지부
+MOLTO LENTO	매우 느림
+LENTO	느림
+NORMALE	보통
+VELOCE	빠름
+MOLTO VELOCE	매우 빠름
+MISTO	혼합
+hai interrotto la trasmissione	송신을 중단했습니다
+hai trasmesso sopra di lui	상대의 송신에 겹쳐 송신했습니다
+(nessuna)	(없음)
+SEZ	지부
+ripeti	반복하세요
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — 무선국 데이터베이스 확인
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	내 콘테스트 로그: 실제 호출부호와 로케이터를 뽑아 데이터베이스를 고칩니다
+Cerca nominativo o locatore	호출부호 또는 로케이터 검색
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	호출부호와 로케이터를 확인합니다: 형식, 존재하지 않는 이탈리아 접두어, 접두어 국가에서 먼 로케이터, 로케이터가 여러 개인 같은 호출부호. CSV는 IARU 로봇의 형식입니다(줄마다 <code>"CALL";"LOCATOR"</code>). <b>트레이너에서 사용</b>은(는) 정리된 버전을 이 브라우저에 저장합니다: 콘테스트는 기본 데이터베이스 대신 그것을 사용합니다.
+🗂 Verifica database stazioni	🗂 무선국 데이터베이스 확인
+Database incluso	기본 데이터베이스
+📂 Apri CSV…	📂 CSV 열기…
+📥 Correggi con ADIF / EDI…	📥 ADIF / EDI로 수정…
+⬇ CSV pulito	⬇ 정리된 CSV
+⬇ CSV errori	⬇ 오류 CSV
+Usa nel trainer	트레이너에서 사용
+RIGA	줄
+NOMINATIVO	호출부호
+LOCATORE	로케이터
+PROBLEMA	문제
+CORREZIONE PROPOSTA	제안된 수정
+nel database a {0}	데이터베이스에서 {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	데이터베이스에서 {0}(로케이터도 한 글자가 틀림)
+esiste, ma a {0} km	존재하지만 {0} km 떨어져 있음
+non presente nel database	데이터베이스에 없음
+uguale alla riga {0}	{0}번째 줄과 같음
+formato del nominativo	호출부호 형식
+manca il nominativo	호출부호 없음
+formato del locatore (6 caratteri, es. JN70CN)	로케이터 형식(6자, 예: JN70CN)
+manca il locatore	로케이터 없음
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	이탈리아에 없음(IK9/IZ9, IT는 9만, IS는 0만, IN과 IV는 3만)
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	지역 숫자가 두 개: 일반 이탈리아 호출부호는 하나입니다(예: I22NNZ: W가 2 아래에 있으므로 IW2NNZ)
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	존재하지 않는 접두어(UK 초급은 2E0 2W0 2M0 2I0 2D0 2J0 2U0, E0은 할당되지 않음)
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 다음에 숫자: 아마도 글자 O를 0으로 쓴 DO
+{0}: atteso {1}	{0}: 예상 {1}
+{0} locatori, distanti fino a {1} km	로케이터 {0}개, 최대 {1} km 떨어짐
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0}은(는) 같은 로케이터로 데이터베이스에 {1}번 있고 ({2}), {3}은(는) 한 번뿐
+da confermare	확인 필요
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0}와 IK{0}는 같은 면허입니다: {1}({2}번)과 {3}({4}번)은 함께 존재할 수 없음
+stesso numero di presenze: scegli tu	등장 횟수가 같음: 직접 고르세요
+nell'elenco delle correzioni confermate	확인된 수정 목록에 있음
+{0} — {1} stazioni pulite	{0} — 정리된 국 {1}개
+database incluso ({0} stazioni)	기본 데이터베이스({0}개 국)
+database corretto con {0} log	로그 {0}개로 수정한 데이터베이스
+righe · {0} buone	줄 · 정상 {0}
+{0} segnalazioni (prime 1000)	알림 {0}건 (처음 1000개)
+{0} segnalazioni	알림 {0}건
+tenuto com'è (scelta tua)	그대로 둠(내 선택)
+annulla	되돌리기
+sicura	확실
+possibile	가능
+Sì, è questo	예, 이것입니다
+No, il nominativo è giusto	아니요, 호출부호가 맞습니다
+Nel trainer ora è attivo: {0}	현재 트레이너에서 사용 중: {0}
+torna al database incluso	기본 데이터베이스로 되돌리기
+Nel trainer ora è attivo il database incluso.	현재 트레이너에서 기본 데이터베이스를 사용 중입니다.
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	파일에 유효한 QSO가 없습니다(호출부호와 6자 로케이터가 필요).
+Dai tuoi log	내 로그에서
+{0} QSO, {1} stazioni	QSO {0}건, {1}개 국
+{0} nuove	새로 추가 {0}
+{0} locatori corretti	로케이터 수정 {0}
+{0} confermate	확인됨 {0}
+Correzioni:	수정:
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	다음 콘테스트에서 사용하려면 <b>트레이너에서 사용</b>을(를) 누르세요.
+Spazio del browser esaurito: database troppo grande.	브라우저 공간 부족: 데이터베이스가 너무 큽니다.
+Fatto: il prossimo contest userà {0} stazioni.	완료: 다음 콘테스트는 {0}개 국을 사용합니다.
+Nominativo non valido	잘못된 호출부호
+Locatore non valido	잘못된 로케이터
+Prefisso italiano inesistente	존재하지 않는 이탈리아 접두어
+Locatore lontano dal paese	국가에서 먼 로케이터
+Forse un altro nominativo scritto male	잘못 쓴 다른 호출부호일 수 있음
+Stesso nominativo, locatori lontani	같은 호출부호, 먼 로케이터
+Righe doppie (uguali)	중복 줄(동일)
+confermata da te	내가 확인함
+correzione confermata (elenco del trainer)	확인된 수정(트레이너 목록)
+Finestra chiusa: il programma si chiude.	창이 닫혔습니다: 프로그램을 종료합니다.
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	UDP 브리지가 포트 {0}에서 대기 중 (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	종료하려면 이 창을 닫으세요.
+CW Skimmer: modello DeepCW caricato	CW Skimmer: DeepCW 모델을 불러왔습니다
+Pacchetto UDP non XML ignorato: {0}	XML이 아닌 UDP 패킷 무시: {0}
+Porta UDP {0} non disponibile: {1}	UDP 포트 {0} 사용 불가: {1}
+Apri {0} nel browser.	브라우저에서 {0}을(를) 여세요.

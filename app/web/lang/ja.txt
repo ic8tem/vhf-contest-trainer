@@ -1,0 +1,295 @@
+Verifica il database delle stazioni (nominativi e locatori)	局データベースの確認（コールサインとロケーター）
+Guida	ガイド
+Ogni banda: punti in km. Totale = 144 + somma(banda × coefficiente)	各バンド：km 単位の得点。合計 = 144 + 合計(バンド × 係数)
+vuoto = non socio	空欄 = 非会員
+Livello audio in uscita — clic per riattivare l'audio	音声出力レベル — クリックで音声を再開
+F12: filtro CW stretto 500 Hz sul pitch	F12：ピッチ中心の 500 Hz 狭帯域 CW フィルター
+Antenna: Ctrl+← → ±10°, Ctrl+Shift ±45°, clic o rotella sulla bussola	アンテナ：Ctrl+← → ±10°、Ctrl+Shift ±45°、コンパス上でクリックまたはホイール
+Le tue trasmissioni usano la tua voce registrata (MY VOICE nel setup)	送信には録音した自分の声を使います（設定の 自分の声）
+Cambio banda (Ctrl+↑ / Ctrl+↓)	バンド切替 (Ctrl+↑ / Ctrl+↓)
+Rotella: 20 Hz · Shift+rotella: 500 Hz · Ctrl+rotella: 5 kHz	ホイール：20 Hz · Shift+ホイール：500 Hz · Ctrl+ホイール：5 kHz
+Velocità spelling (tasti + / −)	スペリング速度（+ / − キー）
+Zoom ±25 kHz	ズーム ±25 kHz
+Torna alla frequenza di RUN	RUN 周波数に戻る
+Clic: sintonizza · rotella: VFO	クリック：同調 · ホイール：VFO
+CW Skimmer: testo decodificato dall'audio che senti	CW Skimmer：聞こえている音声から解読したテキスト
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F5 ripeti · F6 NR? · F7 LOC? · Esc ferma TX / pulisci)	ENTRY FIELD — Enter: CQ / コール / ログ   (F1 CQ · F5 再送 · F6 NR? · F7 LOC? · Esc で TX 停止 / 消去)
+F6: chiedi di ripetere solo il progressivo	F6：シリアル番号だけ再送を求める
+F7: chiedi di ripetere solo il locatore	F7：ロケーターだけ再送を求める
+CONTEST SETUP	コンテスト設定
+CONFIGURE	設定
+REGISTRAZIONI	録音
+LEADERBOARD	ランキング
+HELP	ヘルプ
+Marconi Memorial CW · IARU R1 novembre (RST + NR + LOC · 1 pt/km)	Marconi Memorial CW · IARU R1 11 月 (RST + NR + LOC · 1 pt/km)
+Contest Lazio (RS + NR + LOC + PROV · km × coeff. zona)	Lazio コンテスト (RS + NR + LOC + PROV · km × ゾーン係数)
+Contest delle Sezioni ARI (RS + NR + LOC + SEZ · km × n. sezioni)	ARI 支部コンテスト (RS + NR + LOC + SEZ · km × 支部数)
+IAC 144 (RS + LOC, senza progressivo · km + bonus quadrati)	IAC 144 (RS + LOC, シリアルなし · km + グリッドボーナス)
+Nazionale IT generico (RS + NR + LOC + PROV · 1 pt/km)	イタリア国内一般 (RS + NR + LOC + PROV · 1 pt/km)
+Multibanda 144 MHz – 24 GHz (RS + NR + LOC · km per banda, overall × coeff.)	マルチバンド 144 MHz – 24 GHz (RS + NR + LOC · バンドごとの km、総合 × 係数)
+COEFFICIENTI OVERALL (solo da 432 in su; 144 = 1)	総合係数 (432 以上のみ、144 = 1)
+MY PROV	自分の県
+MY SEZ ARI	自分の ARI 支部
+SPELLING SPEED	スペリング速度
+Molto lento	とても遅い
+Lento	遅い
+Normale	普通
+Veloce	速い
+Molto veloce	とても速い
+Misto (ogni stazione diversa)	混在（局ごとに異なる）
+MY VOICE (TX)	自分の声 (TX)
+Sintetica (automatica)	合成音声（自動）
+La mia voce registrata (IC8TEM)	録音した自分の声 (IC8TEM)
+VOICE STYLE	話し方
+Cantilena (operatori anziani)	歌うような調子（年配の局）
+Misto	混在
+Speller neutro	平坦なスペリング
+DURATION	時間
+Interno	内蔵
+MIC LANG	マイクの言語
+MIC ENGINE	音声認識
+Offline (Vosk, senza internet)	オフライン（Vosk、ネット不要）
+Online (Edge/Chrome)	オンライン（Edge/Chrome）
+NOISE	ノイズ
+Basso	低
+Alto	高
+BAND ACTIVITY (S&P)	バンドの活動 (S&P)
+Nessuna (solo RUN)	なし（RUN のみ）
+5 stazioni in CQ	5 局が CQ を送信
+10 stazioni in CQ	10 局が CQ を送信
+20 stazioni in CQ	20 局が CQ を送信
+RUN FREQ (MHz)	RUN 周波数 (MHz)
+RISPOSTE IN CW (QSO MISTI)	CW での応答 (混合 QSO)
+Nessuna	なし
+Qualcuna	少し
+Spesso	頻繁
+QRM IN RUN	RUN 中の QRM
+Nessuno	なし
+Leggero (1 stazione)	弱い（1 局）
+Forte (2–3 stazioni)	強い（2–3 局）
+RUMORI INTERMITTENTI	断続的なノイズ
+Ogni tanto	ときどき
+MY CW SPEED (WPM)	自分の CW 速度 (WPM)
+CW SPEED STAZIONI	相手局の CW 速度
+Lento (12–20 WPM)	遅い (12–20 WPM)
+Normale (16–28 WPM)	普通 (16–28 WPM)
+Veloce (22–32 WPM)	速い (22–32 WPM)
+Molto veloce (28–40 WPM)	とても速い (28–40 WPM)
+English Only	英語のみ
+Pileup Mode	パイルアップモード
+TX Monitor (ascolta la mia trasmissione)	TX モニター（自分の送信を聞く）
+CW Skimmer (decodifica chi ti chiama in CW)	CW Skimmer（CW で呼ぶ局を解読）
+Antenna direttiva (puntala con Ctrl+← →)	指向性アンテナ（Ctrl+← → で回転）
+Aiuto database (nominativo ↔ locatore, già a log)	データベース補助（コールサイン ↔ ロケーター、交信済み）
+Voice Input (parli al microfono: "CQ contest IC8TEM QRZ?")	音声入力 (マイクに話す："CQ contest IC8TEM QRZ?")
+USCITA AUDIO	音声出力
+Predefinita di sistema	システムの既定
+MICROFONO (Voice Input)	マイク (音声入力)
+Predefinito di sistema	システムの既定
+MODALITÀ AUDIO	音声モード
+Standard (16 kHz)	標準 (16 kHz)
+Compatibile (frequenza della scheda)	互換 (サウンドカードの周波数)
+🎧 ELENCA LE SCHEDE AUDIO (uscite e microfoni con il loro nome: il browser chiede il permesso del microfono)	🎧 サウンドカード一覧 (出力とマイクを名前で表示：ブラウザーがマイクの許可を求めます)
+🔊 PROVA AUDIO: rumore + voce, poi un BEEP	🔊 音声テスト: ノイズ + 声、その後ビープ音
+START SIMULATION	シミュレーション開始
+Carica i file WAV delle registrazioni QSO di N1MM (anche altri programmi). Il riconoscimento offline trova il nominativo e il punto in cui viene detto: nel contest quelle voci vere ti chiamano insieme a quelle sintetiche. Se il nominativo è nel nome del file (come fa N1MM) uso quello. Controlla e correggi la colonna CALL se serve. I file restano solo su questo computer.	N1MM（他のソフトも可）で録音した QSO の WAV ファイルを読み込みます。オフライン認識がコールサインと発話位置を見つけ、コンテストではこの本物の声が合成音声とともにあなたを呼びます。ファイル名にコールサインがあれば（N1MM の場合）それを使います。CALL 列を確認し、必要なら修正してください。ファイルはこのコンピューターにだけ残ります。
+LINGUA DELLE REGISTRAZIONI	録音の言語
+USO NEL CONTEST	コンテストでの使用
+Non usare	使わない
+1 chiamata su 5	5 回に 1 回
+Metà delle chiamate	呼び出しの半分
+Solo le mie registrazioni	自分の録音のみ
+📂 CARICA FILE WAV	📂 WAV ファイルを読み込む
+SENTITO	認識結果
+SEC	秒
+🗑 CANCELLA TUTTE LE REGISTRAZIONI	🗑 すべての録音を削除
+DATA	日付
+PUNTI	得点
+ERR	誤り
+PROV	PROV
+(( · )) NESSUN QSO	(( · ))   QSO なし
+FILTRO 2.7k	フィルター 2.7k
+🎙 TX: la mia voce	🎙 TX：自分の声
+VEL	速度
+CW SKIMMER · in ascolto	CW SKIMMER · 受信中
+▣ CALLSIGN	▣ コールサイン
+▢ RCVD SERIAL	▢ 受信番号
+⌂ PROV	⌂ PROV
+(·) NEXT NR	(·) 次の番号
+🏆 LIVE STATS	🏆 ライブ統計
+TOTAL POINTS	総得点
+VALID QSOS	有効 QSO
+ERRORS	誤り
+RATE/H	QSO/時
+AVG QRB	平均 QRB
+SEZIONI (MOLT.)	支部（マルチ）
+PUNTI PER BANDA	バンド別得点
+BEST DX	最長 DX
+READY	準備完了
+F5: REPEAT	F5: 再送
+ESC: STOP TX	ESC: TX 停止
+CTRL+INVIO: TESTO IN CW	CTRL+ENTER: CW テキスト
+F12: FILTRO CW	F12: CW フィルター
+↑↓ / ROTELLA: VFO	↑↓ / ホイール: VFO
++ / −: VEL	+ / −: 速度
+CTRL+↑↓: BANDA	CTRL+↑↓: バンド
+? HELP	? ヘルプ
+Archivio non disponibile: {0}	アーカイブを利用できません：{0}
+Ascolta il pezzo usato	使用する部分を聞く
+Elimina	削除
+Nessuna registrazione.	録音はありません。
+{0} registrazioni, {1} pronte per il contest (scrivi il CALL dove è rosso).	録音 {0} 件、コンテストで使用可能 {1} 件（赤い所に CALL を入力してください）。
+{0} registrazioni, {1} pronte per il contest.	録音 {0} 件、コンテストで使用可能 {1} 件。
+File {0}/{1}: {2}  (la prima volta carico il riconoscimento, qualche secondo)	ファイル {0}/{1}：{2}  （初回は認識機能の読み込みに数秒かかります）
+Errore: {0}	エラー：{0}
+Cancellare tutte le registrazioni caricate?	読み込んだ録音をすべて削除しますか？
+Nessun risultato	結果なし
+RUN FREQ deve essere tra 144.000 e 146.000 MHz.	RUN 周波数は 144.000 から 146.000 MHz の間にしてください。
+Controlla nominativo e locator (6 caratteri).	コールサインとロケーター（6 文字）を確認してください。
+Caricamento voci e database…	音声とデータベースを読み込み中…
+Errore: {0} (avvia tramite VHFContestTrainer.exe)	エラー：{0} (VHFContestTrainer.exe から起動してください)
+SEZIONE ARI	ARI 支部
+PROVINCIA	県
+DATABASE · scrivi un pezzo di nominativo o un locatore	データベース · コールサインの一部またはロケーターを入力
+ENTRY FIELD — Invio: CQ / chiama / logga   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Invio testo in CW · F12 filtro 500 Hz · Esc ferma TX)	ENTRY FIELD — Enter: CQ / コール / ログ   (F1 CQ · F6 NR? · F7 LOC? · Ctrl+Enter CW テキスト · F12 500 Hz フィルター · Esc で TX 停止)
+LOG INTERNO	内蔵ログ
+In attesa di {0} (UDP 12060)… premi F1/CQ nel logger	{0} を待機中 (UDP 12060)… ログソフトで F1/CQ を押してください
+READY — premi Invio o F1 per chiamare CQ	準備完了 — Enter または F1 で CQ を送信
+FINE CONTEST — QSO: {0} · validi: {1} · punti: {2} · errori: {3}% · rate: {4}/h	コンテスト終了 — QSO：{0} · 有効：{1} · 得点：{2} · 誤り：{3}% · レート：{4}/時
+FILTRO 500	フィルター 500
+NIL: nessuna stazione {0}	NIL：{0} という局はいません
+NON COPIATO: {0}	コピーされず：{0}
+QSO {0} ERRATO: {1}	QSO {0} 誤り：{1}
+QSO {0} OK: ora ti ha copiato  +{1} pt	QSO {0} OK：今度はコピーされました  +{1} pt
+{0} NON TI HA COPIATO: {1}. Ripeti (F2)	{0} はあなたをコピーできませんでした：{1}。再送してください (F2)
+{0} chiede di ripetere {1}: premi F2 o Invio (riga vuota) per mandare solo quello	{0} が{1}の再送を求めています：F2 または Enter（空行）でそれだけを送信
+✓ A LOG	✓ ログ済み
+nessun nominativo con {0}	{0} を含むコールサインはありません
+a log: {0}	ログ内：{0}
+nessuna stazione nel database	データベースに局がありません
+TX INTERROTTA: {0} ha sentito solo una parte. Ripeti (F2)	TX 中断：{0} には一部しか聞こえていません。再送してください (F2)
+TX INTERROTTA	TX 中断
+DOPPIO con {0}: stava ancora trasmettendo e non ti ha sentito. Aspetta che finisca, poi ripeti (F2)	{0} と送信が重複：相手はまだ送信中で、あなたが聞こえませんでした。終わるのを待って再送してください (F2)
+Finisci il QSO prima di cambiare banda	バンドを変える前に QSO を終えてください
+QSY {0} — progressivo {1}. Chiama CQ (F1) o cerca in banda	QSY {0} — シリアル番号 {1}。CQ を出す (F1) かバンド内を探してください
+  — corretto: {0}	  — 正解：{0}
+{0} pt QSO	{0} pt QSO
+VEL: {0}	速度: {0}
+Velocità spelling: {0}	スペリング速度：{0}
+Collegato al ponte UDP — in ascolto di {0}	UDP ブリッジに接続 — {0} を受信待ち
+Ponte UDP non raggiungibile: avvia il programma con VHFContestTrainer.exe	UDP ブリッジに接続できません：VHFContestTrainer.exe から起動してください
+Microfono: {0}	マイク: {0}
+AUDIO OFF — clic qui	音声オフ — ここをクリック
+(scheda scelta non collegata)	（選択したカードは未接続です）
+Uscita	出力
+Microfono	マイク
+Questo browser non permette di scegliere l'uscita: usa Chrome o Edge	このブラウザーでは出力を選べません：Chrome か Edge を使ってください
+Microfono scelto: vale dal prossimo avvio di Voice Input (motore Offline/Vosk).	マイクを選択しました：次に音声入力を開始したときから有効です（オフライン/Vosk）。
+Nessun ingresso audio trovato: senza un microfono (anche il codec USB della radio) Edge e Chrome non mostrano i nomi delle schede. Collega o attiva un ingresso e riprova.	音声入力が見つかりません：マイクがないと（無線機の USB コーデックでも可）Edge と Chrome はカード名を表示しません。入力を接続または有効にして、もう一度試してください。
+Il microfono è occupato da un altro programma: chiudilo e riprova.	マイクは他のプログラムが使用中です：それを閉じて、もう一度試してください。
+Permesso del microfono negato. In Edge: icona del lucchetto (o della telecamera) in alto → Microfono → Consenti. Su Windows: Impostazioni › Privacy › Microfono → "Consenti alle app desktop". Poi riprova.	マイクの許可が拒否されました。Edge：上部の鍵（またはカメラ）アイコン → マイク → 許可。Windows：設定 › プライバシー › マイク → "デスクトップ アプリがマイクにアクセスできるようにする"。その後もう一度試してください。
+{0} schede audio trovate.	サウンドカードが {0} 個見つかりました。
+Nessuna scheda con nome: riprova dopo aver collegato la scheda.	名前のあるカードがありません：カードを接続して、もう一度試してください。
+Uscita non disponibile: {0}	出力を利用できません：{0}
+Prova audio…	音声テスト中…
+Stato audio: {0} · {1} Hz · livello {2} dBFS. Fra poco un BEEP.	音声の状態：{0} · {1} Hz · レベル {2} dBFS。まもなくビープ音が鳴ります。
+BEEP bloccato: {0}	ビープ音がブロックされました：{0}
+Senti solo il BEEP? Metti MODALITÀ AUDIO = Compatibile. Non senti niente? Scegli un altro dispositivo in USCITA AUDIO (premi prima MOSTRA I NOMI) e riprova.	ビープ音しか聞こえませんか？ 音声モード = 互換 にしてください。何も聞こえませんか？ 音声出力 で別の機器を選び（先に サウンドカード一覧 を押す）、もう一度試してください。
+Errore audio: {0}	音声エラー：{0}
+lib/vosk.js mancante	lib/vosk.js がありません
+carico il riconoscimento offline ({0})…	オフライン認識を読み込み中 ({0})…
+riconoscimento offline pronto ({0} parole)	オフライン認識の準備完了（{0} 語）
+riconoscimento del browser non disponibile: usa Edge o Chrome	ブラウザーの音声認識を利用できません：Edge か Chrome を使ってください
+riconoscimento…	認識中…
+il PROGRESSIVO	シリアル番号
+il LOCATORE	ロケーター
+la PROVINCIA	県
+la SEZIONE ARI	ARI 支部
+MOLTO LENTO	とても遅い
+LENTO	遅い
+NORMALE	普通
+VELOCE	速い
+MOLTO VELOCE	とても速い
+MISTO	混在
+hai interrotto la trasmissione	送信を中断しました
+hai trasmesso sopra di lui	相手の送信に重ねて送信しました
+(nessuna)	（なし）
+SEZ	支部
+ripeti	再送してください
+VHF Contest Trainer — Verifica database	VHF Contest Trainer — 局データベースの確認
+I tuoi log dei contest: ricavo nominativi e locatori veri e correggo il database	自分のコンテストログ：実際のコールサインとロケーターを取り出してデータベースを修正します
+Cerca nominativo o locatore	コールサインまたはロケーターを検索
+Controlla nominativi e locatori: formato, prefissi italiani inesistenti, locatore lontano dal paese del prefisso, stesso nominativo con più locatori. Il CSV è quello del robot IARU (<code>"CALL";"LOCATOR"</code> per riga). <b>Usa nel trainer</b> salva la versione pulita in questo browser: il contest userà quella al posto del database incluso.	コールサインとロケーターを確認します：書式、存在しないイタリアのプリフィックス、プリフィックスの国から遠いロケーター、同じコールサインに複数のロケーター。CSV は IARU ロボットの形式です（1 行に <code>"CALL";"LOCATOR"</code>）。<b>トレーナーで使う</b> は整理済みの版をこのブラウザーに保存し、コンテストは付属データベースの代わりにそれを使います。
+🗂 Verifica database stazioni	🗂 局データベースの確認
+Database incluso	付属データベース
+📂 Apri CSV…	📂 CSV を開く…
+📥 Correggi con ADIF / EDI…	📥 ADIF / EDI で修正…
+⬇ CSV pulito	⬇ 整理済み CSV
+⬇ CSV errori	⬇ エラー CSV
+Usa nel trainer	トレーナーで使う
+RIGA	行
+NOMINATIVO	コールサイン
+LOCATORE	グリッドロケーター
+PROBLEMA	問題
+CORREZIONE PROPOSTA	修正案
+nel database a {0}	データベースでは {0}
+nel database a {0} (anche il locatore ha un carattere sbagliato)	データベースでは {0}（ロケーターも 1 文字誤り）
+esiste, ma a {0} km	存在するが {0} km 離れている
+non presente nel database	データベースにない
+uguale alla riga {0}	{0} 行目と同じ
+formato del nominativo	コールサインの書式
+manca il nominativo	コールサインがない
+formato del locatore (6 caratteri, es. JN70CN)	ロケーターの書式（6 文字、例 JN70CN）
+manca il locatore	ロケーターがない
+non esiste in Italia (IK9/IZ9, IT solo 9, IS solo 0, IN e IV solo 3)	イタリアには存在しない（IK9/IZ9、IT は 9 のみ、IS は 0 のみ、IN と IV は 3 のみ）
+due cifre di zona: un nominativo italiano ordinario ne ha una (es. I22NNZ: la W sta sotto il 2, quindi IW2NNZ)	エリア番号が 2 桁：通常のイタリアのコールサインは 1 桁（例 I22NNZ：W は 2 の下のキーなので IW2NNZ）
+prefisso inesistente (i novizi UK sono 2E0 2W0 2M0 2I0 2D0 2J0 2U0; E0 non è assegnato)	存在しないプリフィックス（UK の初級局は 2E0 2W0 2M0 2I0 2D0 2J0 2U0、E0 は割り当てなし）
+D0 seguito da cifra: probabilmente DO con la O scritta come zero	D0 の後に数字：おそらく DO の文字 O をゼロと入力したもの
+{0}: atteso {1}	{0}：想定は {1}
+{0} locatori, distanti fino a {1} km	ロケーター {0} 個、最大 {1} km 離れている
+{0} è nel database {1} volte nello stesso locatore ({2}), {3} una volta sola	{0} は同じロケーターでデータベースに {1} 回 ({2})、{3} は 1 回だけ
+da confermare	要確認
+I{0} e IK{0} sono la stessa licenza: {1} ({2} volte) e {3} ({4} volte) non possono esistere entrambi	I{0} と IK{0} は同じ免許：{1}（{2} 回）と {3}（{4} 回）は両立しない
+stesso numero di presenze: scegli tu	出現回数が同じ：自分で選んでください
+nell'elenco delle correzioni confermate	確認済み修正の一覧にある
+{0} — {1} stazioni pulite	{0} — 整理済み {1} 局
+database incluso ({0} stazioni)	付属データベース（{0} 局）
+database corretto con {0} log	ログ {0} 件で修正したデータベース
+righe · {0} buone	行 · 正常 {0}
+{0} segnalazioni (prime 1000)	指摘 {0} 件 (最初の 1000 件)
+{0} segnalazioni	指摘 {0} 件
+tenuto com'è (scelta tua)	そのまま保持（あなたの選択）
+annulla	元に戻す
+sicura	確実
+possibile	可能性あり
+Sì, è questo	はい、これです
+No, il nominativo è giusto	いいえ、コールサインは正しい
+Nel trainer ora è attivo: {0}	トレーナーで現在有効：{0}
+torna al database incluso	付属データベースに戻す
+Nel trainer ora è attivo il database incluso.	トレーナーでは現在、付属データベースが有効です。
+Nessun QSO valido trovato nei file (servono nominativo e locatore a 6 caratteri).	ファイルに有効な QSO がありません（コールサインと 6 文字のロケーターが必要）。
+Dai tuoi log	あなたのログから
+{0} QSO, {1} stazioni	QSO {0} 件、{1} 局
+{0} nuove	新規 {0}
+{0} locatori corretti	ロケーター修正 {0}
+{0} confermate	確認済み {0}
+Correzioni:	修正：
+Premi <b>Usa nel trainer</b> per usarlo nei prossimi contest.	次回以降のコンテストで使うには <b>トレーナーで使う</b> を押してください。
+Spazio del browser esaurito: database troppo grande.	ブラウザーの容量が不足：データベースが大きすぎます。
+Fatto: il prossimo contest userà {0} stazioni.	完了：次のコンテストでは {0} 局を使います。
+Nominativo non valido	無効なコールサイン
+Locatore non valido	無効なロケーター
+Prefisso italiano inesistente	存在しないイタリアのプリフィックス
+Locatore lontano dal paese	国から遠いロケーター
+Forse un altro nominativo scritto male	別のコールサインの誤記かもしれない
+Stesso nominativo, locatori lontani	同じコールサイン、離れたロケーター
+Righe doppie (uguali)	重複行（同一）
+confermata da te	あなたが確認済み
+correzione confermata (elenco del trainer)	確認済みの修正（トレーナーの一覧）
+Finestra chiusa: il programma si chiude.	ウィンドウが閉じられました：プログラムを終了します。
+Ponte UDP in ascolto sulla porta {0} (N1MM Logger+ / QARTest)	UDP ブリッジがポート {0} で待機中 (N1MM Logger+ / QARTest)
+Chiudi questa finestra per uscire.	終了するにはこのウィンドウを閉じてください。
+CW Skimmer: modello DeepCW caricato	CW Skimmer：DeepCW モデルを読み込みました
+Pacchetto UDP non XML ignorato: {0}	XML でない UDP パケットを無視：{0}
+Porta UDP {0} non disponibile: {1}	UDP ポート {0} を利用できません：{1}
+Apri {0} nel browser.	ブラウザーで {0} を開いてください。

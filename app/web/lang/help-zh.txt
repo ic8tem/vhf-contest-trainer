@@ -1,0 +1,105 @@
+Simulatore di allenamento per contest VHF in fonia, simile a Morse Runner ma con le voci. Le stazioni rispondono al tuo CQ anche in pileup, chiamano CQ in banda per il S&amp;P e passano lo scambio del contest scelto. Il suono è quello di un ricevitore SSB: banda 300–2800 Hz, compressione, rumore, scariche, QSB e AGC.	VHF 语音竞赛训练模拟器，类似 Morse Runner，但使用语音。电台会回答您的 CQ，包括 pileup，在波段上呼叫 CQ 供您 S&amp;P，并发送所选竞赛的交换内容。声音就像 SSB 接收机：300–2800 Hz 通带、压缩、噪声、爆裂声、QSB 和 AGC。
+Avvio	启动
+Il setup	设置
+Contest disponibili	可用的竞赛
+Tastiera e log	键盘和日志
+Pileup, waterfall e S&amp;P	Pileup、瀑布图和 S&amp;P
+Doppio	同时发射
+QSO misti SSB/CW	SSB/CW 混合 QSO
+QRM in RUN	RUN 时的 QRM
+Multibanda	多波段
+Propagazione	传播
+Voci e lingue	语音和语言
+Sezioni ARI	ARI 分会
+Le mie registrazioni	我的录音
+Voice Input (microfono)	语音输入（麦克风）
+N1MM / QARTest	N1MM / QARTest
+Problemi audio	音频问题
+Doppio clic su <code>VHFContestTrainer.exe</code>. È un file unico: contiene pagine, voci e riconoscimento vocale, e funziona senza internet. Si apre una finestra di Edge o Chrome. Per uscire chiudi la finestra: il programma si chiude da solo dopo qualche minuto, oppure chiudi subito la finestra nera.	双击 <code>VHFContestTrainer.exe</code>。它是一个单独的文件，包含页面、语音和语音识别，无需网络即可运行。会打开一个 Edge 或 Chrome 窗口。要退出请关闭该窗口：程序几分钟后会自行关闭，也可以立即关闭黑色窗口。
+CAMPO	项目
+A COSA SERVE	用途
+Il tuo nominativo e il tuo locatore. Le distanze e i punti partono da qui.	您的呼号和网格定位。距离和分数由此计算。
+Il regolamento: scambio e punteggio (vedi sotto).	规则：交换内容和计分（见下文）。
+La tua provincia (vuota: la ricavo dal locatore) e la tua sezione ARI (vuota: non sei socio e non passi la sezione).	您的省份（空：由网格定位推算）和您的 ARI 分会（空：您不是会员，不发送分会）。
+Velocità dello spelling delle stazioni, da Molto lento a Molto veloce. "Misto" dà a ogni stazione un ritmo diverso.	电台拼读的速度，从很慢到很快。"混合" 让每个电台有自己的节奏。
+Cantilena (operatori anziani, l'85% delle stazioni), Misto, oppure Speller neutro.	吟唱式（老操作员，占电台的 85%）、混合或平调拼读。
+Durata della sessione in minuti.	训练时长（分钟）。
+Log interno, oppure N1MM Logger+ / QARTest via UDP.	内置日志，或通过 UDP 使用 N1MM Logger+ / QARTest。
+Lingua e motore del riconoscimento vocale (offline Vosk oppure online).	语音识别的语言和方式（离线 Vosk 或在线）。
+Livello del rumore di banda.	波段噪声的大小。
+Quante stazioni chiamano CQ in banda per il S&amp;P (0 = solo RUN).	有多少电台在波段上呼叫 CQ 供 S&amp;P（0 = 仅 RUN）。
+La tua frequenza di CQ iniziale.	您最初的 CQ 频率。
+Quante stazioni ti rispondono in telegrafia (QSO misti).	有多少电台用电报回答您（混合 QSO）。
+Stazioni che disturbano: 7 volte su 10 a 1 kHz sopra o sotto, 3 volte su 10 esattamente sulla tua frequenza.	干扰电台：10 次中有 7 次在上方或下方 1 kHz，3 次正好在您的频率上。
+Contest IARU R1 di novembre: solo CW, 144.025–144.150, RST + NR + LOC, 1 pt/km. Trasmetti anche tu in CW.	11 月的 IARU R1 竞赛：仅 CW，144.025–144.150，RST + NR + LOC，1 pt/km。您也用 CW 发射。
+Chiedi di ripetere solo il progressivo o solo il locatore. Se è la stazione a chiederlo a te: F2 o Invio a riga vuota manda solo quella parte.	只请对方重复序号或只重复网格定位。如果是对方向您提出：F2 或在空行按 Enter 只发送该部分。
+Decodifica in diretta (modello DeepCW) le stazioni che ti chiamano in CW: testo sotto la waterfall, nominativo accanto alla traccia. Solo a schermo.	实时解码（DeepCW 模型）用 CW 呼叫您的电台：文本在瀑布图下方，呼号在轨迹旁。仅在屏幕上显示。
+Disturbi locali che vanno e vengono: recinto elettrico, auto che passa, linea elettrica, portante che scivola, splatter di una stazione vicina, alimentatore switching.	时有时无的本地干扰：电围栏、经过的汽车、电力线、漂移的载波、附近电台的 splatter、开关电源。
+Tutti parlano inglese, anche gli italiani.	所有人都说英语，包括意大利人。
+Rispondono più stazioni insieme (fino a 6).	多个电台同时回答（最多 6 个）。
+Senti la tua trasmissione, con una voce sintetica.	用合成语音听到自己的发射。
+Parli al microfono invece di usare la tastiera.	对着麦克风讲话，而不是使用键盘。
+Scheda audio di uscita; "Compatibile" se con alcuni driver non senti nulla.	输出声卡；如果某些驱动下没有声音，请选 "兼容"。
+"La mia voce registrata": le tue trasmissioni con le tue registrazioni (spelling inglese); le parole mancanti con una voce sintetica.	"我录制的声音"：用您的录音发射（英语拼读）；缺少的词用合成语音。
+Il microfono usato da Voice Input (motore Offline). Premi ELENCA LE SCHEDE AUDIO per vedere i nomi; la lista si aggiorna da sola se colleghi una scheda USB. Il motore Online usa sempre il microfono predefinito.	语音输入（离线）使用的麦克风。按 列出声卡 查看名称；连接 USB 声卡时列表会自动更新。在线识别始终使用默认麦克风。
+PROFILO	竞赛
+SCAMBIO	交换内容
+PUNTI	分数
+RS + progressivo + locatore	RS + 序号 + 网格定位
+km troncati + 1	km 取整 + 1
+Contest Lazio	Lazio 竞赛
+RS + progressivo + locatore + provincia	RS + 序号 + 网格定位 + 省份
+km × coefficiente più alto (Nord ×1, Centro ×2, Sud/Lazio ×4, estero ×2)	km × 最高系数（北部 ×1，中部 ×2，南部/Lazio ×4，国外 ×2）
+RS + progressivo + locatore + codice sezione (es. C17)	RS + 序号 + 网格定位 + 分会代码（如 C17）
+km × numero di sezioni (estero = 0)	km × 分会数（国外 = 0）
+RS + locatore (senza progressivo)	RS + 网格定位 (无序号)
+1 pt/km + bonus per ogni nuovo quadrato italiano	1 pt/km + 每个新的意大利网格的奖励
+Nazionale IT generico	意大利全国通用竞赛
+1 pt/km	1 pt/km
+Multibanda 144 MHz – 24 GHz	多波段 144 MHz – 24 GHz
+RS + progressivo (uno per banda) + locatore	RS + 序号 (每个波段独立) + 网格定位
+1 pt/km in ogni banda; overall = 144 + somma(banda × coefficiente), coefficienti solo da 432 in su	每个波段 1 pt/km；总分 = 144 + 求和(波段 × 系数)，系数仅用于 432 及以上
+Tutto si scrive in una sola riga, come in Tucnak.	所有内容都写在一行中，与 Tucnak 相同。
+<kbd>Invio</kbd> a riga vuota oppure <kbd>F1</kbd>: CQ ("CQ contest IC8TEM QRZ?").	空行按 <kbd>Enter</kbd> 或 <kbd>F1</kbd>：CQ ("CQ contest IC8TEM QRZ?")。
+Scrivi il nominativo e premi <kbd>Invio</kbd>: gli passi il rapporto. <kbd>F2</kbd> lo ripete.	输入呼号并按 <kbd>Enter</kbd>：您发送信号报告。<kbd>F2</kbd> 重复发送。
+Aggiungi ciò che ricevi, per esempio <code>S51VC 59012 JN76XP</code> (con <code>NA</code> o <code>C17</code> se serve), e premi <kbd>Invio</kbd>: il QSO va a log.	加上您收到的内容，例如 <code>S51VC 59012 JN76XP</code>（需要时加 <code>NA</code> 或 <code>C17</code>），然后按 <kbd>Enter</kbd>：QSO 记入日志。
+Un pezzo di nominativo (<code>IK4</code>, <code>S5?</code>) e <kbd>Invio</kbd>: fai lo spelling del pezzo e dici "QRZ?". Ripetono solo le stazioni che corrispondono.	部分呼号（<code>IK4</code>、<code>S5?</code>）加 <kbd>Enter</kbd>：您拼读这部分并说 "QRZ?"。只有匹配的电台会重复。
+<kbd>F5</kbd> fa ripetere, <kbd>F6</kbd> chiede il numero, <kbd>F7</kbd> il locatore (o provincia/sezione). <kbd>Esc</kbd> ferma la tua trasmissione (la stazione ne sente solo una parte e devi ripetere); se non stai trasmettendo pulisce la riga.	<kbd>F5</kbd> 请求重复，<kbd>F6</kbd> 询问序号，<kbd>F7</kbd> 询问网格定位（或省份/分会）。<kbd>Esc</kbd> 停止您的发射（对方只听到一部分，您必须重复）；未发射时则清除该行。
+<kbd>+</kbd> e <kbd>−</kbd> cambiano la velocità dello spelling durante il contest.	<kbd>+</kbd> 和 <kbd>−</kbd> 可在竞赛中改变拼读速度。
+Le righe rosse nel log sono QSO errati: passa sopra con il mouse per vedere l'errore e i dati giusti.	日志中的红色行是错误的 QSO：将鼠标移到上面可查看错误和正确数据。
+La waterfall mostra 144.150–144.400 MHz (ZOOM: ±25 kHz). Il VFO è il numero verde; la riga gialla è la tua frequenza di RUN.	瀑布图显示 144.150–144.400 MHz（ZOOM：±25 kHz）。VFO 是绿色数字；黄线是您的 RUN 频率。
+<b>Rotella</b> del mouse: 20 Hz a scatto, con Shift 500 Hz, con Ctrl 5 kHz. Frecce <kbd>↑</kbd><kbd>↓</kbd> 20 Hz, <kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz. Nel run la rotella fa da RIT: quasi tutte le stazioni sono un po' fuori sintonia (40–100 Hz, a volte fino a 200 Hz). "Δ" mostra lo scarto.	鼠标<b>滚轮</b>：每格 20 Hz，加 Shift 500 Hz，加 Ctrl 5 kHz。箭头 <kbd>↑</kbd><kbd>↓</kbd> 20 Hz，<kbd>PgUp</kbd>/<kbd>PgDn</kbd> 1 kHz。RUN 时滚轮相当于 RIT：几乎所有电台都略有偏差（40–100 Hz，有时达 200 Hz）。"Δ" 显示偏差。
+<b>Clic</b> su una traccia: ti sintonizzi su una stazione in CQ. Scrivi il nominativo e <kbd>Invio</kbd> per chiamarla.	<b>点击</b>轨迹：调谐到正在呼叫 CQ 的电台。输入呼号并按 <kbd>Enter</kbd> 呼叫它。
+<b>RUN</b> ti riporta alla frequenza di CQ. Se fai CQ altrove, quella diventa la nuova frequenza di RUN.	<b>RUN</b> 让您回到 CQ 频率。如果在别处呼叫 CQ，那里就成为新的 RUN 频率。
+Doppio: non trasmettere sopra la stazione	同时发射：不要在对方发射时发射
+Se parti mentre la stazione sta ancora facendo lo spelling, lui non ti sente: sta trasmettendo. Copia solo la parte del tuo messaggio che arriva dopo che ha finito. Se si è perso l'inizio non ti ha copiato: resta in silenzio oppure, più spesso, ti chiede "again?".	如果对方还在拼读时您就开始发射，对方听不到您，因为它正在发射。它只能抄收它结束之后到达的那部分内容。如果错过了开头，就没有抄收到您：它会保持沉默，或者更常见的是问 "again?"。
+Aspetta che finisca e ripeti il messaggio (<kbd>F2</kbd>). Se logghi senza esserti fatto copiare, il QSO è errato: "NON COPIATO". In S&amp;P vale lo stesso. Se chiami sopra il suo CQ non ti sente; se mandi il rapporto sopra il suo, te lo richiede e il QSO resta errato finché non glielo ripeti.	等对方结束后重复您的内容 (<kbd>F2</kbd>)。如果没有被抄收就记入日志，QSO 是错误的："未抄收"。S&amp;P 时也一样。如果您在它呼叫 CQ 时呼叫，它听不到您；如果您在它发送报告时发送报告，它会再次询问，在您重复之前 QSO 一直是错误的。
+Con RISPOSTE IN CW alcune stazioni ti rispondono in telegrafia, con tono tra 300 e 800 Hz e velocità tra 16 e 28 WPM. Ti passano l'RST ("5NN", "579"). Tu rispondi in fonia e passi <b>599</b> invece di 59, come previsto per il QSO misto. Nel log il rapporto è a 3 cifre.	启用 CW 回答 后，有些电台用电报回答，音调在 300 到 800 Hz 之间，速度在 16 到 28 WPM 之间。它们发送 RST ("5NN"、"579")。您用语音回答，并按混合 QSO 的规定给出 <b>599</b> 而不是 59。日志中的报告为 3 位数。
+Stazioni che non ti ascoltano fanno CQ e QSO 7 volte su 10 a 1 kHz sopra o sotto (le senti spostate nel filtro), 3 volte su 10 esattamente sulla tua frequenza. Chi opera proprio sulla tua frequenza arriva 10 dB più basso che in HF. "Leggero" è una stazione, "Forte" sono 2–3.	听不到您的电台在呼叫 CQ 和进行 QSO，10 次中有 7 次在上方或下方 1 kHz（在滤波器中听起来有偏移），3 次正好在您的频率上。正好在您频率上的电台比 HF 上弱 10 dB。"轻" 是一个电台，"强" 是 2–3 个。
+Contest multibanda	多波段竞赛
+Bande 144, 432, 1296, 2320, 5760, 10368 e 24048 MHz. Cambi banda con <b>Ctrl+↑ / Ctrl+↓</b> o con il menu accanto al nome della banda (a QSO finito). Ogni banda ha il suo progressivo e puoi rifare la stessa stazione su un'altra banda. Più sali in frequenza, meno stazioni ci sono e più corta è la portata: a 432 arrivi un po' meno lontano che a 144, a 24 GHz lavori solo stazioni vicine. Punti: km in ogni banda; nell'overall le bande da 432 in su si moltiplicano per il loro coefficiente (campo COEFFICIENTI OVERALL, per esempio <code>432=2 1296=3</code>), il 144 conta 1.	波段 144、432、1296、2320、5760、10368 和 24048 MHz。用 <b>Ctrl+↑ / Ctrl+↓</b> 或波段名称旁的菜单切换波段（QSO 完成后）。每个波段有自己的序号，同一电台可在另一波段再次通联。频率越高，电台越少，距离越短：432 比 144 稍近，24 GHz 只能通联附近的电台。分数：每个波段的 km；计算总分时，432 及以上的波段乘以各自的系数（总分系数 栏，例如 <code>432=2 1296=3</code>），144 按 1 计算。
+Entro circa 350 km i segnali sono forti e quasi coprono il rumore.	大约 350 km 以内信号很强，几乎盖过噪声。
+Tra 500 e 1000 km sono bassi, vicini al rumore. La portata normale arriva a circa 1000 km.	500 到 1000 km 之间信号较弱，接近噪声。正常距离约为 1000 km。
+<b>Aircraft scatter</b>: quando passa un aereo, per 10–25 secondi il segnale sale, con flutter veloce e un piccolo spostamento Doppler. Capita già da 450–500 km in su, e permette collegamenti fino a circa 1100 km.	<b>Aircraft scatter</b>：飞机经过时，信号会增强 10–25 秒，带有快速颤动和少量多普勒频移。从 450–500 km 起就会出现，最远可通联约 1100 km。
+<b>Tropo</b>: oltre i 1000 km ogni tanto arriva qualcuno per qualche minuto di tropo buono, con un segnale stabile che poi cala nel rumore.	<b>Tropo</b>：超过 1000 km 时，偶尔会有电台在几分钟良好的对流层传播中出现，信号稳定，随后没入噪声。
+Voci maschili in italiano, inglese, tedesco, francese, spagnolo, russo e ucraino: Piper, Windows (Cosimo) e voci neurali Edge, già incluse. Ogni stazione ha anche un suo timbro, quindi la stessa voce sembra persone diverse.	意大利语、英语、德语、法语、西班牙语、俄语和乌克兰语的男声：Piper、Windows (Cosimo) 和 Edge 神经网络语音，均已自带。每个电台还有自己的音色，因此同一声音听起来像不同的人。
+Se il tuo nominativo è italiano, o il contest è nazionale, il 95% degli italiani risponde in italiano. Lo spelling alterna l'ICAO alle parole italiane in uso (Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara).	如果您的呼号是意大利的，或竞赛是意大利全国性的，95% 的意大利人用意大利语回答。拼读时 ICAO 与常用的意大利语单词交替使用（Ancona, Bologna, Como, Empoli, Firenze, Genova, Italia, Juventus, Livorno, Milano, Napoli, Otranto, Palermo, Queen, Roma, Savona, Torino, Udine, Venezia, Washington, Xilofono, Zara）。
+Molti italiani dicono il prefisso attaccato: "ikappa", "izeta", "itinove", "iessezero". Per IW al massimo "ivudoppia".	许多意大利人把前缀连成一个词念："ikappa"、"izeta"、"itinove"、"iessezero"。对于 IW 最多是 "ivudoppia"。
+Gli stranieri parlano nella loro lingua, in inglese, oppure in inglese con il loro accento.	外国人说自己的语言、英语，或带口音的英语。
+La tua voce segue la stazione: in italiano con gli italiani, in inglese con gli stranieri. In CQ decide il contest.	您的语音随对方而定：与意大利人说意大利语，与外国人说英语。呼叫 CQ 时由竞赛决定。
+Ogni sezione ARI è collocata nella sua città. Una stazione passa la sezione più vicina al suo locatore, a volte un'altra entro una decina di km (Torre del Greco: Portici, Castellammare, Pompei o Napoli). Le stazioni di sezione (IQ…) trasmettono dalla loro città. Il 10% non è socio ARI e non passa la sezione.	每个 ARI 分会都位于自己的城市。电台发送离其网格定位最近的分会，有时是约十 km 内的另一个（Torre del Greco：Portici、Castellammare、Pompei 或 Napoli）。分会电台 (IQ…) 从其所在城市发射。10% 不是 ARI 会员，不发送分会。
+Le mie registrazioni (WAV di N1MM)	我的录音 (N1MM WAV)
+Scheda <b>REGISTRAZIONI</b> → <b>CARICA FILE WAV</b>. Scegli i file dei QSO registrati da N1MM (vanno bene anche altri programmi).	标签页 <b>录音</b> → <b>加载 WAV 文件</b>。选择 N1MM 录制的 QSO 文件（其他程序的也可以）。
+Il riconoscimento offline trova il nominativo e il punto in cui viene detto, e tiene solo quel pezzo. Se il nominativo è nel nome del file, come fa N1MM, uso quello.	离线识别找到呼号及其念出的位置，只保留该片段。如果文件名中有呼号（如 N1MM），则使用它。
+Con ▶ ascolti il pezzo scelto. Se il CALL è sbagliato o manca (in rosso), correggilo.	按 ▶ 可试听所选片段。如果 CALL 有误或缺失（红色），请更正。
+USO NEL CONTEST sceglie quante chiamate vengono dalle registrazioni, fino a "Solo le mie registrazioni".	在竞赛中的使用 决定有多少呼叫来自录音，最多为 "仅我的录音"。
+Nel contest quelle voci vere ti chiamano; dopo, lo scambio lo fa la voce sintetica. I file restano solo su questo computer.	竞赛中这些真实的声音会呼叫您；之后由合成语音进行交换。文件只保存在本机。
+Voice Input (parli al microfono)	语音输入（对麦克风讲话）
+"CQ contest India Charlie Otto Tango Echo Mike QRZ?" fa partire il CQ.	"CQ contest India Charlie Otto Tango Echo Mike QRZ?" 会开始呼叫 CQ。
+Il nominativo seguito da "cinque nove…" passa il rapporto. "ripeti", "numero?", "locatore?" chiedono una ripetizione. Con i dati nella riga, "QSL grazie" mette a log.	呼号后接 "cinque nove…" 或 "five nine…" 会发送信号报告。"ripeti"、"numero?"、"locatore?"（英语为 "again"、"number?"、"locator?"）请求重复。数据填好后，"QSL grazie" 会把 QSO 记入日志。
+Un pezzo di nominativo seguito da "QRZ?" è una chiamata parziale.	部分呼号后接 "QRZ?" 是部分呼叫。
+Usa le cuffie. Il motore offline (Vosk) funziona senza internet; la prima volta impiega qualche secondo a caricarsi.	请使用耳机。离线识别 (Vosk) 无需网络；首次加载需要几秒钟。
+N1MM Logger+ / QARTest	N1MM Logger+ / QARTest
+N1MM: Config &gt; Configure Ports &gt; Broadcast Data. Spunta Radio, Contacts ed External Call Lookup, con destinazione <code>127.0.0.1:12060</code>.<br> QARTest: Opzioni &gt; External Broadcast Data. Attiva QSO, Call Lookup e Radio info, con IP 127.0.0.1 e porta 12060.	N1MM：Config &gt; Configure Ports &gt; Broadcast Data。勾选 Radio、Contacts 和 External Call Lookup，目标为 <code>127.0.0.1:12060</code>。<br> QARTest：Options &gt; External Broadcast Data。启用 QSO、Call Lookup 和 Radio info，IP 127.0.0.1，端口 12060。
+Nel setup scegli LOGGER = N1MM o QARTest. I tasti funzione del logger guidano il trainer, che valuta i QSO registrati.	在设置中选择 LOGGER = N1MM 或 QARTest。日志软件的功能键控制训练器，训练器会对记录的 QSO 进行评分。
+Non senti nulla? Usa <b>PROVA AUDIO</b> nel setup. Controlla il volume di Windows, il cursore VOL e USCITA AUDIO. Se il segnalino 🔊 si muove ma non senti, prova MODALITÀ AUDIO = Compatibile.	什么都听不到？请使用设置中的 <b>音频测试</b>。检查 Windows 音量、VOL 滑块和 音频输出。如果 🔊 指示在动但没有声音，请试试 音频模式 = 兼容。
